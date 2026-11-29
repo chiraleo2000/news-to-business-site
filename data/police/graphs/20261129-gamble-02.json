@@ -1,0 +1,58 @@
+{
+ "case_id": "20261129-gamble-02",
+ "title": "บก.ปอท. จับอินฟลูเอนเซอร์ฟุตบอลเจ้าของช่อง TikTok ที่ชวนผู้ติดตามเข้ากลุ่มไลน์ \"พี่คมเจาะเกมส์\" ซึ่งแฝงลิงก์เว็บพนัน ศาลแขวงพระนครเหนือพิพากษาจำคุก 1 เดือนไม่รอลงอาญา",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.3 บก.ปอท.",
+   "target_title": "กก.3 บก.ปอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลแขวงพระนครเหนือ",
+   "target_title": "ศาลแขวงพระนครเหนือ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ก.",
+   "target_title": "ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายเว็บพนัน UFA",
+   "target_title": "เครือข่ายเว็บพนัน UFA",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/พี่คมเจาะเกมส์",
+   "target_title": "พี่คมเจาะเกมส์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-gamble-02.svg"
+}

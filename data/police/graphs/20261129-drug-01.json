@@ -1,0 +1,40 @@
+{
+ "case_id": "20261129-drug-01",
+ "title": "ตำรวจตรวจพิสูจน์ผู้ขับขี่ กก.5 บก.จร. จับชายหญิงคู่หนึ่งที่จุดตรวจแอลกอฮอล์ถนนประเสริฐมนูกิจ พบยาบ้า 1,980 เม็ดซุกในเสื้อคลุม ตำรวจระบุว่ารับจ้างส่งยาจากผู้สั่งการผ่านไลน์ 2,000 บาท",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.5 บก.จร.",
+   "target_title": "กก.5 บก.จร.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.โคกคราม",
+   "target_title": "สน.โคกคราม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนประเสริฐมนูกิจ เขตลาดพร้าว",
+   "target_title": "ถนนประเสริฐมนูกิจ เขตลาดพร้าว",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.จร.",
+   "target_title": "ผบก.จร.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-drug-01.svg"
+}

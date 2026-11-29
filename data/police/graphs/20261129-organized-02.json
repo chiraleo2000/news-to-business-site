@@ -1,0 +1,40 @@
+{
+ "case_id": "20261129-organized-02",
+ "title": "ชุดสืบสวน สภ.จะนะ ตรวจพบกล่องพัสดุที่ส่งจากสมุทรปราการถึง อ.จะนะ จ.สงขลา ภายในเป็นระเบิดมือ K413 ผลิตในเกาหลีใต้ สภาพพร้อมใช้ 1 ลูก หน่วย EOD เก็บกู้ ผู้รับปลายทางติดต่อไม่ได้",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.จะนะ",
+   "target_title": "สภ.จะนะ",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/อีโอดี ภ.จว.สงขลา",
+   "target_title": "อีโอดี ภ.จว.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จุดคัดแยกพัสดุ ต.บ้านนา อ.จะนะ",
+   "target_title": "จุดคัดแยกพัสดุ ต.บ้านนา อ.จะนะ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางปูใหม่ อ.เมืองสมุทรปราการ",
+   "target_title": "ต.บางปูใหม่ อ.เมืองสมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-organized-02.svg"
+}

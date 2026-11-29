@@ -1,0 +1,34 @@
+{
+ "case_id": "20261129-police-03",
+ "title": "ตำรวจสอบสวนกลาง (CIB) โดยกองปราบปราม ระบุว่าจับผู้ต้องหาในปฏิทินประกาศสืบจับของ ตร. ปี 2569 ได้ 26 ราย ช่วง 7 ก.ค.–11 พ.ย. 2569 เงินรางวัลนำจับรวมกว่า 2.3 ล้านบาท",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กองบังคับการปราบปราม (บก.ป.)",
+   "target_title": "กองบังคับการปราบปราม (บก.ป.)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตำรวจสอบสวนกลาง (CIB)",
+   "target_title": "ตำรวจสอบสวนกลาง (CIB)",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-police-03.svg"
+}

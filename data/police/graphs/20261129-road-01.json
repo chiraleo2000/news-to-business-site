@@ -1,0 +1,52 @@
+{
+ "case_id": "20261129-road-01",
+ "title": "ตำรวจทางหลวงร่วม สภ.ท่ายาง สกัดจับชายอายุ 32 ปีบนรถโดยสารสายกรุงเทพฯ–ชัยภูมิ ที่ อ.ปากช่อง หลังตำรวจระบุว่าลักรถชาวบ้านในเพชรบุรีและพกปืนตั้งใจไปทำร้ายอดีตแฟนที่สุรินทร์",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.ท่ายาง",
+   "target_title": "สภ.ท่ายาง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.กลางดง",
+   "target_title": "สภ.กลางดง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางหลวงหมายเลข 2 กม.37 อ.ปากช่อง",
+   "target_title": "ทางหลวงหมายเลข 2 กม.37 อ.ปากช่อง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนเพชรเกษม ต.วังเย็น อ.บางแพ จ.ราชบุรี",
+   "target_title": "ถนนเพชรเกษม ต.วังเย็น อ.บางแพ จ.ราชบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ทล.",
+   "target_title": "ผบก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-road-01.svg"
+}

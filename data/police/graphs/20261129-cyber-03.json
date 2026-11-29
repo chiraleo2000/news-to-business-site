@@ -1,0 +1,28 @@
+{
+ "case_id": "20261129-cyber-03",
+ "title": "ThaiCERT แจ้งเตือนนักวิจัยพบฐานข้อมูลเปิดโล่งบนอินเทอร์เน็ตที่มีข้อมูลรับรองราว 2 พันล้านรายการ รวม Cookie และ Session Token ที่อาจมาจากมัลแวร์ขโมยข้อมูล แนะเปลี่ยนรหัสผ่านพร้อมยกเลิก Session ทุกอุปกรณ์",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-cyber-03.svg"
+}

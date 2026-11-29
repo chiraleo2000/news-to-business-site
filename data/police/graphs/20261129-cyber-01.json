@@ -1,0 +1,40 @@
+{
+ "case_id": "20261129-cyber-01",
+ "title": "โฆษก ตร. ร่วมเวทีเสวนาภัยออนไลน์ในกลุ่ม Gen Z เตือนมิจฉาชีพใช้ AI และคลิป Deepfake แอบอ้างคนรู้จักหรือหน่วยงาน แนะตรวจ 4 จุดก่อนเชื่อ และถูกข่มขู่ห้ามโอนเงิน ให้แจ้ง 1441",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานตำรวจแห่งชาติ (ตร.)",
+   "target_title": "สำนักงานตำรวจแห่งชาติ (ตร.)",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อาคาร True Digital Park กรุงเทพมหานคร",
+   "target_title": "อาคาร True Digital Park กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/โฆษกสำนักงานตำรวจแห่งชาติ",
+   "target_title": "โฆษกสำนักงานตำรวจแห่งชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-cyber-01.svg"
+}

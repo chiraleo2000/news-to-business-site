@@ -1,0 +1,58 @@
+{
+ "case_id": "20261129-gamble-01",
+ "title": "สตม. ร่วมตำรวจเกาหลีใต้ ตรวจค้นบ้านเช่าหรูย่านบางนา ควบคุมชาวเกาหลีใต้ 6 คน ที่ตำรวจระบุว่าบริหารเว็บพนันออนไลน์ของเกาหลี 5 เว็บ เงินหมุนเวียนราว 400 ล้านบาทต่อเดือน",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สำนักงานตรวจคนเข้าเมือง (สตม.)",
+   "target_title": "สำนักงานตรวจคนเข้าเมือง (สตม.)",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตำรวจเกาหลีใต้",
+   "target_title": "ตำรวจเกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สถานเอกอัครราชทูตเกาหลีใต้ประจำประเทศไทย",
+   "target_title": "สถานเอกอัครราชทูตเกาหลีใต้ประจำประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บ้านเช่าย่านบางนา กรุงเทพมหานคร",
+   "target_title": "บ้านเช่าย่านบางนา กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สตม.",
+   "target_title": "ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/เอกอัครราชทูตเกาหลีใต้ประจำประเทศไทย",
+   "target_title": "เอกอัครราชทูตเกาหลีใต้ประจำประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางนา",
+   "target_title": "บางนา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-gamble-01.svg"
+}

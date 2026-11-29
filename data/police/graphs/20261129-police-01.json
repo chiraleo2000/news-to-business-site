@@ -1,0 +1,52 @@
+{
+ "case_id": "20261129-police-01",
+ "title": "ผบ.ตร. มอบเงิน 30,000 บาทและสั่งดูแลสวัสดิการ ส.ต.ท. สายตรวจ สภ.บางแพ จ.ราชบุรี ที่ถูกชายมีอาการคลุ้มคลั่งจากยาเสพติดใช้มีดฟันแขนขณะเข้าระงับเหตุทำร้ายคนในครอบครัว",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/สำนักงานตำรวจแห่งชาติ (ตร.)",
+   "target_title": "สำนักงานตำรวจแห่งชาติ (ตร.)",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.บางแพ",
+   "target_title": "สภ.บางแพ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บางแพ จ.ราชบุรี",
+   "target_title": "อ.บางแพ จ.ราชบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบ.ตร.",
+   "target_title": "ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รองโฆษกสำนักงานตำรวจแห่งชาติ",
+   "target_title": "รองโฆษกสำนักงานตำรวจแห่งชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สายตรวจ สภ",
+   "target_title": "สายตรวจ สภ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-police-01.svg"
+}

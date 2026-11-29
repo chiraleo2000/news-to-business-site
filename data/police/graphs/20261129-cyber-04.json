@@ -1,0 +1,34 @@
+{
+ "case_id": "20261129-cyber-04",
+ "title": "ตำรวจท่องเที่ยวเชียงใหม่ช่วยหญิงอายุ 63 ปีที่รอรับแฟนชาวต่างชาติที่สนามบินเชียงใหม่ หลังพบว่าเป็นโรแมนซ์สแกมที่ใช้รูปจาก AI ผู้เสียหายโอนเงินสดผ่านร้านสะดวกซื้อรวมกว่า 30,000 บาท",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตำรวจท่องเที่ยวเชียงใหม่",
+   "target_title": "ตำรวจท่องเที่ยวเชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.พร้าว",
+   "target_title": "สภ.พร้าว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าอากาศยานเชียงใหม่",
+   "target_title": "ท่าอากาศยานเชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-cyber-04.svg"
+}

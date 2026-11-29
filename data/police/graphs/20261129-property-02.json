@@ -1,0 +1,52 @@
+{
+ "case_id": "20261129-property-02",
+ "title": "ตำรวจทางหลวงจับชายอายุ 34 ปีที่หัวหิน ตามหมายจับศาลจังหวัดสิงห์บุรี คดีลักเงินตู้บริจาควัดอัมพวัน โดยตำรวจระบุว่าใช้หมากฝรั่งติดปลายก้านไม้กวาดตกธนบัตร",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.ทล.3 กก.2 บก.ทล.",
+   "target_title": "ส.ทล.3 กก.2 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสิงห์บุรี",
+   "target_title": "ศาลจังหวัดสิงห์บุรี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.พรหมบุรี",
+   "target_title": "สภ.พรหมบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/วัดอัมพวัน จ.สิงห์บุรี",
+   "target_title": "วัดอัมพวัน จ.สิงห์บุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หัวหิน อ.หัวหิน",
+   "target_title": "ต.หัวหิน อ.หัวหิน",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ทล.",
+   "target_title": "ผบก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-property-02.svg"
+}

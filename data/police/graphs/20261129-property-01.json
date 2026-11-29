@@ -1,0 +1,40 @@
+{
+ "case_id": "20261129-property-01",
+ "title": "ชายอายุ 31 ปีใช้อาวุธปืนชิงทองรูปพรรณ 6 บาทครึ่งจากร้านทองในบิ๊กซีตาก แล้วกระโดดลงหนองน้ำหลังห้าง ตำรวจ สภ.เมืองตาก ปิดล้อมและเกลี้ยกล่อมจนควบคุมตัวได้ใน 16 นาที",
+ "generated_at": "2026-11-29T02:03:51.448Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองตาก",
+   "target_title": "สภ.เมืองตาก",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ชุดปฏิบัติการพิเศษ ภ.จว.ตาก (ราชเสน่ห์)",
+   "target_title": "ชุดปฏิบัติการพิเศษ ภ.จว.ตาก (ราชเสน่ห์)",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ห้างบิ๊กซีตาก อ.เมืองตาก",
+   "target_title": "ห้างบิ๊กซีตาก อ.เมืองตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หนองระกำ อ.เมืองตาก",
+   "target_title": "หนองระกำ อ.เมืองตาก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-property-01.svg"
+}
