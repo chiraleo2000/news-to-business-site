@@ -1,0 +1,40 @@
+{
+ "case_id": "20261129-cyber-06",
+ "title": "College Board ผู้จัดสอบ SAT/AP ยืนยันถูกเจาะระบบสร้างบัญชีและระบบยื่นขอทุน CSS Profile หลังนักเรียนพบรหัสผ่านถูกเปลี่ยนช่วง Thanksgiving ระบุผู้โจมตีใช้เครื่องมือ AI หาช่องโหว่หน้าสมัครบัญชี ปิดสมัครใหม่และ CSS Profile ชั่วคราว",
+ "generated_at": "2026-11-29T06:11:05.473Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/Units/College Board",
+   "target_title": "College Board",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/BleepingComputer",
+   "target_title": "BleepingComputer",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261128-cyber-10",
+   "target_title": "ศูนย์ความมั่นคงไซเบอร์สวิตเซอร์แลนด์ยืนยันผู้โจมตีใช้ AI agent เจาะองค์กรสำเร็จ 4 ใน 5 กรณี รวมผู้ให้บริการโครงสร้างพื้นฐานสำคัญ 2 ราย ขณะอิตาลีและสหราชอาณาจักรเตือนการโจมตีด้วย AI เพิ่มขึ้น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261129-cyber-06.svg"
+}
