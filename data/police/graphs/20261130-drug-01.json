@@ -1,0 +1,46 @@
+{
+ "case_id": "20261130-drug-01",
+ "title": "ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 35  ลุยตรวจลูกจ้างหน่วยงานรัฐ ตามเบาะแส 1386 พบสารเสพติด 4 ราย พร้อมวางแผนคัดกรองเชิงรุก",
+ "generated_at": "2026-11-30T09:49:17.327Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ป.ป.ส.",
+   "target_title": "ป.ป.ส.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.สุพรรณบุรี",
+   "target_title": "ภ.จว.สุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ดอนเจดีย์",
+   "target_title": "30_Entities/Places/ดอนเจดีย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สุพรรณบุรี",
+   "target_title": "สุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สุริยา สิงหกมล",
+   "target_title": "สุริยา สิงหกมล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261130-drug-01.svg"
+}

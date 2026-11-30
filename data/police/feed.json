@@ -1,7 +1,12 @@
 {
- "generated_at": "2026-11-29T06:10:22.204Z",
+ "generated_at": "2026-11-30T09:49:13.993Z",
  "schema_version": 1,
  "days": [
+  {
+   "date": "2026-11-30",
+   "total": 24,
+   "crime_file": "2026-11-30_crime.json"
+  },
   {
    "date": "2026-11-29",
    "total": 26,
@@ -199,6 +204,1676 @@
   }
  ],
  "posts": [
+  {
+   "id": "20261130-cyber-14",
+   "slug": "20261130-cyber-14",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:bleepingcomputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.\n\nFounded in 1998, easyDNS also provides managed DNS (Domain Name System), email (easyMail), and hosting (easyWeb) services.\n\nIn a Friday announcement, easyDNS founder and CEO Mark E. Jeftovic said the breach was detected on Thursday morning after customers reported that their AWS keys were being used without authorization.\n\n\"On the morning of November 26, we became aware of unauthorized login to our AWS account and received reports of unauthorized use of some customers' BYOK (Bring Your Own Key) stored for easyRoute53 integration,\" Jeftovic said .\n\n\"By about 5 p.m. ET, our forensics confirmed the entry point and were able to contain and reverse engineer the attack. It was at this point that we found that the breach went beyond the AWS keys.\"\n\nOn Friday, after investigating the breach, easyDNS notified approximately 100,000 active users about the data breach. One day earlier, on the morning of the 26th, it notified another roughly 550 customers across approximately 600 keys (BYOK), plus 150 sub-account keys in the company's AWS account, of the incident.\n\nThe exposed data varies by customer and may include their names, email addresses, physical addresses, phone & fax numbers, limited billing information (last 4 digits of credit card, expiry month/year, postal code, and/or billing name, address, and phone number), email password hashes for 28,941 easyMail mailboxes (across 14,780 domains), and a legacy file with 6,413 outbound SMTP passwords for inactive accounts.\n\nHowever, while the easyMail passwords were SHA256 hashed, they were not salted, which makes them susceptible to cracking attempts.\n\nWhen asked for more details on the incident, Jeftovic told BleepingComputer that the attacker gained access to easyDNS' systems via an internal monitoring system on Wednesday morning, November 25. Later that day, in the next stage of the attack, they copied customer database tables and read AWS API keys.\n\n\"Initial access was through an internal monitoring system that allowed them to use management features to run commands on a number of servers. That system has been taken offline and the path to it sealed,\" Jeftovic told BleepingComputer.\n\neasyDNS is now forcing password resets on the next login to the control panel for all customers and warned them to rotate AWS keys stored in the control panel immediately, but said that the attackers didn't steal credit card numbers, easyDNS account passwords, or easyDNS REST API keys.\n\nCustomers who use easyMail are advised to change their passwords to avoid compromise if the attackers successfully crack their mailbox password hashes.",
+   "source_url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "easyDNS breach"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:53:56+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว easyDNS data breach exposes customer personal info, AWS keys หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:bleepingcomputer สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: easyDNS data breach exposes customer personal info, AWS keys\nหน่วยและสถานะ: สื่อไซเบอร์ > C:bleepingcomputer · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:bleepingcomputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-15",
+   "slug": "20261130-cyber-15",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote device takeover and an artificial intelligence (AI)-assisted financial profiling, a feature that's becoming increasingly common in Android malware.\n\nThe development files point to a Telegram seller using the name Godfather Tech, who appears to be advertising Android remote access trojans, along with source code, setup services, and gambling websites. It's worth noting that the malware is distinct from GodFather , another Android banking trojan of the same name, that's been active in the wild since late 2022.\n\nThe malware toolkit includes a builder that turns payload templates into booby-trapped apps with support for custom names and icons. It enables surveillance, credential theft, and on-device fraud -\n\n\"Persistence is tuned for real-world handsets: the apps request vendor-specific auto-start and background permissions for Xiaomi, Huawei, Honor, OPPO, vivo, Samsung, Transsion (Tecno, Infinix, itel) and others, and the bundled step-by-step guides walk the victim through disabling battery optimization so the app keeps running after installation,\" CloudSEK researcher Shobhit Mishra said.\n\nLike other Android banking trojans, the malware requests the victim to grant it accessibility, SMS, notification, and device-administrator access. Subsequently, it sends a list of installed apps to the operator's panel, which then compares it with its own list of bank and wallet apps.\n\nOnce the victim opens a matching app, the fake page corresponding to the app is rendered on top of the legitimate app to capture login information, card numbers, payment PIN, or wallet seed phrases. About 13 of the targeted apps are used in China, followed by the U.S. (10), the U.K. (8), Hong Kong (7), and Taiwan (6).\n\nThe target list features 182 banks and 38 cryptocurrency and payment apps like -\n\nThe app also incorporates bogus payment-PIN screens for 14 Chinese, Indian, and Portuguese financial services such as ICBC, PSBC, UnionPay, Alipay, WeChatPay, Google Pay, PhonePe, and Multibanco.\n\nThe malware is assessed to be built on Flying Eagle (飞鹰), an Android application builder and device control framework that first came to light earlier this July. Source code associated with the toolkit was stolen in early 2026, leading to the emergence of multiple modified variants through Telegram channels.\n\nCampaigns distributing the malware built using Flying Eagle have been observed targeting Chinese citizens using fraudulent applications disguised as official government services.\n\n\"Flying Eagle combines APK generation and full-featured C2 device management in a single panel, with phishing overlays for financial, adult, and government service apps,\" Hunt.io and independent journalist NetAskari noted in an analysis at the time.",
+   "source_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Android malware ธนาคาร"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:51:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Mone หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-10",
+   "slug": "20261130-cyber-10",
+   "title": "Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น - Thailand Computer Emergency Response Team (Th",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "medium",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "659/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569\n\nบริษัทด้านความมั่นคงปลอดภัยไซเบอร์ ThreatDown เปิดเผยเหตุการณ์โจมตีด้วย Ransomware ชื่อ Booba โดยมีจุดเริ่มต้นจากระบบเครือข่ายของโรงผลิตน้ำประปาแห่งหนึ่งของสหรัฐอเมริกา ก่อนแพร่กระจายไปยังระบบเครือข่ายของหน่วยงานปกครองส่วนท้องถิ่นที่กำกับดูแลโรงผลิตน้ำประปาดังกล่าว จากการตรวจสอบพบว่าทั้งสองระบบอยู่ภายใต้การดูแลของผู้ให้บริการด้านความมั่นคงปลอดภัยไซเบอร์คนละราย ส่งผลให้เกิดช่องว่างในการเฝ้าระวังและตรวจจับภัยคุกคาม โดยทีม Managed Detection and Response (MDR) ของ ThreatDown ตรวจพบไฟล์จำนวนมากถูกเข้ารหัสและเปลี่ยนนามสกุลเป็น .booba ซึ่งการเข้ารหัสเกิดขึ้นจากเครื่องคอมพิวเตอร์ที่ไม่ได้ติดตั้งซอฟต์แวร์ตรวจจับภัยคุกคามของ ThreatDown\n\nภายหลังตรวจพบเหตุการณ์ ทีม MDR ได้ดำเนินการแยกเครื่องคอมพิวเตอร์จำนวน 40 เครื่อง และเซิร์ฟเวอร์จำนวน 8 เครื่อง ออกจากเครือข่าย (Network Isolation) เพื่อควบคุมการแพร่กระจายของ Ransomware โดยสามารถป้องกันระบบได้ 45 เครื่อง ขณะที่อีก 3 เครื่องถูกเข้ารหัสข้อมูลไปแล้ว พร้อมดำเนินมาตรการกู้คืนระบบ (Rollback) และแนะนำให้ระงับการเชื่อมต่อระหว่างเครือข่ายจนกว่าจะตรวจสอบความปลอดภัยของระบบโรงผลิตน้ำประปาเรียบร้อย ทั้งนี้ ยังไม่พบหลักฐานว่าการโจมตีส่งผลกระทบต่อกระบวนการผลิตน้ำประปาโดยตรง นอกจากนี้ ThreatDown ระบุว่า Booba Ransomware เริ่มปรากฏในช่วงกลางปี 2569 และคิดเป็นร้อยละ 44 ของเหตุการณ์ Ransomware ที่ทีมวิเคราะห์ของบริษัทรับมือในช่วง 90 วันที่ผ่านมา\n\nเหตุการณ์ดังกล่าวแสดงให้เห็นถึงช่องว่างในการเฝ้าระวังภัยคุกคามระหว่างระบบ Information Technology (IT) และ Operational Technology (OT) โดยเฉพาะหน่วยงานที่มีผู้ให้บริการดูแลระบบเครือข่ายหลายราย ซึ่งอาจทำให้การตรวจจับและตอบสนองต่อเหตุการณ์ขาดความครอบคลุม ผู้ประกอบการด้านการผลิตน้ำประปาและหน่วยงานโครงสร้างพื้นฐานสำคัญทางสารสนเทศจึงควรทบทวนมาตรการแบ่งแยกเครือข่าย (Network Segmentation) เพิ่มความครอบคลุมของระบบตรวจจับภัยคุกคาม ประสานการเฝ้าระวังและตอบสนองเหตุการณ์ระหว่างผู้ให้บริการ รวมถึงจัดเตรียมและทดสอบระบบสำรองข้อมูล (Backup) อย่างสม่ำเสมอ เพื่อลดความเสี่ยงจากการแพร่กระจายของ Ransomware และป้องกันผลกระทบต่อความต่อเนื่องของบริการสาธารณะ\n\nแหล่งข่าว : https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
+   "source_url": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Ransomware Booba"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:31:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่ว หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น - Thailand Computer Emergency Response Team (Th\nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-11",
+   "slug": "20261130-cyber-11",
+   "title": "พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง - Thailand Computer Emergency Response ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "658/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569\n\nพบการโจมตีห่วงโซ่อุปทาน (Supply Chain Attack) บนช่องทางดาวน์โหลดอย่างเป็นทางการของโปรแกรมจัดการไฟล์ Q-Dir และโปรแกรมจัดเก็บตำแหน่งไอคอน DesktopOK บนระบบปฏิบัติการ Windows โดยผู้ไม่หวังดีได้ดัดแปลงไฟล์ติดตั้งบนเว็บไซต์หลัก (softwareok[.]com) เพื่อลักลอบติดตั้งมัลแวร์ควบคุมเครื่องที่พัฒนาด้วยภาษา Python (Python RAT) ส่งผลกระทบต่อผู้ใช้งานทั่วไปและกลุ่มผู้ดูแลระบบที่นิยมใช้เครื่องมือดังกล่าว ทั้งจากการดาวน์โหลดไฟล์ติดตั้งใหม่โดยตรงและผ่านระบบอัปเดตอัตโนมัติของโปรแกรมเดิมในเครื่อง\n\nนักวิจัยด้านความปลอดภัยระบุว่า ไฟล์ติดตั้งที่ถูกดัดแปลงจะเปิดโปรแกรมจริงที่มีลายเซ็นดิจิทัลถูกต้องเพื่อตบตาผู้ใช้ แต่เบื้องหลังจะแอบดาวน์โหลดไฟล์มัลแวร์จากโดเมน mail.c1a2[.]top มาไว้ที่โฟลเดอร์ C:\\ProgramData\\Microsoft\\DeviceSync\\b2 และสร้างกลไกฝังตัวถาวรผ่าน Scheduled Task รวมถึงค่า Registry ที่ชื่อ DeviceSyncUpdate_b2 ก่อนเชื่อมต่อไปยังเซิร์ฟเวอร์ควบคุม (C2) ที่ไอพี 8.210.69[.]51 พอร์ต 9876 มัลแวร์นี้สามารถรันคำสั่งเชลล์และโค้ด Python รับส่งไฟล์ บันทึกภาพหน้าจอ และตรวจสอบรายชื่อโปรเซสของโปรแกรมป้องกันไวรัสและ EDR กว่า 1,206 รายการเพื่อหลบเลี่ยงการตรวจจับ โดยเวอร์ชันที่พบผลกระทบได้แก่ Q-Dir เวอร์ชัน 12.83.0.0, 12.84.0.0, 12.85.0.0 และ DesktopOK เวอร์ชัน 12.82.0.0 และ 12.85.0.0\n\nผู้ใช้งานและผู้ดูแลระบบที่ติดตั้งหรืออัปเดตโปรแกรมทั้งสองตั้งแต่วันที่ 9 พฤศจิกายนที่ผ่านมา ควรตรวจสอบระบบทันทีโดยไม่คำนึงถึงเวอร์ชันที่ใช้ ทั้งการตรวจสอบไฟล์แปลกปลอมในพาธ C:\\ProgramData\\Microsoft\\DeviceSync\\b2 ตรวจสอบ Scheduled Task และค่า Registry ชื่อ DeviceSyncUpdate_b2 รวมถึงตรวจสอบบันทึกการเชื่อมต่อเครือข่ายไปยังโดเมนและหมายเลขไอพีข้างต้น หากพบร่องรอยความผิดปกติควรตัดการเชื่อมต่อเครือข่าย ถอดการติดตั้งโปรแกรม และสแกนระบบเชิงลึกเพื่อกำจัดมัลแวร์ทันที\n\nแหล่งข่าว : https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source_url": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Supply Chain Q-Dir"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:30:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RA หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง - Thailand Computer Emergency Response \nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-corrupt-01",
+   "slug": "20261130-corrupt-01",
+   "title": "ป.ป.ช. ฟัน 2 นายพล ปมเบิกงบประชุมทิพย์ 2วัน เสียหายกว่า 2.2 แสน",
+   "topic": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > มติชน",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "ส่งฟ้อง",
+   "police_role": "วินัย/ร้องเรียน",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "เมื่อวันที่ 30 พฤศจิกายน นายนิติพันธุ์ ประจวบเหมาะ เลขาธิการคณะกรรมการป้องกันและปราบปรามการทุจริตแห่งชาติ (ป.ป.ช.) ในฐานะโฆษกสำนักงาน ป.ป.ช. แถลงว่า  คณะกรรมการ ป.ป.ช. มีมติชี้มูลความผิด พลอากาศตรี มนูธรรม เนาว์นาน เมื่อครั้งดำรงตำแหน่งรองผู้อำนวยการศูนย์ประสานการปฏิบัติที่ 2 กองอำนวยการรักษาความมั่นคงภายในราชอาณาจักร กับพวกรวม 2 คน ทุจริตเบิกค่าใช้จ่ายในการจัดประชุมเพื่อสรุปผลการปฏิบัติงานในโครงการตรวจสอบและจับกุมแรงงานต่างด้าว และผู้หลบหนีเข้าเมืองโดยผิดกฎหมาย ประจำปีงบประมาณ พ.ศ. 2562\n\nข้อเท็จจริงจากการไต่สวนปรากฏว่า ในปีงบประมาณ 2562 ผู้อำนวยการศูนย์ประสานการปฏิบัติที่ 2 (ศปป. 2) สำนักงานนโยบายและยุทธศาสตร์ความมั่นคง อนุมัติให้มีการประชุมสรุปผลการดำเนินการโครงการตรวจสอบและจับกุมแรงงานต่างด้าวและผู้หลบหนีเข้าเมืองโดยผิดกฎหมาย โดยมีพลตรี ชาตรี อุ่นเจริญ ผู้อำนวยการส่วนป้องกันและแก้ไขปัญหาแรงงานต่างด้าวและผู้หลบหนีเข้าเมือง เป็นผู้เสนอโครงการและผู้รับผิดชอบโครงการ และพลอากาศตรี มนูธรรม เนาว์นาน ทำหน้าที่กำกับดูแลโครงการ และได้รับอนุมัติในการไปราชการดังกล่าว โดยมีกำหนดการประชุมในระหว่างวันที่ 3 – 4 กันยายน 2562 ณ โรงแรมเบสท์ เวสเทิร์น พลัส แวนด้า แกรนด์\n\nภายหลังจากที่ได้รับอนุมัติให้จัดการประชุมแล้ว พลตรี ชาตรี อุ่นเจริญ ได้สั่งการให้จัดทำวิทยุราชการ แจ้งไปยัง กอ.รมน.ภาค และ กอ.รมน.จังหวัด ว่ามีกำหนดการประชุมเพียงวันเดียวคือ วันที่ 3 กันยายน 2562 และได้สั่งการให้จัดทำบันทึกขออนุมัติยืมเงินค่าใช้จ่าย เป็นเงินจำนวน 252,750 บาท สำหรับการดำเนินโครงการ 2 วัน ซึ่งภายหลังปรากฏว่าโครงการดังกล่าวมีการประชุมเพียงวันเดียว คือ ในวันที่ 3 กันยายน 2562 ส่วนในวันที่ 4 กันยายน 2562 ไม่มีการประชุม แต่มีการชดใช้เงินยืมเต็มจำนวน 2 วัน คือ 252,750 บาท เป็นเหตุให้ราชการเสียหายเป็นเงินจำนวน 221,160 บาท\n\nคณะกรรมการ ป.ป.ช. พิจารณาแล้ว มีมติดังนี้ 1.การกระทำของพลอากาศตรี มนูธรรม เนาว์นาน และพลตรี ชาตรี อุ่นเจริญ มีมูลความผิดทางอาญา ตามประมวลกฎหมายอาญา มาตรา 147 มาตรา 157 และมาตรา 162 (1) (4) ประกอบมาตรา 83 และมาตรา 151 ประกอบมาตรา 86 ซึ่งเป็นการสนับสนุนการกระทำของผู้อำนวยการศูนย์กำกับดูแลการปฏิบัติงานในความรับผิดชอบของศูนย์ประสานการปฏิบัติการที่ 2ในฐานะผู้ขออนุมัติและขอใช้งบประมาณแต่ได้ถึงแก่ความตายแล้ว ตามพระราชบัญญัติประกอบรัฐธรรมนูญว่าด้วยการป้องกันและปราบปรามการทุจริต พ.ศ. 2561 มาตรา 172 และมีมูลความผิดทางวินัยอย่างร้ายแรง\n\n2.การกระทำของเจ้าหน้าที่รัฐผู้ที่เดินทางไปจัดประชุมจริงตามคำสั่งให้ไปราชการ และผู้ที่ไม่ได้ไปจัดประชุมตามคำสั่งให้ไปราชการแต่จำต้องลงลายมือชื่อในเอกสารหลักฐานในการเบิกค่าใช้จ่ายเกี่ยวกับการจัดประชุม นั้น ให้ส่งเรื่องให้ผู้บังคับบัญชาหรือผู้มีอำนาจแต่งตั้งหรือถอดถอนดำเนินการทางวินัยไปตามหน้าที่และอำนาจตามพระราชบัญญัติประกอบรัฐธรรมนูญว่าด้วยการป้องกันและปราบปรามการทุจริต พ.ศ. 2561 มาตรา 64 ต่อไป\n\nให้ส่งรายงาน สำนวนการไต่สวน เอกสารหลักฐาน สำเนาอิเล็กทรอนิกส์ และคำวินิจฉัย ไปยังอัยการสูงสุด เพื่อดำเนินคดีอาญาในศาลซึ่งมีเขตอำนาจพิจารณาพิพากษาคดี และส่งคำวินิจฉัยไปยังผู้บังคับบัญชาเพื่อดำเนินการทางวินัยกับพลอากาศตรี มนูธรรม เนาว์นาน และพลตรี ชาตรี  อุ่นเจริญ ตามฐานความผิดดังกล่าว ตามพระราชบัญญัติประกอบรัฐธรรมนูญว่าด้วยการป้องกันและปราบปรามการทุจริต พ.ศ. 2561 มาตรา 91 (1) และ (2) และมาตรา 98 แล้วแต่กรณีต่อไป",
+   "source_url": "https://www.matichon.co.th/local/crime/news_5996166",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ป.ป.ช."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": 2,
+    "victims": null,
+    "loss_thb": 220000,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "เบิกงบประชุมทิพย์"
+   ],
+   "category_label": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "published_at": "2026-11-30T15:18:01+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว ป.ป.ช. ฟัน 2 นายพล ปมเบิกงบประชุมทิพย์ 2วัน เสียหายกว่า 2.2 แสน หน่วยงานหลักที่ปรากฏคือ ป.ป.ช. สถานะตามแหล่งคือ ป.ป.ช. ชี้มูล พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: ป.ป.ช. ฟัน 2 นายพล ปมเบิกงบประชุมทิพย์ 2วัน เสียหายกว่า 2.2 แสน\nหน่วยและสถานะ: ป.ป.ช. · ป.ป.ช. ชี้มูล\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ป.ป.ช.",
+   "area": "-",
+   "status_th": "ป.ป.ช. ชี้มูล",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "มติชน",
+     "url": "https://www.matichon.co.th/local/crime/news_5996166"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-18",
+   "slug": "20261130-cyber-18",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286 , carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2 handshake for example an ECDHE_RSA cipher suite when a malicious server sends no Certificate message and an unsigned ServerKeyExchange (that is, anonymous ECDH presented as an authenticated suite),\" the maintainers said in an advisory released last week.\n\nSecurity researcher Philip Calvin has been credited with discovering and reporting the flaw. It affects the following versions -\n\nSuccessful exploitation of CVE-2026-124286 can allow an attacker to trigger the flaw, bypass crucial authentication checks, and negotiate a TLS 1.2 handshake without sending a digital certificate to prove its identity. As a result, a client incorrectly accepts the connection as authenticated.\n\nAn attacker in an adversary-in-the-middle (AitM) position could therefore impersonate a legitimate server to an affected client, and read and modify all traffic, even when the client is configured for full server authentication.\n\nThe flaw impacts Erlang applications acting as TLS clients. As workarounds, it's recommended to use TLS-1.3 only. TLS 1.3 connections are not affected.\n\n\"As a last resort, a client that must use TLS 1.2 and cannot yet take the fix can offer only static RSA key transport suites, which have no ServerKeyExchange and so are not subject to the unsigned-SKX bypass,\" Erlang said.\n\nHowever, this option is discouraged because static RSA does not provide forward secrecy and many servers no longer support these cipher suites, causing the TLS handshakes to fail. It's essential that users move to a patched release, or restrict the client to TLS 1.3.\n\nOver the last year, four critical-severity flaws in Erlang/OTP have been addressed, including CVE-2025-32433 (CVSS score: 10.0), CVE-2022-37026 (CVSS score: 9.8), CVE-2026-55953 (CVSS score: 9.1), and CVE-2026-89422 (CVSS score: 9.3).\n\nFollowing public disclosure of CVE-2025-32433, the vulnerability came under active exploitation in the wild in attacks targeting healthcare, agriculture, media and entertainment, and high technology sectors in the U.S., Canada, Brazil, India, and Australia to deliver reverse shells.",
+   "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Erlang/OTP TLS"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T12:46:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Interce หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-01",
+   "slug": "20261130-cyber-01",
+   "title": "DSI รวบผู้ต้องหาแก๊งคอลเซ็นเตอร์ เจ้าของบัญชีม้ารับโอนเงินผู้เสียหาย   ฝากขังต่อศาลอาญา",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "คดีเศรษฐกิจ การเงิน และฟอกเงิน"
+   ],
+   "agency": "สื่อไทย > ไทยรัฐ/ข่าวสด",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": true,
+   "is_clarification": false,
+   "content": "วันนี้ (วันพฤหัสบดี ที่ 19 พฤศจิกายน พ.ศ. 2569) เวลา ประมาณ 08:50 น. ภายใต้การอำนวยการของ นายวุฒิไกร ศรีธวัช ณ อยุธยา ผู้อำนวยการส่วนสะกดรอยและการข่าว รักษาการในตำแหน่ง ผู้อำนวยการศูนย์สืบสวนสะกดรอยและการข่าว เจ้าหน้าที่ศูนย์สืบสวนสะกดรอยและการข่าว ได้ทำการจับกุม นายสุพจน์ (สงวนนามสกุล) ตามหมายจับศาลอาญาที่ 5441/2569 ลงวันที่ 15 กันยายน 2569 ซึ่งต้องหาว่ากระทำความผิดฐาน ร่วมกันโดยทุจริต หรือโดยหลอกลวง นำเข้าสู่ระบบคอมพิวเตอร์ซึ่ง ข้อมูลคอมพิวเตอร์ที่บิดเบือนหรือปลอมไม่ว่าทั้งหมดหรือบางส่วน หรือข้อมูลคอมพิวเตอร์อันเป็นเท็จ โดยประการที่น่าจะเกิดความเสียหายแก่ประชาชน และร่วมกันนำเข้าสู่ระบบคอมพิวเตอร์ ซึ่งข้อมูลคอมพิวเตอร์อันเป็นเท็จ โดยประการ ที่น่าจะเกิดความเสียหายต่อความมั่นคงในทางเศรษฐกิจของประเทศ ร่วมกันฉ้อโกงโดยแสดงตนเป็นบุคคลอื่นและร่วมกัน ฉ้อโกงประชาชน ร่วมกันฟอกเงินและร่วมกันสมคบโดยการตกลงกันตั้งแต่สองคนขึ้นไปเพื่อกระทำความผิด ฐานฟอกเงินและเปิดหรือยินยอมให้บุคคลอื่นใช้บัญชีเงินฝาก บัตรอิเล็กทรอนิกส์ หรือบัญชีเงินอิเล็กทรอนิกส์ของตน โดยมิได้มีเจตนาใช้เพื่อตนหรือเพื่อกิจการที่ตนเกี่ยวข้องหรือยินยอมให้บุคคลอื่นใช้ ทั้งนี้ โดยประการที่รู้หรือควรรู้ว่าจะนำไปใช้ในการกระทำความผิดเกี่ยวกับอาชญากรรมทางเทคโนโลยีหรือความผิดทางอาญาอื่นใด โดยเจ้าหน้าที่จับกุมตัวได้ที่บริเวณทัณฑสถานวัยหนุ่มพระนครศรีอยุธยา อำเภอพระนครศรีอยุธยา จังหวัดพระนครศรีอยุธยา ทั้งนี้ เจ้าหน้าที่ได้แจ้งข้อกล่าวหาและสิทธิตามประมวลกฎหมายวิธีพิจารณาความอาญา รวมถึงแจ้งว่าต้องบันทึกภาพและเสียงอย่างต่อเนื่องในขณะจับกุมและควบคุมตัวจนกระทั่งส่งมอบตัวให้พนักงานสอบสวนคดีพิเศษ ตามพระราชบัญญัติป้องกันและปราบปรามการทรมานและการกระทำให้บุคคลสูญหาย พ.ศ. 2565 โดยผู้ต้องหารับทราบและเข้าใจเรียบร้อยแล้ว จึงนำตัวผู้ต้องหาส่งพนักงานสอบสวนคดีพิเศษ กองคดีเทคโนโลยีและสารสนเทศ กรมสอบสวนคดีพิเศษ ผู้รับผิดชอบดำเนินการตามกฎหมายต่อไป\n\nคดีดังกล่าวเป็นคดีพิเศษที่ 6/2568 ของกองคดีเทคโนโลยีและสารสนเทศ โดยนายสุพจน์ฯ มีพฤติการณ์เป็นเจ้าของบัญชีธนาคารที่กลุ่มผู้กระทำความผิดนำไปใช้เป็นบัญชีรับโอนเงินจากผู้เสียหายซึ่งถูกหลอกลวงโดยแก๊งคอลเซ็นเตอร์ และในวันเดียวกัน พนักงานสอบสวนคดีพิเศษ ได้ควบคุมตัวผู้ต้องหาและนำตัวไปยื่นคำร้องขอฝากขังต่อศาลอาญา เพื่อดำเนินคดีตามกฎหมายต่อไป\n\nทั้งนี้ การดำเนินการในการติดตามจับกุมผู้ต้องหาตามหมายจับในคดีพิเศษ เป็นไปตามข้อสั่งการของ ร้อยตำรวจเอก ปิยะ รักสกุล อธิบดีกรมสอบสวนคดีพิเศษ และ พันตำรวจตรี จตุพล บงกชมาศ รองอธิบดี กรมสอบสวนคดีพิเศษ ที่กำหนดให้ศูนย์สืบสวนสะกดรอยและการข่าว ซึ่งเป็นหน่วยงานขึ้นตรงการบังคับบัญชาจัดชุดปฏิบัติการติดตามจับกุมผู้ต้องหาตามหมายจับ เพื่อนำตัวผู้ถูกกล่าวหาว่ากระทำความผิดที่ยังหลบหนีเข้าสู่กระบวนการยุติธรรมต่อไป",
+   "source_url": "https://www.dsi.go.th/th/Detail/2023cd4eac5ae5b0732733739eafa466",
+   "corroborating_sources": [
+    {
+     "name": "มิจฉาชีพหลอกเด็กวัย 19 อ้างพัวพันคดีบัญช",
+     "url": "https://www.thairath.co.th/news/crime/2975266"
+    },
+    {
+     "name": "มิจฉาชีพหลอกเด็ก 19 สูญเกือบ 3 ล้าน อ้าง",
+     "url": "https://www.khaosod.co.th/crime/news_10487668"
+    },
+    {
+     "name": "แก๊งมิจฉาชีพหลอกเด็กวัย 19 ปี อ้างเอี่ยว",
+     "url": "https://www.matichon.co.th/local/crime/news_5994784"
+    }
+   ],
+   "actions_public": [
+    "ตำรวจไม่สั่งงัดตู้เซฟหรือโอนเงินทางวิดีโอคอล",
+    "แจ้งความที่ thaipoliceonline.go.th หรือสถานีตำรวจ"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ภ.1",
+     "สภ.รัตนาธิเบศร์"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": 1,
+    "loss_thb": 2960000,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "แอบอ้างตำรวจวิดีโอคอล"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T12:37:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว DSI รวบผู้ต้องหาแก๊งคอลเซ็นเตอร์ เจ้าของบัญชีม้ารับโอนเงินผู้เสียหาย   ฝากขังต่อ หน่วยงานหลักที่ปรากฏคือ ภ.1 สถานะตามแหล่งคือ รับแจ้งความ ติดตามตัว พื้นที่ที่เกี่ยวข้องคือ สายไหม/รัตนาธิเบศร์ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: DSI รวบผู้ต้องหาแก๊งคอลเซ็นเตอร์ เจ้าของบัญชีม้ารับโอนเงินผู้เสียหาย   ฝากขังต่อศาลอาญา\nหน่วยและสถานะ: ภ.1, สภ.รัตนาธิเบศร์ · รับแจ้งความ ติดตามตัว\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ภ.1",
+   "area": "สายไหม/รัตนาธิเบศร์",
+   "status_th": "รับแจ้งความ ติดตามตัว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "ไทยรัฐ/ข่าวสด",
+     "url": "https://www.dsi.go.th/th/Detail/2023cd4eac5ae5b0732733739eafa466"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-drug-01",
+   "slug": "20261130-drug-01",
+   "title": "ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 35  ลุยตรวจลูกจ้างหน่วยงานรัฐ ตามเบาะแส 1386 พบสารเสพติด 4 ราย พร้อมวางแผนคัดกรองเชิงรุก",
+   "topic": "ยาเสพติด",
+   "secondary_topics": [
+    "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ"
+   ],
+   "agency": "สื่อไทย > กรุงเทพธุรกิจ",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "สุพรรณบุรี"
+   ],
+   "region": [
+    "ภาคกลาง"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ย้อนกลับ ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 35  ลุยตรวจลูกจ้างหน่วยงานรัฐ ตามเบาะแส 1386 พบสารเสพติด 4 ราย พร้อมวางแผนคัดกรองเชิงรุก เมื่อวันที่ : 26 พ.ย. 2569 14:09 หน่วยงาน : สำนักงานคณะกรรมการป้องกันและปราบปรามยาเสพติด 106 ครั้ง แชร์ : สำนักงาน ป.ป.ส. กระทรวงยุติธรรม เดินหน้าปฏิบัติการ “ตัดเนื้อร้าย” ครั้งที่ 35 กวาดล้างยาเสพติดในหน่วยงานภาครัฐ ล่าสุด สำนักงาน ปปส.กทม. ขานรับเบาะแสจากสายด่วน 1386 บูรณาการร่วมกับหน่วยงานรัฐแห่งหนึ่งในพื้นที่กทม. ตรวจสอบข้อร้องเรียนกรณีลูกจ้างมั่วสุมเสพยาเสพติดในสถานที่ราชการ พบสารเสพติดในปัสสาวะ 4 ราย ก่อนนำตัวเข้าสู่กระบวนการบำบัดรักษาทันที . เมื่อวันที่ 24 พฤศจิกายน 2569 ที่ผ่านมา นายปฤณ เมฆานันท์ ผู้อำนวยการสำนักงาน ปปส.กทม. และ นายอดิเรก อ่อนละมูล ผู้อำนวยการส่วนบังคับใช้กฎหมาย ปปส.กทม. มอบหมายให้เจ้าหน้าที่ชุดปฏิบัติการ เข้าพบผู้บริหารของหน่วยงานรัฐในพื้นที่กทม. เพื่อตรวจสอบข้อเท็จจริงตามเรื่องร้องเรียนสายด่วน 1386 กรณีมีลูกจ้างในสังกัดมีพฤติการณ์เสพยาบ้าและไอซ์ภายในสถานที่ราชการ . จากการตรวจสอบตัวตนและสถานที่ พบกลุ่มบุคคลตามที่ถูกร้องเรียนจริงจำนวน 4 ราย ซึ่งเป็นลูกจ้างในสังกัดของหน่วยงานดังกล่าว เจ้าหน้าที่จึงดำเนินการตรวจหาสารเสพติดในปัสสาวะ ผลปรากฏว่าพบสารเสพติดในร่างกายทั้ง 4 ราย โดยทั้งหมดยินยอมสมัครใจเข้ารับการบำบัดรักษา ณ ศูนย์บริการสาธารณสุขในพื้นที่ เพื่อเข้าสู่กระบวนการฟื้นฟูต่อไป . ต่อมา เจ้าหน้าที่ ปปส.กทม. ได้รายงานผลการปฏิบัติและร่วมหารือกับผู้บริหารหน่วยงาน เพื่อวางแนวทางแก้ไขปัญหายาเสพติดภายในองค์กรร่วมกันใน 3 ประเด็นหลัก ได้แก่ . (1) ปปส.กทม. ได้ชี้แจงและทำความเข้าใจต่อหน่วยงานดังกล่าว ให้ทราบถึงการให้ความสำคัญของ เลขาธิการ ป.ป.ส. ต่อการดำเนินการต่อเรื่องร้องเรียนเจ้าหน้าที่รัฐที่เข้าไปเกี่ยวข้องกับยาเสพติด และวิธีการดำเนินการต่อเรื่องดังกล่าวอย่างถูกต้อง โปร่งใส และยุติธรรม (2) การวางแนวทางแก้ไขปัญหายาเสพติดร่วมกันในภาพรวม รวมถึงกรณีการดำเนินการต่อเรื่องร้องเรียนของหน่วยงาน ซึ่งรัฐบาลและสำนักงาน ป.ป.ส. ให้ความสำคัญกับการดำเนินการต่อเจ้าหน้าที่รัฐที่เข้าไปมีส่วนเกี่ยวข้องกับการกระทำความผิดเกี่ยวกับยาเสพติด รวมทั้งขั้นตอนและแนวทางการดำเนินการต่อเรื่องร้องเรียนดังกล่าว (3) การบูรณาการความร่วมมือการแก้ไขปัญหายาเสพติด ระหว่างหน่วยงานดังกล่าวกับสำนักงาน ปปส.กทม. โดยวางแผนการตรวจหาสารเสพติดเจ้าหน้าที่ซึ่งเป็นกลุ่มเสี่ยงของหน่วยงาน โดยจะมีการประสานความร่วมมือและวางแผนดำเนินการเชิงรุกต่อไป . ตามนโยบายของ นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี ที่ได้ประกาศสงครามยาเสพติด และกำหนดให้การแก้ไขปัญหายาเสพติดเป็นวาระแห่งชาติ สำนักงาน ป.ป.ส. ภายใต้การนำของ พ.ต.ต.สุริยา สิงหกมล เลขาธิการ ป.ป.ส. พร้อมบูรณาการความร่วมมือกับทุกภาคส่วน เพื่อกวาดล้างยาเสพติดให้สิ้นซาก และสร้างความสงบสุขให้กับพี่น้องประชาชนอย่างแท้จริง . สำนักงาน ป.ป.ส. กระทรวงยุติธรรม ขอขอบคุณทุกเบาะแสจากประชาชน หากพบเจ้าหน้าที่รัฐหรือบุคคลที่มีพฤติการณ์เกี่ยวข้องกับยาเสพติด แจ้งได้ที่ สายด่วน ป.ป.ส. โทร. 1386 ที่พึ่งทุกปัญหายาเสพติด ตลอด 24 ชั่วโมง ทุกข้อมูลปลอดภัย มั่นใจ เป็นความลับ . #ตัดเนื้อร้าย #ตัดเนื้อร้ายครั้งที่35 #1386ชี้เป้า #ปปสกทม #กวาดบ้านภาครัฐ #เขตบางซื่อ #ประกาศสงครามยาเสพติด #ปปส #สำนักงานปปส #สายด่วน1386 #ที่พึ่งทุกปัญหายาเสพติด #ยาเสพติดเป็นวาระแห่งชาติ แกลลอรี่ ข่าวอื่น ๆ ที่เกี่ยวข้อง ปปส.ภ.7 ผนึกกำลังภาคีเครือข่าย ตรวจสารเสพติดผู้ขับขี่รถสาธารณะ สร้างความปลอดภัยในการเดินทาง 27 พ.ย. 2569 08:51 น. 91 ครั้ง ปปส.ภ.2 ร่วมกับหน่วยภาคีและประชาชนในพื้นที่ ยกระดับความปลอดภัยของชุมชนเนิน FM ในช่วงเทศกาลลอยกระทง 24 พ.ย. 2569 15:01 น. 147 ครั้ง ปปส.ภ.6 ร่วมแถลงข่าวจับกุมคดียาเสพติดรายสำคัญ 2 คดี ยึดยาบ้า 10 ล้านเม็ด และไอซ์ 200 กิโลกรัม ในพื้นที่จังหวัดกำแพงเพชร 20 พ.ย. 2569 18:00 น. 302 ครั้ง Reset Light Dark System",
+   "source_url": "https://www.oncb.go.th/news/26886",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ป.ป.ส.",
+     "ภ.จว.สุพรรณบุรี"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 1,
+    "suspects": 1,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": 3000000
+   },
+   "tags": [
+    "ตัดเนื้อร้าย"
+   ],
+   "category_label": "ยาเสพติด",
+   "published_at": "2026-11-30T10:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 35  ลุยตรวจลูกจ้างหน่วยงานรัฐ ตามเบาะแส 1386 พบสารเ หน่วยงานหลักที่ปรากฏคือ ป.ป.ส. สถานะตามแหล่งคือ จับกุมตามหมายจับ ยึดทรัพย์ พื้นที่ที่เกี่ยวข้องคือ ดอนเจดีย์ สุพรรณบุรี ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: ป.ป.ส. ตัดเนื้อร้าย ครั้งที่ 35  ลุยตรวจลูกจ้างหน่วยงานรัฐ ตามเบาะแส 1386 พบสารเสพติด 4 ราย พร้อมวางแผนคัดกรองเชิงรุก\nหน่วยและสถานะ: ป.ป.ส., ภ.จว.สุพรรณบุรี · จับกุมตามหมายจับ ยึดทรัพย์\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ป.ป.ส.",
+   "area": "ดอนเจดีย์ สุพรรณบุรี",
+   "status_th": "จับกุมตามหมายจับ ยึดทรัพย์",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "กรุงเทพธุรกิจ",
+     "url": "https://www.oncb.go.th/news/26886"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-transnat-01",
+   "slug": "20261130-transnat-01",
+   "title": "รวบหนุ่มนักหิ้ว รับจ้างหิ้วมือถือ-สมุดบัญชี ให้แก๊งพนันออนไลน์ จัดหาบัญชีม้า  - ข่าวสด",
+   "topic": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "secondary_topics": [
+    "อาชญากรรมไซเบอร์และออนไลน์"
+   ],
+   "agency": "สื่อไทย > แนวหน้า",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "หนองคาย"
+   ],
+   "region": [
+    "ภาคตะวันออกเฉียงเหนือ"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "รวบหนุ่มฉะเชิงเทรา เพิ่งประกันตัวไม่เข็ด ลอบนำโทรศัพท์มือถือ 70 เครื่องไปลาว ส่งให้แก๊งพนันออนไลน์ใช้งาน จับคาด่านพรมแดนหนองคาย สารภาพมีหน้าที่หิ้วเพื่อจัดหาบัญชีม้า\n\nเมื่อเวลาประมาณ 10.45 น.วันที่ 30 พ.ย.2569 พ.ต.ท.ธียาฌพัตท์ รังสิพราหมณกุล รองผกก.ตม.หนองคาย พ.ต.ท.อภิชาต คลธา สว.ตม. พร้อมเจ้าหน้าที่ชุดสืบสวน ได้ร่วมกันจับกุม นายอนุวัตร อายุ 28 ปี ชาวฉะเชิงเทรา บริเวณหน้าด่านพรมแดนสะพานมิตรภาพไทย–ลาว แห่งที่ 1 อ.เมืองหนองคาย ขณะจะเดินทางออกนอกประเทศ พร้อมของกลางกล่องพัสดุบรรจุโทรศัพท์มือถือ 70 เครื่อง\n\nจากการสอบสวนนายอนุวัตร ให้การรับสารภาพว่า เพิ่งถูกจับคดีบัญชีม้า และอยู่ระหว่างการประกันตัว โดยตนมีอาชีพรับส่งพัสดุระหว่างประเทศ ซึ่งจะมีกล่องพัสดุที่บรรจุโทรศัพท์มือถือส่งมาให้ แล้วตนก็จะนำไปส่งที่ลาว และรับจากลาวมาไทย ได้ค่าดำเนินการครั้งละ 5,000 บาท ทำมาแล้ว 3 ครั้ง\n\nจากการตรวจสอบของเจ้าหน้าที่ตรวจคนเข้าเมืองหนองคายพบว่า พัสดุที่ส่งมาจากลาวเข้าไทย จะเป็นโทรศัพท์มือถือ ส่วนกล่องพัสดุที่ส่งจากไทยไปลาว จะมีสมุดบัญชีธนาคาร ซิมโทรศัพท์ และโทรศัพท์ เครือข่ายนี้คาดว่าจะใช้วิธีการหาคนในประเทศไทยเปิดบัญชีธนาคาร สแกนหน้าแล้ว พร้อมบัตรเอทีเอ็มและซิมโทรศัพท์ จัดส่งไปให้เครือข่ายในลาวใช้งานต่อ ซึ่งจะได้ดำเนินการตามกฎหมายต่อไป\n\nโดยปฏิบัติการดังกล่าว เป็นการดำเนินการภายใต้การอำนวยการ พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม. พล.ต.ต.ปิยะอนันต์ โตสกุลวงศ์, พล.ต.ต.ณัฐกร ประภายนต์ รอง ผบช.สตม., พล.ต.ต.ไพรัช พุกเจริญ ผบก.ตม.4, พ.ต.อ.มณุวัฒน์ กอสนาน รอง ผบก.ตม.4",
+   "source_url": "https://www.khaosod.co.th/around-thailand/news_10489136",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "สตม.",
+     "ตม.หนองคาย"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 1,
+    "suspects": 1,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ขนมือถือข้ามโขง"
+   ],
+   "category_label": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "published_at": "2026-11-30T08:47:04+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว รวบหนุ่มนักหิ้ว รับจ้างหิ้วมือถือ-สมุดบัญชี ให้แก๊งพนันออนไลน์ จัดหาบัญชีม้า  -  หน่วยงานหลักที่ปรากฏคือ สตม. สถานะตามแหล่งคือ จับกุมแล้ว ขยายผล พื้นที่ที่เกี่ยวข้องคือ ด่านหนองคาย ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: รวบหนุ่มนักหิ้ว รับจ้างหิ้วมือถือ-สมุดบัญชี ให้แก๊งพนันออนไลน์ จัดหาบัญชีม้า  - ข่าวสด\nหน่วยและสถานะ: สตม., ตม.หนองคาย · จับกุมแล้ว ขยายผล\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "สตม.",
+   "area": "ด่านหนองคาย",
+   "status_th": "จับกุมแล้ว ขยายผล",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แนวหน้า",
+     "url": "https://www.khaosod.co.th/around-thailand/news_10489136"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-02",
+   "slug": "20261130-cyber-02",
+   "title": "“บิ๊กโอ๋” ลุยโครงการ “MONEY CASH BACK” แก๊งสแกมเมอร์ปลอมโปรไฟล์หมอหล่อลวงเทรดหุ้น อายัดทันควัน 1.2 ล้าน คืนเหยื่อ! - COP",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "คดีเศรษฐกิจ การเงิน และฟอกเงิน"
+   ],
+   "agency": "ประชาสัมพันธ์ ตร. > COP'S Magazine",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "medium",
+   "verification": "official_confirmed",
+   "case_stage": "ติดตามตัว",
+   "police_role": "ปราบปรามเชิงรุก",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ที่ห้องประชุมชั้น 3 กองบังคับการตำรวจสืบสวนสอบสวนอาชญากรรมทางเทคโนโลยี 2 (บก.สอท.2) เมืองทองธานี พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท. พร้อมด้วยคณะรอง ผบช.สอท. ประกอบด้วย พล.ต.ต.นิเวศน์ อาภาวศิน, พล.ต.ต.กานตพงศ์ ชัยรุ่งเรือง, พล.ต.ต.อรุษ แสงจันทร์, พล.ต.ต.พงพิพัฒน์ ศิริพรวิวัฒน์, พล.ต.ต.นพสิทธิ์ มิตรภักดี รวมถึง พล.ต.ต.ศิริวัฒน์ ดีพอ รอง จตร. ช่วยราชการ บช.สอท., พล.ต.ต.ศรายุทธ จุณณวัตต์ ผบก.สอท.2 และ พ.ต.อ.ต่อศักดิ์ ปานกลิ่นพุฒ ผกก.4 บก.สอท.2 ร่วมกันแถลงผลการปฏิบัติการเชิงรุกตามโครงการ “MONEY CASH BACK ปิดบัญชี ตามล่าม้า คว้าเงินคืน” สามารถติดตามอายัดเงินจำนวน 1,200,000 บาท ส่งมอบคืนให้แก่ผู้เสียหายได้สำเร็จ\n\nปฏิบัติการครั้งนี้เป็นไปตามนโยบายเร่งด่วนของรัฐบาลและสำนักงานตำรวจแห่งชาติ โดยการอำนวยการของ พล.ต.อ.สำราญ นวลมา ผบ.ตร. และศูนย์ต่อต้านการฉ้อโกงออนไลน์ (ผอ.ศูนย์ฯ พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร. และ พล.ต.ท.จิรภพ ภูริเดช ผู้ช่วย ผบ.ตร. รอง ผอ.ศูนย์ฯ) ที่สั่งการให้ระดมกวาดล้างอาชญากรรมออนไลน์ทุกรูปแบบอย่างเด็ดขาด ควบคู่กับการติดตามทรัพย์สินคืนสู่ประชาชน ซึ่งที่ผ่านมา บช.สอท. สามารถนำเงินคืนผู้เสียหายได้แล้วรวมหลายร้อยล้านบาท\n\nสำหรับพฤติการณ์ของคดีนี้ สืบเนื่องจากผู้เสียหายได้เข้าแจ้งความร้องทุกข์ต่อพนักงานสอบสวน บก.สอท.2 หลังถูกมิจฉาชีพทักแชตผ่านแอปพลิเคชันไลน์ โดยใช้รูปโปรไฟล์บุคคลหน้าตาดี อ้างตัวเป็นแพทย์เข้ามาพูดคุยตีสนิทจนผู้เสียหายไว้วางใจ จากนั้นคนร้ายจึงออกอุบายชักชวนให้ร่วมลงทุนซื้อขายหลักทรัพย์ (เทรดหุ้น) ผ่านแพลตฟอร์มออนไลน์ปลอมที่กลุ่มคนร้ายสร้างขึ้น\n\n​ในช่วงแรกคนร้ายได้สร้างตัวเลขผลตอบแทนที่สูงเกินจริงเพื่อล่อใจ ทำให้ผู้เสียหายหลงเชื่อโอนเงินลงทุนไปอย่างต่อเนื่อง กระทั่งยอดเงินสะสมสูงถึง 11,630,000 บาท แต่เมื่อผู้เสียหายต้องการถอนเงินต้นและกำไรคืน กลับไม่สามารถทำรายการได้และถูกตัดขาดการติดต่อในที่สุด\n\nภายหลังรับแจ้งเหตุ พ.ต.อ.ต่อศักดิ์ ปานกลิ่นพุฒ ผกก.4 บก.สอท.2 ได้นำทีมสืบสวนเร่งประสานงานกับ ศูนย์ปฏิบัติการแก้ไขปัญหาอาชญากรรมออนไลน์ (AOC 1441) และสถาบันการเงินที่เกี่ยวข้อง เพื่อตรวจสอบและวิเคราะห์เส้นทางการเงินอย่างเร่งด่วน จนสามารถระงับและอายัดยอดเงินคงเหลือในบัญชีธนาคารของเครือข่ายผู้ต้องหาได้ทันท่วงที เป็นจำนวนเงิน 1,200,000 บาท\n\nเบื้องต้น เจ้าหน้าที่ตำรวจได้รวบรวมพยานหลักฐานเพื่อขยายผลออกหมายจับเจ้าของบัญชีม้าและผู้ร่วมขบวนการทั้งหมดมาดำเนินคดีตามกฎหมายอย่างถึงที่สุด ก่อนจะทำพิธีส่งมอบเงินจำนวนดังกล่าวคืนให้แก่ผู้เสียหายในวันนี้ เพื่อบรรเทาความเดือดร้อนและสร้างความเชื่อมั่นในการปราบปรามอาชญากรรมทางเทคโนโลยีต่อไป",
+   "source_url": "https://www.cops-magazine.com/topic/160733/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อย่าโอนเงินให้โปรไฟล์หมอ/ดาราที่ชวนลงทุน",
+    "ตรวจสอบช่องทางทางการก่อนโอน"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": 1200000
+   },
+   "tags": [
+    "ปลอมโปรไฟล์หมอ"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T08:10:07+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว “บิ๊กโอ๋” ลุยโครงการ “MONEY CASH BACK” แก๊งสแกมเมอร์ปลอมโปรไฟล์หมอหล่อลวงเทรดหุ้ หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ อายัดเงิน/ขยายผล พื้นที่ที่เกี่ยวข้องคือ กรุงเทพมหานคร ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: “บิ๊กโอ๋” ลุยโครงการ “MONEY CASH BACK” แก๊งสแกมเมอร์ปลอมโปรไฟล์หมอหล่อลวงเทรดหุ้น อายัดทันควัน 1.2 ล้าน คืนเหยื่อ! - COP\nหน่วยและสถานะ: ตร. · อายัดเงิน/ขยายผล\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "กรุงเทพมหานคร",
+   "status_th": "อายัดเงิน/ขยายผล",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "COP'S Magazine",
+     "url": "https://www.cops-magazine.com/topic/160733/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-econ-01",
+   "slug": "20261130-econ-01",
+   "title": "บุกจับหนุ่มอินเดียปล่อยกู้ดอกโหด โพสต์เย้ยกฎหมาย-ขู่ยึดทรัพย์ลูกหนี้ ซ้ำอ้างขาใหญ่หนุนหลัง",
+   "topic": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > เดลินิวส์/COP'S Magazine",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "ระยอง"
+   ],
+   "region": [
+    "ภาคตะวันออก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "เมื่อวันที่ 30 พ.ย. พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท. พล.ต.ต.ประสงค์ เฉลิมพันธ์ ผบก.สอท.1 สั่งการให้ พ.ต.อ.กฤติน ตปสีโล ผกก.วิเคราะห์ข่าวและเครื่องมือพิเศษ บก.สอท.1 สั่งการให้ พ.ต.ท.อคร กล่อมกูล รอง ผกก.วิเคราะห์ข่าวและเครื่องมือพิเศษ บก.สอท.1 และ พ.ต.ท.นพดล บุตรวงษ์ พ.ต.ท.สันติ ชื่นชม และ พ.ต.ต.ฤทธิไกร ขุนท้าวเทียม สว.วิเคราะห์ข่าวและเครื่องมือพิเศษ บก.สอท.1 จับกุมนายอาซีส อายุ 53 ปี สัญชาติอินเดีย คาบ้านพักในชุมชนกลางเมืองระยอง\n\nสืบเนื่องจากเจ้าหน้าที่ตำรวจในสังกัดจัดทีม “สายตรวจออนไลน์” เพื่อเฝ้าระวัง ป้องกัน และลดความเสียหายต่างๆ เสมือนรถสายตรวจที่ออกตรวจพื้นที่ในโลกจริง โดยให้เพิ่มความเข้มข้นในการตรวจสอบแพลตฟอร์มโซเชียลมีเดียต่างๆ ที่มีพฤติกรรมเสี่ยงกระทำผิดในโลกออนไลน์ ก่อนพบเบาะแสจากเพจเฟซบุ๊กข่าว ZOOM ระยอง โพสต์แจ้งกรณีมีชายสัญชาติอินเดียรายหนึ่งในพื้นที่ ต.เพ อ.เมืองระยอง จ.ระยอง มีพฤติกรรมลักลอบปล่อยเงินกู้นอกระบบ คิดดอกเบี้ยสูงถึงร้อยละ 20 ต่อเดือน พร้อมโพสต์ข้อความท้าทายกฎหมาย อ้างว่ามีผู้มีอิทธิพลคอยดูแล และข่มขู่ผู้ที่แจ้งเบาะแสต่อเจ้าหน้าที่ รวมทั้งมีการข่มขู่ยึดทรัพย์สินของลูกหนี้หากไม่ชำระหนี้ เจ้าหน้าที่ตำรวจจึงได้ตรวจสอบพร้อมทั้งลงพื้นที่สืบสวนจนทราบว่าชายชาวอินเดียดังกล่าวพักอาศัยอยู่ภายในบ้านเช่าชุมชนสำเภาทอง ต.เพ อ.เมืองระยอง จ.ระยอง จึงนำกำลังจับกุม พร้อมตรวจยึดของกลางเป็น สมุดบัญชีรายชื่อลูกหนี้ จำนวน 5 เล่ม, เงินสด จำนวน 6,610 บาท และโทรศัพท์มือถือ จำนวน 2 เครื่อง พร้อมรถจักรยานยนต์ที่ใช้ขับขี่ จำนวน 1 คัน\n\nจากการสอบถามเบื้องต้น ผู้ต้องหายอมรับว่า สมุดบัญชีรายชื่อดังกล่าวเป็นของตนเองจริง ใช้สำหรับบันทึกรายชื่อและข้อมูลการติดต่อกับลูกหนี้ โดยปล่อยให้ลูกหนี้กู้เงินในอัตราดอกเบี้ยร้อยละ 20 ซึ่งตนเองเป็นคนสัญชาติอินเดียที่ลักลอบเข้ามาอยู่ในประเทศไทยได้ประมาณ 3 ปีแล้ว และเมื่อเจ้าหน้าที่สอบถามเกี่ยวกับหนังสือเดินทางก็ไม่สามารถนำมาแสดงได้ จึงดำเนินคดีในข้อหา “คิดดอกเบี้ยเกินกว่าอัตราที่กฎหมายกำหนด ตามพระราชบัญญัติห้ามเรียกดอกเบี้ยเกินอัตรา พ.ศ. 2560”, “ประกอบธุรกิจสินเชื่อส่วนบุคคลโดยไม่ได้รับอนุญาต ตามประกาศของคณะปฏิวัติ ฉบับที่ 58 ข้อ 5(7) และข้อ 16 ประกอบประกาศกระทรวงการคลัง เรื่องกิจการที่ต้องขออนุญาต ประกาศกระทรวงการคลัง” และ “เป็นบุคคลต่างด้าวเข้ามาและอยู่ในราชอาณาจักรโดยไม่ได้รับอนุญาต” ควบคุมตัวส่งพนักงานสอบสวนดำเนินคดีตามกฎหมาย ก่อนผลักดันออกนอกประเทศตามกระบวนการของสำนักงานตรวจคนเข้าเมืองต่อไป โดยขณะนี้เจ้าหน้าที่ตำรวจอยู่ระหว่างสืบสวนขยายผลไปยังผู้ที่อาจมีส่วนเกี่ยวข้องเพิ่มเติม หากพบหลักฐานว่ามีการสนับสนุนหรือมีผู้ที่ช่วยเหลือให้ผู้ต้องหากระทำผิด เจ้าหน้าที่ตำรวจจะดำเนินคดีตามกฎหมายอย่างเด็ดขาดต่อไป.",
+   "source_url": "https://www.dailynews.co.th/news/6402391/",
+   "corroborating_sources": [
+    {
+     "name": "COP'S Magazine",
+     "url": "https://www.cops-magazine.com/topic/160728/"
+    }
+   ],
+   "actions_public": [
+    "อย่ากู้เงินนอกระบบที่คิดดอกเบี้ยเกินกฎหมาย",
+    "แจ้งเบาะแสผ่านช่องทางตำรวจทางการ"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "บช.สอท.",
+     "บก.สอท.1"
+    ],
+    "outcome": "จับกุม",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 1,
+    "suspects": 1,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": 6610
+   },
+   "tags": [
+    "ปล่อยกู้นอกระบบ"
+   ],
+   "category_label": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "published_at": "2026-11-30T08:04:44+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว บุกจับหนุ่มอินเดียปล่อยกู้ดอกโหด โพสต์เย้ยกฎหมาย-ขู่ยึดทรัพย์ลูกหนี้ ซ้ำอ้างขาให หน่วยงานหลักที่ปรากฏคือ บช.สอท. สถานะตามแหล่งคือ จับกุมแล้ว ส่งสอบสวน พื้นที่ที่เกี่ยวข้องคือ ระยอง ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: บุกจับหนุ่มอินเดียปล่อยกู้ดอกโหด โพสต์เย้ยกฎหมาย-ขู่ยึดทรัพย์ลูกหนี้ ซ้ำอ้างขาใหญ่หนุนหลัง\nหน่วยและสถานะ: บช.สอท., บก.สอท.1 · จับกุมแล้ว ส่งสอบสวน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "บช.สอท.",
+   "area": "ระยอง",
+   "status_th": "จับกุมแล้ว ส่งสอบสวน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "เดลินิวส์/COP'S Magazine",
+     "url": "https://www.dailynews.co.th/news/6402391/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-env-01",
+   "slug": "20261130-env-01",
+   "title": "รวบอินเดียตัวการใหญ่แก๊งค้า \"นกชนหิน\" ข้ามชาติ เปิดโรงแรมเถื่อนกลางสุขุมวิทฟอกเงิน - COP'S Magazine",
+   "topic": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "secondary_topics": [
+    "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ"
+   ],
+   "agency": "ประชาสัมพันธ์ ตร. > COP'S Magazine",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "medium",
+   "verification": "official_confirmed",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก. สั่งการให้ พล.ต.ต.เอนก เตาสุภาพ ผบก.ปทส. นำกำลังเจ้าหน้าที่ตำรวจ กก.1 บก.ปทส. ร่วมกับตำรวจ กก.สส.บก.ตม.1 เข้าจับกุม นายฮันซ์ (Mr. Hanz) อายุ 36 ปี สัญชาติอินเดีย ผู้ต้องหาตามหมายจับศาลภาษีอากรกลาง ที่ 236/2569 ลงวันที่ 25 พ.ย. 2569 ในข้อหา “ร่วมกันมีไว้ในครอบครองและส่งออกซึ่งสัตว์ป่าสงวนโดยไม่ได้รับอนุญาต และร่วมกันส่งออกของต้องห้ามต้องจำกัดโดยไม่ผ่านพิธีการศุลกากร” โดยสามารถควบคุมตัวได้ที่ บก.ตม.1 ศูนย์ราชการเฉลิมพระเกียรติฯ ถ.แจ้งวัฒนะ เขตหลักสี่ กทม.\n\n​การจับกุมครั้งนี้สืบเนื่องจากเมื่อวันที่ 18 มิ.ย. 69 เจ้าหน้าที่ศุลกากรอินเดียตรวจยึด “นกชนหิน” สัตว์ป่าสงวนหายากใกล้สูญพันธุ์ ที่ถูกลักลอบซุกซ่อนในกระเป๋าเดินทางส่งออกจากประเทศไทย ก่อนส่งนกกลับคืนไทย ทาง กก.1 บก.ปทส. จึงเร่งสืบสวนขยายผลจนสามารถตามรวบตัวทีมขนลำเลียงได้แล้ว 2 ราย คือ นายซินัน (Mr. Sinan) ในพื้นที่ กทม. และ นายอับดุล (Mr. Abdul) ที่ จ.ระนอง ส่วนผู้ร่วมขบวนการอีก 2 ราย คือ นายวิปิน (Mr. Vipin) และ นายรันจิธ (Mr. Ranjith) ยังคงหลบหนีอยู่ในต่างประเทศ\n\nจากการสืบสวนเชิงลึกพบว่า ขบวนการนี้ทำงานเป็นระบบมานานกว่า 2 ปี โดยมี นายฮันซ์ เป็นระดับ “ลาสบอส” หรือตัวการใหญ่ต้นทางในไทย คอยจัดหานกชนหินในราคาตัวละ 100,000 บาท และจ่ายค่าจ้างให้ทีมขนรวม 300,000 บาท เมื่อหลุดรอดไปขายในต่างประเทศได้สำเร็จ จะทำราคาพุ่งสูงถึงตัวละ 1,000,000 บาท\n\nหลังจับกุม เจ้าหน้าที่ได้คุมตัวนายฮันซ์ไปตรวจค้นที่พักอาศัยภายในซอยสุขุมวิท 3/1 แขวงคลองเตยเหนือ เขตวัฒนา กทม. พบว่าผู้ต้องหาได้เช่าอาคารในราคาเดือนละ 200,000 บาท ลักลอบเปิดเป็นโรงแรมเถื่อนโดยไม่ได้รับอนุญาต พร้อมจับกุมแรงงานต่างด้าวหลบหนีเข้าเมืองที่ลักลอบรับเข้าทำงานอีก 3 ราย เป็นชาวปากีสถาน 1 ราย และชาวเมียนมา 2 ราย\n\nเบื้องต้นเจ้าหน้าที่เชื่อว่าเงินทุนหมุนเวียนในการเช่าตึกเปิดโรงแรมเถื่อนกลางกรุง มาจากการฟอกเงินค้าสัตว์ป่าสงวนข้ามชาติ จึงแจ้งข้อหาเพิ่มเติมกับนายฮันซ์ ฐานเป็นคนต่างด้าวประกอบธุรกิจโรงแรมและรับคนต่างด้าวเข้าทำงานโดยไม่ได้รับอนุญาต ก่อนนำตัวส่งพนักงานสอบสวนดำเนินคดีตามกฎหมาย\n\nด้าน พล.ต.ท.ณัฐศักดิ์ กล่าวฝากถึงประชาชน หากพบเบาะแสการล่าหรือลักลอบค้าสัตว์ป่าสงวน สามารถแจ้งตำรวจสอบสวนกลาง (CIB) ได้ทันที เพื่อร่วมกันปกป้องสัตว์ป่าของชาติไม่ให้สูญพันธุ์",
+   "source_url": "https://www.cops-magazine.com/topic/160724/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "นกชนหิน"
+   ],
+   "category_label": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "published_at": "2026-11-30T04:36:35+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว รวบอินเดียตัวการใหญ่แก๊งค้า \"นกชนหิน\" ข้ามชาติ เปิดโรงแรมเถื่อนกลางสุขุมวิทฟอกเง หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ จับกุมแล้ว พื้นที่ที่เกี่ยวข้องคือ สุขุมวิท ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: รวบอินเดียตัวการใหญ่แก๊งค้า \"นกชนหิน\" ข้ามชาติ เปิดโรงแรมเถื่อนกลางสุขุมวิทฟอกเงิน - COP'S Magazine\nหน่วยและสถานะ: ตร. · จับกุมแล้ว\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "สุขุมวิท",
+   "status_th": "จับกุมแล้ว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "COP'S Magazine",
+     "url": "https://www.cops-magazine.com/topic/160724/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-violent-01",
+   "slug": "20261130-violent-01",
+   "title": "ตร.-สหวิชาชีพ สอบปากคำ นักเรียน ทำร้ายนร.ม.3 โคม่า ชนวนเหตุ ล้อชื่อแฟน",
+   "topic": "คดีชีวิต ร่างกาย และเพศ",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > ข่าวสด",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "สอบสวน",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "นครราชสีมา ตร.-สหวิชาชีพ สอบปากคำ นักเรียนในเหตุการณ์ ทำร้ายนร.ม.3 โคม่า ยืนยันไม่ได้รุมทำร้าย ก่อเหตุคนเดียว ชนวนเหตุล้อชื่อแฟนกันไปมา โรงเรียนออกแถลงการณ์ ตรวจสอบข้อเท็จจริงรอบด้านโปร่งใสเป็นธรรม ย้ำช่วยครอบครัวนร.บาดเจ็บ เต็มที่ วอนสังคมอย่าแชร์คลิปเหตุการณ์\n\n30 พ.ย. 69 – ผู้สื่อข่าวรายงานว่า จากกรณีที่นักเรียนชาย ชั้นมัธยมศึกษาปีที่ 3 อายุ 14 ปี หรือ “น้องก๊อต” ของโรงเรียนพิมายวิทยา จ.นครราชสีมา ถูกเพื่อนนักเรียนรุมทำร้าย 3 ต่อ 1 บริเวณหน้าเสาธง\n\nโดยเหตุเกิดเมื่อวันที่ 27 พฤศจิกายน 2569 จนหมดสติและหยุดหายใจชั่วขณะ ก่อนครูและนักเรียนเข้าช่วยเหลือทำ CPR และประสานเจ้าหน้าที่กู้ภัยนำส่งโรงพยาบาลมหาราชนครราชสีมา\n\nโดยขณะนี้ น้องนร.ม.3 ยังคงรักษาตัวอยู่ที่ห้องผู้ป่วยวิกฤติ ชั้น 6 ตึกอุบัติเหตุ รพ.มหาราชนครราชสีมา และยังต้องใช้เครื่องช่วยหายใจ และแพทย์ประเมินโอกาสรอดชีวิต 50 ต่อ 50 เนื่องจากสมองบวมจากการขาดออกซิเจนนาน ขณะที่ครอบครัวได้เรียกร้องให้ตรวจสอบข้อเท็จจริงและกังวลว่าภาพจากกล้องวงจรปิดไม่ชัดเจน\n\nต่อมา นายอัครนันท์ กัณณ์กิตตินันท์ รัฐมนตีช่วยว่าการกระทรวงศึกษาธิการ ได้เดินทาง เข้าเยี่ยมอาการของ น้องนร.ม.3 บาดเจ็บ พร้อมกับมอบเงินช่วยเหลือ และให้กำลังใจ แม่น้องนร.ม.3 พร้อมกับยืนยันว่า กระทรวงศึกษาธิการ จะดูแลอย่างเต็มที่ และทางแพทย์ รพ.มหาราชนครราชสีมา ได้ดูแลน้องนร.ม.3 อย่างใกล้ชิดตลอดเวลา\n\nล่าสุด ที่สถานีตำรวจ สภ.พิมาย จ.นครราชสีมา พนักงานสอบสวนพร้อมกับ สหะวิชาชีพ ได้เชิญตัวนักเรียนที่ก่อเหตุ และนักเรียนทุกคนที่อยู่ในที่เกิดเหตุ พร้อมผู้ปกครองมาสอบปากคำ\n\nโดยนักเรียนให้การตรงกันว่า มีผู้ก่อเหตุเพียงคนเดียว ไม่ได้มีการรุมทำร้ายตามที่เป็นข่าวแต่อย่างใด ซึ่งทั้งสองคน เป็นเพื่อนเรียนห้องเดียวกัน ก่อนเกิดการทะเลาะวิวาท เป็นเหตุให้ น้องนร.ม.3 มีการอาการชักเกร็งหมดสติ\n\nนักเรียนที่เห็นเหตุการณ์ เลยเข้าไปช่วยอุ้มพาไปพบครูที่ห้องพยาบาลของโรงเรียน และครูได้ช่วยกัน CPR และประสานรถกู้ชีพของ รพ.พิมาย มารับตัว น้องนร.ม.3 ไปรักษา และส่งต่อไปรักษาที่รพ.มหาราชนครราชสีมา ดังกล่าว\n\nด้านนักเรียนชายที่ก่อเหตุ ได้ให้การว่า สาเหตุที่ทะเลาะกันมาจากเรื่องพูดล้อชื่อแฟนกันไปมา และแรกๆ ก็ตบหัวกันเล่นไปมาจนแรงขึ้นเรื่อยๆโดยเด็กนักเรียนที่ก่อที่ก่อเหตุตัวใหญ่กว่าน้องก๊อตได้ล๊อคคอน้องก๊อตจนขาดหายใจแล้วล้มลงฟาดกับพื้นปูน ซิเมนต์จนหมดสติ เบื้องต้นพนักงานสอบสวนได้ตั้งข้อหาทำร้ายร่างกายเป็นเหตุให้ผู้อื่นบาดเจ็บสาหัส\n\nต่อมา โรงเรียนพิมายวิทยา ได้ออกแถลงการณ์ชี้แจงกรณีเหตุการณ์นักเรียนทะเลาะวิวาทภายในสถานศึกษาจากกรณีเหตุการณ์ นักเรียนทะเลาะวิวาทภายในสถานศึกษา เป็นเหตุให้นักเรียนได้รับบาดเจ็บและต้องเข้ารับการรักษาในโรงพยาบาลนั้น\n\nโรงเรียนพิมายวิทยาขอแสดงความเสียใจอย่างยิ่งต่อเหตุการณ์ที่เกิดขึ้น พร้อมทั้งขอส่งกำลังใจไปยังนักเรียนผู้ได้รับบาดเจ็บ และครอบครัว\n\nนับตั้งแต่เกิดเหตุการณ์ คณะผู้บริหารโรงเรียน ได้ให้ความสำคัญกับการดูแลช่วยเหลือนักเรียนเป็นลำดับแรก โดยติดตามอาการและประสานงานกับผู้ปกครองผ่านรองผู้อำนวยการโรงเรียนและครูที่ปรึกษาอย่างต่อเนื่อง",
+   "source_url": "https://www.khaosod.co.th/around-thailand/news_10488617",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ทำร้ายนักเรียน"
+   ],
+   "category_label": "คดีชีวิต ร่างกาย และเพศ",
+   "published_at": "2026-11-30T04:02:51+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว ตร.-สหวิชาชีพ สอบปากคำ นักเรียน ทำร้ายนร.ม.3 โคม่า ชนวนเหตุ ล้อชื่อแฟน หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ สอบปากคำ พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: ตร.-สหวิชาชีพ สอบปากคำ นักเรียน ทำร้ายนร.ม.3 โคม่า ชนวนเหตุ ล้อชื่อแฟน\nหน่วยและสถานะ: ตร. · สอบปากคำ\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "-",
+   "status_th": "สอบปากคำ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "ข่าวสด",
+     "url": "https://www.khaosod.co.th/around-thailand/news_10488617"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-property-02",
+   "slug": "20261130-property-02",
+   "title": "รวบ ‘วอแว พระนคร’ อินฟลูฯสายคุก ลักจยย.แยกชิ้นส่วน แลกเงินซื้อยาเสพติด",
+   "topic": "คดีทรัพย์สิน",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > ไทยรัฐ",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "รวบ ‘วอแว พระนคร’ อินฟลูฯสายคุก ลักจยย.แยกชิ้นส่วน แลกเงินซื้อยาเสพติด ก่อเหตุกลางกรุง ซัดทอดเพื่อนร่วมขบวนการอีก 1 คน\n\nรวบ ‘วอแว พระนคร’ อินฟลูฯสายคุก ลักจยย.แยกชิ้นส่วน แลกเงินซื้อยาเสพติด ก่อเหตุกลางกรุง ซัดทอดเพื่อนร่วมขบวนการอีก 1 คน\n\nเมื่อวันที่ 30 พ.ย.2569 พ.ต.อ.พรทวี สมวงค์ ผกก.สน.โชคชัย พ.ต.ท.ไพจิตร คำยอด รอง ผกก.สส.สน.โชคชัย พ.ต.ท.ดร.ณรงค์ฤทธิ์ บุญมี สว.สส.สน.โชคชัย พ.ต.ท.ศักดิ์ชัย พรมมากอง สว.สส.สน.โชคชัย พร้อมชุดสืบสวน สน.โชคชัย\n\nร่วมกันจับกุมตัว นายประชา อายุ 40 ปี หรือวอแว พระนคร อินฟลูและวิทยากรสายเล่าเรื่องเล่าภายในเรือนจำ ร่วมกับผู้ก่อเหตุอีก 1 คน ขโมยรถจักรยานยนต์ ที่จอดไว้บริเวณริมถนนโรงเรียนสตีวิทยา 2 แขวงลาดพร้าว เขตลาดพร้าว กทม. เมื่อช่วงกลางดึกวันที่ 21 พ.ย.ที่ผ่านมา\n\nหลังจากก่อเหตุชุดสืบสวน สน.โชคชัย ใช้เวลาไม่ถึง 12 ชั่วโมง แกะรอยวงจรปิดพบรูปพรรณสัณฐานคนร้ายคล้ายกับนายประชา จึงเข้าไปตรวจสอบห้องเช่าไม่มีเลขที่ ภายในชุมชนชีวิตใหม่ ถ.สุคนธสวัสดิ์ แขวงลาดพร้าว เขตลาดพร้าว กทม. พบว่าเจ้าตัวกำลังรื้อซากรถจักรยานยนต์ โดยมีแผ่นป้ายทะเบียนรถที่ถูกแจ้งหายอยู่ข้างตัว\n\nจากการสอบถามนายประชา ยอมรับสารภาพก่อเหตุลักทรัพย์จริง โดยนำจักรยานยนต์ที่ขโมยมาได้มาแยกชิ้นส่วน เพื่อส่งขายแลกเงินซื้อยาเสพติด นอกจากนี้ยังซัดทอดเพื่อนร่วมขบวนการอีก 1 คน ขณะนี้อยู่ระหว่างการหลบหนี\n\nจากแนวทางการสืบสวนยังพบว่า กลุ่มของ นายประชา เคยปีนเข้าไปลักทรัพย์บ้านเรือนประชาชน ในพื้นที่ สน.โชคชัย และ สน.ใกล้เคียง แต่ตํารวจยังไม่พบหลักฐานแบบคาหนังคาเขา กระทั่งกลุ่มผู้ก่อเหตุถูก จับกุมในคดีโจรกรรม\n\nเบื้องต้นเจ้าหน้าที่ได้แจ้งข้อกล่าวหา ร่วมกันลักทรัพย์ในเวลากลางคืน โดยใช้ยานพาหนะเพื่อสะดวกแก่การกระทำความผิดหรือการพาทรัพย์สินนั้นไป หรือเพื่อให้พ้นการจับกุม",
+   "source_url": "https://www.khaosod.co.th/crime/news_10488654",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 1,
+    "suspects": 1,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ขโมยรถ"
+   ],
+   "category_label": "คดีทรัพย์สิน",
+   "published_at": "2026-11-30T03:53:28+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว รวบ ‘วอแว พระนคร’ อินฟลูฯสายคุก ลักจยย.แยกชิ้นส่วน แลกเงินซื้อยาเสพติด หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ จับกุมแล้ว พื้นที่ที่เกี่ยวข้องคือ พระนคร ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: รวบ ‘วอแว พระนคร’ อินฟลูฯสายคุก ลักจยย.แยกชิ้นส่วน แลกเงินซื้อยาเสพติด\nหน่วยและสถานะ: ตร. · จับกุมแล้ว\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "พระนคร",
+   "status_th": "จับกุมแล้ว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "ไทยรัฐ",
+     "url": "https://www.khaosod.co.th/crime/news_10488654"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-16",
+   "slug": "20261130-cyber-16",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:bleepingcomputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "New Balance Japan suffered a third-party data breach that exposed 3.74 million customer records from its online store.\n\nThe company said the compromise came from a breach at KARTE, a customer analytics and marketing platform from Japanese software company PLAID, used by New Balance Japan.\n\nNew Balance Japan is a subsidiary of Boston-based athletic footwear and apparel firm New Balance, a company with reported global annual sales of more $9.2 billion.\n\n“PLAID, Inc., one of our service providers, informed us that a third party had gained unauthorized access to its KARTE service,” New Balance Japan said in a statement .\n\nThe exposed data types include information that customers and registered members entered on the official online store of New Balance Japan:\n\nThe company says the exposed information does not include full names, phone numbers, credit card information, or account passwords.\n\nNew Balance said it would email affected customers directly and reminded them that it never asks for bank account information, credit card details, PINs, verification codes, passwords, or similar information by phone, email, SMS, or other communication means.\n\nThe firm advised customers to watch for suspicious communications impersonating New Balance, avoid clicking links or opening email attachments, and report any cases of impersonation to its customer support.\n\nThe KARTE breach impacts 570 companies in Japan, according to an update on November 20 from PLAID .\n\nSome notable cases include ZOZO (15.18 million ZOZOTOWN users and 13.93 million WEAR users exposed), DHC (19.11 million records exposed), Sumitomo Mitsui Banking Corp. (14 million records), Peach Aviation (9.44 million records), World Co . (9.32 million records), EPOS Card (8.5 million records), Shimamura (7 million records), and Goldwin (3.66 million records).\n\nAdaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.\n\nSee what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.",
+   "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "New Balance Japan breach"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T22:16:42+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว New Balance Japan suffers breach exposing 3.7 million customer records หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:bleepingcomputer สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: New Balance Japan suffers breach exposing 3.7 million customer records\nหน่วยและสถานะ: สื่อไซเบอร์ > C:bleepingcomputer · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:bleepingcomputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-police-01",
+   "slug": "20261130-police-01",
+   "title": "เตือนกลุ่ม GEN Z อย่าชะล่าใจ - COP'S Magazine",
+   "topic": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "secondary_topics": [
+    "อาชญากรรมไซเบอร์และออนไลน์"
+   ],
+   "agency": "ประชาสัมพันธ์ ตร. > COP'S Magazine",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "low",
+   "verification": "official_confirmed",
+   "case_stage": "ประชาสัมพันธ์",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ร่วมเสวนา “ภัยออนไลน์ในกลุ่ม Gen Z เปิดเรื่องจริง รู้ทันกลลวง ร่วมสร้างเกราะป้องกัน” ในหัวข้อ “วิธีสังเกตสัญญาณอันตราย การตรวจสอบ การเก็บหลักฐาน และขั้นตอนขอความช่วยเหลือ”\n\nพล.ต.ต.ศิริวัฒน์ ดีพอ รองจเรตำรวจในฐานะโฆษกสำนักงานตำรวจแห่งชาติ เป็นตัวแทนขึ้นเวทีเสวนาจัดโดยหลักสูตรผู้บริหารยุทธศาสตร์การสื่อสารมวลชนระดับสูง ด้านกิจการกระจายเสียงและกิจการโทรทัศน์ (บยสส.) รุ่นที่ 5 ร่วมกับ สถาบันอิศรา ณ ห้องประชุม Auditorium ชั้น 6 ฝั่ง East อาคาร True Digital Park\n\nพล.ต.ต.ศิริวัฒน์กล่าวในเวทีเสวนาว่า สิ่งที่ใกล้ตัวและน่ากังวลที่สุดในวันนี้ คือ กลลวงที่ใช้โซเชียลมีเดียและ AI มาสร้างความน่าเชื่อถือ ไม่ว่าจะเป็นการแอบอ้างเจ้าหน้าที่รัฐ การหลอกลงทุน หรือคลิป Deepfake\n\nเพราะมิจฉาชีพยุคนี้ไม่ได้เจาะแค่ช่องโหว่ทางเทคโนโลยี แต่ “เจาะจุดอ่อนทางอารมณ์” และจิตวิทยาของมนุษย์ ทุกวัยต้องให้ความสำคัญร่วมกัน และเมื่อคนใดคนหนึ่งในบ้านพลาดตกเป็น “เหยื่อ”\n\nผลกระทบไม่ได้จบแค่เงินในบัญชี แต่กระทบถึงสภาพจิตใจ ความเชื่อมั่น และคนทั้งครอบครัว\n\nมิจฉาชีพใช้หลักจิตวิทยาชุดเดียวกันในการปั่นอารมณ์เหยื่อทุกวัย คือ “รัก โลภ ตกใจ เชื่อใจ และเสียดาย” แต่จุดที่แตกต่างกันชัดเจนคือ พฤติกรรมการใช้งานและแรงจูงใจ\n\nโฆษกสำนักงานตำรวจแห่งชาติชี้ให้เห็นว่า กลุ่มผู้ใหญ่และผู้สูงอายุ มักถูกหลอกลวงด้วยการแอบอ้างเป็นเจ้าหน้าที่รัฐขู่คดีความ การหลอกลงทุนระยะยาว หรือหลอกให้รักแล้วชวนลงทุน\n\n“ส่วนกลุ่ม Gen Z เติบโตมากับหน้าจอและมั่นใจว่ารู้ทันเทคโนโลยี ทำให้บางครั้งชะล่าใจและลดความระมัดระวังลง คนร้ายปรับกลลวงให้เข้ากับไลฟ์สไตล์และจังหวะชีวิตของคนรุ่นใหม่”\n\nเจ้าตัวยกตัวอย่าง เช่น หลอกซื้อขายสินค้าออนไลน์และบัตรคอนเสิร์ต หลอกทำงานออนไลน์หารายได้เสริม หลอกลงทุนที่ใช้เงินเริ่มต้นน้อยแต่ได้ผลตอบแทนไว แอปพลิเคชันเงินกู้นอกระบบ การข่มขู่ด้วยภาพส่วนตัวหรือขู่คดีความ\n\nถึงขั้นสั่งให้แยกตัวจากครอบครัวและจัดฉากเรียกค่าไถ่ รวมถึงความเสี่ยงที่เยาวชนจำนวนไม่น้อยเริ่มจากความอยากมีรายได้ จนถูกหลอกให้เปิด “บัญชีม้า”\n\nพล.ต.ต.ศิริวัฒน์ขยายความว่า  มิจฉาชีพทำงานเป็นขั้นตอนตามสคริปต์อย่างเป็นระบบ เริ่มจากการหาจุดเชื่อมโยงที่ตรงใจหรือใช้ข้อมูลส่วนตัวที่รั่วไหล ทักเข้ามาให้รู้สึกเหมือนรู้จักเราดี เพื่อลดความระแวงตั้งแต่ประโยคแรก\n\nจากนั้นจะสร้างความไว้วางใจด้วย “การให้ก่อน” หรือ “การสร้างความน่าเชื่อถือและการสร้างเอกสารปลอม” เช่น กรณีหลอกลงทุนหรือทำงานออนไลน์จะยอมโอนเงินก้อนเล็กคืนให้จริงใน 1–2 ครั้งแรกเพื่อให้ตายใจ",
+   "source_url": "https://www.cops-magazine.com/topic/160719/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ระวังกลโกงออนไลน์ที่มุ่งเป้าคนรุ่นใหม่",
+    "ไม่โอนเงินตามคำสั่งจากแชทไม่รู้จัก"
+   ],
+   "actions_org": [
+    "N/A",
+    "N/A"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "เตือนภัย GEN Z"
+   ],
+   "category_label": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "published_at": "2026-11-29T22:10:59+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว เตือนกลุ่ม GEN Z อย่าชะล่าใจ - COP'S Magazine หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ ประชาสัมพันธ์เตือนภัย พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: เตือนกลุ่ม GEN Z อย่าชะล่าใจ - COP'S Magazine\nหน่วยและสถานะ: ตร. · ประชาสัมพันธ์เตือนภัย\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "-",
+   "status_th": "ประชาสัมพันธ์เตือนภัย",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "COP'S Magazine",
+     "url": "https://www.cops-magazine.com/topic/160719/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-12",
+   "slug": "20261130-cyber-12",
+   "title": "แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข - Thailand Computer Emergency ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ได้ติดตามสถานการณ์ภัยคุกคามทางไซเบอร์ พบรายงานช่องโหว่ Zero-Day ในผลิตภัณฑ์ Cacti ซึ่งเป็นซอฟต์แวร์สำหรับเฝ้าระวังและตรวจสอบการทำงานของระบบเครือข่าย โดยช่องโหว่ดังกล่าวมีชื่อว่า 4HTTP2SHELL หรือ 4HTTP2ROOT ส่งผลกระทบต่อ Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชีผู้เยี่ยมชม (Guest Account) ซึ่งอาจเปิดโอกาสให้ผู้โจมตีสั่งรันคำสั่งอันตรายบนเซิร์ฟเวอร์โดยไม่ต้องผ่านการยืนยันตัวตน ส่งผลให้ระบบถูกเข้าถึงหรือควบคุมการทำงานโดยไม่ได้รับอนุญาต ทั้งนี้ นักวิจัยได้เผยแพร่ตัวอย่างการโจมตีแล้ว แต่ยังไม่มีแพตช์แก้ไขอย่างเป็นทางการ ผู้ดูแลระบบจึงควรเร่งตรวจสอบและจำกัดการเข้าถึงระบบทันที [1]\n\n1. รายละเอียดช่องโหว่และสถานการณ์ล่าสุด เมื่อวันที่ 26 พฤศจิกายน 2569 มีการเปิดเผยช่องโหว่ Zero-Day ใน Cacti ภายใต้ชื่อ 4HTTP2SHELL หรือ 4HTTP2ROOT โดยสาธิตการใช้คำขอ HTTP เพียง 4 ครั้ง เพื่อสั่งรันคำสั่งบนเซิร์ฟเวอร์ Cacti ที่เปิดใช้งานบัญชี Guest ได้โดยไม่ต้องมีชื่อผู้ใช้งานหรือรหัสผ่าน [2] ช่องโหว่ดังกล่าวเกิดจากการตรวจสอบข้อมูลที่ผู้ใช้งานส่งเข้าสู่ระบบไม่รัดกุม ทำให้ผู้โจมตีสามารถแทรกคำสั่งลงในข้อมูลการตั้งค่าการแสดงกราฟ ซึ่งระบบจะนำข้อมูลดังกล่าวไปประมวลผลภายหลัง จนเกิดการโจมตีแบบ Second-Order SQL Injection และนำไปสู่การเปลี่ยนแปลงคำสั่งที่ใช้ตรวจสอบอุปกรณ์เครือข่าย ทำให้สามารถสั่งรันคำสั่งบนเซิร์ฟเวอร์ได้ [3] ต่อมาพบว่าช่องโหว่นี้ส่งผลกระทบต่อ Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชี Guest โดยยังไม่มีการกำหนดหมายเลข CVE หรือเผยแพร่แพตช์แก้ไขอย่างเป็นทางการ ทั้งนี้ แม้จะมีการเผยแพร่ตัวอย่างการโจมตีแล้ว แต่ยังไม่พบรายงานยืนยันการนำช่องโหว่นี้ไปใช้โจมตีระบบจริง\n\n2. ผลิตภัณฑ์ที่ได้รับผลกระทบ 2.1 Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชี Guest ซึ่งอนุญาตให้เข้าถึงระบบโดยไม่ต้องเข้าสู่ระบบ 2.2 ระบบ Cacti ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต โดยเฉพาะระบบที่เปิดใช้งานบัญชี Guest และไม่มีมาตรการจำกัดการเข้าถึงจากภายนอก 2.3 ระบบ Cacti เวอร์ชันอื่น ควรตรวจสอบการตั้งค่าและติดตามประกาศจากผู้พัฒนาเพิ่มเติม เนื่องจากยังไม่มีข้อมูลยืนยันขอบเขตเวอร์ชันที่ได้รับผลกระทบทั้งหมด\n\n3. ผลกระทบที่อาจเกิดขึ้น 3.1 การเข้าควบคุมระบบโดยไม่ได้รับอนุญาต ผู้โจมตีอาจสั่งรันคำสั่งอันตรายบนเซิร์ฟเวอร์ Cacti ภายใต้สิทธิ์ของโปรแกรมที่ให้บริการระบบ 3.2 การเข้าถึงข้อมูลสำคัญ อาจทำให้ข้อมูลการตั้งค่าเครือข่าย ข้อมูลสำหรับเชื่อมต่ออุปกรณ์ หรือข้อมูลสำคัญอื่นถูกเข้าถึงโดยไม่ได้รับอนุญาต 3.3 การเปลี่ยนแปลงการทำงานของระบบเฝ้าระวัง ผู้โจมตีอาจแก้ไขการตั้งค่าการตรวจสอบอุปกรณ์ ส่งผลให้การแสดงผลหรือการแจ้งเตือนความผิดปกติของเครือข่ายไม่ถูกต้อง ทั้งนี้ ความเสี่ยงขึ้นอยู่กับการเปิดใช้งานบัญชี Guest การกำหนดสิทธิ์ และมาตรการควบคุมการเข้าถึงของแต่ละระบบ\n\n4. แนวทางการตรวจสอบและป้องกัน 4.1 ปิดการใช้งานบัญชี Guest ทันที โดยตรวจสอบการตั้งค่าบัญชีผู้ใช้งานใน Cacti และปิดการเข้าถึงระบบโดยไม่ต้องยืนยันตัวตน เพื่อลดความเสี่ยงจากช่องโหว่ดังกล่าว 4.2 จำกัดการเข้าถึงระบบ Cacti ไม่เปิดให้เข้าถึงหน้าเว็บบริหารจัดการผ่านอินเทอร์เน็ตโดยตรง และอนุญาตให้เฉพาะผู้ดูแลระบบที่ได้รับสิทธิ์ผ่านเครือข่ายภายใน VPN หรือ IP Address ที่กำหนด 4.3 ตรวจสอบการตั้งค่าและบันทึกเหตุการณ์ (Logs) โดยเฉพาะคำสั่งในส่วน Poller การตั้งค่าการแสดงกราฟที่ผิดปกติ และการเข้าถึงระบบจากแหล่งที่ไม่รู้จัก 4.4 ตรวจสอบความผิดปกติของเซิร์ฟเวอร์ หากพบไฟล์หรือคำสั่งที่ไม่ทราบที่มา ควรจำกัดการเชื่อมต่อระบบที่ได้รับผลกระทบ และให้ผู้ดูแลระบบตรวจสอบพร้อมเก็บหลักฐานก่อนดำเนินการแก้ไข 4.5 ติดตามประกาศและติดตั้งแพตช์ จากผู้พัฒนา Cacti ทันทีเมื่อมีเวอร์ชันแก้ไขอย่างเป็นทางการ พร้อมตรวจสอบการทำงานของระบบหลังอัปเดต\n\n🚨 ThaiCERT ย้ำเตือน! ผู้ดูแลระบบควรเร่งปิดการใช้งานบัญชี Guest และจำกัดการเข้าถึงระบบทันที เพื่อลดความเสี่ยงจากการถูกโจมตีและควบคุมระบบโดยไม่ได้รับอนุญาต\n\nแหล่งอ้างอิง [1] https://dg.th/srzpeq3i07 [2] https://dg.th/d807grh24k [3] https://dg.th/rviu9k85ln",
+   "source_url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Zero-Day Cacti"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T20:40:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเ หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข - Thailand Computer Emergency \nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-13",
+   "slug": "20261130-cyber-13",
+   "title": "แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต - Thailand Com",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ขอแจ้งเตือนภัยคุกคามไซเบอร์ พบช่องโหว่ความมั่นคงปลอดภัยจำนวน 11 รายการ ในผลิตภัณฑ์ของ Mitel, Vates, Juniper Networks และ Danfoss ซึ่งมีรายงานการนำช่องโหว่บางรายการไปใช้โจมตีจริงแล้ว โดยผลิตภัณฑ์ที่ได้รับผลกระทบประกอบด้วยระบบการประชุมทางเสียงและวิดีโอ (Mitel MiCollab) ระบบจัดการเซิร์ฟเวอร์เสมือน (Vates Xen Orchestra) อุปกรณ์เครือข่าย (Juniper Session Smart) และระบบควบคุมการทำความเย็น (Danfoss AK-SM Series) ช่องโหว่เหล่านี้อาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสามารถสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับผู้ดูแลระบบหรือ root รวมถึงเข้าถึงข้อมูลสำคัญและทำให้ระบบหยุดให้บริการได้\n\n1. รายละเอียดภัยคุกคาม [1] จากรายงานแจ้งเตือนของหน่วยงานและผู้ผลิตที่เกี่ยวข้อง พบช่องโหว่ความมั่นคงปลอดภัยที่สำคัญ ดังนี้ 1.1 Mitel MiCollab จำนวน 5 รายการ ได้แก่ – CVE-2026-133323 (CVSS v3.1: 10.0) เป็นช่องโหว่ประเภท Command Injection ที่อาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสั่งรันคำสั่งบนระบบได้โดยไม่ได้รับอนุญาต – CVE-2026-133303 (CVSS v3.1: 9.0) เป็นช่องโหว่ประเภท XML Injection ซึ่งอาจทำให้ผู้โจมตีสามารถสั่งรันคำสั่งภายในระบบได้โดยไม่ได้รับอนุญาต – CVE-2026-133311 (CVSS v3.1: 5.9) เป็นช่องโหว่ด้านการยืนยันตัวตนที่ไม่รัดกุม (Improper Authentication) ซึ่งอาจทำให้ผู้โจมตีเข้าถึงข้อมูลสำคัญภายในระบบได้ – CVE-2026-133275 (CVSS v3.1: 5.3) เป็นช่องโหว่ประเภท Unrestricted File Upload ที่เกิดจากการตรวจสอบประเภทไฟล์ที่อัปโหลดไม่เพียงพอ ทำให้ผู้โจมตีสามารถอัปโหลดไฟล์ที่ไม่ได้รับอนุญาตเข้าสู่ระบบได้ – CVE-2026-133324 (CVSS v3.1: 5.3) เป็นช่องโหว่ประเภท Authentication Bypass ที่อาจทำให้ผู้โจมตีข้ามกระบวนการยืนยันตัวตนและดำเนินการภายในแอปพลิเคชันโดยไม่ได้รับอนุญาต 1.2 Vates Xen Orchestra จำนวน 1 รายการ ได้แก่ – CVE-2026-133469 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ด้านการตรวจสอบข้อมูลนำเข้าไม่เพียงพอ (Improper Input Validation) ซึ่งอาจทำให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสามารถข้ามกระบวนการยืนยันตัวตนและเข้าถึงระบบด้วยสิทธิ์ผู้ดูแลระบบได้ โดยใช้โทเคนการยืนยันตัวตนที่สร้างขึ้นเป็นพิเศษในรูปแบบ JSON Object ว่าง 1.3 HPE Juniper Session Smart Conductor และ Session Smart Router จำนวน 1 รายการ ได้แก่ – CVE-2026-103406 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ประเภท Command Injection ในระบบ Session Smart Conductor ซึ่งอาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับ root ผ่านการสร้างค่า Salt Minion ID ที่ออกแบบมาเป็นพิเศษ 1.4 Danfoss AK-SM Series จำนวน 4 รายการ ได้แก่ – CVE-2023-25914 (CVSS v3.1: 7.5) เป็นช่องโหว่ประเภท Path Traversal ที่อาจทำให้ผู้โจมตีเข้าถึงและอ่านไฟล์สำคัญภายในระบบได้โดยไม่ได้รับอนุญาต – CVE-2023-25915 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ประเภท Improper Input Validation ซึ่งอาจเปิดโอกาสให้ผู้โจมตีสั่งรันคำสั่ง (Remote Code Execution: RCE) บนระบบได้ – CVE-2025-41450 (CVSS v3.1: 8.2) เป็นช่องโหว่ประเภท Improper Authentication ซึ่งอาจทำให้ผู้โจมตีข้ามกระบวนการยืนยันตัวตนและเข้าถึงข้อมูลสำคัญ เช่น IP Address ภายใน ชื่อผู้ใช้งาน และข้อมูลขององค์กรได้ – CVE-2026-129713 (CVSS v3.1: 9.3 ตามการประเมินของผู้ผลิต) เป็นช่องโหว่ประเภท Stack-based Buffer Overflow ในกระบวนการ CGI Handler ของอุปกรณ์ Danfoss AK-SM 8xxA Series ซึ่งไม่จำเป็นต้องผ่านการยืนยันตัวตน ผู้โจมตีสามารถส่ง HTTP/S POST Request ที่สร้างขึ้นเป็นพิเศษเพื่อทำให้เกิด Memory Corruption และ Web Server Restart รวมถึงอาจนำไปสู่การสั่งรันโค้ดด้วยสิทธิ์ของ Web Server\n\n2. ระบบที่อาจได้รับผลกระทบ 2.1 อุปกรณ์ Mitel MiCollab เวอร์ชัน 10.3.0.18 และก่อนหน้า ที่ใช้งานคอมโพเนนต์ Audio, Web and Video Conferencing (AWV) 2.2 อุปกรณ์ Vates Xen Orchestra ในเวอร์ชันที่ต่ำกว่า 6.9.2 และเวอร์ชันตั้งแต่ 6.10.0 ถึงก่อน 6.10.1 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2026-133469 2.3 อุปกรณ์ HPE Juniper Session Smart Conductor และ Session Smart Router ในเวอร์ชันก่อน 7.0.5, เวอร์ชัน 7.1.0 ถึงก่อน 7.1.7 และเวอร์ชัน 7.2.0 ถึงก่อน 7.2.3 2.4 อุปกรณ์ Danfoss AK-SM 800A Series ที่ใช้ซอฟต์แวร์เวอร์ชันต่ำกว่า 3.3 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2023-25914 และ CVE-2023-25915 2.5 อุปกรณ์ Danfoss AK-SM 8xxA Series ที่ใช้ซอฟต์แวร์เวอร์ชันต่ำกว่า 4.2 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2025-41450 และเวอร์ชัน 5.4.0 และก่อนหน้า ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2026-129713\n\n3. ผลกระทบที่อาจเกิดขึ้น หากผู้โจมตีสามารถใช้ประโยชน์จากช่องโหว่ได้สำเร็จ อาจทำให้สามารถสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับผู้ดูแลระบบหรือ root ส่งผลให้สามารถควบคุมระบบที่ได้รับผลกระทบ เข้าถึง แก้ไข หรือลบข้อมูลสำคัญ รวมถึงติดตั้งโปรแกรมหรือ Backdoor เพื่อรักษาสิทธิ์การเข้าถึงระบบในระยะยาว นอกจากนี้ ช่องโหว่บางรายการอาจทำให้ผู้โจมตีสามารถข้ามกระบวนการยืนยันตัวตน เข้าถึงข้อมูลภายใน เช่น IP Address ชื่อผู้ใช้งาน และข้อมูลทางธุรกิจ รวมถึงทำให้บริการหยุดชะงักหรือไม่สามารถใช้งานได้ (Deni",
+   "source_url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-mitel-micollab-juniper-v/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ช่องโหว่ Mitel/Juniper"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T20:22:34+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เ หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต - Thailand Com\nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-mitel-micollab-juniper-v/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-property-01",
+   "slug": "20261130-property-01",
+   "title": "ล่าโจรไอ้โม่งบุกกุฏิเจ้าอาวาสกลางดึก กวาดเงินกฐินกว่า 1 แสนบาทหลบหนี",
+   "topic": "คดีทรัพย์สิน",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > ไทยรัฐ",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "ติดตามตัว",
+   "police_role": "สืบสวนจับกุม",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "โจรไอ้โม่งบุกกุฏิเจ้าอาวาสวัดสระเทียนทอง จ.เลย กวาดเงินกฐินที่ชาวบ้านร่วมกันทำบุญเพื่อมาบูรณะก่อสร้างวัดกว่า 1 แสนหลบหนี\n\nเมื่อเวลา 02.00 น. ของวันที่ 28 พฤศจิกายน 2569 ที่วัดสระเทียนทอง ม.8 ต.หนองหญ้าปล้อง อ.วังสะพุง จ.เลย กล้องจับภาพคนร้ายวัยกลางคน ปิดบังใบหน้า ย่องขึ้นกุฏิเจ้าอาวาสขณะนอนหลับ ขโมยเงินกฐินที่ชาวบ้านทำบุญสร้างวัด ได้เงินเหรียญในกะละมังและในกระเป๋า กวาดเงินไปกว่า 100,000 บาท หลังก่อเหตุได้หลบหนีไป\n\nพระครูวิริยะ ธรรมโชติ เจ้าคณะตำบลเอราวัณ เขต 2 และ เจ้าอาวาสวัดสระเทียนทอง เล่าว่า เหตุการณ์เกิดขึ้นเมื่อตีสองของวันที่ 28 พฤศจิกายน ขณะที่อาตมากำลังเข้านอนช่วงเวลาตี 1 โดยเก็บเงินเหรียญประมาณ 20,000-30,000 บาท ในกะละมังไว้ที่หัวนอน และเงินสดกว่า 80,000 บาท ในกระเป๋าในกุฏิ เมื่อตื่นนอนขึ้นมาเพื่อจะไปกรุงเทพฯ หาหมอ และเอาเงินไปจ่ายค่าก่อสร้างวัด ปรากฏว่าเงินเหรียญและเงินสดหายไปรวมกว่า 100,000 บาท จึงรีบเปิดกล้องวงจรปิดดู พบโจรเป็นชายอายุประมาณ 40-50 ปี คลุมไอ้โม่งปิดบังใบหน้า สะพายกระเป๋า ย่องเข้ามาในกุฏิที่ไม่ได้ล็อกประตู ขโมยเงินเหรียญและเงินสด หลังก่อเหตุหลบหนีไปทางหน้าวัด\n\nสำหรับเงินที่ถูกขโมยไป เป็นเงินกฐินที่ชาวบ้านร่วมกันทำบุญเพื่อมาบูรณะก่อสร้างวัด คาดว่าคนร้ายน่าจะรู้ทางเข้าออกวัดได้ดี อยากให้คนร้ายเอาเงินมาคืนวัด เพราะเป็นเงินที่ชาวบ้านทำบุญ ส่วนเรื่องอื่นไม่ติดใจ ส่วนทางเจ้าหน้าที่ตำรวจ สภ.หนองหญ้าปล้อง ได้มาตรวจที่เกิดเหตุและเก็บหลักฐานเพื่อติดตามคนร้ายมาดำเนินคดีตามกฎหมายต่อไป.",
+   "source_url": "https://www.thairath.co.th/news/crime/2975291",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": 100000,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "งัดกุฏิ"
+   ],
+   "category_label": "คดีทรัพย์สิน",
+   "published_at": "2026-11-29T15:25:29+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว ล่าโจรไอ้โม่งบุกกุฏิเจ้าอาวาสกลางดึก กวาดเงินกฐินกว่า 1 แสนบาทหลบหนี หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ ติดตามตัวคนร้าย พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: ล่าโจรไอ้โม่งบุกกุฏิเจ้าอาวาสกลางดึก กวาดเงินกฐินกว่า 1 แสนบาทหลบหนี\nหน่วยและสถานะ: ตร. · ติดตามตัวคนร้าย\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "-",
+   "status_th": "ติดตามตัวคนร้าย",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "ไทยรัฐ",
+     "url": "https://www.thairath.co.th/news/crime/2975291"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-gamble-01",
+   "slug": "20261130-gamble-01",
+   "title": "จับ 6 เกาหลีใช้ไทยตั้งฐานเว็บพนัน  ยึดอุปกรณ์เพียบ เร่งขยายผลเครือข่าย",
+   "topic": "พนันและบ่อนผิดกฎหมาย",
+   "secondary_topics": [
+    "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ"
+   ],
+   "agency": "สื่อไทย > Thai PBS",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "วันนี้ ( 29 พ.ย.2569) สำนักงานตรวจคนเข้าเมือง ขยายผลหาเครือข่าย 6 ชาวเกาหลีลอบใช้ไทยเป็นฐานปฏิบัติการเว็บพนันออนไลน์ เร่งตรวจสอบเส้นทางการเงินและหาความเชื่อมโยงเอเยนต์ที่ปล่อยให้เช่าบ้าน ส่วนผู้ต้องหาทั้งหกคนยังถูกกักตัวอยู่ที่สถานกักตัวคนต่างด้าว สำนักงานตรวจคนเข้าเมือง เพื่อรอทางการเกาหลีใต้ประสานขอรับตัวกลับ\n\nภายหลังตำรวจตรวจคนเข้าเมือง สนธิกำลังตำรวจเกาหลีใต้ เข้าตรวจค้นบ้านพักแห่งหนึ่งในย่านบางนา กรุงเทพมหานคร หลังสืบสวนพบว่าเป็นฐานปฏิบัติการเว็บพนันออนไลน์ที่เชื่อมโยงกับเครือข่ายรายใหญ่ในประเทศเกาหลีใต้พร้อมจับกุมชายชาวเกาหลี 6 คน และตรวจยึดคอมพิวเตอร์ 11 เครื่อง โทรศัพท์มือถือ 25 เครื่อง อุปกรณ์รับรหัส OTP 20 เครื่อง และอุปกรณ์ Token สำหรับเข้าถึงบัญชีธนาคารอีก 17 ชิ้น\n\nจากการตรวจสอบพบทั้ง 6 คนเกี่ยวข้องกับเครือข่ายเว็บพนันออนไลน์ของเกาหลีใต้ซึ่งผู้ต้องหามีพฤติการณ์ย้ายฐานปฏิบัติการหลายครั้ง ทั้งในพื้นที่จังหวัดชลบุรี กรุงเทพมหานคร และปริมณฑล ก่อนมาเช่าบ้านหลังดังกล่าว เป็นฐานปฏิบัติการ\n\nพลตำรวจตรีเชิงรณ ริมผดี ผู้บัญชาการสำนักงานตรวจคนเข้าเมือง เปิดเผยว่า ขณะนี้ทางการเกาหลีใต้ได้เพิกถอนวีซาผู้ต้องหาทั้ง 6 คน ซึ่งทั้งหมดอยู่ระหว่างถูกกักตัวอยู่ที่ห้องกักของสถานกักตัวคนต่างด้าว สำนักงานตรวจคนเข้าเมือง เพื่อรอส่งตัวกลับหากทางการเกาหลีใต้ประสานขอรับตัว\n\nโดยขณะนี้เจ้าหน้าที่อยู่ระหว่างขยายผลเพื่อหากลุ่มผู้ร่วมขบวนการที่เกี่ยวข้อง โดยจะไล่จากเส้นทางการเงิน / กระบวนการเช่าบ้านผ่านเอเยนต์ / รูปแบบการเช่าผ่านเอเยนต์ว่ามีบ้านลักษณะนี้กี่หลัง ซึ่งอาจจะเชื่อมโยงไปยังกลุ่มผู้กระทำผิดในลักษณะผิดกฎหมายอื่น ๆ  รวมถึง ตรวจสอบว่าเอเยนต์ที่ปล่อยหรือหาบ้านเช่าให้นั้น กระทำความผิดด้วยหรือไม่ ซึ่งก็ไล่ไปตามลำดับ\n\nและหากพบข้อสงสัย หรือ หลักฐานที่บ่งชี้ได้ว่ามีผู้เกี่ยวข้องหรือเอเยนต์เกี่ยวข้องก็จะดำเนินการตามกฏหมาย ซึ่งข้อสงสัยที่ตำรวจจะตรวจสอบคือ ลักษณะการเช่าบ้านในหมู่บ้านหรู ที่มีลักษณะชาวต่างชาติอาศัยรวมกันอยู่เกินกว่า 5 คน รูปแบบการอยู่อาศัย คือ มีคนเข้าออกสับเปลี่ยนกันไปและมีกิจกรรมต่อเนื่อง เปิดไฟตลอด 24 ชั่วโมง เพราะที่ผ่านมา เมื่อตำรวจเข้าตรวจสอบบ้านลักษณะนี้ พบว่าเกินกว่าร้อยละ 50 เป็นบ้านของกลุ่มชาวต่างชาติที่เข้ามาใช้ไทยเป็นฐานกระทำความผิด ในรูปแบบต่าง ๆ ทั้งฉ้อโกงและเปิดเป็นฐานเว็บพนันออนไลน์",
+   "source_url": "https://www.thaipbs.or.th/news/content/573471",
+   "corroborating_sources": [],
+   "actions_public": [
+    "สังเกตบ้านเช่าที่มีชาวต่างชาติเข้าออกสลับและเปิดไฟตลอด",
+    "แจ้งเบาะแส ตม./ตำรวจ"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "สตม.",
+     "ตม."
+    ],
+    "outcome": "จับกุม",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 6,
+    "suspects": 6,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "เว็บพนันเกาหลี"
+   ],
+   "category_label": "พนันและบ่อนผิดกฎหมาย",
+   "published_at": "2026-11-29T12:16:26+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว จับ 6 เกาหลีใช้ไทยตั้งฐานเว็บพนัน  ยึดอุปกรณ์เพียบ เร่งขยายผลเครือข่าย หน่วยงานหลักที่ปรากฏคือ สตม. สถานะตามแหล่งคือ กักตัวรอส่งกลับ พื้นที่ที่เกี่ยวข้องคือ บางนา กรุงเทพมหานคร ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: จับ 6 เกาหลีใช้ไทยตั้งฐานเว็บพนัน  ยึดอุปกรณ์เพียบ เร่งขยายผลเครือข่าย\nหน่วยและสถานะ: สตม., ตม. · กักตัวรอส่งกลับ\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "สตม.",
+   "area": "บางนา กรุงเทพมหานคร",
+   "status_th": "กักตัวรอส่งกลับ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Thai PBS",
+     "url": "https://www.thaipbs.or.th/news/content/573471"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-03",
+   "slug": "20261130-cyber-03",
+   "title": "หญิงไทยสูญเงินจากการหลอกรักออนไลน์ชาวต่างชาติ (รายงาน The Thaiger)",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อ EN > The Thaiger",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "A 63 year old Thai woman lost more than 30,000 baht of borrowed money to an online romance scam after travelling to Chiang Mai International Airport to meet a foreign boyfriend who never arrived .\n\nThe woman, from Phrao district in Chiang Mai, sought help from airport security on the evening of November 27 after the man she believed was her boyfriend claimed he was being held up by immigration procedures.\n\nHe told her he could not leave the airport and needed 7,000 baht to resolve the problem. She transferred the money but was still unable to find him.\n\nAirport security officers became concerned that she had been deceived and brought her to Chiang Mai Tourist Police at around 7.30pm.\n\nSome of the profiles used AI-generated images . The scammers had built relationships with her through affectionate messages and promises of moving to Thailand to live together.\n\nThey later claimed to have encountered travel difficulties and pressured her to send money to help them.\n\nPolice found that the woman had made several cash transfers through convenience store counters, losing more than 30,000 baht in total.\n\nTourist Police explained that she had fallen victim to a romance scam and advised her to stop communicating with the accounts immediately.\n\nThey also recommended that she preserve her messages and payment records before filing a complaint with Phrao Police Station.\n\nAccording to police, the cash transfers made through convenience stores meant the transactions could not be handled directly through the 1441 fraud hotline’s account-freezing system.\n\nThe woman was deeply upset when she realised she had been deceived, particularly because she had borrowed the money from family members.\n\nOfficers spent time reassuring her and contacted her daughter to explain what had happened and arrange her return home.",
+   "source_url": "https://thethaiger.com/news/chiang-mai/thai-woman-loses-30000-baht-fake-foreign-boyfriend",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ตร."
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": 1,
+    "loss_thb": 30000,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "หลอกรักออนไลน์"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T03:21:53+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว หญิงไทยสูญเงินจากการหลอกรักออนไลน์ชาวต่างชาติ (รายงาน The Thaiger) หน่วยงานหลักที่ปรากฏคือ ตร. สถานะตามแหล่งคือ รายงานเหยื่อ พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: หญิงไทยสูญเงินจากการหลอกรักออนไลน์ชาวต่างชาติ (รายงาน The Thaiger)\nหน่วยและสถานะ: ตร. · รายงานเหยื่อ\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ตร.",
+   "area": "-",
+   "status_th": "รายงานเหยื่อ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "The Thaiger",
+     "url": "https://thethaiger.com/news/chiang-mai/thai-woman-loses-30000-baht-fake-foreign-boyfriend"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-road-01",
+   "slug": "20261130-road-01",
+   "title": "ตร.ทางหลวง สกัดจับหนุ่มเพชร ลักรถพกปืนมุ่งสุรินทร์ เคลียร์ใจอดีตแฟนสาว",
+   "topic": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "secondary_topics": [
+    "คดีชีวิต ร่างกาย และเพศ",
+    "คดีทรัพย์สิน"
+   ],
+   "agency": "สื่อไทย > เดลินิวส์",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "จับกุม",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "เพชรบูรณ์",
+    "สุรินทร์"
+   ],
+   "region": [
+    "ภาคเหนือ"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "เมื่อวันที่ 29 พ.ย. พล.ต.ต.บุญลือ ผดุงถิ่น ผบก.ทล. สั่งการ พ.ต.อ.ธัช โพธิ์สุวรรณ ผกก.1 บก.ทล. และ พ.ต.อ.ภคพล สุชล ผกก.2 บก.ทล.สนธิกำลังร่วม สภ.ท่ายาง จ.เพชรบุรี สกัดจับกุม นายระพีพัฒน์ อายุ 32 ปี ในความผิดฐาน “พกพาอาวุธปืนไปในที่สาธารณะ ,มีอาวุธปืนและเครื่องกระสุนปืนไว้ในครอบครองโดยไม่ได้รับอนุญาต และ ครอบครองยาเสพติด” พร้อมของกลาง อาวุธปืน 1 กระบอก ภายในบรรจุเครื่องกระสุนปืน ขนาด .38 จำนวน 5 นัด ยาบ้า 6 เม็ด โดยจับกุมตัวได้ที่ บริเวณริมถนนทางหลวงหมายเลข 2 กม.37 ฝั่งขาออก ต.พญาเย็น อ.ปากช่อง จ.นครราชสีมา\n\nสืบเนื่องจากเมื่อช่วงหัวค่ำวันที่ 27 พ.ย. ที่ผ่านมา ตำรวจทางหลวงได้รับแจ้งประสานจาก สภ.ท่ายาง จ.เพชรบุรี ให้จัดกำลังเฝ้าสกัดจับ นายระพีพัฒน์ อดีตเจ้าหน้าที่กู้ภัย หลังได้รับแจ้งจากพลเมืองดีว่า เจ้าตัวมีอาการคลุ้มคลั่งคล้ายคนเมายาเสพติด ก่อเหตุโจรกรรมรถยนต์ชาวบ้านในพื้นที่ ขับมุ่งหน้าไปยัง จ.สุรินทร์ เพื่อจะไปหาอดีตแฟนสาวที่พึ่งเลิกรากันไป หวังก่อเหตุทำร้ายร่างกาย โดยพกพาอาวุธปืนพร้อมเครื่องกระสุนติดตัวไปด้วย\n\nเจ้าหน้าที่จึงกระจายกำลังเฝ้าสังเกตการณ์ตามเส้นทางต้องสงสัยต่างๆ พร้อมแบ่งกำลังสืบสวนไล่ล่าติดตาม ก่อนพบเจอรถยนต์คันที่ถูกนายระพีพัฒน์ โจรกรรมมา จอดทิ้งไว้ริมถนนเพชรเกษม ต.วังเย็น อ.บางแพ จ.ราชบุรี จึงเข้าตรวจสอบ พบกระสุนปืนและยาบ้าอยู่ภายในรถ แต่ไม่พบตัวผู้ต้องหาและอาวุธปืน\n\nจากนั้นจึงเร่งแกะรอยสืบหาเบาะแสจากกล้องวงจรปิดในพื้นที่ใกล้เคียง ก่อนพบว่า นายระพีพัฒน์ ได้มีการสับเปลี่ยนพาหนะที่ใช้เดินทาง โดยการแฝงตัวปะปนไปกับรถโดยสารประจำทางสายกรุงเทพฯ–ชัยภูมิ เจ้าหน้าที่จึงประสานกำลังติดตามอย่างใกล้ชิด ก่อนพบรถโดยสารคันดังกล่าวที่บริเวณทางหลวงหมายเลข 2 กม.37 ฝั่ง ขาออก ต.พญาเย็น อ.ปากช่อง จ.นครราชสีมา จึงส่งสัญญาณเรียกให้หยุดรถเพื่อทำการตรวจสอบ จนสามารถสกัดจับกุมตัวนายระพีพัฒน์ พร้อมอาวุธปืนพก 1 กระบอก และ ยาบ้า 5 เม็ด ก่อนที่เจ้าตัวจะไปก่อเหตุความรุนแรงได้สำเร็จดังกล่าว\n\nจากการสอบสวน นายระพีพัฒน์ ให้การรับสารภาพว่าอาวุธปืน เครื่องกระสุนปืน และยาบ้า ที่ตรวจพบขณะจับกุมเป็นของตนเองจริง เบื้องต้นจึงนำตัวพร้อมของกลางส่งพนักงานสอบสวน สภ.กลางดง ภ.จว.นครราชสีมา ดำเนินคดีตามกฎหมายต่อไป",
+   "source_url": "https://www.dailynews.co.th/news/6399092/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "บก.ทล."
+    ],
+    "outcome": "จับกุม",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": 1,
+    "suspects": 1,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "พกปืนไล่ล่า"
+   ],
+   "category_label": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "published_at": "2026-11-29T00:51:14+00:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว ตร.ทางหลวง สกัดจับหนุ่มเพชร ลักรถพกปืนมุ่งสุรินทร์ เคลียร์ใจอดีตแฟนสาว หน่วยงานหลักที่ปรากฏคือ บก.ทล. สถานะตามแหล่งคือ จับกุมแล้ว พื้นที่ที่เกี่ยวข้องคือ ทางหลวง ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: ตร.ทางหลวง สกัดจับหนุ่มเพชร ลักรถพกปืนมุ่งสุรินทร์ เคลียร์ใจอดีตแฟนสาว\nหน่วยและสถานะ: บก.ทล. · จับกุมแล้ว\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "บก.ทล.",
+   "area": "ทางหลวง",
+   "status_th": "จับกุมแล้ว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "เดลินิวส์",
+     "url": "https://www.dailynews.co.th/news/6399092/"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-cyber-17",
+   "slug": "20261130-cyber-17",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification automatically to each of these addresses.\"\n\npCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password.\n\nIt also said the incident was limited to pCloud Pass, and that pCloud Cloud Storage services are not affected.\n\n\"With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating systems, programming languages, and libraries) are being discovered faster than ever - sometimes even before the developers themselves identify them and release a fix,\" the pCloud Team said.\n\npCloud has also urged users to stay alert for phishing attacks that may trick recipients into entering their Master Password or recovery words by email, phone, or chat.\n\nThe development comes after numerous Reddit users reported receiving email alerts about a new device signing in to their pCloud Pass, despite having two-factor authentication (2FA) enabled, along with an option to \"Open Settings\" and change their Master Password if the action was not from them.\n\nIn all observed cases, a device named \"pd\" has been found to connect from the following two IP addresses belonging to pCloud's own infrastructure in Luxembourg -\n\nHowever, it's unclear if the sign-in \"attempts\" were successful and if the attackers managed to access or download the encrypted vaults. pCloud also has not disclosed how the attackers got in, when the intrusion occurred, and for how long they had access before it was detected.\n\nOne Reddit user by the name \"antenore\" has also reported that the \"Open settings\" button in the email message \"goes through pass.pcloud.com/track, but the base64 redirect inside it decodes to https://passqa1.pcloud.com/?#/preferences. That looks like an internal QA environment, and it does not load (ERR_CONNECTION_ABORTED).\"\n\nThe Hacker News has contacted pCloud for comment, and we will update the story if we hear back.\n\nThis is the third security incident targeting password management software this month alone. At the start of November 2026, mSeven Software urged customers to change their passwords, reset 2FA, and remove their passkeys after detecting suspicious activity associated with its mSecure password management application.",
+   "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "pCloud Pass"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-28T15:08:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
+  {
+   "id": "20261130-econ-02",
+   "slug": "20261130-econ-02",
+   "title": "\"ธนกฤต\" เผยพบชื่อ \"พิมพิมล\" ถือหุ้นบริษัทใหญ่-สามีเป็นกรรมการบริษัท",
+   "topic": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "secondary_topics": [
+    "อาชญากรรมไซเบอร์และออนไลน์"
+   ],
+   "agency": "สื่อไทย > Thai PBS",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "สืบสวน",
+   "police_role": "สืบสวนจับกุม",
+   "province": [
+    "กรุงเทพมหานคร"
+   ],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "วันนี้ (27 พ.ย.2569) ความคืบหน้ากรณีนายภูดิท กำเนิดพลอย หรือ หนุ่ม กรรชัย พร้อมด้วย น.ส.สะธี ใบหยก หรือ บุ้ง เข้าพบคณะพนักงานสืบสวน กรมสอบสวนคดีพิเศษ (DSI) ชี้แจงกรณีโอนเงินบริจาคเข้าบัญชี น.ส.พิมพิมล ซึ่งบัญชีดังกล่าวถูกอ้างว่าเป็นบัญชีม้า และมีความเกี่ยวข้องกับเว็บพนันออนไลน์ นั้น\n\nต่อมาเวลา 18.20 น. นายภูดิท เปิดเผยหลังเข้าพบพนักงานสอบสวนคดีพิเศษ ว่า ได้นำเอกสารมายื่นเพื่อแสดงความบริสุทธิ์ใจ โดยเจ้าหน้าที่ดีเอสไอได้สอบถามกรณีการโอนเงินช่วยเหลือ ซึ่งหากเจ้าหน้าที่ขอพยานหลักฐาน ก็พร้อมที่จะมาชี้แจงอีก\n\nส่วนจะพบว่ามีเส้นทางการเงินเชื่อมโยงไปถึงการซื้อขายทองหรือไม่นั้น เจ้าหน้าที่ดีเอสไอไม่ได้สอบถามในประเด็นนี้\n\nผู้สื่อข่าวถามว่า 4 ปีที่ผ่านมา จนถึงทุกวันนี้ ยังมีความรู้สึกเหมือนเดิมกับกัน จอมพลัง หรือไม่ โดยนายภูดิท กล่าวว่า สถานการณ์เปลี่ยนไป ก็เปลี่ยนไปตามวันเวลา\n\nด้านนายธนกฤต จิตรอารีย์รัตน์ อดีตเลขานุการ รมว.ยุติธรรม ระบุว่า การเข้าพบเจ้าหน้าที่ดีเอสไอ หากจะมีเรื่องเซอร์ไพรส์คงเป็นเรื่องของ น.ส.พิมพิมล โดยสงสัยว่าชื่อบัญชีม้า กลายเป็นเจ้าของบริษัทใหญ่ ซึ่ง น.ส.พิมพิมล เคยทำงานร้านสะดวกซื้อ แต่กลับมีชื้อถือหุ้นในบริษัทใหญ่ ส่วนสามีขี่มอเตอร์ไซค์วิน แต่มีชื่อเป็นกรรมการบริษัท แบบนี้ถือว่าเซอร์ไพรส์หรือไม่\n\nเมื่อถามถึงคดีเว็บพนัน กับคดีมูลนิธิ กันจอมพลัง ช่วยสู้ นายธนกฤต กล่าวว่า เจ้าหน้าที่ดีเอสไอสอบคดีไหนเสร็จก่อน ก็ดำเนินการเรื่องนั้นก่อน ส่วนการพิจารณารับเป็นคดีพิเศษ ต้องดูตามหลักการมาตรา 21 (2) พ.ร.บ.การสอบสวนคดีพิเศษ\n\nสำหรับการสอบพยานกลุ่มบุคคลที่บริจาคเงินเข้ามูลนิธิ กันจอมพลัง ช่วยสู้ ดีเอสไอเชิญนายวุฒิธร มิลินทจินดา หรือ วู้ดดี้ พิธีกรชื่อดัง เข้าให้ข้อมูลในวันที่ 30 พ.ย. ส่วนการตรวจสอบเงินของกัน จอมพลัง ที่พบความเชื่อมโยงกับร้านทองแห่งหนึ่งใน จ.ชลบุรี คณะพนักงานสืบสวนดีเอสไอ ออกหมายเรียกเจ้าของร้านทองเข้าให้ปากคำ ในวันที่ 1 ธ.ค.นี้\n\n\"หนุ่ม กรรชัย - บุ้ง ใบหยก\" แจง  DSI ปมโอนเงินเข้าบัญชี \"พิมพิมล\"\n\nDSI เรียกสอบ \"ร้านทอง\" พบเส้นเงินโยงบัญชีมูลนิธิ กันจอมพลังฯ\n\n\"กัน จอมพลัง\" ชี้แจง DSI เงินบริจาคมูลนิธิฯ ยันพร้อมให้ตรวจสอบ",
+   "source_url": "https://www.thaipbs.or.th/news/content/573427",
+   "corroborating_sources": [
+    {
+     "name": "ไทยรัฐ",
+     "url": "https://www.dailynews.co.th/news/6401638/"
+    },
+    {
+     "name": "ไทยรัฐ",
+     "url": "https://www.thaipbs.or.th/news/content/573514"
+    }
+   ],
+   "actions_public": [
+    "ติดตามข่าวจากช่องทางทางการเท่านั้น",
+    "หากสงสัยแจ้ง thaipoliceonline.go.th หรือสายด่วนที่เกี่ยวข้อง"
+   ],
+   "actions_org": [
+    "ตรวจสอบธุรกรรมผิดปกติ",
+    "ประสานหน่วยงานบังคับใช้กฎหมายเมื่อมีหลักฐาน"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "DSI"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "บัญชีม้าคณิชา"
+   ],
+   "category_label": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "published_at": "2026-11-27T19:59:32+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว \"ธนกฤต\" เผยพบชื่อ \"พิมพิมล\" ถือหุ้นบริษัทใหญ่-สามีเป็นกรรมการบริษัท หน่วยงานหลักที่ปรากฏคือ DSI สถานะตามแหล่งคือ เรียกบุคคลเกี่ยวข้องชี้แจง พื้นที่ที่เกี่ยวข้องคือ กรุงเทพมหานคร ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: \"ธนกฤต\" เผยพบชื่อ \"พิมพิมล\" ถือหุ้นบริษัทใหญ่-สามีเป็นกรรมการบริษัท\nหน่วยและสถานะ: DSI · เรียกบุคคลเกี่ยวข้องชี้แจง\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "DSI",
+   "area": "กรุงเทพมหานคร",
+   "status_th": "เรียกบุคคลเกี่ยวข้องชี้แจง",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Thai PBS",
+     "url": "https://www.thaipbs.or.th/news/content/573427"
+    }
+   ],
+   "_date": "2026-11-30"
+  },
   {
    "id": "20261129-road-01",
    "slug": "20261129-road-01",
@@ -97567,6 +99242,6 @@
   }
  ],
  "stats": {
-  "total": 1134
+  "total": 1158
  }
 }

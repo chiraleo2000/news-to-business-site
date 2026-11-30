@@ -1,0 +1,94 @@
+{
+ "case_id": "20261130-econ-01",
+ "title": "บุกจับหนุ่มอินเดียปล่อยกู้ดอกโหด โพสต์เย้ยกฎหมาย-ขู่ยึดทรัพย์ลูกหนี้ ซ้ำอ้างขาใหญ่หนุนหลัง",
+ "generated_at": "2026-11-30T09:49:17.327Z",
+ "node_count": 15,
+ "edge_count": 14,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สอท.1",
+   "target_title": "บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ระยอง",
+   "target_title": "30_Entities/Places/ระยอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ชุมชนสำเภาทอง",
+   "target_title": "30_Entities/Places/ชุมชนสำเภาทอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "unresolved:30_Entities/People/นายอาซีส",
+   "target_title": "30_Entities/People/นายอาซีส",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/ทินกร รังมาตย์",
+   "target_title": "ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ประสงค์ เฉลิมพันธ์",
+   "target_title": "ประสงค์ เฉลิมพันธ์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/กฤติน ตปสีโล",
+   "target_title": "กฤติน ตปสีโล",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/อคร กล่อมกูล",
+   "target_title": "อคร กล่อมกูล",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/นพดล บุตรวงษ์",
+   "target_title": "นพดล บุตรวงษ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สันติ ชื่นชม",
+   "target_title": "สันติ ชื่นชม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ฤทธิไกร ขุนท้าวเทียม",
+   "target_title": "ฤทธิไกร ขุนท้าวเทียม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261130-econ-01.svg"
+}

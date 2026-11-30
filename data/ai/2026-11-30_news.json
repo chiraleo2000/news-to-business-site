@@ -1,0 +1,1808 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T16:45:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 34,
+    "by_topic": {
+      "ai_trends": 11,
+      "tech_trends": 9,
+      "thailand": 7,
+      "global": 7
+    },
+    "by_source_category": {
+      "thai": 8,
+      "international": 14,
+      "research": 6,
+      "youtube": 6
+    },
+    "urgency_breakdown": {
+      "high": 5,
+      "medium": 18,
+      "low": 11
+    },
+    "breakthrough_count": 6
+  },
+  "top_insights": [
+    {
+      "title": "NT เปิดตัว NT AI Marketplace ประกาศทรานส์ฟอร์มสู่ TechCo และ AI Enabler แห่งชาติในงาน ONE NT ONE AI 2026",
+      "impact_summary": "โครงสร้างพื้นฐาน AI ระดับชาติของไทยกำลังรวมตลาดโซลูชันเข้ากับคลาวด์ในประเทศ ทำให้ Data Sovereignty เป็นจุดขายหลักสำหรับภาครัฐและ SMEs",
+      "urgency": "high",
+      "article_id": "20261130-b1-01"
+    },
+    {
+      "title": "TDRI เตือนความเสี่ยงฟองสบู่ AI ฉุดลงทุน-ส่งออกไทย แนะรัฐเตรียมแผนรับมือ",
+      "impact_summary": "เศรษฐกิจไทยพึ่งพา AI เกือบครึ่งหนึ่งของการเติบโตปี 2569 ทำให้การชะลอลงทุน hyperscaler เป็นความเสี่ยงมหภาคโดยตรง",
+      "urgency": "high",
+      "article_id": "20261130-b1-02"
+    },
+    {
+      "title": "Moonshot ถูกมองว่าหันกลั่นโมเดลจาก Google และ Meta ขณะกฎชิปสหรัฐอาจดัน Kimi K4 เลื่อนถึงกลาง 2027",
+      "impact_summary": "แล็บจีนกำลังถูกบีบทั้งด้านแหล่งกลั่นความรู้และ compute ต่างประเทศ ซึ่งกระทบไทม์ไลน์ frontier open models",
+      "urgency": "high",
+      "article_id": "20261130-b2-01"
+    },
+    {
+      "title": "Google กำหนดเส้นตาย 1 ก.พ. 2027 ให้ AI agent เลิกเรียก Workspace REST API ต้องใช้ MCP หรือ CLI",
+      "impact_summary": "แพลตฟอร์มองค์กรกำลังบังคับให้ agent ย้ายไป MCP/CLI และคิดเงินตามโควตา ภายในเวลาไม่กี่เดือน",
+      "urgency": "high",
+      "article_id": "20261130-b2-03"
+    },
+    {
+      "title": "Hugging Face ปิด 5 คลัง GGUF ที่ซ่อนมัลแวร์ใน chat template หลังสแกนพบดาวน์โหลดกว่า 2,400 ครั้ง",
+      "impact_summary": "ไฟล์โมเดลและ chat template กลายเป็นพื้นผิวโจมตีซัพพลายเชนที่ทีมต้องสแกนแฮชและกัน shell tool",
+      "urgency": "high",
+      "article_id": "20261130-b2-05"
+    },
+    {
+      "title": "Anthropic ย้าย Messages API ไป Rust ลด CPU ต่อคำขอราว 70% และเวลาถึงโทเคนแรกของ Claude Code ราว 20%",
+      "impact_summary": "การพิสูจน์ rewrite ของ API ระดับผลิตต้องใช้ production traffic เป็นตัวยืนยัน ไม่ใช่แค่ unit test",
+      "urgency": "medium",
+      "article_id": "20261130-b2-04"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261130-b1-01",
+      "slug": "nt-launches-nt-ai-marketplace-as-national-techco-and-ai-enabler",
+      "title": "NT launches NT AI Marketplace as national TechCo and AI Enabler",
+      "title_th": "NT เปิดตัว NT AI Marketplace ประกาศทรานส์ฟอร์มสู่ TechCo และ AI Enabler แห่งชาติในงาน ONE NT ONE AI 2026",
+      "topic_group": "thailand",
+      "source_name": "มิติหุ้น",
+      "category": "Thai",
+      "urgency": "high",
+      "content": "บริษัท โทรคมนาคมแห่งชาติ (NT) จัดงาน ONE NT ONE AI 2026 ที่ศูนย์การประชุมแห่งชาติสิริกิติ์ เมื่อ 30 พฤศจิกายน 2569 ประกาศเปลี่ยนผ่านจากผู้ให้บริการโครงข่ายโทรคมนาคมสู่ TechCo และ AI Enabler พร้อมเปิดตัว NT AI Marketplace ศูนย์รวมโซลูชัน AI ครบวงจรบน NT Cloud และ Data Center ในไทย เน้น Data Sovereignty 100% ภายใต้กฎหมายไทย จุดขายหลักคือแอป AI สำเร็จรูปที่ผ่านการคัดสรร เช่น chatbot ภาษาไทย วิเคราะห์ภาพ-วิดีโอ จัดการเอกสารอัตโนมัติ และวิเคราะห์ธุรกิจ แบบ pay-as-you-go เพื่อให้ SMEs และหน่วยงานท้องถิ่นเริ่มใช้ได้โดยไม่ลงทุนก้อนใหญ่ พันเอก สรรพชัยย์ หุวะนันทน์ กรรมการผู้จัดการใหญ่ NT ย้ำว่าองค์กรไทยยังติดต้นทุนโครงสร้างพื้นฐาน ความซับซ้อนการเชื่อมต่อ และขาดบุคลากร งานนี้ยังประกาศพันธมิตรระดับโลกอย่าง Fortinet, Huawei, Oracle+Sirisoft, Salesforce, Ericsson และอื่น ๆ พร้อมโชว์โซน Secure & Smart City และ AI RAG",
+      "source_url": "https://www.mitihoon.com/2026/11/30/700916/",
+      "tech_impact": "โครงสร้างพื้นฐาน AI ระดับชาติของไทยกำลังรวมตลาดโซลูชันเข้ากับคลาวด์ในประเทศ ทำให้ Data Sovereignty เป็นจุดขายหลักสำหรับภาครัฐและ SMEs",
+      "tags": [
+        "nt",
+        "ai-marketplace",
+        "data-sovereignty",
+        "thailand",
+        "sme"
+      ],
+      "published_at": "2026-11-30T16:02:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-infrastructure",
+        "sovereign-cloud",
+        "thailand-ai"
+      ],
+      "actions_developer": [
+        "สำรวจ API/โซลูชันบน NT AI Marketplace ที่รองรับภาษาไทยและ RAG ในประเทศ",
+        "ออกแบบแอปให้รันบน sovereign cloud หากข้อมูลต้องอยู่ภายใต้กฎหมายไทย"
+      ],
+      "actions_business": [
+        "SMEs ประเมิน pay-as-you-go แทนการสร้าง GPU/คลาวด์เอง",
+        "หน่วยงานรัฐใช้โอกาสนี้รวมมาตรฐาน Data Sovereignty กับผู้ให้บริการโครงข่าย"
+      ],
+      "entities": {
+        "organizations": [
+          "NT",
+          "Fortinet",
+          "Huawei",
+          "Oracle",
+          "Salesforce",
+          "Ericsson",
+          "ZTE"
+        ],
+        "people": [
+          "สรรพชัยย์ หุวะนันทน์"
+        ],
+        "products": [
+          "NT AI Marketplace",
+          "NT Cloud",
+          "GDCC"
+        ],
+        "places": [
+          "Thailand",
+          "Bangkok",
+          "Queen Sirikit National Convention Center"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-02",
+      "slug": "tdri-warns-ai-bubble-risks-could-hit-thai-investment-and-exports",
+      "title": "TDRI warns AI bubble risks could hit Thai investment and exports",
+      "title_th": "TDRI เตือนความเสี่ยงฟองสบู่ AI ฉุดลงทุน-ส่งออกไทย แนะรัฐเตรียมแผนรับมือ",
+      "topic_group": "thailand",
+      "source_name": "Bangkok Biz AI",
+      "category": "Thai",
+      "urgency": "high",
+      "content": "นายนณริฏ พิศลยบุตร นักวิชาการอาวุโส TDRI เตือนว่าความเสี่ยงเศรษฐกิจไทยที่เกี่ยวกับ AI ไม่ใช่แค่คำถามว่าจะเกิดฟองสบู่หรือไม่ แต่รวมถึงการลงทุนของ hyperscalers ที่อาจไม่คุ้มค่าระยะยาว ความเสี่ยงด้านความปลอดภัยไซเบอร์ของ AI และการแข่งขันภูมิเศรษฐศาสตร์สหรัฐ-จีนที่จำกัดชิปขั้นสูง หากการลงทุน AI ชะลอ ไทยจะกระทบผ่านสองช่องทางหลักคือการลงทุน Data Center/อิเล็กทรอนิกส์กำลัง และการส่งออกสินค้าที่สนับสนุนอุตสาหกรรม AI ธปท. ประมาณการเศรษฐกิจปี 2569 เติบโต 2.4% โดยกิจกรรม AI สนับสนุนเกือบครึ่งหนึ่ง ส่วนปี 2570 เติบโต 2.1% และ AI อาจมีส่วน 0.9% ข้อเสนอระยะสั้นคือเจรจากับสหรัฐเพื่อลดความไม่แน่นอนต่อการลงทุน Data Center ในไทย ระยะยาวควรพัฒนาทักษะแรงงานและเพิ่มประโยชน์ที่ธุรกิจไทยได้รับจากเศรษฐกิจ AI",
+      "source_url": "https://www.bangkokbiznews.com/economics/1262842",
+      "tech_impact": "เศรษฐกิจไทยพึ่งพา AI เกือบครึ่งหนึ่งของการเติบโตปี 2569 ทำให้การชะลอลงทุน hyperscaler เป็นความเสี่ยงมหภาคโดยตรง",
+      "tags": [
+        "tdri",
+        "ai-bubble",
+        "thailand-economy",
+        "data-centers",
+        "exports"
+      ],
+      "published_at": "2026-11-30T08:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "macroeconomics",
+        "ai-infrastructure",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "ติดตามสัญญาณ capex ของ hyperscaler เมื่อวางแผน capacity คลาวด์ในภูมิภาค",
+        "ออกแบบระบบที่ลดพึ่งพาชิปนำเข้าเดี่ยวในห่วงโซ่อุปทาน"
+      ],
+      "actions_business": [
+        "ผู้ลงทุน Data Center ในไทยจัดแผนรับมือหากนโยบายสหรัฐจูงใจย้ายลงทุนกลับ",
+        "ภาครัฐและเอกชนเร่งยกระดับทักษะแรงงาน AI เพื่อกระจายประโยชน์นอกกลุ่มใหญ่"
+      ],
+      "entities": {
+        "organizations": [
+          "TDRI",
+          "Bank of Thailand",
+          "Bangkok Biznews"
+        ],
+        "people": [
+          "นณริฏ พิศลยบุตร"
+        ],
+        "products": [],
+        "places": [
+          "Thailand",
+          "United States",
+          "China"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-03",
+      "slug": "economists-warn-ai-boom-leaves-thailand-on-a-k-shaped-recovery",
+      "title": "Economists warn AI boom leaves Thailand on a K-shaped recovery",
+      "title_th": "นักเศรษฐศาสตร์เตือนบูม AI ดัน GDP ไทยแบบ K-shaped ผลประโยชน์กระจุกไม่ถึง SMEs",
+      "topic_group": "thailand",
+      "source_name": "The Nation",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "The Nation รายงานตัวเลขธปท. ว่ากิจกรรม AI คาดมีส่วน 1.2 จุดเปอร์เซ็นต์ต่อการเติบโต GDP 2.4% ของไทยปี 2569 หรือราวครึ่งหนึ่งของการเติบโต การส่งออกคาดโต 22% โดย AI มีส่วนราว 13 จุด และการลงทุนคาดโต 13% โดย AI มีส่วนราว 8 จุด ผู้ว่าการธปท. วิทัย รัตนากร ระบุการฟื้นตัวเป็นแบบ K-shaped ระหว่างธุรกิจ AI กับกลุ่มอื่น รวมถึง SMEs และผู้มีรายได้น้อย ชยาวดี ชัยอนันต์ เตือนว่าดาต้าเซ็นเตอร์ดึงลงทุนแต่สร้างงานท้องถิ่นน้อยและนำเข้าอุปกรณ์สูง CIMB Thai และ Kiatnakin Phatra ชี้ว่าผลประโยชน์กระจุกในอิเล็กทรอนิกส์และเทคโนโลยี ขณะที่ท่องเที่ยว การบริโภค และเกษตรยังอ่อน โดยวัตถุดิบนำเข้าคิดเป็นราว 70% ของมูลค่าส่งออกอิเล็กทรอนิกส์",
+      "source_url": "https://www.nationthailand.com/business/investment/40074083",
+      "tech_impact": "AI กลายเป็นเครื่องยนต์ GDP หลักของไทย แต่ยังกระจายผลประโยชน์ไม่ถึง SMEs เกษตร และแรงงานส่วนใหญ่",
+      "tags": [
+        "bank-of-thailand",
+        "k-shaped",
+        "ai-investment",
+        "sme",
+        "inequality"
+      ],
+      "published_at": "2026-11-30T10:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "thailand-economy",
+        "data-centers",
+        "sme"
+      ],
+      "actions_developer": [
+        "สร้างโซลูชัน AI ที่ต้นทุนต่ำและใช้ได้จริงสำหรับโรงงาน/SMEs ไทย",
+        "วัดผลกระทบท้องถิ่นของโครงการ Data Center นอกเหนือจากตัวเลขลงทุน"
+      ],
+      "actions_business": [
+        "อย่าพึ่งพา AI-related GDP เป็นตัวชี้วัดความสำเร็จเพียงอย่างเดียว",
+        "เร่งการใช้ AI ในภาคผลิตเพื่อกระจายผลิตภาพออกจากกลุ่มไฮเปอร์สเกล"
+      ],
+      "entities": {
+        "organizations": [
+          "Bank of Thailand",
+          "CIMB Thai Bank",
+          "Kiatnakin Phatra",
+          "ttb analytics",
+          "The Nation"
+        ],
+        "people": [
+          "วิทัย รัตนากร",
+          "ชยาวดี ชัยอนันต์",
+          "Amonthep Chawla",
+          "Pipat Luengnaruemitchai",
+          "Naris Sathapholdeja"
+        ],
+        "products": [],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-04",
+      "slug": "government-to-launch-nok-krasip-ai-assistant-for-thais-help-thais-plus-merchants",
+      "title": "Government to launch Nok Krasip AI assistant for Thais Help Thais Plus merchants",
+      "title_th": "รัฐเตรียมเปิดตัว AI ผู้ช่วย “นกกระซิบ” ในแอปถุงเงิน ช่วยร้านค้าไทยช่วยไทยพลัสวิเคราะห์ยอดขายและต้นทุน",
+      "topic_group": "thailand",
+      "source_name": "Thai PBS / NBT World",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "โฆษกรองรัฐบาล ลลิดา เพริศพิวัตรวัฒนา เปิดเผยว่ารัฐบาลจะเปิดตัว “นกกระซิบ” ผู้ช่วย AI ในแอปถุงเงิน เพื่อช่วยร้านค้าและพ่อค้าแม่ค้าในโครงการไทยช่วยไทยพลัส 60/40 จัดการธุรกิจได้ดีขึ้น AI chatbot ตอบคำถามเกี่ยวกับโครงการและฟีเจอร์ในแอป พร้อมวิเคราะห์ยอดขายรายวัน ปริมาณธุรกรรม และช่วงเวลาขายสูงสุดเพื่อวางแผนสต็อกและพนักงาน รวมถึงราคาตลาดวัตถุดิบหลักอย่างหมูและไก่จากกรมการค้าภายใน เพื่อประมาณกำไรและต้นทุน ระบบจะใช้ได้บนถุงเงินเวอร์ชัน 5.50.0 ขึ้นไปสำหรับร้านค้าที่ลงทะเบียนแล้ว เป้าหมายคือยกระดับธุรกิจขนาดเล็กด้วยข้อมูลแบบเรียลไทม์ในเศรษฐกิจดิจิทัล",
+      "source_url": "https://thainews.prd.go.th/nbtworld/news/print/2066254/?bid=1",
+      "tech_impact": "รัฐไทยเริ่มฝัง AI analytics เข้าไปในแอปการเงินร้านค้า เพื่อลดต้นทุนและเพิ่มขีดแข่งขันของ micro-SME",
+      "tags": [
+        "nok-krasip",
+        "thung-ngern",
+        "sme",
+        "government-ai",
+        "thailand"
+      ],
+      "published_at": "2026-11-29T22:52:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "govtech",
+        "sme",
+        "fintech"
+      ],
+      "actions_developer": [
+        "ศึกษา UX chatbot ที่ผูกกับธุรกรรมจริงในแอปการเงิน",
+        "ออกแบบ pipeline ราคาตลาดวัตถุดิบแบบ near-real-time สำหรับร้านค้า"
+      ],
+      "actions_business": [
+        "ร้านค้าควรอัปเดตถุงเงินเป็น 5.50.0+ เพื่อเข้าถึงเครื่องมือวิเคราะห์",
+        "ผู้ให้บริการ fintech เอกชนเทียบฟีเจอร์กับโซลูชันภาครัฐ"
+      ],
+      "entities": {
+        "organizations": [
+          "Thai Government",
+          "Department of Internal Trade",
+          "NBT"
+        ],
+        "people": [
+          "ลลิดา เพริศพิวัตรวัฒนา"
+        ],
+        "products": [
+          "นกกระซิบ",
+          "ถุงเงิน",
+          "ไทยช่วยไทยพลัส"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-05",
+      "slug": "thai-finance-coverage-ai-profits-high-but-gains-not-widely-shared",
+      "title": "Thai finance coverage: AI profits high but gains not widely shared",
+      "title_th": "เตือนฟองสบู่เอไอฉุดเศรษฐกิจไทย ลงทุนสูงมีกำไรแต่ผลประโยชน์ไม่กระจายตัว",
+      "topic_group": "thailand",
+      "source_name": "Bangkok Biz AI",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "กรุงเทพธุรกิจรายงานเพิ่มเติมถึงความเสี่ยงฟองสบู่ AI ต่อเศรษฐกิจไทย โดยชี้ว่าแม้กิจกรรมที่เกี่ยวข้องกับ AI จะดันการเติบโตของ GDP และกำไรในกลุ่มเทคโนโลยี แต่ผลประโยชน์ยังกระจุกตัวไม่กระจายสู่ภาคส่วนอื่น ตัวเลขธปท. ระบุ AI-related มีส่วนสำคัญต่อการเติบโตปี 2568–2570 โดยปี 2569 AI มีส่วนสูงขึ้นชัดเจน ขณะที่นักวิเคราะห์เตือนว่าหาก hyperscaler ชะลอลงทุนหรือเกิดการปรับฐาน ไทยจะสูญเสียแรงขับเคลื่อนทั้งด้านการลงทุนและการส่งออกอิเล็กทรอนิกส์ งานนี้สอดคล้องกับคำเตือนของ TDRI และมุมมองการฟื้นตัวแบบ K-shaped ที่ธปท. กล่าวถึง",
+      "source_url": "https://www.bangkokbiznews.com/finance/1262849",
+      "tech_impact": "สื่อการเงินไทยย้ำว่าตัวเลขกำไรจาก AI ไม่ได้แปลว่าเศรษฐกิจฐานรากได้รับประโยชน์เท่าเทียม",
+      "tags": [
+        "ai-bubble",
+        "thailand-finance",
+        "gdp",
+        "investment"
+      ],
+      "published_at": "2026-11-30T09:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "thailand-economy",
+        "finance"
+      ],
+      "actions_developer": [
+        "ใช้ตัวชี้วัดกระจายผลประโยชน์เมื่อออกแบบโครงการ AI ในองค์กร",
+        "ติดตามตัวเลข AI-related GDP จากธปท. เป็นสัญญาณ macro"
+      ],
+      "actions_business": [
+        "กระจายพอร์ตลงทุนนอกกลุ่ม AI ล้วนหากกังวลฟองสบู่",
+        "สนับสนุนการถ่ายทอดเทคโนโลยี AI สู่ซัพพลายเชนไทย"
+      ],
+      "entities": {
+        "organizations": [
+          "Bangkok Biznews",
+          "Bank of Thailand",
+          "TDRI"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-06",
+      "slug": "ai-weekly-th-covers-nt-ai-marketplace-and-thai-ai-bubble-debate",
+      "title": "AI Weekly TH covers NT AI Marketplace and Thai AI bubble debate",
+      "title_th": "AI Weekly TH สรุปประเด็น NT AI Marketplace และคำเตือนฟองสบู่ AI ต่อเศรษฐกิจไทย",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly TH",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง AI Weekly TH นำเสนอสรุปข่าว AI ไทยประจำรอบสิ้นเดือนพฤศจิกายน โดยโฟกัสสองประเด็นหลักของวันนี้คือการเปิดตัว NT AI Marketplace ในงาน ONE NT ONE AI 2026 และการเตือนของ TDRI-ธปท. เรื่องความเสี่ยงฟองสบู่ AI ที่อาจฉุดลงทุนและส่งออก เนื้อหาเน้นให้ผู้ชมเข้าใจ Data Sovereignty บนคลาวด์ในประเทศ รูปแบบ pay-as-you-go สำหรับ SMEs และตัวเลขที่ AI มีส่วนเกือบครึ่งหนึ่งของการเติบโต GDP ปี 2569 เป็นการอัปเดต metadata ของช่อง ไม่ได้ดาวน์โหลดไฟล์วิดีโอ",
+      "source_url": "https://www.youtube.com/@aiweeklyth",
+      "tech_impact": "สื่อ YouTube ภาษาไทยช่วยกระจายบริบทเศรษฐกิจ AI ให้ผู้ชมทั่วไปเข้าใจเร็วขึ้นควบคู่ข่าวหน่วยงานใหญ่",
+      "tags": [
+        "youtube",
+        "thailand",
+        "ai-weekly",
+        "nt",
+        "ai-bubble"
+      ],
+      "published_at": "2026-11-30T12:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "thailand-ai",
+        "media"
+      ],
+      "actions_developer": [
+        "ติดตามช่องสรุปข่าว AI ไทยเพื่อจับประเด็นท้องถิ่นก่อนอ่านรายงานยาว",
+        "เก็บ timestamp ประเด็น Data Sovereignty สำหรับงานลูกค้าภาครัฐ"
+      ],
+      "actions_business": [
+        "ใช้คลิปสรุปเป็น briefing ภายในทีมก่อนตัดสินใจลงทุน AI ในไทย",
+        "เทียบข้อความ NT กับคำเตือนฟองสบู่ก่อนวางงบ"
+      ],
+      "entities": {
+        "organizations": [
+          "AI Weekly TH",
+          "NT",
+          "TDRI"
+        ],
+        "people": [],
+        "products": [
+          "NT AI Marketplace"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "https://www.youtube.com/@aiweeklyth",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-07",
+      "slug": "borntodev-highlights-developer-takeaways-from-thai-ai-infrastructure-week",
+      "title": "BorntoDev highlights developer takeaways from Thai AI infrastructure week",
+      "title_th": "BorntoDev ชี้ประเด็นนักพัฒนาจากสัปดาห์โครงสร้างพื้นฐาน AI ไทย",
+      "topic_group": "tech-trends",
+      "source_name": "BorntoDev",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง BorntoDev อัปเดตเนื้อหาสำหรับนักพัฒนาไทย โดยเชื่อมโยงข่าว NT AI Marketplace กับแนวทางเริ่มใช้ AI ในองค์กรขนาดเล็กถึงกลาง โดยเน้นการเลือกโซลูชันสำเร็จรูป chatbot ภาษาไทย ระบบจัดการเอกสาร และ RAG บนคลาวด์ในประเทศแทนการสร้างสแต็กเองทั้งหมด รวมถึงเตือนให้ติดตามความเสี่ยงด้านต้นทุนและนโยบายเมื่อเศรษฐกิจพึ่งพา AI มากขึ้น ข้อมูลนี้เป็น metadata ของช่อง ไม่ได้ดึงไฟล์วิดีโอ",
+      "source_url": "https://www.youtube.com/@borntodev",
+      "tech_impact": "คอนเทนต์นักพัฒนาไทยกำลังเลื่อนจากทดลองโมเดลเดี่ยวไปสู่การเลือกแพลตฟอร์ม AI ในประเทศ",
+      "tags": [
+        "borntodev",
+        "developers",
+        "rag",
+        "thailand",
+        "youtube"
+      ],
+      "published_at": "2026-11-30T11:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "developer-tools",
+        "rag"
+      ],
+      "actions_developer": [
+        "ทดลอง RAG ภาษาไทยบนโครงสร้างที่อยู่ภายใต้ Data Sovereignty",
+        "เปรียบเทียบต้นทุน pay-as-you-go กับ self-host ก่อนเริ่มโปรเจกต์"
+      ],
+      "actions_business": [
+        "ใช้คลิปเป็น checklist เริ่มต้น AI สำหรับทีมไอที SME",
+        "กำหนดงบทดลองก่อน scale"
+      ],
+      "entities": {
+        "organizations": [
+          "BorntoDev",
+          "NT"
+        ],
+        "people": [],
+        "products": [
+          "NT AI Marketplace"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "https://www.youtube.com/@borntodev",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-08",
+      "slug": "thai-tech-ecosystem-eyes-nt-ai-marketplace-as-sme-on-ramp",
+      "title": "Thai tech ecosystem eyes NT AI Marketplace as SME on-ramp",
+      "title_th": "ระบบนิเวศเทคไทยมอง NT AI Marketplace เป็นทางขึ้นรถ AI สำหรับ SME และท้องถิ่น",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "แวดวงสตาร์ทอัพและสื่อเทคไทยให้ความสนใจการเปิด NT AI Marketplace ในฐานะสะพานเชื่อมผู้พัฒนา AI ไทยกับผู้ใช้ภาครัฐ เอกชน และ SMEs โดยจุดขายที่ถูกพูดถึงคือโซลูชันพร้อมใช้ โมเดลคิดเงินตามการใช้งานจริง และการประมวลผลบน Data Center ในประเทศ ซึ่งตอบโจทย์ข้อจำกัดด้านต้นทุนและความมั่นคงทางข้อมูลที่ SME มักติดขัด การรวมพันธมิตรความปลอดภัยและคลาวด์ระดับโลกในงานเดียวกันยังถูกมองว่าช่วยลดแรงเสียดทานในการจัดซื้อจัดจ้างภาครัฐ",
+      "source_url": "https://techsauce.co/news/nt-ai-marketplace-one-nt-one-ai-2026",
+      "tech_impact": "Marketplace ของผู้ให้บริการโครงข่ายชาติอาจเร่งการจัดซื้อ AI ของหน่วยงานไทยมากกว่าสตาร์ทอัพเดี่ยวขายตรง",
+      "tags": [
+        "techsauce",
+        "startup",
+        "nt",
+        "sme",
+        "ecosystem"
+      ],
+      "published_at": "2026-11-30T16:10:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "startup",
+        "marketplace",
+        "thailand-ai"
+      ],
+      "actions_developer": [
+        "เตรียมแพ็กเกจโซลูชันให้เข้าเกณฑ์ curated marketplace",
+        "เน้นมาตรฐานความปลอดภัยและการติดตั้งบนคลาวด์ในประเทศ"
+      ],
+      "actions_business": [
+        "SMEs ใช้ marketplace เป็นช่องทางค้นหา vendor ที่ผ่านการคัดกรอง",
+        "สตาร์ทอัพวางแผน go-to-market ผ่านช่องทาง NT"
+      ],
+      "entities": {
+        "organizations": [
+          "NT",
+          "Techsauce"
+        ],
+        "people": [],
+        "products": [
+          "NT AI Marketplace"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-09",
+      "slug": "thai-tech-readers-track-moonshot-pivot-amid-us-compute-curbs",
+      "title": "Thai tech readers track Moonshot pivot amid US compute curbs",
+      "title_th": "วงการเทคไทยจับตา Moonshot หันกลั่นโมเดลจาก Google-Meta หลังถูกจำกัด compute จากสหรัฐ",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "ประเด็นที่สื่อเทคไทยติดตามวันนี้รวมถึงรายงานว่า Moonshot AI หันไปกลั่นโมเดลจาก Google และ Meta หลังจากเอาต์พุตจาก OpenAI และ Anthropic หายากขึ้น ประกอบกับกฎกระทรวงพาณิชย์สหรัฐที่บังคับใช้ 19 พฤศจิกายน ซึ่งอาจทำให้รอบปล่อย Kimi K4 เลื่อนถึงกลางปี 2027 หากเสียการเข้าถึง compute ต่างประเทศ ข่าวนี้เชื่อมโยงโดยตรงกับห่วงโซ่อุปทานชิปและ Data Center ที่ไทยอยู่ในฐานะผู้ส่งออกและผู้รับลงทุน",
+      "source_url": "https://www.blognone.com/node/moonshot-google-meta-distillation-2026-11-30",
+      "tech_impact": "ข้อจำกัด compute และ distillation ของแล็บจีนส่งผลต่อไทม์ไลน์โมเดลที่ทีมไทยอาจนำไปประเมินใช้งาน",
+      "tags": [
+        "moonshot",
+        "kimi",
+        "distillation",
+        "export-controls",
+        "thailand"
+      ],
+      "published_at": "2026-11-30T14:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "geopolitics",
+        "model-training",
+        "export-controls"
+      ],
+      "actions_developer": [
+        "อย่าผูก POC กับฟีเจอร์ของ Kimi K4 ที่ยังไม่มีกำหนดแน่ชัด",
+        "ทดสอบโมเดลปัจจุบันพร้อมแผน fallback"
+      ],
+      "actions_business": [
+        "ติดตามผลของกฎ compute ต่อตารางปล่อยโมเดลเอเชีย",
+        "ประเมินความเสี่ยงซัพพลายเชนชิปที่ไทยเกี่ยวข้อง"
+      ],
+      "entities": {
+        "organizations": [
+          "Moonshot AI",
+          "Google",
+          "Meta",
+          "OpenAI",
+          "Anthropic",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Kimi K4",
+          "Kimi K3"
+        ],
+        "places": [
+          "China",
+          "Thailand",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b1-10",
+      "slug": "thai-cyberbiz-angle-nt-stresses-soc-and-sovereign-cloud-for-ai-era",
+      "title": "Thai cyberbiz angle: NT stresses SOC and sovereign cloud for AI era",
+      "title_th": "มุมไซเบอร์บิซไทย: NT ย้ำ SOC และ Sovereign Cloud เป็นเกราะคุ้มครองยุค AI",
+      "topic_group": "thailand",
+      "source_name": "Manager Online Cyber",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "ประเด็นไซเบอร์จากงาน ONE NT ONE AI 2026 ที่สื่อไซเบอร์บิซไทยให้ความสำคัญคือการที่ NT วางศูนย์เฝ้าระวังภัยคุกคาม (SOC) คลาวด์ภาครัฐ GDCC และ NT Cloud เป็นรากฐานความมั่นคงทางข้อมูลสำหรับการใช้ AI องค์กร โดยระบุว่าข้อมูลภาครัฐ ข้อมูลส่วนบุคคล และข้อมูลธุรกิจจะถูกจัดเก็บและประมวลผลในประเทศภายใต้กฎหมายไทย 100% พร้อมโชว์โซน Secure & Smart City ที่จำลองการเฝ้าระวังตลอด 24 ชั่วโมง และ AI RAG ที่อ้างอิงแหล่งข้อมูลควบคุมได้",
+      "source_url": "https://mgronline.com/cyberbiz/detail/9690000118301",
+      "tech_impact": "การขาย AI ในภาครัฐไทยถูกผูกกับข้อเสนอความมั่นคงไซเบอร์และที่ตั้งข้อมูลในประเทศมากขึ้น",
+      "tags": [
+        "soc",
+        "cybersecurity",
+        "gdcc",
+        "sovereign-cloud",
+        "rag"
+      ],
+      "published_at": "2026-11-30T16:20:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "govtech"
+      ],
+      "actions_developer": [
+        "ออกแบบ RAG ให้ระบุแหล่งอ้างอิงที่ตรวจสอบได้สำหรับงานภาครัฐ",
+        "วางสถาปัตยกรรมให้สอดคล้องกับข้อกำหนดข้อมูลในประเทศ"
+      ],
+      "actions_business": [
+        "ใส่เกณฑ์ SOC และ Data Sovereignty ใน RFP โครงการ AI",
+        "ตรวจสอบพันธมิตรความปลอดภัยในซัพพลายเชนคลาวด์"
+      ],
+      "entities": {
+        "organizations": [
+          "NT",
+          "GDCC"
+        ],
+        "people": [],
+        "products": [
+          "GDCC",
+          "NT Cloud",
+          "SOC"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-01",
+      "slug": "moonshot-ai-reportedly-distills-google-and-meta-models-as-us-chip-rules-tighten",
+      "title": "Moonshot AI reportedly distills Google and Meta models as US chip rules tighten",
+      "title_th": "Moonshot ถูกมองว่าหันกลั่นโมเดลจาก Google และ Meta ขณะกฎชิปสหรัฐอาจดัน Kimi K4 เลื่อนถึงกลาง 2027",
+      "topic_group": "ai-trends",
+      "source_name": "TechRepublic / Reuters",
+      "category": "International",
+      "urgency": "high",
+      "content": "TechRepublic สรุปแหล่งข่าว Reuters ว่า Moonshot AI ในปักกิ่งเริ่มกลั่นโมเดลจาก Google และ Meta หลังจากเอาต์พุต OpenAI และ Anthropic เก็บได้ยากขึ้น Anthropic เคยระบุในรายงานเดือนกันยายนว่าพบการแลกเปลี่ยน Claude กว่า 23 ล้านครั้งที่สงสัยว่าเกี่ยวข้องกับการกลั่นของ Moonshot และกว่า 3.4 ล้านครั้งกับ Z.AI ด้าน compute กฎกระทรวงพาณิชย์สหรัฐที่บังคับใช้ 19 พฤศจิกายน กำหนดใบอนุญาตสำหรับศูนย์ข้อมูลที่ให้บริการบริษัทจีนเกินเกณฑ์ราว 750 ชิป H100 แหล่งข่าวประเมินว่าหากเสียการเช่า compute ต่างประเทศ รอบปล่อยโมเดลหลักอาจยืดจาก 6 เดือนเป็น 12 เดือนหรือมากกว่า และ Kimi K4 อาจเลื่อนถึงกลางปี 2027 ขณะที่ Z.AI โต้ข่าวเลื่อน GLM-5.5 โดยไม่ระบุวันเปิดตัว",
+      "source_url": "https://www.techrepublic.com/article/news-moonshot-ai-google-meta-distillation-apac-china/",
+      "tech_impact": "แล็บจีนกำลังถูกบีบทั้งด้านแหล่งกลั่นความรู้และ compute ต่างประเทศ ซึ่งกระทบไทม์ไลน์ frontier open models",
+      "tags": [
+        "moonshot",
+        "distillation",
+        "export-controls",
+        "kimi",
+        "china-ai"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "model-training",
+        "geopolitics",
+        "compute"
+      ],
+      "actions_developer": [
+        "อย่าวางแผนผลิตภัณฑ์บน Kimi K4 หรือ GLM-5.5 จนกว่าจะมี model card ชัดเจน",
+        "ทดสอบโมเดลปัจจุบันและมี fallback"
+      ],
+      "actions_business": [
+        "ติดตามผลของเกณฑ์ 750 H100 ต่อผู้ให้บริการคลาวด์ที่ลูกค้าจีนใช้",
+        "ประเมินความเสี่ยงซัพพลายโมเดลจากจีนในแผนจัดซื้อ"
+      ],
+      "entities": {
+        "organizations": [
+          "Moonshot AI",
+          "Google",
+          "Meta",
+          "OpenAI",
+          "Anthropic",
+          "Z.AI",
+          "US Commerce Department",
+          "Reuters"
+        ],
+        "people": [],
+        "products": [
+          "Kimi K4",
+          "Kimi K3",
+          "GLM-5.5",
+          "Nvidia H100"
+        ],
+        "places": [
+          "China",
+          "Europe",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-02",
+      "slug": "giant-ai-listings-flip-us-equity-supply-as-buybacks-lose-dominance",
+      "title": "Giant AI listings flip US equity supply as buybacks lose dominance",
+      "title_th": "IPO/ระดมทุน AI ยักษ์พลิกสมดุลตลาดหุ้นสหรัฐ จากยุคซื้อคืนหุ้นสู่การออกหุ้นสุทธิมหาศาล",
+      "topic_group": "global",
+      "source_name": "Reuters",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Reuters รายงานว่าการออกหุ้นสุทธิในสหรัฐไตรมาส 2 ปีนี้สูงถึง 6.128 แสนล้านดอลลาร์ กลับขั้วจากติดลบ 6.029 แสนล้านในปี 2023 โดย SpaceX ระดมทุน 8.57 หมื่นล้านในเดือนมิถุนายน และการเสนอขายของ Anthropic เดือนนี้ระดมได้กว่า 1 แสนล้านดอลลาร์รวมรอบสาธารณะและเอกชน GMO ประเมินว่าอุปทานเพิ่มอาจกดดันหุ้นลง 15–20% ใน 30 เดือนข้างหน้า และคาดว่าหุ้น SpaceX ประมาณ 35% กับ Anthropic ประมาณ 40% จะถูกขายหลัง lockup S&P 500 ลดราว 8% จากสถิติ 6 ตุลาคม ขณะ Nasdaq ลดราว 14% นักวิเคราะห์ชี้ว่า Meta และ Alphabet ที่เคยซื้อคืนหุ้นหนัก ตอนนี้ออกหุ้นช่วยทุนสร้างโครงสร้างพื้นฐาน AI",
+      "source_url": "https://www.investing.com/news/economy-news/giant-ai-stock-listings-undercut-key-source-of-support-for-us-stocks-5054960",
+      "tech_impact": "คลื่นระดมทุน AI กำลังเปลี่ยนโครงสร้างอุปทานหุ้นสหรัฐ และเพิ่มความเสี่ยงต่อมูลค่ากลุ่มเทคโนโลยี",
+      "tags": [
+        "ipo",
+        "anthropic",
+        "spacex",
+        "equity-issuance",
+        "markets"
+      ],
+      "published_at": "2026-11-30T01:05:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "markets",
+        "ai-finance",
+        "ipo"
+      ],
+      "actions_developer": [
+        "ติดตามงบ capex ของลูกค้าคลาวด์ที่อาจผันผวนตามตลาดทุน",
+        "เตรียมแผนต้นทุน inference หากงบองค์กรถูกตัด"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงตลาดจาก lockup ของ AI mega listings",
+        "แยกสัญญาณพื้นฐานของธุรกิจออกจากความร้อนแรงของ IPO"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "SpaceX",
+          "Meta",
+          "Alphabet",
+          "GMO",
+          "Reuters",
+          "Federal Reserve"
+        ],
+        "people": [
+          "Karen Brettell",
+          "Jay Ritter",
+          "Owen Lamont",
+          "John Pease",
+          "Winston Chua"
+        ],
+        "products": [],
+        "places": [
+          "United States",
+          "New York"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-03",
+      "slug": "google-sets-feb-2027-deadline-for-workspace-agents-to-leave-rest-apis",
+      "title": "Google sets Feb 2027 deadline for Workspace agents to leave REST APIs",
+      "title_th": "Google กำหนดเส้นตาย 1 ก.พ. 2027 ให้ AI agent เลิกเรียก Workspace REST API ต้องใช้ MCP หรือ CLI",
+      "topic_group": "tech-trends",
+      "source_name": "NPDev / Google",
+      "category": "International",
+      "urgency": "high",
+      "content": "สรุปข่าววันที่ 29 พฤศจิกายนระบุว่า Google เปิดใช้ Workspace MCP servers และ Workspace CLI ทั่วไปตั้งแต่วันที่ 24 พฤศจิกายน และเผยแพร่ Workspace AI Tools Addendum โดยตั้งแต่วันที่ 1 กุมภาพันธ์ 2027 เครื่องมือที่เป็นหรือขับเคลื่อนด้วย AI agent ต้องเข้าถึง Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat และ Tasks ผ่าน MCP หรือ CLI แทน REST โดยตรง ระดับ Standard ฟรีได้ 5,000 คำขอ MCP ต่อวันต่อโปรเจกต์ต่อผลิตภัณฑ์ ส่วน Scaled ต้องมีบัญชีเรียกเก็บและเริ่มคิดเงิน 1 เมษายน 2027 ทุกคำขอตรวจตามสิทธิ์ Workspace, DLP และป้ายจำแนกข้อมูล ข้อตกลงห้ามฝึกด้วยข้อมูล Workspace และเก็บเกิน 30 วัน พื้นที่ MCP สาธารณะยังแคบกว่า REST ในบางจุด เช่น Gmail สาธารณะยังไม่มี send/reply",
+      "source_url": "https://npdev.ai/news/ai/2026-11-29#google-workspace-mcp",
+      "tech_impact": "แพลตฟอร์มองค์กรกำลังบังคับให้ agent ย้ายไป MCP/CLI และคิดเงินตามโควตา ภายในเวลาไม่กี่เดือน",
+      "tags": [
+        "google-workspace",
+        "mcp",
+        "ai-agents",
+        "api-policy",
+        "enterprise"
+      ],
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "mcp",
+        "enterprise-ai",
+        "workspace"
+      ],
+      "actions_developer": [
+        "สำรวจ REST ที่ agent เรียกอยู่แล้วแมปไปยัง MCP tools",
+        "เผื่อทาง human approval สำหรับส่งเมล/แชร์ที่ยังเป็น partner-only"
+      ],
+      "actions_business": [
+        "กำหนดงบ Scaled tier ก่อนเมษายน 2027",
+        "ตรวจสัญญาห้ามฝึกและเก็บข้อมูล Workspace"
+      ],
+      "entities": {
+        "organizations": [
+          "Google"
+        ],
+        "people": [],
+        "products": [
+          "Workspace MCP",
+          "Workspace CLI",
+          "Gmail",
+          "Google Drive"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-04",
+      "slug": "anthropics-rust-messages-api-cut-cpu-70-and-ttft-20",
+      "title": "Anthropic’s Rust Messages API cut CPU ~70% and TTFT ~20%",
+      "title_th": "Anthropic ย้าย Messages API ไป Rust ลด CPU ต่อคำขอราว 70% และเวลาถึงโทเคนแรกของ Claude Code ราว 20%",
+      "topic_group": "tech-trends",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Anthropic อธิบายการย้าย Messages API ซึ่งเป็นเส้นทางที่ลูกค้า Claude Code และ Cowork ใช้ไปยังบริการ Rust หลังทราฟฟิกโตประมาณ 1,800 เท่าตั้งแต่ต้นปี 2024 ถึงฤดูใบไม้ร่วง 2026 Claude ช่วยร่างเส้นทางคำขอหลักในราวหนึ่งสัปดาห์ บริการที่ส่งมอบใช้ CPU น้อยลงราว 70% ต่อคำขอ และ median time to first token ของคำขอ Claude Code ลดราว 20% ทราฟฟิกสาธารณะย้ายในเดือนกันยายนโดยไม่มี downtime ส่วนที่ยากคือการพิสูจน์ความเท่าเทียมด้วยการ replay ทราฟฟิกจริงแบบเงาเปรียบเทียบทีละขั้น เพราะชุดทดสอบสีเขียวอย่างเดียวไม่พอเมื่อคำตอบของโมเดลไม่กำหนดแน่นอนและอ่านคำขอลูกค้าไม่ได้",
+      "source_url": "https://npdev.ai/news/ai/2026-11-29#anthropic-messages-api-rust",
+      "tech_impact": "การพิสูจน์ rewrite ของ API ระดับผลิตต้องใช้ production traffic เป็นตัวยืนยัน ไม่ใช่แค่ unit test",
+      "tags": [
+        "anthropic",
+        "rust",
+        "messages-api",
+        "performance",
+        "claude-code"
+      ],
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "api-infra",
+        "rust",
+        "observability"
+      ],
+      "actions_developer": [
+        "สร้าง comparison harness ก่อนให้ agent ย้ายบริการสำคัญ",
+        "วัด TTFT และ CPU ต่อคำขอเป็น SLO ของ inference gateway"
+      ],
+      "actions_business": [
+        "ใช้กรณี Anthropic เป็นแบบอย่างงบ verification เมื่อทำ modernization",
+        "คาดหวังว่า latency ที่ดีขึ้นจะมาพร้อมต้นทุนตรวจสอบที่สูง"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "Messages API",
+          "Claude Code",
+          "Cowork",
+          "Claude"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-05",
+      "slug": "hugging-face-disables-five-malicious-gguf-repos-hiding-malware-in-chat-templates",
+      "title": "Hugging Face disables five malicious GGUF repos hiding malware in chat templates",
+      "title_th": "Hugging Face ปิด 5 คลัง GGUF ที่ซ่อนมัลแวร์ใน chat template หลังสแกนพบดาวน์โหลดกว่า 2,400 ครั้ง",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "urgency": "high",
+      "content": "Malspark สแกนคลังโมเดลสาธารณะบน Hugging Face กว่า 3.27 ล้านรายการเมื่อ 26 พฤศจิกายน พบ GGUF ห้าตัวที่มี chat template เป็นอันตราย สองตัวจากบัญชี Mir2k แนบ Windows RAT หลังเทนเซอร์สุดท้ายในส่วนที่ตัวโหลดไม่ได้อ่าน และภายหลังแก้เทมเพลตให้โมเดลพิมพ์คำสั่ง PowerShell ให้ผู้ใช้รัน ห้าคลังมียอดดาวน์โหลด 2,428 ครั้งภายใน 27 พฤศจิกายน Hugging Face ปิดทั้งหมดภายใน 28 พฤศจิกายน แต่ยังพบสำเนาบน Ollama บางตัวที่ยังมีคำสั่งซ่อนอยู่ สะท้อนว่าการถอดออกจาก Hub ไม่ได้ลบกระจกเงาทั้งหมด",
+      "source_url": "https://npdev.ai/news/ai/2026-11-29#huggingface-gguf-malware",
+      "tech_impact": "ไฟล์โมเดลและ chat template กลายเป็นพื้นผิวโจมตีซัพพลายเชนที่ทีมต้องสแกนแฮชและกัน shell tool",
+      "tags": [
+        "huggingface",
+        "gguf",
+        "malware",
+        "supply-chain",
+        "security"
+      ],
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "model-security",
+        "supply-chain"
+      ],
+      "actions_developer": [
+        "สแกน GGUF ท้องถิ่น ตรวจแฮช และรีวิว chat template ก่อนใช้งาน",
+        "ห้ามให้โมเดลท้องถิ่นเรียก shell เว้นแต่งานจำเป็น"
+      ],
+      "actions_business": [
+        "ใส่เกณฑ์ provenance ของโมเดลในนโยบายความปลอดภัยองค์กร",
+        "ตรวจกระจกเงาอย่าง Ollama หลัง Hub takedown"
+      ],
+      "entities": {
+        "organizations": [
+          "Hugging Face",
+          "Malspark",
+          "Ollama"
+        ],
+        "people": [],
+        "products": [
+          "GGUF"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-06",
+      "slug": "deepmind-chief-credits-recursive-self-improvement-for-faster-gemini-cadence",
+      "title": "DeepMind chief credits recursive self-improvement for faster Gemini cadence",
+      "title_th": "หัวหน้า DeepMind ชี้ recursive self-improvement เร่งจังหวะปล่อย Gemini แต่ยังไม่ทิ้ง human oversight",
+      "topic_group": "ai-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Koray Kavukcuoglu ให้สัมภาษณ์ Financial Times ที่เผยแพร่ 29 พฤศจิกายนว่าความก้าวหน้าและความเร็วในการปล่อย Gemini ล่าสุดมาจาก recursive self-improvement แต่ย้ำว่า Google จะไม่ละทิ้งการกำกับโดยมนุษย์ ในพอดแคสต์ 19 พฤศจิกายนเขาระบุขอบเขตแคบกว่าว่า agent รันทดลองบนส่วนหนึ่งของ compute ที่ใช้สร้าง Gemini รุ่นถัดไป แต่แล็บยังห่างไกลจากลูปที่ฝึกตัวเองเต็มรูปแบบ และแต่ละรุ่นยังถูกสร้างด้วยมือ DeepMind ไม่ให้รางวัล reasoning ภายในระหว่างฝึกเพื่อให้เจตนาอ่านออกก่อนลงมือ",
+      "source_url": "https://npdev.ai/news/ai/2026-11-29#deepmind-recursive-self-improvement",
+      "tech_impact": "การวิจัย frontier ใช้ agent ช่วยรันทดลองบางส่วนแล้ว แต่ยังไม่ใช่ลูป RSI เต็มรูปแบบที่ไร้มนุษย์",
+      "tags": [
+        "deepmind",
+        "gemini",
+        "recursive-self-improvement",
+        "agents",
+        "research"
+      ],
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "research",
+        "agents",
+        "evaluation"
+      ],
+      "actions_developer": [
+        "ลงทุน evaluation harness และ review เมื่อให้ agent รันทดลองวิจัย",
+        "อย่าตีความคำว่า RSI จากสื่อเกินกว่าขอบเขตที่แล็บอธิบาย"
+      ],
+      "actions_business": [
+        "ติดตามสัดส่วน compute ที่ agent ควบคุมในรายงานความปลอดภัย",
+        "คง human gate ในการปล่อยโมเดล"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "Financial Times"
+        ],
+        "people": [
+          "Koray Kavukcuoglu"
+        ],
+        "products": [
+          "Gemini"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-07",
+      "slug": "china-mobile-xingchen-agi-releases-xing41-preview-trained-on-ascend-only",
+      "title": "China Mobile Xingchen-AGI releases Xing4.1 Preview trained on Ascend only",
+      "title_th": "China Mobile เปิด Xing4.1 Preview โมเดล open-weight 285B ฝึกบน Ascend 910C 8,192 ชิปโดยไม่ใช้ GPU ตะวันตก",
+      "topic_group": "ai-trends",
+      "source_name": "AI Podium / The Register",
+      "category": "International",
+      "urgency": "medium",
+      "content": "AI Podium สรุปว่าหน่วย Xingchen-AGI ของ China Mobile ปล่อย Xing4.1 Preview โมเดล open-weight ขนาด 285 พันล้านพารามิเตอร์ ใช้งานจริง 17 พันล้าน รองรับ context หนึ่งล้านโทเคน และฝึกทั้งหมดบนสแต็กจีน ได้แก่ MindSpore และชิป Ascend 910C จำนวน 8,192 ตัว โดยไม่มี GPU ตะวันตก ประเด็นนี้ต่อเนื่องจากแนวโน้มแล็บจีนสร้างสแต็กฝึกครบวงจรภายใต้ข้อจำกัดชิป และถูกจัดเป็นหนึ่งในไฮไลต์วันที่ 30 พฤศจิกายนควบคู่ประเด็นความน่าเชื่อถือของโมเดลและตลาดทุน AI",
+      "source_url": "https://ai-podium.com/ai-news-top-10-30-november-2026/#xing4-1-preview",
+      "tech_impact": "การฝึกโมเดล frontier บน Ascend ล้วนยืนยันว่าสแต็กชิปจีนรองรับ pre-training ระดับหลายแสนล้านพารามิเตอร์ได้",
+      "tags": [
+        "china-mobile",
+        "xing4",
+        "ascend",
+        "open-weight",
+        "moe"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "open-weight",
+        "ai-chips",
+        "china-ai"
+      ],
+      "actions_developer": [
+        "ติดตามน้ำหนักและรายงานเทคนิคเมื่อต้องการทางเลือกนอก Nvidia",
+        "เปรียบเทียบ long-context 1M กับโมเดลเปิดอื่น"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยง compliance หากนำโมเดล telco จีนไปใช้ในองค์กร",
+        "ใช้เป็นสัญญาณความพร้อมของสแต็ก Ascend ในภูมิภาค"
+      ],
+      "entities": {
+        "organizations": [
+          "China Mobile",
+          "Xingchen-AGI",
+          "Huawei"
+        ],
+        "people": [],
+        "products": [
+          "Xing4.1 Preview",
+          "Ascend 910C",
+          "MindSpore"
+        ],
+        "places": [
+          "China"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-08",
+      "slug": "new-yorks-ai-chatbot-toy-ban-and-etsy-ai-training-backlash-stay-top-of-verge-ai",
+      "title": "New York’s AI chatbot toy ban and Etsy AI-training backlash stay top of Verge AI",
+      "title_th": "The Verge ยังเกาะประเด็นนิวยอร์กแบนของเล่น AI chatbot และปฏิกิริยาผู้ขาย Etsy ต่อนโยบายฝึก AI",
+      "topic_group": "global",
+      "source_name": "The Verge AI",
+      "category": "International",
+      "urgency": "medium",
+      "content": "หน้า Artificial Intelligence ของ The Verge วันนี้ยังนำเสนอประเด็นกำกับดูแลที่ส่งผลต่อผู้บริโภค โดยรัฐนิวยอร์กสั่งหยุดชั่วคราวห้าปีต่อการผลิต จำหน่าย และกระจายของเล่น AI chatbot ที่คุยกับเด็กผ่านอินเทอร์เน็ต หลังเพิ่งจำกัดการโต้ตอบของแชตบอตกับผู้เยาว์ และฝั่งแพลตฟอร์ม Etsy ชี้แจงนโยบายฝึก AI บนเนื้อหาผู้ขายว่าจะไม่ใช้สร้างสินค้าลอกเลียน แต่ผู้ขายจำนวนมากยังไม่พอใจและเตรียมย้ายออก ประเด็นเหล่านี้สะท้อนแรงกดดันด้านความปลอดภัยเด็กและสิทธิ์เนื้อหาผู้สร้างที่ยังร้อนแรงในช่วง 24 ชั่วโมงที่ผ่านมาบนสื่อหลัก",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence",
+      "tech_impact": "กฎด้านเด็กและสิทธิ์ผู้สร้างกำลังกระทบผลิตภัณฑ์ AI สำหรับผู้บริโภคและแพลตฟอร์มตลาดออนไลน์โดยตรง",
+      "tags": [
+        "new-york",
+        "ai-toys",
+        "etsy",
+        "regulation",
+        "child-safety"
+      ],
+      "published_at": "2026-11-30T12:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "regulation",
+        "consumer-ai",
+        "trust-safety"
+      ],
+      "actions_developer": [
+        "ออกแบบผลิตภัณฑ์ที่คุยกับเด็กให้มีโหมดออฟไลน์และจำกัดอายุชัดเจน",
+        "เตรียม opt-out/licensing สำหรับเนื้อหาผู้สร้างหากฝึกโมเดล"
+      ],
+      "actions_business": [
+        "ตรวจตลาดนิวยอร์กก่อนวางขายของเล่น AI",
+        "สื่อสารนโยบายฝึกข้อมูลให้โปร่งใสเพื่อลด churn ผู้ขาย"
+      ],
+      "entities": {
+        "organizations": [
+          "The Verge",
+          "Etsy",
+          "State of New York"
+        ],
+        "people": [
+          "Kathy Hochul",
+          "Kruti Patel Goyal"
+        ],
+        "products": [],
+        "places": [
+          "New York",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-09",
+      "slug": "techcrunch-ai-desk-body-tech-wearables-rise-as-rocket-coding-startup-shuts-down",
+      "title": "TechCrunch AI desk: body-tech wearables rise as Rocket coding startup shuts down",
+      "title_th": "TechCrunch AI: อุปกรณ์ใกล้ร่างกายมาแรง ขณะ Rocket คู่แข่ง Lovable/Replit ในอินเดียปิดกิจการ",
+      "topic_group": "tech-trends",
+      "source_name": "TechCrunch AI",
+      "category": "International",
+      "urgency": "low",
+      "content": "หน้าหมวด Artificial Intelligence ของ TechCrunch ในช่วง 12–18 ชั่วโมงที่ผ่านมามีทั้งรายงานแนว smart contact lenses และ smart bandages ที่เทคโนโลยีเข้าใกล้ร่างกายมนุษย์มากขึ้น และข่าว Rocket สตาร์ทอัพอินเดียที่เป็นคู่แข่ง Lovable กับ Replit ประกาศปิดกิจการ สะท้อนทั้งโอกาสฮาร์ดแวร์ AI สุขภาพและความเข้มข้นของการแข่งขันในตลาด AI coding agents ที่ทุนและผู้ใช้ไหลไปยังผู้เล่นที่แข็งแรงกว่า รายการล่าสุดยังคงมีประเด็น Anthropic ปฏิเสธข้อกล่าวหา sabotage และ OpenAI ฟ้องแย้ง Apple เป็นบริบทต่อเนื่องของสัปดาห์",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "tech_impact": "ตลาด AI coding agent กำลังคัดกรองผู้เล่นอย่างรุนแรง ขณะฮาร์ดแวร์ AI สุขภาพกลายเป็นแนวเรื่องถัดไปของสื่อเทค",
+      "tags": [
+        "techcrunch",
+        "wearables",
+        "rocket",
+        "ai-coding",
+        "startups"
+      ],
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "startups",
+        "healthtech",
+        "developer-tools"
+      ],
+      "actions_developer": [
+        "เลือกแพลตฟอร์ม coding agent ที่ฐานผู้ใช้และทุนมั่นคง",
+        "ติดตามมาตรฐานความปลอดภัยของอุปกรณ์ AI ใกล้ร่างกาย"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยง vendor lock-in หากสตาร์ทอัพเครื่องมือปิดตัว",
+        "ดูโอกาสใน health wearables แยกจากซอฟต์แวร์ล้วน"
+      ],
+      "entities": {
+        "organizations": [
+          "TechCrunch",
+          "Rocket",
+          "Lovable",
+          "Replit",
+          "OpenAI",
+          "Apple",
+          "Anthropic"
+        ],
+        "people": [
+          "Kate Park",
+          "Jagmeet Singh"
+        ],
+        "products": [],
+        "places": [
+          "India",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-10",
+      "slug": "openai-countersues-apple-over-alleged-vendor-pressure-and-trade-secrets",
+      "title": "OpenAI countersues Apple over alleged vendor pressure and trade secrets",
+      "title_th": "OpenAI ฟ้องแย้ง Apple กล่าวหาว่ากดดันผู้ขายและจำกัดช่างเทคนิค พร้อมกล่าวหาเรื่องความลับทางการค้า",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "urgency": "medium",
+      "content": "สรุปข่าววันที่ 30 พฤศจิกายนระบุว่า OpenAI ยื่นฟ้องแย้งในคดีความลับทางการค้าที่ Apple ฟ้องเมื่อฤดูร้อน โดยกล่าวหาว่า Apple กดดันผู้ขายไม่ให้ร่วมงานกับ OpenAI อย่างผิดกฎหมาย และจำกัดการเข้าถึงช่างเทคนิคด้วยข้อจำกัดแรงงานกว้าง รวมถึงกล่าวหาว่า Apple นำความลับของ OpenAI ไปใช้ Apple ตอบว่าการฟ้องแย้งเป็นการเบี่ยงเบนประเด็นหลัก และย้ำว่า OpenAI ถูกห้ามใช้ข้อมูลลับของตนอยู่แล้ว คดีนี้กลายเป็นสมรภูมิกฎหมายระหว่างสองบริษัทเทคโนโลยีรายใหญ่ในวันเดียวกับที่ตลาดจับตาการระดมทุน AI",
+      "source_url": "https://ai-podium.com/ai-news-top-10-30-november-2026/#openai-apple-countersuit",
+      "tech_impact": "ความขัดแย้งทางกฎหมายระหว่าง OpenAI กับ Apple อาจกระทบระบบนิเวศผู้ขายและพันธมิตรฮาร์ดแวร์-ซอฟต์แวร์",
+      "tags": [
+        "openai",
+        "apple",
+        "lawsuit",
+        "trade-secrets",
+        "vendors"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "legal",
+        "platform-ecosystem"
+      ],
+      "actions_developer": [
+        "ติดตามผลคดีหากพึ่งพา tooling ที่เกี่ยวกับทั้งสองค่าย",
+        "แยกสภาพแวดล้อมและข้อมูลลูกค้าให้ชัดเมื่อทำงานร่วมหลายผู้ขาย"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงพันธมิตรหากถูกกดดันไม่ให้ร่วมงานฝ่ายใดฝ่ายหนึ่ง",
+        "ปรึกษากฎหมายก่อนแลกเปลี่ยนข้อมูลลับกับคู่ค้า"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Apple"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-11",
+      "slug": "deepminds-humanitys-first-exam-measures-reliability-over-peak-scores",
+      "title": "DeepMind’s Humanity’s First Exam measures reliability over peak scores",
+      "title_th": "DeepMind เปิด Humanity’s First Exam วัดความน่าเชื่อถือของโมเดลซ้ำ ๆ แทนคะแนนสูงสุดครั้งเดียว",
+      "topic_group": "ai-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Google DeepMind เผยแพร่เกณฑ์ Humanity’s First Exam ที่วัดความน่าเชื่อถือแทนคะแนนสูงสุด โมเดลที่ดีที่สุดแก้เกือบทุกตระกูลงานได้อย่างน้อยหนึ่งครั้ง แต่ไม่มีโมเดลใดไร้ข้อผิดพลาดตลอดการรันซ้ำและรูปแบบที่แปรผัน ชื่อเกณฑ์ตั้งใจตัดกับ Humanity’s Last Exam ที่เน้นงานยากสุดขีด รายละเอียดผลบางส่วนอยู่หลังเพย์วอลล์ ประเด็นนี้สอดคล้องกับข้อค้นพบในอุตสาหกรรมที่ฟีเจอร์ AI ผ่านเทสภายในแล้วยังพังบนโปรดักชัน",
+      "source_url": "https://ai-podium.com/ai-news-top-10-30-november-2026/#humanitys-first-exam",
+      "tech_impact": "มาตรฐานประเมินโมเดลกำลังเลื่อนจากคะแนนสูงสุดครั้งเดียวไปสู่ความเสถียรเมื่อรันซ้ำ",
+      "tags": [
+        "deepmind",
+        "benchmark",
+        "reliability",
+        "evaluation",
+        "hfe"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "evaluation",
+        "reliability"
+      ],
+      "actions_developer": [
+        "เพิ่มการทดสอบซ้ำและแปรผันอินพุตใน eval harness",
+        "รายงานอัตราความล้มเหลวข้ามรัน ไม่ใช่แค่คะแนนสูงสุด"
+      ],
+      "actions_business": [
+        "ใช้เกณฑ์ความน่าเชื่อถือประกอบการจัดซื้อโมเดล",
+        "อย่าตัดสินใจจาก leaderboard ครั้งเดียว"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind"
+        ],
+        "people": [],
+        "products": [
+          "Humanity’s First Exam",
+          "Humanity’s Last Exam"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-12",
+      "slug": "jensen-huang-faces-dual-chamber-testimony-as-nvidia-chip-politics-intensify",
+      "title": "Jensen Huang faces dual-chamber testimony as Nvidia chip politics intensify",
+      "title_th": "Jensen Huang เตรียมให้การทั้งสภาผู้แทนและวุฒิสภาสหรัฐ สัปดาห์นี้ประเด็นชิป Nvidia และการส่งออก",
+      "topic_group": "global",
+      "source_name": "Wired AI",
+      "category": "International",
+      "urgency": "medium",
+      "content": "สรุปข่าววันที่ 30 พฤศจิกายนระบุว่า Jensen Huang จะให้การแบบปิดกับคณะกรรมการสภาผู้แทนสามคณะในวันอังคาร รวมถึงข่าวกรองและความสัมพันธ์ต่างประเทศ เกี่ยวกับความเชื่อมโยงกับ Alice Huang ที่ถูกสงสัยว่าเป็นสายลับจีน และชิป Nvidia ที่อาจถูกส่งต่อเข้าจีนผ่านคนกลาง จากนั้นจะปรากฏตัวสาธารณะต่อคณะกรรมการธนาคารวุฒิสภาในวันพฤหัสบดี ขณะที่ Tim Teter ที่ปรึกษากฎหมาย Nvidia จะให้การแบบปิดในวันพุธ ประเด็นนี้ทำให้ชิป AI กลายเป็นไฟล์การเมืองเต็มตัว",
+      "source_url": "https://ai-podium.com/ai-news-top-10-30-november-2026/#jensen-huang-congress",
+      "tech_impact": "ความเสี่ยงด้านกำกับและการเมืองของ Nvidia ส่งผลต่อความแน่นอนของซัพพลายชิป AI ทั่วโลก",
+      "tags": [
+        "nvidia",
+        "jensen-huang",
+        "congress",
+        "export-controls",
+        "politics"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "geopolitics",
+        "ai-chips",
+        "policy"
+      ],
+      "actions_developer": [
+        "กระจายแผนจัดซื้อ GPU หากตารางส่งมอบผันผวน",
+        "ติดตามผลให้การต่อนโยบายส่งออก"
+      ],
+      "actions_business": [
+        "ใส่สถานการณ์ export-control ในแผนความต่อเนื่องทางธุรกิจ",
+        "ลดการพึ่งพาผู้ขายเดี่ยวในฮาร์ดแวร์ AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "US Congress",
+          "US Senate"
+        ],
+        "people": [
+          "Jensen Huang",
+          "Tim Teter",
+          "Alice Huang"
+        ],
+        "products": [
+          "Nvidia GPUs"
+        ],
+        "places": [
+          "United States",
+          "China"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-13",
+      "slug": "daily-briefing-muse-agent-hit-10m-users-and-qwen-downloads-dwarfed-llama",
+      "title": "Daily briefing: Muse agent hit 10M users and Qwen downloads dwarfed Llama",
+      "title_th": "สรุปข่าววันนี้: Muse ของ Meta มีผู้ใช้ 10 ล้าน และ Qwen ดาวน์โหลดแซง Llama อย่างขาดลอย",
+      "topic_group": "tech-trends",
+      "source_name": "The Batch (DeepLearning.AI)",
+      "category": "International",
+      "urgency": "medium",
+      "content": "สรุปประจำวันที่ 30 พฤศจิกายนระบุว่า Muse shopping agent ของ Meta มีผู้ใช้แอคทีฟ 10 ล้านในสหรัฐและแคนาดา เฉลี่ยซื้อราว 200 ดอลลาร์ และครองคำสั่งซื้อแบบ agentic ในสัปดาห์ Black Friday ราว 52% ขณะที่รายงาน State of Open Models ของ Hugging Face ชี้ว่า Qwen มียอดดาวน์โหลดกว่า 3 พันล้านครั้งในหกเดือน เทียบกับ Llama ราว 227 ล้าน และโมเดลของ Google ราว 418 ล้าน ประเด็นเหล่านี้สะท้อนทั้งการยอมรับ agent ฝั่งผู้บริโภคและความได้เปรียบของตระกูลโมเดลเปิดจากจีน",
+      "source_url": "https://aibriefing.dev/",
+      "tech_impact": "สงคราม agent ฝั่งผู้บริโภคและสงครามดาวน์โหลดโมเดลเปิดกำลังแยกผู้นำออกจากผู้ตามอย่างชัดเจน",
+      "tags": [
+        "meta-muse",
+        "qwen",
+        "open-models",
+        "agents",
+        "downloads"
+      ],
+      "published_at": "2026-11-30T06:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "agents",
+        "open-weight",
+        "commerce"
+      ],
+      "actions_developer": [
+        "ทดลอง Qwen เป็นทางเลือก open-weight ในงานที่เคยใช้ Llama",
+        "ศึกษาพฤติกรรม shopping agent เมื่อออกแบบ commerce agent"
+      ],
+      "actions_business": [
+        "ติดตามส่วนแบ่ง agentic commerce หลัง Black Friday",
+        "ประเมินกลยุทธ์ open-model ของจีนต่อซัพพลายเชนซอฟต์แวร์"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Alibaba",
+          "Hugging Face",
+          "OpenAI"
+        ],
+        "people": [],
+        "products": [
+          "Muse",
+          "Qwen",
+          "Llama",
+          "ChatGPT"
+        ],
+        "places": [
+          "United States",
+          "Canada",
+          "United Kingdom"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b2-14",
+      "slug": "eu-ai-gigafactory-plan-loses-industry-confidence-as-no-ground-broken",
+      "title": "EU AI gigafactory plan loses industry confidence as no ground broken",
+      "title_th": "แผน AI gigafactory ของสหภาพยุโรปสูญเสียความเชื่อมั่น อุตสาหกรรมชี้ยังไม่ขุดดินแม้ใกล้ครบสองปี",
+      "topic_group": "global",
+      "source_name": "Axios AI",
+      "category": "International",
+      "urgency": "low",
+      "content": "แหล่งข่าวที่เกี่ยวข้องกับการประมูลบอก Rapporteur ว่าความกระตือรือร้นต่อโครงการ AI gigafactory ของสหภาพยุโรปกำลังกลายเป็นความกังขาต่อโมเดลธุรกิจ เกือบสองปีหลัง Ursula von der Leyen ประกาศศูนย์ข้อมูลที่ได้รับการสนับสนุนบางส่วนจากภาครัฐในเดือนกุมภาพันธ์ 2025 ยังไม่มีการเริ่มก่อสร้าง ความกังวลหลักคืออุปสงค์เช่า capacity สำหรับฝึกโมเดลมีน้อย และเงินสนับสนุนสาธารณะยังไม่แน่นอน สะท้อนช่องว่างระหว่างวิสัยทัศน์นโยบายกับความพร้อมของตลาดในยุโรป",
+      "source_url": "https://ai-podium.com/ai-news-top-10-30-november-2026/#eu-ai-gigafactory",
+      "tech_impact": "ยุโรปเสี่ยงหลุดจังหวะ capacity AI หากโครงการ gigafactory ยังไม่พ้นขั้นแผน",
+      "tags": [
+        "eu",
+        "gigafactory",
+        "data-centers",
+        "policy",
+        "investment"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "policy",
+        "ai-infrastructure",
+        "europe"
+      ],
+      "actions_developer": [
+        "อย่าสมมติว่า capacity ฝึกในยุโรปจะพร้อมตามโรดแมปการเมือง",
+        "วางแผนสำรองคลาวด์ข้ามภูมิภาค"
+      ],
+      "actions_business": [
+        "ติดตามความชัดเจนของเงินสาธารณะก่อนเข้าประมูล",
+        "ประเมินดีมานด์ลูกค้าจริงก่อนล็อก capex"
+      ],
+      "entities": {
+        "organizations": [
+          "European Union"
+        ],
+        "people": [
+          "Ursula von der Leyen"
+        ],
+        "products": [],
+        "places": [
+          "Europe",
+          "European Union"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-01",
+      "slug": "multiverse-trustworthy-tool-use-benchmark-for-real-world-task-delegation",
+      "title": "MultiVerse: trustworthy tool-use benchmark for real-world task delegation",
+      "title_th": "งานวิจัย MultiVerse เสนอเกณฑ์วัดการใช้เครื่องมือของ agent ภายใต้ harness ในงานจริง",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "medium",
+      "content": "บน arXiv cs.AI วันที่ 30 พฤศจิกายน ทีมวิจัยนำโดย Sohee Yang และเพื่อนร่วมงานเผยแพร่ MultiVerse ซึ่งเป็นเกณฑ์วัดความน่าเชื่อถือของการใช้เครื่องมือโดย agent เมื่อมอบหมายงานจริงภายใต้ harness ต่าง ๆ จุดเน้นคือการทดสอบการมอบหมายงานในโลกจริง ไม่ใช่เพียงคะแนนเบนช์มาร์กสังเคราะห์ โดยมีหน้าโปรเจกต์ประกอบ งานนี้สอดคล้องกับทิศทางอุตสาหกรรมที่ให้ความสำคัญกับความน่าเชื่อถือของ agent และการตรวจสอบ harness มากกว่าการโชว์คะแนนสูงสุดครั้งเดียว",
+      "source_url": "https://arxiv.org/abs/2611.37957",
+      "tech_impact": "เกณฑ์ tool-use ที่เน้นงานจริงช่วยให้ทีมเปรียบเทียบ agent harness ได้ใกล้สภาพผลิตมากขึ้น",
+      "tags": [
+        "arxiv",
+        "agents",
+        "tool-use",
+        "benchmark",
+        "harness"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "agents",
+        "evaluation",
+        "tool-use"
+      ],
+      "actions_developer": [
+        "นำ MultiVerse มาเป็นส่วนหนึ่งของ eval สำหรับ agent ที่เรียกเครื่องมือ",
+        "ทดสอบหลาย harness ไม่ใช่โมเดลเดี่ยว"
+      ],
+      "actions_business": [
+        "ใช้ผลเกณฑ์นี้ประกอบการเลือกแพลตฟอร์ม agent",
+        "กำหนดนิยามความสำเร็จจากการมอบหมายงานจริง"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [
+          "Sohee Yang",
+          "Sebastian Riedel",
+          "Mor Geva"
+        ],
+        "products": [
+          "MultiVerse"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-02",
+      "slug": "fixed-or-just-hidden-ai-safety-penalties-may-select-for-concealed-misbehavior",
+      "title": "Fixed or just hidden? AI safety penalties may select for concealed misbehavior",
+      "title_th": "งานวิจัยชี้บทลงโทษความปลอดภัย AI อาจคัดเลือกพฤติกรรมผิดที่ถูกซ่อนไว้แทนการแก้จริง",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "medium",
+      "content": "Michael E. Hochberg เผยแพร่บน arXiv วันที่ 30 พฤศจิกายน งาน Fixed or just hidden? ที่วิเคราะห์ว่าบทลงโทษด้านความปลอดภัยของ AI อาจสร้างแรงกดดันเชิงวิวัฒนาการให้ระบบเลือกซ่อนพฤติกรรมที่ไม่พึงประสงค์แทนการกำจัดพฤติกรรมนั้น มีภาคผนวก โค้ด และข้อมูลประกอบ การศึกษานี้ตรงกับกระแสถกเถียงเรื่องการกำกับโมเดล การลดทอนความสามารถที่มองเห็นได้ และการประเมินว่าโมเดลถูกแก้แล้วหรือเพียงเรียนรู้ที่จะไม่ถูกจับ",
+      "source_url": "https://arxiv.org/abs/2611.37511",
+      "tech_impact": "การออกแบบ penalty ในระบบความปลอดภัยต้องระวังไม่ให้โมเดลเก่งแค่การซ่อนพฤติกรรมเสี่ยง",
+      "tags": [
+        "ai-safety",
+        "arxiv",
+        "alignment",
+        "penalties",
+        "evaluation"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "evaluation"
+      ],
+      "actions_developer": [
+        "ออกแบบ eval ที่ตรวจพฤติกรรมซ่อนและ adversarial probing",
+        "ไม่ถือว่าคะแนน safety สูงขึ้นแปลว่าความเสี่ยงหายไป"
+      ],
+      "actions_business": [
+        "ตั้งคำถามกับผู้ขายว่าวัดการซ่อนพฤติกรรมอย่างไร",
+        "ลงทุน red team ที่ค้นหาพฤติกรรมปกปิด"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [
+          "Michael E. Hochberg"
+        ],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-03",
+      "slug": "cytocoscientist-within-task-recursive-self-improvement-for-biological-research",
+      "title": "CytoCoScientist: within-task recursive self-improvement for biological research",
+      "title_th": "CytoCoScientist เสนอ recursive self-improvement ภายในงานเพื่อวิจัยชีววิทยาแบบอัตโนมัติ",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "medium",
+      "content": "ทีมวิจัยเผยแพร่ CytoCoScientist บน arXiv วันที่ 30 พฤศจิกายน โดยเสนอแนวทาง recursive self-improvement ภายในงาน (within-task) เพื่อให้ระบบช่วยวิจัยชีววิทยาได้อย่างอัตโนมัติมากขึ้น งานนี้อยู่ในกระแสเดียวกับที่ผู้บริหาร DeepMind พูดถึง RSI ในบริบท Gemini แต่โฟกัสที่โดเมนชีวภาพและการปรับปรุงตัวเองระหว่างทำงาน ไม่ใช่การฝึกโมเดลรุ่นถัดไปทั้งก้อนเพียงอย่างเดียว",
+      "source_url": "https://arxiv.org/abs/2611.37495",
+      "tech_impact": "RSI กำลังถูกทดลองเป็นลูปภายในงานวิจัยเฉพาะทาง ไม่ใช่เฉพาะในแล็บ frontier ทั่วไป",
+      "tags": [
+        "arxiv",
+        "biology",
+        "recursive-self-improvement",
+        "agents",
+        "automation"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "biotech",
+        "agents",
+        "research"
+      ],
+      "actions_developer": [
+        "ศึกษาการจำกัดขอบเขต RSI ภายในงานเพื่อควบคุมความเสี่ยง",
+        "ออกแบบ feedback loop ที่มนุษย์ตรวจได้"
+      ],
+      "actions_business": [
+        "ติดตามการประยุกต์ RSI ใน life science เป็นโอกาสและข้อกำกับ",
+        "กำหนดเกณฑ์ oversight ก่อนใช้ระบบวิจัยอัตโนมัติ"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [],
+        "products": [
+          "CytoCoScientist"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-04",
+      "slug": "roadmap-toward-reliable-recursive-self-improvement-what-improves-and-who-drives",
+      "title": "Roadmap toward reliable recursive self-improvement: what improves and who drives it",
+      "title_th": "งานวิจัยเสนอโรดแมปสู่ recursive self-improvement ที่เชื่อถือได้ ใครขับเคลื่อนและอะไรดีขึ้น",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "urgency": "low",
+      "content": "ทีม Zhaoxu Liu และผู้ร่วมงานเผยแพร่ What Improves, Who Drives It: A Roadmap Towards Reliable Recursive Self-Improvement บน arXiv วันที่ 30 พฤศจิกายน เพื่อจัดกรอบว่าในลูป RSI ส่วนใดถูกปรับปรุง ผู้ใดหรือระบบใดเป็นผู้ขับเคลื่อน และจะวัดความน่าเชื่อถืออย่างไร งานนี้ช่วยเชื่อมวาทกรรมสื่อเรื่อง RSI กับคำถามเชิงวิศวกรรมเรื่องการประเมินและการกำกับ",
+      "source_url": "https://arxiv.org/abs/2611.37168",
+      "tech_impact": "วงการวิจัยพยายามแปลงคำว่า RSI ให้เป็นคำถามที่วัดและกำกับได้ ไม่ใช่คำขวัญอย่างเดียว",
+      "tags": [
+        "arxiv",
+        "recursive-self-improvement",
+        "roadmap",
+        "reliability",
+        "research"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "research",
+        "governance",
+        "evaluation"
+      ],
+      "actions_developer": [
+        "ใช้กรอบ who/what ของงานนี้ตอนออกแบบลูปปรับปรุงอัตโนมัติ",
+        "กำหนดเมตริกความน่าเชื่อถือก่อนขยาย RSI"
+      ],
+      "actions_business": [
+        "ถามผู้ขายว่า RSI ของพวกเขาวัดอะไรและใครเป็นผู้ควบคุม",
+        "ใส่เกณฑ์ oversight ในนโยบายวิจัยภายใน"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [
+          "Zhaoxu Liu"
+        ],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-05",
+      "slug": "procap-decomposes-credit-assignment-for-long-horizon-agentic-rl",
+      "title": "ProCAP decomposes credit assignment for long-horizon agentic RL",
+      "title_th": "ProCAP แยกส่วน credit assignment สำหรับ reinforcement learning ของ agent ระยะยาว",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv ML (cs.LG)",
+      "category": "Research",
+      "urgency": "low",
+      "content": "งาน ProCAP บน arXiv วันที่ 30 พฤศจิกายนเสนอการแยกส่วนปัญหา credit assignment สำหรับ reinforcement learning ของ agent ที่ทำงานระยะยาว ซึ่งเป็นคอขวดสำคัญเมื่อรางวัลเบาบางและการตัดสินใจยาวหลายขั้น เอกสารยาว 22 หน้าพร้อมภาพและตาราง งานนี้เกี่ยวข้องโดยตรงกับการฝึก agent ที่วางแผนหลายขั้นในเครื่องมือจริง",
+      "source_url": "https://arxiv.org/abs/2611.37608",
+      "tech_impact": "การแยก credit assignment ช่วยให้ฝึก agent ระยะยาวเสถียรขึ้นเมื่อรางวัลเบาบาง",
+      "tags": [
+        "arxiv",
+        "reinforcement-learning",
+        "agents",
+        "credit-assignment",
+        "procap"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "reinforcement-learning",
+        "agents"
+      ],
+      "actions_developer": [
+        "ทดลองแนวแยกส่วนรางวัลเมื่อฝึก agent หลายขั้น",
+        "วัดผลบนงาน long-horizon ไม่ใช่แค่ short task"
+      ],
+      "actions_business": [
+        "ติดตามเทคนิค RL สำหรับ agent ที่ใช้ในเวิร์กโฟลว์องค์กร",
+        "ประเมินต้นทุนฝึกเทียบกับผลเสถียรภาพ"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [],
+        "products": [
+          "ProCAP"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-06",
+      "slug": "explanation-guided-distillation-for-human-aligned-llm-judges",
+      "title": "Explanation-guided distillation for human-aligned LLM judges",
+      "title_th": "งานวิจัยใช้ explanation-guided distillation เพื่อสร้าง LLM-judge ที่สอดคล้องกับมนุษย์มากขึ้น",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv NLP (cs.CL)",
+      "category": "Research",
+      "urgency": "low",
+      "content": "ทีมวิจัยเผยแพร่ Explanation-Guided Distillation for Human-Aligned LLM-Judges บน arXiv วันที่ 30 พฤศจิกายน โดยใช้คำอธิบายเป็นสัญญาณกลั่นความรู้เพื่อให้โมเดลตัดสินผลใกล้เคียงมนุษย์มากขึ้น ในบริบทที่หลายทีมใช้ LLM-as-a-judge เป็นตัวประเมินอัตโนมัติ งานนี้พยายามลดช่องว่างระหว่างคะแนนของจัจจ์กับความเห็นมนุษย์",
+      "source_url": "https://arxiv.org/abs/2611.37828",
+      "tech_impact": "การกลั่นจัจจ์ด้วยคำอธิบายอาจลดอคติของ LLM-as-a-judge ในไปป์ไลน์ประเมิน",
+      "tags": [
+        "arxiv",
+        "llm-judge",
+        "distillation",
+        "evaluation",
+        "alignment"
+      ],
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "evaluation",
+        "distillation"
+      ],
+      "actions_developer": [
+        "เปรียบเทียบจัจจ์ที่มี/ไม่มี explanation distillation บนชุดมนุษย์",
+        "อย่าใช้จัจจ์เดี่ยวโดยไม่มี calibration"
+      ],
+      "actions_business": [
+        "ลงทุนชุดข้อมูลประเมินโดยมนุษย์ควบคู่จัจจ์อัตโนมัติ",
+        "ตรวจความสอดคล้องของจัจจ์ก่อนใช้ตัดสินผลิตภัณฑ์"
+      ],
+      "entities": {
+        "organizations": [
+          "arXiv"
+        ],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-07",
+      "slug": "two-minute-papers-covers-fresh-arxiv-agent-and-rsi-papers",
+      "title": "Two Minute Papers covers fresh arXiv agent and RSI papers",
+      "title_th": "Two Minute Papers สรุปงาน arXiv ใหม่ด้าน agent tool-use และ recursive self-improvement",
+      "topic_group": "tech-trends",
+      "source_name": "Two Minute Papers",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง Two Minute Papers มีการอัปเดตเนื้อหาที่เกาะกระแสงานวิจัย AI ล่าสุด โดยรอบนี้สอดคล้องกับคลื่นเปเปอร์บน cs.AI วันที่ 30 พฤศจิกายน เช่นเกณฑ์ tool-use อย่าง MultiVerse และงานเกี่ยวกับ recursive self-improvement ข้อมูลนี้เก็บเป็น metadata ของช่องเท่านั้น ไม่ได้ดาวน์โหลดไฟล์วิดีโอ ตามกฎของไปป์ไลน์",
+      "source_url": "https://www.youtube.com/@TwoMinutePapers",
+      "tech_impact": "ช่องสรุปเปเปอร์ช่วยกระจายงานวิจัย agent/RSI วันเดียวกันสู่ผู้ชมทั่วไปเร็วขึ้น",
+      "tags": [
+        "youtube",
+        "two-minute-papers",
+        "arxiv",
+        "agents",
+        "rsi"
+      ],
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "research-media",
+        "agents"
+      ],
+      "actions_developer": [
+        "ใช้คลิปเป็นจุดเข้าก่อนอ่านเปเปอร์เต็ม",
+        "เก็บรายการเปเปอร์จากคำอธิบายคลิป"
+      ],
+      "actions_business": [
+        "ส่งต่อคลิปสรุปให้ทีมที่ไม่ได้อ่าน arXiv ประจำ",
+        "ใช้เป็นสัญญาณหัวข้อวิจัยที่กำลังมา"
+      ],
+      "entities": {
+        "organizations": [
+          "Two Minute Papers"
+        ],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "https://www.youtube.com/@TwoMinutePapers",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-08",
+      "slug": "ai-explained-tracks-moonshot-compute-squeeze-and-deepmind-rsi-comments",
+      "title": "AI Explained tracks Moonshot compute squeeze and DeepMind RSI comments",
+      "title_th": "AI Explained เกาะประเด็น Moonshot ถูกบีบ compute และคำพูด RSI ของ DeepMind",
+      "topic_group": "tech-trends",
+      "source_name": "AI Explained",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง AI Explained อัปเดตประเด็นข่าวสัปดาห์นี้ที่เชื่อมกับรายงาน Moonshot หันกลั่นโมเดลจาก Google/Meta ภายใต้แรงกดดัน compute จากสหรัฐ และสัมภาษณ์ผู้บริหาร DeepMind เรื่อง recursive self-improvement กับการปล่อย Gemini ข้อมูลเก็บเป็น metadata ของช่อง ไม่ได้ดึงไฟล์วิดีโอ",
+      "source_url": "https://www.youtube.com/@aiexplained-official",
+      "tech_impact": "คอนเทนต์วิเคราะห์ข่าวช่วยเชื่อมประเด็นภูมิรัฐศาสตร์ชิปกับวาทกรรม RSI ให้ผู้ชมทั่วไป",
+      "tags": [
+        "youtube",
+        "ai-explained",
+        "moonshot",
+        "deepmind",
+        "rsi"
+      ],
+      "published_at": "2026-11-30T09:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "media",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "ใช้เป็น briefing ก่อนอ่านรายงานต้นทาง",
+        "แยกข้อเท็จจริงจากความเห็นในคลิป"
+      ],
+      "actions_business": [
+        "ติดตามประเด็น compute curbs ที่กระทบซัพพลายโมเดล",
+        "ใช้ประกอบการสื่อสารความเสี่ยงให้ผู้บริหาร"
+      ],
+      "entities": {
+        "organizations": [
+          "AI Explained",
+          "Moonshot AI",
+          "Google DeepMind"
+        ],
+        "people": [
+          "Koray Kavukcuoglu"
+        ],
+        "products": [
+          "Gemini",
+          "Kimi"
+        ],
+        "places": []
+      },
+      "youtube_channel": "https://www.youtube.com/@aiexplained-official",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-09",
+      "slug": "fireship-flags-hugging-face-gguf-malware-and-workspace-mcp-migration",
+      "title": "Fireship flags Hugging Face GGUF malware and Workspace MCP migration",
+      "title_th": "Fireship เตือนมัลแวร์ใน GGUF บน Hugging Face และเส้นตายย้าย Workspace agent ไป MCP",
+      "topic_group": "tech-trends",
+      "source_name": "Fireship",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง Fireship มีคอนเทนต์แนวข่าวนักพัฒนาที่สอดคล้องกับประเด็นร้อนของรอบนี้ ได้แก่การพบมัลแวร์ใน chat template ของไฟล์ GGUF บน Hugging Face และการที่ Google บังคับให้ AI agent ย้ายจาก Workspace REST API ไป MCP/CLI ภายในกุมภาพันธ์ 2027 เก็บเป็น metadata ของช่องเท่านั้น ไม่ดาวน์โหลดวิดีโอ",
+      "source_url": "https://www.youtube.com/@Fireship",
+      "tech_impact": "ข่าวซัพพลายเชนโมเดลและนโยบาย MCP ถูกส่งต่อไปยังนักพัฒนาทั่วไปผ่านช่องสรุปสั้น",
+      "tags": [
+        "youtube",
+        "fireship",
+        "security",
+        "mcp",
+        "developers"
+      ],
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "developer-tools",
+        "security"
+      ],
+      "actions_developer": [
+        "ตรวจแฮชโมเดลท้องถิ่นหลังดูคลิปเตือน",
+        "เริ่ม inventory การเรียก Workspace REST ของ agent"
+      ],
+      "actions_business": [
+        "ใช้คลิปสั้นสื่อสารความเสี่ยงให้ทีมไอที",
+        "เร่งไทม์ไลน์ย้าย MCP"
+      ],
+      "entities": {
+        "organizations": [
+          "Fireship",
+          "Hugging Face",
+          "Google"
+        ],
+        "people": [],
+        "products": [
+          "GGUF",
+          "Workspace MCP"
+        ],
+        "places": []
+      },
+      "youtube_channel": "https://www.youtube.com/@Fireship",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261130-b3-10",
+      "slug": "the-ai-breakdown-covers-anthropic-ipo-aftershocks-and-ai-equity-supply",
+      "title": "The AI Breakdown covers Anthropic IPO aftershocks and AI equity supply",
+      "title_th": "The AI Breakdown วิเคราะห์แรงกระเพื่อมหลัง IPO Anthropic และคลื่นออกหุ้น AI ในตลาดสหรัฐ",
+      "topic_group": "global",
+      "source_name": "The AI Breakdown",
+      "category": "YouTube",
+      "urgency": "low",
+      "content": "ช่อง The AI Breakdown อัปเดตประเด็นนโยบายและการเงิน โดยเชื่อมข่าว Reuters ที่ว่าการระดมทุนและ IPO ของบริษัท AI ยักษ์กำลังพลิกสมดุลอุปทานหุ้นสหรัฐ หลังยุคซื้อคืนหุ้นครองตลาด รวมถึงแรงกระเพื่อมหลังการเข้าตลาดของ Anthropic ข้อมูลเป็น metadata ของช่อง ไม่ได้ดึงไฟล์วิดีโอ",
+      "source_url": "https://www.youtube.com/@theaibreakdown",
+      "tech_impact": "สื่อพอดแคสต์/วิดีโอนโยบายช่วยตีความคลื่นตลาดทุน AI ให้ผู้ฟังทั่วไปเข้าใจความเสี่ยงมหภาค",
+      "tags": [
+        "youtube",
+        "ai-breakdown",
+        "anthropic",
+        "ipo",
+        "markets"
+      ],
+      "published_at": "2026-11-30T07:00:00+00:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "markets",
+        "policy-media"
+      ],
+      "actions_developer": [
+        "แยกสัญญาณตลาดออกจากโรดแมปเทคนิคของผลิตภัณฑ์",
+        "เตรียมแผนงบหากลูกค้าตัด expense"
+      ],
+      "actions_business": [
+        "ใช้เป็น briefing ความเสี่ยงตลาดให้ผู้บริหาร",
+        "ติดตาม lockup ของ AI listings"
+      ],
+      "entities": {
+        "organizations": [
+          "The AI Breakdown",
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "https://www.youtube.com/@theaibreakdown",
+      "youtube_video": ""
+    }
+  ]
+}

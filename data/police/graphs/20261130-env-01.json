@@ -1,0 +1,58 @@
+{
+ "case_id": "20261130-env-01",
+ "title": "รวบอินเดียตัวการใหญ่แก๊งค้า \"นกชนหิน\" ข้ามชาติ เปิดโรงแรมเถื่อนกลางสุขุมวิทฟอกเงิน - COP'S Magazine",
+ "generated_at": "2026-11-30T09:49:17.327Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/สุขุมวิท",
+   "target_title": "30_Entities/Places/สุขุมวิท",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ณัฐศักดิ์ เชาวนาศัย",
+   "target_title": "ณัฐศักดิ์ เชาวนาศัย",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/เอนก เตาสุภาพ",
+   "target_title": "เอนก เตาสุภาพ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ณัฐศักดิ์ กล่าวฝากถึงประชาชน",
+   "target_title": "ณัฐศักดิ์ กล่าวฝากถึงประชาชน",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/ข่ายเครือข่าย/นกชนหิน",
+   "target_title": "นกชนหิน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "target_title": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261130-env-01.svg"
+}

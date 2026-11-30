@@ -1,0 +1,52 @@
+{
+ "case_id": "20261130-road-01",
+ "title": "ตร.ทางหลวง สกัดจับหนุ่มเพชร ลักรถพกปืนมุ่งสุรินทร์ เคลียร์ใจอดีตแฟนสาว",
+ "generated_at": "2026-11-30T09:49:17.327Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/เพชรบูรณ์",
+   "target_title": "30_Entities/Places/เพชรบูรณ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/สุรินทร์",
+   "target_title": "30_Entities/Places/สุรินทร์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/บุญลือ ผดุงถิ่น",
+   "target_title": "บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ธัช โพธิ์สุวรรณ",
+   "target_title": "ธัช โพธิ์สุวรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ภคพล สุชล",
+   "target_title": "ภคพล สุชล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261130-road-01.svg"
+}

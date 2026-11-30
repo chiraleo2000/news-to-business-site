@@ -1,0 +1,281 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:48:12+07:00",
+ "articles_scraped_pass": 100,
+ "posts_published": 9,
+ "official_pr_articles": 4,
+ "official_cyber_articles": 4,
+ "chrome_unavailable": true,
+ "chrome_listing_sources": 0,
+ "source_health": {
+  "A:thaicert-cybernews": {
+   "status": "ok_with_news",
+   "url": "https://www.thaicert.or.th/category/cybernews/",
+   "tool": "http",
+   "result": "fetches=3 links=39",
+   "in_window_link_count": 0
+  },
+  "A:apt-etda": {
+   "status": "ok_with_news",
+   "url": "https://apt.etda.or.th/",
+   "tool": "http",
+   "result": "fetches=1 links=1",
+   "in_window_link_count": 0
+  },
+  "A:ncsa": {
+   "status": "ok_no_news",
+   "url": "https://www.ncsa.or.th/news?category=news",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "A:thaipoliceonline": {
+   "status": "ok_no_news",
+   "url": "https://www.thaipoliceonline.go.th/",
+   "tool": "http",
+   "result": "fetches=1 links=0",
+   "in_window_link_count": 0
+  },
+  "B:bbc-thai-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.bbc.com/thai/topics/cvjp20jv7ngt",
+   "tool": "http",
+   "result": "fetches=2 links=32",
+   "in_window_link_count": 0
+  },
+  "B:techtalkthai": {
+   "status": "ok_with_news",
+   "url": "https://www.techtalkthai.com/category/security/",
+   "tool": "http",
+   "result": "fetches=2 links=145",
+   "in_window_link_count": 0
+  },
+  "B:blognone-security": {
+   "status": "ok_with_news",
+   "url": "https://www.blognone.com/topics/security",
+   "tool": "http",
+   "result": "fetches=2 links=58",
+   "in_window_link_count": 0
+  },
+  "B:thaipbs-cybercrime": {
+   "status": "blocked",
+   "url": "https://www.thaipbs.or.th/news/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "B:thestandard-cyber": {
+   "status": "ok_with_news",
+   "url": "https://thestandard.co/tag/cybersecurity/",
+   "tool": "http",
+   "result": "fetches=2 links=43",
+   "in_window_link_count": 0
+  },
+  "B:thairath-cyber": {
+   "status": "blocked",
+   "url": "https://www.thairath.co.th/tags/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "B:prachachat-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.prachachat.net/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "fetches=1 links=24",
+   "in_window_link_count": 0
+  },
+  "B:matichon-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.matichon.co.th/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "fetches=1 links=41",
+   "in_window_link_count": 0
+  },
+  "B:bangkokbiz-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.bangkokbiznews.com/tags/ภัยไซเบอร์",
+   "tool": "http",
+   "result": "fetches=1 links=18",
+   "in_window_link_count": 0
+  },
+  "B:pptv-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.pptvhd36.com/tags/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "fetches=2 links=105",
+   "in_window_link_count": 0
+  },
+  "C:therecord": {
+   "status": "ok_with_news",
+   "url": "https://therecord.media/news/cybercrime",
+   "tool": "http",
+   "result": "fetches=3 links=9",
+   "in_window_link_count": 0
+  },
+  "C:bleepingcomputer": {
+   "status": "ok_with_news",
+   "url": "https://www.bleepingcomputer.com/news/security/",
+   "tool": "http",
+   "result": "fetches=3 links=81",
+   "in_window_link_count": 0
+  },
+  "C:thehackernews": {
+   "status": "ok_with_news",
+   "url": "https://thehackernews.com/",
+   "tool": "http",
+   "result": "fetches=3 links=86",
+   "in_window_link_count": 0
+  },
+  "C:krebs": {
+   "status": "ok_with_news",
+   "url": "https://krebsonsecurity.com/",
+   "tool": "http",
+   "result": "fetches=1 links=40",
+   "in_window_link_count": 0
+  },
+  "C:darkreading": {
+   "status": "ok_with_news",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches",
+   "tool": "http",
+   "result": "fetches=2 links=80",
+   "in_window_link_count": 0
+  },
+  "C:securityweek": {
+   "status": "ok_with_news",
+   "url": "https://www.securityweek.com/category/cybercrime/",
+   "tool": "http",
+   "result": "fetches=2 links=94",
+   "in_window_link_count": 0
+  },
+  "C:reuters-cyber": {
+   "status": "blocked",
+   "url": "https://www.reuters.com/technology/cybersecurity/",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "C:guardian-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.theguardian.com/technology/cybercrime",
+   "tool": "http",
+   "result": "fetches=2 links=30",
+   "in_window_link_count": 0
+  },
+  "C:ap-cyber": {
+   "status": "blocked",
+   "url": "https://apnews.com/hub/cybersecurity",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "C:cnbc-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.cnbc.com/cybersecurity/",
+   "tool": "http",
+   "result": "fetches=1 links=100",
+   "in_window_link_count": 0
+  },
+  "C:bloomberg-cyber": {
+   "status": "blocked",
+   "url": "https://www.bloomberg.com/cybersecurity",
+   "tool": "http",
+   "result": "fetches=1 links=0",
+   "in_window_link_count": 0
+  },
+  "C:aljazeera-cyber": {
+   "status": "ok_with_news",
+   "url": "https://www.aljazeera.com/tag/cybersecurity/",
+   "tool": "http",
+   "result": "fetches=1 links=36",
+   "in_window_link_count": 0
+  },
+  "C:wired-security": {
+   "status": "ok_with_news",
+   "url": "https://www.wired.com/category/security/",
+   "tool": "http",
+   "result": "fetches=2 links=63",
+   "in_window_link_count": 0
+  },
+  "C:techcrunch-security": {
+   "status": "ok_with_news",
+   "url": "https://techcrunch.com/category/security/",
+   "tool": "http",
+   "result": "fetches=2 links=90",
+   "in_window_link_count": 0
+  },
+  "C:verge-cyber": {
+   "status": "blocked",
+   "url": "https://www.theverge.com/cybersecurity",
+   "tool": "http",
+   "result": "fetches=2 links=0",
+   "in_window_link_count": 0
+  },
+  "C:zdnet-security": {
+   "status": "ok_with_news",
+   "url": "https://www.zdnet.com/topic/security/",
+   "tool": "http",
+   "result": "fetches=2 links=110",
+   "in_window_link_count": 0
+  },
+  "D:cisa": {
+   "status": "ok_with_news",
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "tool": "http",
+   "result": "fetches=1 links=54",
+   "in_window_link_count": 0
+  },
+  "D:google-ti": {
+   "status": "ok_with_news",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+   "tool": "http",
+   "result": "fetches=1 links=46",
+   "in_window_link_count": 0
+  },
+  "D:talos": {
+   "status": "ok_with_news",
+   "url": "https://blog.talosintelligence.com/",
+   "tool": "http",
+   "result": "fetches=1 links=38",
+   "in_window_link_count": 0
+  },
+  "D:unit42": {
+   "status": "ok_with_news",
+   "url": "https://unit42.paloaltonetworks.com/category/threat-research/",
+   "tool": "http",
+   "result": "fetches=1 links=1",
+   "in_window_link_count": 0
+  },
+  "E:feed-bleeping": {
+   "status": "ok_with_news",
+   "url": "https://www.bleepingcomputer.com/feed/",
+   "tool": "http",
+   "result": "fetches=2 links=15",
+   "in_window_link_count": 0
+  },
+  "E:feed-therecord": {
+   "status": "ok_with_news",
+   "url": "https://therecord.media/feed/",
+   "tool": "http",
+   "result": "fetches=2 links=5",
+   "in_window_link_count": 0
+  },
+  "E:feed-thn": {
+   "status": "ok_with_news",
+   "url": "https://feeds.feedburner.com/TheHackersNews",
+   "tool": "http",
+   "result": "fetches=2 links=50",
+   "in_window_link_count": 0
+  },
+  "E:feed-thaicert": {
+   "status": "ok_with_news",
+   "url": "https://www.thaicert.or.th/feed/",
+   "tool": "http",
+   "result": "fetches=2 links=10",
+   "in_window_link_count": 0
+  }
+ },
+ "registry_issues": [],
+ "status": "partial",
+ "note": "Claude in Chrome unavailable in this session; HTTP/Python listing+article sweep from registry completed"
+}

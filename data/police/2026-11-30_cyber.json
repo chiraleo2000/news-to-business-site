@@ -1,0 +1,607 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T16:48:12+07:00",
+ "stats": {
+  "total": 9,
+  "direct": 4,
+  "indirect": 5,
+  "priority_A": 4,
+  "priority_B": 0,
+  "priority_C": 5,
+  "alerts": 9,
+  "official_confirmed": 4,
+  "by_crime_type": {
+   "อาชญากรรมไซเบอร์และออนไลน์": 9
+  },
+  "total_loss_thb": 0,
+  "total_seized_value_thb": 0,
+  "total_arrested": 0
+ },
+ "posts": [
+  {
+   "id": "20261130-cyber-10",
+   "slug": "20261130-cyber-10",
+   "title": "Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น - Thailand Computer Emergency Response Team (Th",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "medium",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "659/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569\n\nบริษัทด้านความมั่นคงปลอดภัยไซเบอร์ ThreatDown เปิดเผยเหตุการณ์โจมตีด้วย Ransomware ชื่อ Booba โดยมีจุดเริ่มต้นจากระบบเครือข่ายของโรงผลิตน้ำประปาแห่งหนึ่งของสหรัฐอเมริกา ก่อนแพร่กระจายไปยังระบบเครือข่ายของหน่วยงานปกครองส่วนท้องถิ่นที่กำกับดูแลโรงผลิตน้ำประปาดังกล่าว จากการตรวจสอบพบว่าทั้งสองระบบอยู่ภายใต้การดูแลของผู้ให้บริการด้านความมั่นคงปลอดภัยไซเบอร์คนละราย ส่งผลให้เกิดช่องว่างในการเฝ้าระวังและตรวจจับภัยคุกคาม โดยทีม Managed Detection and Response (MDR) ของ ThreatDown ตรวจพบไฟล์จำนวนมากถูกเข้ารหัสและเปลี่ยนนามสกุลเป็น .booba ซึ่งการเข้ารหัสเกิดขึ้นจากเครื่องคอมพิวเตอร์ที่ไม่ได้ติดตั้งซอฟต์แวร์ตรวจจับภัยคุกคามของ ThreatDown\n\nภายหลังตรวจพบเหตุการณ์ ทีม MDR ได้ดำเนินการแยกเครื่องคอมพิวเตอร์จำนวน 40 เครื่อง และเซิร์ฟเวอร์จำนวน 8 เครื่อง ออกจากเครือข่าย (Network Isolation) เพื่อควบคุมการแพร่กระจายของ Ransomware โดยสามารถป้องกันระบบได้ 45 เครื่อง ขณะที่อีก 3 เครื่องถูกเข้ารหัสข้อมูลไปแล้ว พร้อมดำเนินมาตรการกู้คืนระบบ (Rollback) และแนะนำให้ระงับการเชื่อมต่อระหว่างเครือข่ายจนกว่าจะตรวจสอบความปลอดภัยของระบบโรงผลิตน้ำประปาเรียบร้อย ทั้งนี้ ยังไม่พบหลักฐานว่าการโจมตีส่งผลกระทบต่อกระบวนการผลิตน้ำประปาโดยตรง นอกจากนี้ ThreatDown ระบุว่า Booba Ransomware เริ่มปรากฏในช่วงกลางปี 2569 และคิดเป็นร้อยละ 44 ของเหตุการณ์ Ransomware ที่ทีมวิเคราะห์ของบริษัทรับมือในช่วง 90 วันที่ผ่านมา\n\nเหตุการณ์ดังกล่าวแสดงให้เห็นถึงช่องว่างในการเฝ้าระวังภัยคุกคามระหว่างระบบ Information Technology (IT) และ Operational Technology (OT) โดยเฉพาะหน่วยงานที่มีผู้ให้บริการดูแลระบบเครือข่ายหลายราย ซึ่งอาจทำให้การตรวจจับและตอบสนองต่อเหตุการณ์ขาดความครอบคลุม ผู้ประกอบการด้านการผลิตน้ำประปาและหน่วยงานโครงสร้างพื้นฐานสำคัญทางสารสนเทศจึงควรทบทวนมาตรการแบ่งแยกเครือข่าย (Network Segmentation) เพิ่มความครอบคลุมของระบบตรวจจับภัยคุกคาม ประสานการเฝ้าระวังและตอบสนองเหตุการณ์ระหว่างผู้ให้บริการ รวมถึงจัดเตรียมและทดสอบระบบสำรองข้อมูล (Backup) อย่างสม่ำเสมอ เพื่อลดความเสี่ยงจากการแพร่กระจายของ Ransomware และป้องกันผลกระทบต่อความต่อเนื่องของบริการสาธารณะ\n\nแหล่งข่าว : https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html",
+   "source_url": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Ransomware Booba"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:31:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่ว หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Ransomware ชื่อ Booba โจมตีโรงผลิตน้ำประปาในสหรัฐฯ ลุกลามสู่ระบบเครือข่ายของหน่วยงานท้องถิ่น - Thailand Computer Emergency Response Team (Th\nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/30/ransomware-%e0%b8%8a%e0%b8%b7%e0%b9%88%e0%b8%ad-booba-%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%82%e0%b8%a3%e0%b8%87%e0%b8%9c%e0%b8%a5%e0%b8%b4%e0%b8%95%e0%b8%99%e0%b9%89%e0%b8%b3%e0%b8%9b/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-11",
+   "slug": "20261130-cyber-11",
+   "title": "พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง - Thailand Computer Emergency Response ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "658/69 (IT) ประจำวันจันทร์ที่ 30 พฤศจิกายน 2569\n\nพบการโจมตีห่วงโซ่อุปทาน (Supply Chain Attack) บนช่องทางดาวน์โหลดอย่างเป็นทางการของโปรแกรมจัดการไฟล์ Q-Dir และโปรแกรมจัดเก็บตำแหน่งไอคอน DesktopOK บนระบบปฏิบัติการ Windows โดยผู้ไม่หวังดีได้ดัดแปลงไฟล์ติดตั้งบนเว็บไซต์หลัก (softwareok[.]com) เพื่อลักลอบติดตั้งมัลแวร์ควบคุมเครื่องที่พัฒนาด้วยภาษา Python (Python RAT) ส่งผลกระทบต่อผู้ใช้งานทั่วไปและกลุ่มผู้ดูแลระบบที่นิยมใช้เครื่องมือดังกล่าว ทั้งจากการดาวน์โหลดไฟล์ติดตั้งใหม่โดยตรงและผ่านระบบอัปเดตอัตโนมัติของโปรแกรมเดิมในเครื่อง\n\nนักวิจัยด้านความปลอดภัยระบุว่า ไฟล์ติดตั้งที่ถูกดัดแปลงจะเปิดโปรแกรมจริงที่มีลายเซ็นดิจิทัลถูกต้องเพื่อตบตาผู้ใช้ แต่เบื้องหลังจะแอบดาวน์โหลดไฟล์มัลแวร์จากโดเมน mail.c1a2[.]top มาไว้ที่โฟลเดอร์ C:\\ProgramData\\Microsoft\\DeviceSync\\b2 และสร้างกลไกฝังตัวถาวรผ่าน Scheduled Task รวมถึงค่า Registry ที่ชื่อ DeviceSyncUpdate_b2 ก่อนเชื่อมต่อไปยังเซิร์ฟเวอร์ควบคุม (C2) ที่ไอพี 8.210.69[.]51 พอร์ต 9876 มัลแวร์นี้สามารถรันคำสั่งเชลล์และโค้ด Python รับส่งไฟล์ บันทึกภาพหน้าจอ และตรวจสอบรายชื่อโปรเซสของโปรแกรมป้องกันไวรัสและ EDR กว่า 1,206 รายการเพื่อหลบเลี่ยงการตรวจจับ โดยเวอร์ชันที่พบผลกระทบได้แก่ Q-Dir เวอร์ชัน 12.83.0.0, 12.84.0.0, 12.85.0.0 และ DesktopOK เวอร์ชัน 12.82.0.0 และ 12.85.0.0\n\nผู้ใช้งานและผู้ดูแลระบบที่ติดตั้งหรืออัปเดตโปรแกรมทั้งสองตั้งแต่วันที่ 9 พฤศจิกายนที่ผ่านมา ควรตรวจสอบระบบทันทีโดยไม่คำนึงถึงเวอร์ชันที่ใช้ ทั้งการตรวจสอบไฟล์แปลกปลอมในพาธ C:\\ProgramData\\Microsoft\\DeviceSync\\b2 ตรวจสอบ Scheduled Task และค่า Registry ชื่อ DeviceSyncUpdate_b2 รวมถึงตรวจสอบบันทึกการเชื่อมต่อเครือข่ายไปยังโดเมนและหมายเลขไอพีข้างต้น หากพบร่องรอยความผิดปกติควรตัดการเชื่อมต่อเครือข่าย ถอดการติดตั้งโปรแกรม และสแกนระบบเชิงลึกเพื่อกำจัดมัลแวร์ทันที\n\nแหล่งข่าว : https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source_url": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Supply Chain Q-Dir"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:30:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RA หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: พบการโจมตีแบบ Supply Chain บนโปรแกรม Q-Dir และ DesktopOK แอบฝังมัลแวร์ Python RAT เพื่อควบคุมเครื่อง - Thailand Computer Emergency Response \nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/30/%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b9%81%e0%b8%9a%e0%b8%9a-supply-chain-%e0%b8%9a%e0%b8%99%e0%b9%82%e0%b8%9b%e0%b8%a3%e0%b9%81%e0%b8%81/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-12",
+   "slug": "20261130-cyber-12",
+   "title": "แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข - Thailand Computer Emergency ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ได้ติดตามสถานการณ์ภัยคุกคามทางไซเบอร์ พบรายงานช่องโหว่ Zero-Day ในผลิตภัณฑ์ Cacti ซึ่งเป็นซอฟต์แวร์สำหรับเฝ้าระวังและตรวจสอบการทำงานของระบบเครือข่าย โดยช่องโหว่ดังกล่าวมีชื่อว่า 4HTTP2SHELL หรือ 4HTTP2ROOT ส่งผลกระทบต่อ Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชีผู้เยี่ยมชม (Guest Account) ซึ่งอาจเปิดโอกาสให้ผู้โจมตีสั่งรันคำสั่งอันตรายบนเซิร์ฟเวอร์โดยไม่ต้องผ่านการยืนยันตัวตน ส่งผลให้ระบบถูกเข้าถึงหรือควบคุมการทำงานโดยไม่ได้รับอนุญาต ทั้งนี้ นักวิจัยได้เผยแพร่ตัวอย่างการโจมตีแล้ว แต่ยังไม่มีแพตช์แก้ไขอย่างเป็นทางการ ผู้ดูแลระบบจึงควรเร่งตรวจสอบและจำกัดการเข้าถึงระบบทันที [1]\n\n1. รายละเอียดช่องโหว่และสถานการณ์ล่าสุด เมื่อวันที่ 26 พฤศจิกายน 2569 มีการเปิดเผยช่องโหว่ Zero-Day ใน Cacti ภายใต้ชื่อ 4HTTP2SHELL หรือ 4HTTP2ROOT โดยสาธิตการใช้คำขอ HTTP เพียง 4 ครั้ง เพื่อสั่งรันคำสั่งบนเซิร์ฟเวอร์ Cacti ที่เปิดใช้งานบัญชี Guest ได้โดยไม่ต้องมีชื่อผู้ใช้งานหรือรหัสผ่าน [2] ช่องโหว่ดังกล่าวเกิดจากการตรวจสอบข้อมูลที่ผู้ใช้งานส่งเข้าสู่ระบบไม่รัดกุม ทำให้ผู้โจมตีสามารถแทรกคำสั่งลงในข้อมูลการตั้งค่าการแสดงกราฟ ซึ่งระบบจะนำข้อมูลดังกล่าวไปประมวลผลภายหลัง จนเกิดการโจมตีแบบ Second-Order SQL Injection และนำไปสู่การเปลี่ยนแปลงคำสั่งที่ใช้ตรวจสอบอุปกรณ์เครือข่าย ทำให้สามารถสั่งรันคำสั่งบนเซิร์ฟเวอร์ได้ [3] ต่อมาพบว่าช่องโหว่นี้ส่งผลกระทบต่อ Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชี Guest โดยยังไม่มีการกำหนดหมายเลข CVE หรือเผยแพร่แพตช์แก้ไขอย่างเป็นทางการ ทั้งนี้ แม้จะมีการเผยแพร่ตัวอย่างการโจมตีแล้ว แต่ยังไม่พบรายงานยืนยันการนำช่องโหว่นี้ไปใช้โจมตีระบบจริง\n\n2. ผลิตภัณฑ์ที่ได้รับผลกระทบ 2.1 Cacti Core เวอร์ชัน 1.2.31 ที่เปิดใช้งานบัญชี Guest ซึ่งอนุญาตให้เข้าถึงระบบโดยไม่ต้องเข้าสู่ระบบ 2.2 ระบบ Cacti ที่เปิดให้เข้าถึงจากอินเทอร์เน็ต โดยเฉพาะระบบที่เปิดใช้งานบัญชี Guest และไม่มีมาตรการจำกัดการเข้าถึงจากภายนอก 2.3 ระบบ Cacti เวอร์ชันอื่น ควรตรวจสอบการตั้งค่าและติดตามประกาศจากผู้พัฒนาเพิ่มเติม เนื่องจากยังไม่มีข้อมูลยืนยันขอบเขตเวอร์ชันที่ได้รับผลกระทบทั้งหมด\n\n3. ผลกระทบที่อาจเกิดขึ้น 3.1 การเข้าควบคุมระบบโดยไม่ได้รับอนุญาต ผู้โจมตีอาจสั่งรันคำสั่งอันตรายบนเซิร์ฟเวอร์ Cacti ภายใต้สิทธิ์ของโปรแกรมที่ให้บริการระบบ 3.2 การเข้าถึงข้อมูลสำคัญ อาจทำให้ข้อมูลการตั้งค่าเครือข่าย ข้อมูลสำหรับเชื่อมต่ออุปกรณ์ หรือข้อมูลสำคัญอื่นถูกเข้าถึงโดยไม่ได้รับอนุญาต 3.3 การเปลี่ยนแปลงการทำงานของระบบเฝ้าระวัง ผู้โจมตีอาจแก้ไขการตั้งค่าการตรวจสอบอุปกรณ์ ส่งผลให้การแสดงผลหรือการแจ้งเตือนความผิดปกติของเครือข่ายไม่ถูกต้อง ทั้งนี้ ความเสี่ยงขึ้นอยู่กับการเปิดใช้งานบัญชี Guest การกำหนดสิทธิ์ และมาตรการควบคุมการเข้าถึงของแต่ละระบบ\n\n4. แนวทางการตรวจสอบและป้องกัน 4.1 ปิดการใช้งานบัญชี Guest ทันที โดยตรวจสอบการตั้งค่าบัญชีผู้ใช้งานใน Cacti และปิดการเข้าถึงระบบโดยไม่ต้องยืนยันตัวตน เพื่อลดความเสี่ยงจากช่องโหว่ดังกล่าว 4.2 จำกัดการเข้าถึงระบบ Cacti ไม่เปิดให้เข้าถึงหน้าเว็บบริหารจัดการผ่านอินเทอร์เน็ตโดยตรง และอนุญาตให้เฉพาะผู้ดูแลระบบที่ได้รับสิทธิ์ผ่านเครือข่ายภายใน VPN หรือ IP Address ที่กำหนด 4.3 ตรวจสอบการตั้งค่าและบันทึกเหตุการณ์ (Logs) โดยเฉพาะคำสั่งในส่วน Poller การตั้งค่าการแสดงกราฟที่ผิดปกติ และการเข้าถึงระบบจากแหล่งที่ไม่รู้จัก 4.4 ตรวจสอบความผิดปกติของเซิร์ฟเวอร์ หากพบไฟล์หรือคำสั่งที่ไม่ทราบที่มา ควรจำกัดการเชื่อมต่อระบบที่ได้รับผลกระทบ และให้ผู้ดูแลระบบตรวจสอบพร้อมเก็บหลักฐานก่อนดำเนินการแก้ไข 4.5 ติดตามประกาศและติดตั้งแพตช์ จากผู้พัฒนา Cacti ทันทีเมื่อมีเวอร์ชันแก้ไขอย่างเป็นทางการ พร้อมตรวจสอบการทำงานของระบบหลังอัปเดต\n\n🚨 ThaiCERT ย้ำเตือน! ผู้ดูแลระบบควรเร่งปิดการใช้งานบัญชี Guest และจำกัดการเข้าถึงระบบทันที เพื่อลดความเสี่ยงจากการถูกโจมตีและควบคุมระบบโดยไม่ได้รับอนุญาต\n\nแหล่งอ้างอิง [1] https://dg.th/srzpeq3i07 [2] https://dg.th/d807grh24k [3] https://dg.th/rviu9k85ln",
+   "source_url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Zero-Day Cacti"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T20:40:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเ หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: แจ้งเตือน! พบช่องโหว่ Zero-Day ใน Cacti เสี่ยงถูกสั่งรันคำสั่งอันตรายโดยไม่ต้องเข้าสู่ระบบ ยังไม่มีแพตช์แก้ไข - Thailand Computer Emergency \nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-zero-day-%e0%b9%83-2/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-13",
+   "slug": "20261130-cyber-13",
+   "title": "แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต - Thailand Com",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT > Cyber News",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "แถลงข่าว",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "กรุงเทพฯ และปริมณฑล"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ขอแจ้งเตือนภัยคุกคามไซเบอร์ พบช่องโหว่ความมั่นคงปลอดภัยจำนวน 11 รายการ ในผลิตภัณฑ์ของ Mitel, Vates, Juniper Networks และ Danfoss ซึ่งมีรายงานการนำช่องโหว่บางรายการไปใช้โจมตีจริงแล้ว โดยผลิตภัณฑ์ที่ได้รับผลกระทบประกอบด้วยระบบการประชุมทางเสียงและวิดีโอ (Mitel MiCollab) ระบบจัดการเซิร์ฟเวอร์เสมือน (Vates Xen Orchestra) อุปกรณ์เครือข่าย (Juniper Session Smart) และระบบควบคุมการทำความเย็น (Danfoss AK-SM Series) ช่องโหว่เหล่านี้อาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสามารถสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับผู้ดูแลระบบหรือ root รวมถึงเข้าถึงข้อมูลสำคัญและทำให้ระบบหยุดให้บริการได้\n\n1. รายละเอียดภัยคุกคาม [1] จากรายงานแจ้งเตือนของหน่วยงานและผู้ผลิตที่เกี่ยวข้อง พบช่องโหว่ความมั่นคงปลอดภัยที่สำคัญ ดังนี้ 1.1 Mitel MiCollab จำนวน 5 รายการ ได้แก่ – CVE-2026-133323 (CVSS v3.1: 10.0) เป็นช่องโหว่ประเภท Command Injection ที่อาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสั่งรันคำสั่งบนระบบได้โดยไม่ได้รับอนุญาต – CVE-2026-133303 (CVSS v3.1: 9.0) เป็นช่องโหว่ประเภท XML Injection ซึ่งอาจทำให้ผู้โจมตีสามารถสั่งรันคำสั่งภายในระบบได้โดยไม่ได้รับอนุญาต – CVE-2026-133311 (CVSS v3.1: 5.9) เป็นช่องโหว่ด้านการยืนยันตัวตนที่ไม่รัดกุม (Improper Authentication) ซึ่งอาจทำให้ผู้โจมตีเข้าถึงข้อมูลสำคัญภายในระบบได้ – CVE-2026-133275 (CVSS v3.1: 5.3) เป็นช่องโหว่ประเภท Unrestricted File Upload ที่เกิดจากการตรวจสอบประเภทไฟล์ที่อัปโหลดไม่เพียงพอ ทำให้ผู้โจมตีสามารถอัปโหลดไฟล์ที่ไม่ได้รับอนุญาตเข้าสู่ระบบได้ – CVE-2026-133324 (CVSS v3.1: 5.3) เป็นช่องโหว่ประเภท Authentication Bypass ที่อาจทำให้ผู้โจมตีข้ามกระบวนการยืนยันตัวตนและดำเนินการภายในแอปพลิเคชันโดยไม่ได้รับอนุญาต 1.2 Vates Xen Orchestra จำนวน 1 รายการ ได้แก่ – CVE-2026-133469 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ด้านการตรวจสอบข้อมูลนำเข้าไม่เพียงพอ (Improper Input Validation) ซึ่งอาจทำให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสามารถข้ามกระบวนการยืนยันตัวตนและเข้าถึงระบบด้วยสิทธิ์ผู้ดูแลระบบได้ โดยใช้โทเคนการยืนยันตัวตนที่สร้างขึ้นเป็นพิเศษในรูปแบบ JSON Object ว่าง 1.3 HPE Juniper Session Smart Conductor และ Session Smart Router จำนวน 1 รายการ ได้แก่ – CVE-2026-103406 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ประเภท Command Injection ในระบบ Session Smart Conductor ซึ่งอาจเปิดโอกาสให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับ root ผ่านการสร้างค่า Salt Minion ID ที่ออกแบบมาเป็นพิเศษ 1.4 Danfoss AK-SM Series จำนวน 4 รายการ ได้แก่ – CVE-2023-25914 (CVSS v3.1: 7.5) เป็นช่องโหว่ประเภท Path Traversal ที่อาจทำให้ผู้โจมตีเข้าถึงและอ่านไฟล์สำคัญภายในระบบได้โดยไม่ได้รับอนุญาต – CVE-2023-25915 (CVSS v3.1: 9.8 ) เป็นช่องโหว่ประเภท Improper Input Validation ซึ่งอาจเปิดโอกาสให้ผู้โจมตีสั่งรันคำสั่ง (Remote Code Execution: RCE) บนระบบได้ – CVE-2025-41450 (CVSS v3.1: 8.2) เป็นช่องโหว่ประเภท Improper Authentication ซึ่งอาจทำให้ผู้โจมตีข้ามกระบวนการยืนยันตัวตนและเข้าถึงข้อมูลสำคัญ เช่น IP Address ภายใน ชื่อผู้ใช้งาน และข้อมูลขององค์กรได้ – CVE-2026-129713 (CVSS v3.1: 9.3 ตามการประเมินของผู้ผลิต) เป็นช่องโหว่ประเภท Stack-based Buffer Overflow ในกระบวนการ CGI Handler ของอุปกรณ์ Danfoss AK-SM 8xxA Series ซึ่งไม่จำเป็นต้องผ่านการยืนยันตัวตน ผู้โจมตีสามารถส่ง HTTP/S POST Request ที่สร้างขึ้นเป็นพิเศษเพื่อทำให้เกิด Memory Corruption และ Web Server Restart รวมถึงอาจนำไปสู่การสั่งรันโค้ดด้วยสิทธิ์ของ Web Server\n\n2. ระบบที่อาจได้รับผลกระทบ 2.1 อุปกรณ์ Mitel MiCollab เวอร์ชัน 10.3.0.18 และก่อนหน้า ที่ใช้งานคอมโพเนนต์ Audio, Web and Video Conferencing (AWV) 2.2 อุปกรณ์ Vates Xen Orchestra ในเวอร์ชันที่ต่ำกว่า 6.9.2 และเวอร์ชันตั้งแต่ 6.10.0 ถึงก่อน 6.10.1 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2026-133469 2.3 อุปกรณ์ HPE Juniper Session Smart Conductor และ Session Smart Router ในเวอร์ชันก่อน 7.0.5, เวอร์ชัน 7.1.0 ถึงก่อน 7.1.7 และเวอร์ชัน 7.2.0 ถึงก่อน 7.2.3 2.4 อุปกรณ์ Danfoss AK-SM 800A Series ที่ใช้ซอฟต์แวร์เวอร์ชันต่ำกว่า 3.3 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2023-25914 และ CVE-2023-25915 2.5 อุปกรณ์ Danfoss AK-SM 8xxA Series ที่ใช้ซอฟต์แวร์เวอร์ชันต่ำกว่า 4.2 ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2025-41450 และเวอร์ชัน 5.4.0 และก่อนหน้า ซึ่งได้รับผลกระทบจากช่องโหว่ CVE-2026-129713\n\n3. ผลกระทบที่อาจเกิดขึ้น หากผู้โจมตีสามารถใช้ประโยชน์จากช่องโหว่ได้สำเร็จ อาจทำให้สามารถสั่งรันคำสั่งบนระบบด้วยสิทธิ์ระดับผู้ดูแลระบบหรือ root ส่งผลให้สามารถควบคุมระบบที่ได้รับผลกระทบ เข้าถึง แก้ไข หรือลบข้อมูลสำคัญ รวมถึงติดตั้งโปรแกรมหรือ Backdoor เพื่อรักษาสิทธิ์การเข้าถึงระบบในระยะยาว นอกจากนี้ ช่องโหว่บางรายการอาจทำให้ผู้โจมตีสามารถข้ามกระบวนการยืนยันตัวตน เข้าถึงข้อมูลภายใน เช่น IP Address ชื่อผู้ใช้งาน และข้อมูลทางธุรกิจ รวมถึงทำให้บริการหยุดชะงักหรือไม่สามารถใช้งานได้ (Deni",
+   "source_url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-mitel-micollab-juniper-v/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT"
+    ],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ช่องโหว่ Mitel/Juniper"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T20:22:34+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เ หน่วยงานหลักที่ปรากฏคือ ThaiCERT สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: แจ้งเตือน! ช่องโหว่ใน Mitel MiCollab, Juniper, Vates และ Danfoss กำลังถูกโจมตี เสี่ยงถูกเข้าถึงและรันคำสั่งโดยไม่ได้รับอนุญาต - Thailand Com\nหน่วยและสถานะ: ThaiCERT · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "ThaiCERT",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "Cyber News",
+     "url": "https://www.thaicert.or.th/2026/11/29/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b9%83%e0%b8%99-mitel-micollab-juniper-v/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-14",
+   "slug": "20261130-cyber-14",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:bleepingcomputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.\n\nFounded in 1998, easyDNS also provides managed DNS (Domain Name System), email (easyMail), and hosting (easyWeb) services.\n\nIn a Friday announcement, easyDNS founder and CEO Mark E. Jeftovic said the breach was detected on Thursday morning after customers reported that their AWS keys were being used without authorization.\n\n\"On the morning of November 26, we became aware of unauthorized login to our AWS account and received reports of unauthorized use of some customers' BYOK (Bring Your Own Key) stored for easyRoute53 integration,\" Jeftovic said .\n\n\"By about 5 p.m. ET, our forensics confirmed the entry point and were able to contain and reverse engineer the attack. It was at this point that we found that the breach went beyond the AWS keys.\"\n\nOn Friday, after investigating the breach, easyDNS notified approximately 100,000 active users about the data breach. One day earlier, on the morning of the 26th, it notified another roughly 550 customers across approximately 600 keys (BYOK), plus 150 sub-account keys in the company's AWS account, of the incident.\n\nThe exposed data varies by customer and may include their names, email addresses, physical addresses, phone & fax numbers, limited billing information (last 4 digits of credit card, expiry month/year, postal code, and/or billing name, address, and phone number), email password hashes for 28,941 easyMail mailboxes (across 14,780 domains), and a legacy file with 6,413 outbound SMTP passwords for inactive accounts.\n\nHowever, while the easyMail passwords were SHA256 hashed, they were not salted, which makes them susceptible to cracking attempts.\n\nWhen asked for more details on the incident, Jeftovic told BleepingComputer that the attacker gained access to easyDNS' systems via an internal monitoring system on Wednesday morning, November 25. Later that day, in the next stage of the attack, they copied customer database tables and read AWS API keys.\n\n\"Initial access was through an internal monitoring system that allowed them to use management features to run commands on a number of servers. That system has been taken offline and the path to it sealed,\" Jeftovic told BleepingComputer.\n\neasyDNS is now forcing password resets on the next login to the control panel for all customers and warned them to rotate AWS keys stored in the control panel immediately, but said that the attackers didn't steal credit card numbers, easyDNS account passwords, or easyDNS REST API keys.\n\nCustomers who use easyMail are advised to change their passwords to avoid compromise if the attackers successfully crack their mailbox password hashes.",
+   "source_url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "easyDNS breach"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:53:56+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว easyDNS data breach exposes customer personal info, AWS keys หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:bleepingcomputer สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: easyDNS data breach exposes customer personal info, AWS keys\nหน่วยและสถานะ: สื่อไซเบอร์ > C:bleepingcomputer · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:bleepingcomputer",
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-15",
+   "slug": "20261130-cyber-15",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote device takeover and an artificial intelligence (AI)-assisted financial profiling, a feature that's becoming increasingly common in Android malware.\n\nThe development files point to a Telegram seller using the name Godfather Tech, who appears to be advertising Android remote access trojans, along with source code, setup services, and gambling websites. It's worth noting that the malware is distinct from GodFather , another Android banking trojan of the same name, that's been active in the wild since late 2022.\n\nThe malware toolkit includes a builder that turns payload templates into booby-trapped apps with support for custom names and icons. It enables surveillance, credential theft, and on-device fraud -\n\n\"Persistence is tuned for real-world handsets: the apps request vendor-specific auto-start and background permissions for Xiaomi, Huawei, Honor, OPPO, vivo, Samsung, Transsion (Tecno, Infinix, itel) and others, and the bundled step-by-step guides walk the victim through disabling battery optimization so the app keeps running after installation,\" CloudSEK researcher Shobhit Mishra said.\n\nLike other Android banking trojans, the malware requests the victim to grant it accessibility, SMS, notification, and device-administrator access. Subsequently, it sends a list of installed apps to the operator's panel, which then compares it with its own list of bank and wallet apps.\n\nOnce the victim opens a matching app, the fake page corresponding to the app is rendered on top of the legitimate app to capture login information, card numbers, payment PIN, or wallet seed phrases. About 13 of the targeted apps are used in China, followed by the U.S. (10), the U.K. (8), Hong Kong (7), and Taiwan (6).\n\nThe target list features 182 banks and 38 cryptocurrency and payment apps like -\n\nThe app also incorporates bogus payment-PIN screens for 14 Chinese, Indian, and Portuguese financial services such as ICBC, PSBC, UnionPay, Alipay, WeChatPay, Google Pay, PhonePe, and Multibanco.\n\nThe malware is assessed to be built on Flying Eagle (飞鹰), an Android application builder and device control framework that first came to light earlier this July. Source code associated with the toolkit was stolen in early 2026, leading to the emergence of multiple modified variants through Telegram channels.\n\nCampaigns distributing the malware built using Flying Eagle have been observed targeting Chinese citizens using fraudulent applications disguised as official government services.\n\n\"Flying Eagle combines APK generation and full-featured C2 device management in a single panel, with phishing overlays for financial, adult, and government service apps,\" Hunt.io and independent journalist NetAskari noted in an analysis at the time.",
+   "source_url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Android malware ธนาคาร"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T15:51:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Mone หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-16",
+   "slug": "20261130-cyber-16",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:bleepingcomputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "New Balance Japan suffered a third-party data breach that exposed 3.74 million customer records from its online store.\n\nThe company said the compromise came from a breach at KARTE, a customer analytics and marketing platform from Japanese software company PLAID, used by New Balance Japan.\n\nNew Balance Japan is a subsidiary of Boston-based athletic footwear and apparel firm New Balance, a company with reported global annual sales of more $9.2 billion.\n\n“PLAID, Inc., one of our service providers, informed us that a third party had gained unauthorized access to its KARTE service,” New Balance Japan said in a statement .\n\nThe exposed data types include information that customers and registered members entered on the official online store of New Balance Japan:\n\nThe company says the exposed information does not include full names, phone numbers, credit card information, or account passwords.\n\nNew Balance said it would email affected customers directly and reminded them that it never asks for bank account information, credit card details, PINs, verification codes, passwords, or similar information by phone, email, SMS, or other communication means.\n\nThe firm advised customers to watch for suspicious communications impersonating New Balance, avoid clicking links or opening email attachments, and report any cases of impersonation to its customer support.\n\nThe KARTE breach impacts 570 companies in Japan, according to an update on November 20 from PLAID .\n\nSome notable cases include ZOZO (15.18 million ZOZOTOWN users and 13.93 million WEAR users exposed), DHC (19.11 million records exposed), Sumitomo Mitsui Banking Corp. (14 million records), Peach Aviation (9.44 million records), World Co . (9.32 million records), EPOS Card (8.5 million records), Shimamura (7 million records), and Goldwin (3.66 million records).\n\nAdaptive Security's AI agents analyze email intent, context, and behavior to uncover phishing, business email compromise, and invoice fraud.\n\nSee what's getting through with a 14-day read-only scan of Microsoft 365 or Google Workspace, with no MX changes.",
+   "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "New Balance Japan breach"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-29T22:16:42+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว New Balance Japan suffers breach exposing 3.7 million customer records หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:bleepingcomputer สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: New Balance Japan suffers breach exposing 3.7 million customer records\nหน่วยและสถานะ: สื่อไซเบอร์ > C:bleepingcomputer · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:bleepingcomputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-17",
+   "slug": "20261130-cyber-17",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.\n\n\"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification automatically to each of these addresses.\"\n\npCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password.\n\nIt also said the incident was limited to pCloud Pass, and that pCloud Cloud Storage services are not affected.\n\n\"With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating systems, programming languages, and libraries) are being discovered faster than ever - sometimes even before the developers themselves identify them and release a fix,\" the pCloud Team said.\n\npCloud has also urged users to stay alert for phishing attacks that may trick recipients into entering their Master Password or recovery words by email, phone, or chat.\n\nThe development comes after numerous Reddit users reported receiving email alerts about a new device signing in to their pCloud Pass, despite having two-factor authentication (2FA) enabled, along with an option to \"Open Settings\" and change their Master Password if the action was not from them.\n\nIn all observed cases, a device named \"pd\" has been found to connect from the following two IP addresses belonging to pCloud's own infrastructure in Luxembourg -\n\nHowever, it's unclear if the sign-in \"attempts\" were successful and if the attackers managed to access or download the encrypted vaults. pCloud also has not disclosed how the attackers got in, when the intrusion occurred, and for how long they had access before it was detected.\n\nOne Reddit user by the name \"antenore\" has also reported that the \"Open settings\" button in the email message \"goes through pass.pcloud.com/track, but the base64 redirect inside it decodes to https://passqa1.pcloud.com/?#/preferences. That looks like an internal QA environment, and it does not load (ERR_CONNECTION_ABORTED).\"\n\nThe Hacker News has contacted pCloud for comment, and we will update the story if we hear back.\n\nThis is the third security incident targeting password management software this month alone. At the start of November 2026, mSeven Software urged customers to change their passwords, reset 2FA, and remove their passkeys after detecting suspicious activity associated with its mSecure password management application.",
+   "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "pCloud Pass"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-28T15:08:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    }
+   ]
+  },
+  {
+   "id": "20261130-cyber-18",
+   "slug": "20261130-cyber-18",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์ > C:thehackernews",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เกิดเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "content": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286 , carries a CVSS score of 9.1 out of 10.0.\n\n\"An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2 handshake for example an ECDHE_RSA cipher suite when a malicious server sends no Certificate message and an unsigned ServerKeyExchange (that is, anonymous ECDH presented as an authenticated suite),\" the maintainers said in an advisory released last week.\n\nSecurity researcher Philip Calvin has been credited with discovering and reporting the flaw. It affects the following versions -\n\nSuccessful exploitation of CVE-2026-124286 can allow an attacker to trigger the flaw, bypass crucial authentication checks, and negotiate a TLS 1.2 handshake without sending a digital certificate to prove its identity. As a result, a client incorrectly accepts the connection as authenticated.\n\nAn attacker in an adversary-in-the-middle (AitM) position could therefore impersonate a legitimate server to an affected client, and read and modify all traffic, even when the client is configured for full server authentication.\n\nThe flaw impacts Erlang applications acting as TLS clients. As workarounds, it's recommended to use TLS-1.3 only. TLS 1.3 connections are not affected.\n\n\"As a last resort, a client that must use TLS 1.2 and cannot yet take the fix can offer only static RSA key transport suites, which have no ServerKeyExchange and so are not subject to the unsigned-SKX bypass,\" Erlang said.\n\nHowever, this option is discouraged because static RSA does not provide forward secrecy and many servers no longer support these cipher suites, causing the TLS handshakes to fail. It's essential that users move to a patched release, or restrict the client to TLS 1.3.\n\nOver the last year, four critical-severity flaws in Erlang/OTP have been addressed, including CVE-2025-32433 (CVSS score: 10.0), CVE-2022-37026 (CVSS score: 9.8), CVE-2026-55953 (CVSS score: 9.1), and CVE-2026-89422 (CVSS score: 9.3).\n\nFollowing public disclosure of CVE-2025-32433, the vulnerability came under active exploitation in the wild in attacks targeting healthcare, agriculture, media and entertainment, and high technology sectors in the U.S., Canada, Brazil, India, and Australia to deliver reverse shells.",
+   "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
+    "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
+   ],
+   "actions_org": [
+    "ติดตาม advisory ของ ThaiCERT/CISA",
+    "ตรวจ supply chain และสิทธิ์ผู้ดูแลระบบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [],
+    "outcome": "อื่น ๆ",
+    "note": "N/A"
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Erlang/OTP TLS"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-11-30T12:46:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ตามข่าว Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Interce หน่วยงานหลักที่ปรากฏคือ สื่อไซเบอร์ > C:thehackernews สถานะตามแหล่งคือ แจ้งเตือน พื้นที่ที่เกี่ยวข้องคือ ไม่ระบุ ตัวเลขสำคัญที่แหล่งระบุให้ยึดตามเนื้อหาข่าวเท่านั้น",
+   "analysis_notes": "เหตุการณ์: Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic\nหน่วยและสถานะ: สื่อไซเบอร์ > C:thehackernews · แจ้งเตือน\nตัวเลขในข่าว: ดูในส่วนสถิติและเนื้อหา\nความเชื่อมโยง: ไม่มีเส้นไปข่าวอื่น — ไม่ใช่เหตุการณ์เดียวกันหรือการติดตามผลที่ชี้ได้\nข้อควรระวัง: ผู้ถูกกล่าวหายังไม่ถือว่ากระทำผิดจนกว่าศาลจะพิพากษา",
+   "primary_bureau": "-",
+   "area": "-",
+   "status_th": "แจ้งเตือน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "C:thehackernews",
+     "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+    }
+   ]
+  }
+ ],
+ "pipeline": "task-4-cybercrime-news-pipeline-1.0"
+}
