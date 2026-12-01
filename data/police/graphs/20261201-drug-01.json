@@ -1,0 +1,34 @@
+{
+ "case_id": "20261201-drug-01",
+ "title": "ด่านตรวจสนามบินดอนเมืองพบผู้โดยสารซุกไอซ์ราว 133 กรัมที่ข้อเท้าทั้งสองข้าง ก่อนขึ้นเครื่องไปหาดใหญ่",
+ "generated_at": "2026-12-01T05:22:17.399Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ดอนเมือง",
+   "target_title": "สน.ดอนเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าอากาศยานดอนเมือง",
+   "target_title": "ท่าอากาศยานดอนเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/หาดใหญ่",
+   "target_title": "หาดใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-drug-01.svg"
+}

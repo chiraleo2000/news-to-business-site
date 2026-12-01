@@ -1,0 +1,40 @@
+{
+ "case_id": "20261201-cyber-04",
+ "title": "ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.ค. 2569 ผลกระทบข้ามหลายประเทศ",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/dm-drogerie markt",
+   "target_title": "dm-drogerie markt",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Noel Leeming",
+   "target_title": "Noel Leeming",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เยอรมนี",
+   "target_title": "เยอรมนี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/นิวซีแลนด์",
+   "target_title": "นิวซีแลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-04.svg"
+}

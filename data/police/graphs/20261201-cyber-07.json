@@ -1,0 +1,28 @@
+{
+ "case_id": "20261201-cyber-07",
+ "title": "CISA เพิ่มช่องโหว่ Rejetto HFS และ TYPO3 ในบัญชีช่องโหว่ที่ถูกโจมตีจริง หลัง GreyNoise พบแคมเปญใช้เครื่องมือโจมตีที่ขับเคลื่อนด้วย AI เจาะเซิร์ฟเวอร์ Check Point",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/GreyNoise",
+   "target_title": "GreyNoise",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-07.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261201-cyber-03",
+ "title": "Turnitin ยืนยันผู้ไม่หวังดีเข้าถึงระบบตรวจงานวิชาการ 1 ต.ค.–23 พ.ย. 2569 ข้อมูลที่อาจรั่วจำกัดที่ชื่อและอีเมลของผู้ใช้บางส่วน",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Turnitin",
+   "target_title": "Turnitin",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-03.svg"
+}

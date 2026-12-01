@@ -304,7 +304,12 @@
    "is_clarification": false,
    "content": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.\n\nFounded in 1998, easyDNS also provides managed DNS (Domain Name System), email (easyMail), and hosting (easyWeb) services.\n\nIn a Friday announcement, easyDNS founder and CEO Mark E. Jeftovic said the breach was detected on Thursday morning after customers reported that their AWS keys were being used without authorization.\n\n\"On the morning of November 26, we became aware of unauthorized login to our AWS account and received reports of unauthorized use of some customers' BYOK (Bring Your Own Key) stored for easyRoute53 integration,\" Jeftovic said .\n\n\"By about 5 p.m. ET, our forensics confirmed the entry point and were able to contain and reverse engineer the attack. It was at this point that we found that the breach went beyond the AWS keys.\"\n\nOn Friday, after investigating the breach, easyDNS notified approximately 100,000 active users about the data breach. One day earlier, on the morning of the 26th, it notified another roughly 550 customers across approximately 600 keys (BYOK), plus 150 sub-account keys in the company's AWS account, of the incident.\n\nThe exposed data varies by customer and may include their names, email addresses, physical addresses, phone & fax numbers, limited billing information (last 4 digits of credit card, expiry month/year, postal code, and/or billing name, address, and phone number), email password hashes for 28,941 easyMail mailboxes (across 14,780 domains), and a legacy file with 6,413 outbound SMTP passwords for inactive accounts.\n\nHowever, while the easyMail passwords were SHA256 hashed, they were not salted, which makes them susceptible to cracking attempts.\n\nWhen asked for more details on the incident, Jeftovic told BleepingComputer that the attacker gained access to easyDNS' systems via an internal monitoring system on Wednesday morning, November 25. Later that day, in the next stage of the attack, they copied customer database tables and read AWS API keys.\n\n\"Initial access was through an internal monitoring system that allowed them to use management features to run commands on a number of servers. That system has been taken offline and the path to it sealed,\" Jeftovic told BleepingComputer.\n\neasyDNS is now forcing password resets on the next login to the control panel for all customers and warned them to rotate AWS keys stored in the control panel immediately, but said that the attackers didn't steal credit card numbers, easyDNS account passwords, or easyDNS REST API keys.\n\nCustomers who use easyMail are advised to change their passwords to avoid compromise if the attackers successfully crack their mailbox password hashes.",
    "source_url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News 30 พ.ย. 2569",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    }
+   ],
    "actions_public": [
     "อัปเดตซอฟต์แวร์/แพตช์ตามคำแนะนำ CERT",
     "สำรองข้อมูลและตรวจสอบบัญชีผิดปกติ"
@@ -343,6 +348,10 @@
     {
      "name": "C:bleepingcomputer",
      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    },
+    {
+     "name": "The Hacker News 30 พ.ย. 2569",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
     }
    ]
   },

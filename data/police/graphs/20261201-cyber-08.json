@@ -1,0 +1,28 @@
+{
+ "case_id": "20261201-cyber-08",
+ "title": "XLab เปิดโปงบอตเน็ต GreedyRat ยึดกล่องทีวี Android ราคาถูกขายแบนด์วิดท์อินเทอร์เน็ตของเจ้าของ พบโหนดใช้งานรายวันกว่า 100,000 เครื่อง รายได้ราว 500,000 หยวนต่อเดือน",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/XLab",
+   "target_title": "XLab",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บราซิล",
+   "target_title": "บราซิล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-08.svg"
+}

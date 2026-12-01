@@ -1,12 +1,40 @@
 {
- "generated_at": "2026-11-30T10:00:03.223Z",
+ "generated_at": "2026-12-01T06:09:28.621Z",
  "schema_version": 1,
  "default_range": "all",
  "days": [
   {
+   "date": "2026-12-01",
+   "status": "published",
+   "total": 29,
+   "crime_file": "2026-12-01_crime.json",
+   "downloads": [
+    {
+     "label": "PDF สรุปข่าว 2026-12-01",
+     "path": "downloads/2026-12-01_crime.pdf",
+     "kind": "pdf"
+    },
+    {
+     "label": "Infographic 2026-12-01",
+     "path": "downloads/2026-12-01_infographic.png",
+     "kind": "image"
+    },
+    {
+     "label": "PDF ข่าวไซเบอร์ 2026-12-01",
+     "path": "downloads/2026-12-01_cyber.pdf",
+     "kind": "pdf"
+    },
+    {
+     "label": "Infographic ไซเบอร์ 2026-12-01",
+     "path": "downloads/2026-12-01_infographic_cyber.png",
+     "kind": "image"
+    }
+   ]
+  },
+  {
    "date": "2026-11-30",
    "status": "published",
-   "total": 24,
+   "total": 27,
    "crime_file": "2026-11-30_crime.json",
    "downloads": [
     {
@@ -15,8 +43,18 @@
      "kind": "pdf"
     },
     {
+     "label": "PDF จาก LINE 2026-11-30",
+     "path": "downloads/2026-11-30_crime_line.pdf",
+     "kind": "pdf"
+    },
+    {
      "label": "Infographic 2026-11-30",
      "path": "downloads/2026-11-30_infographic.png",
+     "kind": "image"
+    },
+    {
+     "label": "Infographic LINE 2026-11-30",
+     "path": "downloads/2026-11-30_infographic_line.png",
      "kind": "image"
     },
     {

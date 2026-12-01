@@ -1,0 +1,40 @@
+{
+ "case_id": "20261201-econ-02",
+ "title": "เจ้าของร้านทองนับเงิน 888 เข้าให้ถ้อยคำ DSI ตามหมายเรียก ปมรับโอนเงินจากบัญชีที่เชื่อมมูลนิธิกัน จอมพลัง",
+ "generated_at": "2026-12-01T05:22:17.399Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ชลบุรี",
+   "target_title": "ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/USA777",
+   "target_title": "USA777",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261129-econ-01",
+   "target_title": "DSI ออกหมายเรียกเจ้าของร้านทองในชลบุรีให้ปากคำวันที่ 1 ธ.ค. เรื่องเงินที่รับโอนจากบัญชีของหญิงที่ DSI ระบุว่าเป็นบัญชีม้าและบัญชีมูลนิธิกัน จอมพลัง ช่วยสู้ พร้อมตรวจบริษัทที่หญิงคนนี้ถือหุ้นใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-econ-02.svg"
+}

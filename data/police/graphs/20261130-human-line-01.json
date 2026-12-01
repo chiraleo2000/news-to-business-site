@@ -1,0 +1,46 @@
+{
+ "case_id": "20261130-human-line-01",
+ "title": "ตำรวจสอบสวนกลางร่วมตำรวจทางหลวงและ ตม. สกัดรถตู้ที่มีรถ BMW ขับนำ ที่ ทล.32 อ่างทอง จับ 14 ราย ขนแรงงานต่างด้าวไม่มีเอกสารจาก จ.ตาก หัวละ 2,000 บาท",
+ "generated_at": "2026-12-01T05:06:54.470Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองอ่างทอง",
+   "target_title": "สภ.เมืองอ่างทอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางหลวงหมายเลข 32 กม.55 ต.ตลาดกรวด อ.เมืองอ่างทอง จ.อ่างทอง",
+   "target_title": "ทางหลวงหมายเลข 32 กม.55 ต.ตลาดกรวด อ.เมืองอ่างทอง จ.อ่างทอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "target_title": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261130-human-line-01.svg"
+}

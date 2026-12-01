@@ -1,0 +1,22 @@
+{
+ "case_id": "20261201-cyber-09",
+ "title": "ช่องโหว่ร้ายแรงใน RabbitMQ (CVSS 9.1) ทำให้ผู้ไม่ผ่านการยืนยันตัวตนออกโทเค็นสิทธิ์สูงได้เมื่อใช้ล็อกอิน OAuth2 ของหน้าจัดการ ยังไม่พบการโจมตี",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/RabbitMQ project",
+   "target_title": "RabbitMQ project",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-09.svg"
+}

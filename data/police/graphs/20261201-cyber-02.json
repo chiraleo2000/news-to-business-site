@@ -1,0 +1,40 @@
+{
+ "case_id": "20261201-cyber-02",
+ "title": "บก.ปพ. จับอดีตพระที่สุพรรณบุรีตามหมายจับ 2 ศาล ข้อหาเปิดบัญชีให้แก๊งหลอกเล่นสุ่มสินค้าออนไลน์ใช้รับเงิน",
+ "generated_at": "2026-12-01T05:22:17.399Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สายตรวจ บก.ปพ.",
+   "target_title": "กก.สายตรวจ บก.ปพ.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดกันทรลักษ์",
+   "target_title": "ศาลจังหวัดกันทรลักษ์",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดเชียงใหม่",
+   "target_title": "ศาลจังหวัดเชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.สองพี่น้อง จ.สุพรรณบุรี",
+   "target_title": "อ.สองพี่น้อง จ.สุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-02.svg"
+}

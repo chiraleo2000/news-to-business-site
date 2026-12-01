@@ -1,0 +1,28 @@
+{
+ "case_id": "20261201-cyber-05",
+ "title": "แฮกเกอร์ใช้ช่องโหว่ร้ายแรงในปลั๊กอิน WP Rocket ของ WordPress สั่งรันโค้ด PHP จากภายนอก กระทบเว็บราว 5.6 ล้านแห่ง ให้อัปเดตเป็นเวอร์ชัน 3.24.2 ขึ้นไป",
+ "generated_at": "2026-12-01T06:08:35.071Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/WP Media",
+   "target_title": "WP Media",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Patchstack",
+   "target_title": "Patchstack",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261201-cyber-05.svg"
+}
