@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T09:55:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 9,
+    "by_topic": {
+      "ai_trends": 4,
+      "tech_trends": 3,
+      "thailand": 0,
+      "global": 2
+    },
+    "by_source_category": {
+      "thai": 6,
+      "international": 2,
+      "research": 1,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 2,
+      "medium": 5,
+      "low": 2
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "Anthropic ขอเวลา 6 สัปดาห์ ทบทวนความปลอดภัยก่อนปล่อยโมเดลเอไอรุ่นใหม่",
+      "impact_summary": "ผู้พัฒนาโมเดลแนวหน้ารายใหญ่เริ่มชะลอรอบการฝึกของตนเอง กระทบไทม์ไลน์โมเดลรุ่นใหม่และทิศทางกฎกำกับดูแล AI",
+      "urgency": "high",
+      "article_id": "20261202-b1-01"
+    },
+    {
+      "title": "จีนเพิ่มกฎคุมส่งออกหุ่นยนต์ฮิวแมนนอยด์ ครอบคลุมตั้งแต่ฮาร์ดแวร์ถึงซอฟต์แวร์",
+      "impact_summary": "หุ่นยนต์ฮิวแมนนอยด์และซอฟต์แวร์ที่ฝึกมันกลายเป็นสินค้าควบคุมทางภูมิรัฐศาสตร์ กระทบห่วงโซ่อุปทานและผู้ส่งออกจีน",
+      "urgency": "high",
+      "article_id": "20261202-b1-02"
+    },
+    {
+      "title": "Millie 2 สตรีมโมเดลภาษา 177 พันล้านพารามิเตอร์บนโทรศัพท์ที่ context 1 ล้านโทเค็น",
+      "impact_summary": "หากผลยืนยัน การรันโมเดลขนาดใหญ่ที่ context ยาวมากบนอุปกรณ์พกพาเป็นไปได้จริง ลดการพึ่งคลาวด์สำหรับงาน on-device",
+      "urgency": "medium",
+      "article_id": "20261202-b3-01"
+    },
+    {
+      "title": "เฉลยข่าวลือ AI เจาะรหัสตัวจริงคือ Anthropic พบช่องโหว่รหัสยุคควอนตัม ไม่ใช่ RSA-2048",
+      "impact_summary": "AI เริ่มค้นพบและพิสูจน์ผลทางคณิตศาสตร์ด้านการเข้ารหัสได้เอง แม้ผลนี้ยังเป็นทฤษฎี แต่เพิ่มแรงกดดันให้วางแผนย้ายสู่การเข้ารหัสยุคหลังควอนตัม",
+      "urgency": "medium",
+      "article_id": "20261202-b1-03"
+    },
+    {
+      "title": "จากลูกค้ารายใหญ่สู่คู่แข่ง Amazon เตรียมขายชิป 'Trainium' ท้าชน Nvidia",
+      "impact_summary": "หาก Amazon ขาย Trainium ให้ภายนอก ตลาดชิป AI จะมีคู่แข่งใหม่ของ Nvidia และลูกค้าองค์กรมีทางเลือกลดการพึ่งพา GPU รายเดียว",
+      "urgency": "medium",
+      "article_id": "20261202-b1-04"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261202-b1-01",
+      "slug": "anthropic-six-week-safety-delay-next-frontier-model",
+      "title": "Anthropic asks for six weeks to review safety before releasing its next AI model",
+      "title_th": "Anthropic ขอเวลา 6 สัปดาห์ ทบทวนความปลอดภัยก่อนปล่อยโมเดลเอไอรุ่นใหม่",
+      "topic_group": "ai-trends",
+      "source_name": "Bangkok Biznews",
+      "category": "Thai",
+      "urgency": "high",
+      "content": "Anthropic ประกาศเลื่อนการฝึกโมเดลปัญญาประดิษฐ์ระดับแนวหน้ารุ่นถัดไปจากเดือนพฤศจิกายน 2569 ไปเป็นมกราคม 2570 เพื่อซื้อเวลาเพิ่ม 6 สัปดาห์สำหรับงานด้านความปลอดภัยและความมั่นคง ตามเรียงความของ Dario Amodei ซีอีโอ ที่เผยแพร่เมื่อ 30 พฤศจิกายน 2569 โดยย้ำว่าเป็นการป้องกันล่วงหน้า ไม่ได้เกิดจากปัญหาความปลอดภัยหรือภัยไซเบอร์เฉพาะเรื่อง บริษัทจะโยกบุคลากรด้านเทคนิคไปทำงาน safety security และ alignment สร้างระบบป้องกันการขโมยน้ำหนักโมเดล และกำหนดช่วงรอ 14 วันก่อนให้โมเดลที่ฝึกใหม่ช่วยสร้างรุ่นถัดไป เพื่อกันการพัฒนาตนเองแบบวนซ้ำ Amodei ยังเสนอให้มีการประเมินความเสี่ยงที่เข้มขึ้นและการทดสอบภาคบังคับโดยหน่วยงานรัฐหรือผู้ประเมินอิสระ ขณะที่ Anthropic เข้าจดทะเบียนซื้อขายเมื่อ 19 พฤศจิกายน มูลค่าเคยแตะ 2 ล้านล้านดอลลาร์ก่อนอยู่ราว 1.3 ล้านล้านดอลลาร์",
+      "source_url": "https://www.bangkokbiznews.com/tech/ai/1263081",
+      "tech_impact": "ผู้พัฒนาโมเดลแนวหน้ารายใหญ่เริ่มชะลอรอบการฝึกของตนเอง กระทบไทม์ไลน์โมเดลรุ่นใหม่และทิศทางกฎกำกับดูแล AI",
+      "tags": [
+        "anthropic",
+        "dario-amodei",
+        "ai-safety",
+        "pretraining-delay",
+        "frontier-ai"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "policy",
+        "llm"
+      ],
+      "actions_developer": [
+        "วางแผนโดยไม่พึ่งโมเดลรุ่นใหม่จาก Anthropic ก่อนปี 2570",
+        "รักษา eval ภายในไว้เทียบรุ่นปัจจุบันระหว่างรอ"
+      ],
+      "actions_business": [
+        "ทบทวน roadmap ผลิตภัณฑ์ที่ผูกกับโมเดลรุ่นถัดไป",
+        "ติดตามข้อเสนอการทดสอบภาคบังคับที่อาจกลายเป็นข้อกำหนดปฏิบัติตาม"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "OpenAI",
+          "Hugging Face"
+        ],
+        "people": [
+          "Dario Amodei"
+        ],
+        "products": [
+          "Claude Mythos",
+          "Claude Fable"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b1-02",
+      "slug": "china-humanoid-robot-export-controls-december-29",
+      "title": "China adds export controls on humanoid robots covering hardware to software",
+      "title_th": "จีนเพิ่มกฎคุมส่งออกหุ่นยนต์ฮิวแมนนอยด์ ครอบคลุมตั้งแต่ฮาร์ดแวร์ถึงซอฟต์แวร์",
+      "topic_group": "global",
+      "source_name": "Bangkok Biznews",
+      "category": "Thai",
+      "urgency": "high",
+      "content": "จีนประกาศใช้กฎคุมการส่งออกหุ่นยนต์ฮิวแมนนอยด์ขนาดใหญ่สมรรถนะสูงและเทคโนโลยีหลัก โดยผู้ส่งออกต้องขอใบอนุญาตตั้งแต่ 29 ธันวาคม 2569 อ้างเหตุผลด้านความมั่นคงของชาติ ตามประกาศร่วมของกระทรวงพาณิชย์และหน่วยงานศุลกากรเมื่อ 30 พฤศจิกายน 2569 เกณฑ์ครอบคลุมหุ่นยนต์ขาหรือล้อที่หนักตั้งแต่ 80 กิโลกรัมรวมแบตเตอรี่ หรือ 65 กิโลกรัมไม่รวมแบตเตอรี่ รวมถึงหุ่นยนต์ที่ทำงานได้ที่อุณหภูมิตั้งแต่ 55 องศาเซลเซียสขึ้นไปหรือ -30 องศาลงไป และขีดความสามารถด้านความเร็วและข้อต่อบางประเภท การควบคุมยังขยายไปถึงการเก็บข้อมูล การฝึกโมเดล และระบบปฏิบัติการหุ่นยนต์ Unitree R1 ที่หนักไม่ถึง 30 กิโลกรัมตามข้อมูลบริษัทดูจะอยู่ต่ำกว่าเกณฑ์ แต่หุ้น Unitree ร่วงกว่า 8% ในช่วงเปิดตลาดวันอังคาร ขณะที่สหรัฐฯ เคยมีมาตรการของ FCC จำกัดการนำเข้าหุ่นยนต์ฮิวแมนนอยด์จากต่างชาติเมื่อปลายเดือนกรกฎาคม 2569",
+      "source_url": "https://www.bangkokbiznews.com/tech/ai/1263093",
+      "tech_impact": "หุ่นยนต์ฮิวแมนนอยด์และซอฟต์แวร์ที่ฝึกมันกลายเป็นสินค้าควบคุมทางภูมิรัฐศาสตร์ กระทบห่วงโซ่อุปทานและผู้ส่งออกจีน",
+      "tags": [
+        "china",
+        "humanoid-robots",
+        "export-control",
+        "unitree",
+        "geopolitics"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "robotics",
+        "export-control",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "ตรวจสอบว่าชิ้นส่วนหรือซอฟต์แวร์หุ่นยนต์จากจีนเข้าข่ายใบอนุญาตก่อนวันที่ 29 ธันวาคม",
+        "แยกข้อมูลฝึกและ OS หุ่นยนต์ตามเขตกฎหมายการส่งออก"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงสัญญาจัดซื้อหุ่นยนต์จากผู้ผลิตจีน",
+        "เตรียมแผนทางเลือกซัพพลายเออร์หากการอนุมัติล่าช้า"
+      ],
+      "entities": {
+        "organizations": [
+          "Ministry of Commerce (China)",
+          "China customs authority",
+          "Unitree Robotics",
+          "UBTech Robotics",
+          "US FCC"
+        ],
+        "people": [
+          "Lian Jye Su"
+        ],
+        "products": [
+          "Unitree R1",
+          "humanoid robots"
+        ],
+        "places": [
+          "China",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b1-03",
+      "slug": "anthropic-post-quantum-lattice-papers-not-rsa-2048",
+      "title": "AI encryption-breaking rumor resolved: Anthropic found a theoretical weakness in post-quantum lattice crypto, not RSA-2048",
+      "title_th": "เฉลยข่าวลือ AI เจาะรหัสตัวจริงคือ Anthropic พบช่องโหว่รหัสยุคควอนตัม ไม่ใช่ RSA-2048",
+      "topic_group": "ai-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "ข่าวลือว่า AI เจาะรหัส RSA-2048 ได้ถูกเฉลยแล้วว่าไม่ใช่เรื่องจริง โดย Anthropic เผยแพร่เอกสารคณิตศาสตร์เชิงทฤษฎี 4 ฉบับที่โมเดล Claude รุ่นภายในซึ่งยังไม่เปิดตัวเป็นผู้ค้นพบและพิสูจน์ ฉบับหนึ่งอธิบายอัลกอริทึมควอนตัมที่ในทางทฤษฎีแก้ปัญหา lattice เบื้องหลัง ML-KEM และ ML-DSA ของ NIST ได้เร็วกว่าวิธีเดิม อีกสามฉบับทำให้โครงสร้าง lattice แบบไม่มีโครงสร้างแข็งแรงขึ้น Anthropic ระบุว่าเป็น Galactic Algorithm ที่ได้เปรียบเฉพาะขนาดกุญแจใหญ่เกินใช้งานจริง และต้องใช้คอมพิวเตอร์ควอนตัมขนาดใหญ่และเสถียรที่ยังไม่มีอยู่ ข่าวลือเริ่มจากบล็อกของ Scott Aaronson เมื่อ 25 พฤศจิกายน 2569 และการตอบของ Elon Musk บทความสรุปว่าแอปธนาคาร Bitcoin และ Ethereum ยังไม่ได้รับผลกระทบในตอนนี้",
+      "source_url": "https://techsauce.co/ai/anthropic-post-quantum-cryptography-rumor-elon-musk",
+      "tech_impact": "AI เริ่มค้นพบและพิสูจน์ผลทางคณิตศาสตร์ด้านการเข้ารหัสได้เอง แม้ผลนี้ยังเป็นทฤษฎี แต่เพิ่มแรงกดดันให้วางแผนย้ายสู่การเข้ารหัสยุคหลังควอนตัม",
+      "tags": [
+        "anthropic",
+        "post-quantum",
+        "cryptography",
+        "claude",
+        "nist"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cryptography",
+        "quantum",
+        "ai-research"
+      ],
+      "actions_developer": [
+        "ทำ crypto inventory ของระบบที่ใช้ ML-KEM/ML-DSA และ RSA",
+        "ออกแบบ crypto-agility เพื่อเปลี่ยนอัลกอริทึมได้โดยไม่รื้อระบบ"
+      ],
+      "actions_business": [
+        "ตั้งแผนย้ายสู่ post-quantum cryptography ตามกรอบ NIST",
+        "ติดตามคำแถลงจาก NIST และผู้ดูแลเหรียญคริปโตรายใหญ่"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "NIST",
+          "University of Texas at Austin",
+          "Coinbase",
+          "OpenAI"
+        ],
+        "people": [
+          "Scott Aaronson",
+          "Elon Musk",
+          "Steve Weis"
+        ],
+        "products": [
+          "Claude",
+          "ML-KEM",
+          "ML-DSA",
+          "RSA-2048",
+          "Bitcoin",
+          "Ethereum"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b1-04",
+      "slug": "amazon-sell-trainium-chips-external-data-centers-nvidia",
+      "title": "From top customer to rival: Amazon prepares to sell Trainium chips to challenge Nvidia",
+      "title_th": "จากลูกค้ารายใหญ่สู่คู่แข่ง Amazon เตรียมขายชิป 'Trainium' ท้าชน Nvidia",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "Bloomberg รายงานว่า Amazon วางแผนขายชิป AI Trainium ให้บริษัทภายนอกนำไปติดตั้งในศูนย์ข้อมูลของตนเอง โดยจะเริ่มส่งมอบครั้งแรกปลายปี 2570 และอาจตามด้วย CPU Graviton ขณะนี้ Amazon กำลังทดสอบ Trainium ในศูนย์ข้อมูลนอก AWS และตรวจสอบความเข้ากันได้กับอุปกรณ์เครือข่าย กำลังการผลิตส่วนใหญ่ของ Trainium ตอนนี้รองรับ Anthropic, OpenAI และ Amazon Bedrock ผ่านข้อตกลงที่ Amazon ลงทุนหลายหมื่นล้านดอลลาร์ Andy Jassy เคยประเมินโอกาสราว 50,000 ล้านดอลลาร์ต่อปี ธุรกิจชิปของ Amazon โตกว่า 100% เมื่อเทียบรายปี และมีรายงานว่าอาจแตะ 100,000 ล้านดอลลาร์ภายในปลายปี 2570 ขณะที่กำลังผลิต 3 นาโนเมตรของ TSMC เป็นข้อจำกัดสำคัญตามที่ Peter DeSantis ระบุ Amazon ยังพัฒนาเครื่องมือควบคุมชิประดับละเอียดและแปลงโค้ด PyTorch อัตโนมัติ",
+      "source_url": "https://techsauce.co/ai/amazon-trainium-chips-direct-sales-rival-nvidia",
+      "tech_impact": "หาก Amazon ขาย Trainium ให้ภายนอก ตลาดชิป AI จะมีคู่แข่งใหม่ของ Nvidia และลูกค้าองค์กรมีทางเลือกลดการพึ่งพา GPU รายเดียว",
+      "tags": [
+        "amazon",
+        "trainium",
+        "nvidia",
+        "ai-chips",
+        "aws"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-chips",
+        "cloud",
+        "semiconductors"
+      ],
+      "actions_developer": [
+        "ประเมินความเข้ากันได้ของโค้ด PyTorch กับ Trainium ผ่าน Neuron SDK",
+        "เตรียม abstraction layer เพื่อสลับชิป training ได้"
+      ],
+      "actions_business": [
+        "เพิ่ม Trainium เป็นตัวเลือกในแผนจัดซื้อโครงสร้างพื้นฐาน AI ปี 2570",
+        "ติดตามราคาและกำหนดส่งมอบเมื่อ Amazon เปิดรายละเอียด"
+      ],
+      "entities": {
+        "organizations": [
+          "Amazon",
+          "AWS",
+          "Nvidia",
+          "Anthropic",
+          "OpenAI",
+          "TSMC",
+          "Bloomberg"
+        ],
+        "people": [
+          "Andy Jassy",
+          "Peter DeSantis",
+          "Sam Altman"
+        ],
+        "products": [
+          "Trainium",
+          "Trainium3",
+          "Trainium4",
+          "Graviton",
+          "Amazon Bedrock",
+          "PyTorch"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b1-05",
+      "slug": "aws-quick-docs-sheets-slides-ai-office-suite",
+      "title": "AWS launches Quick Docs, Sheets and Slides: AI office apps to rival Microsoft and Google",
+      "title_th": "AWS เปิดตัว Quick Docs, Sheets และ Slides โปรแกรมสำนักงาน AI ท้าชน Microsoft และ Google",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "เมื่อ 30 พฤศจิกายน 2569 AWS ประกาศอัปเดต AWS Quick พื้นที่ทำงาน AI เชิงเอเจนต์ โดยเพิ่ม Quick Docs, Quick Sheets และ Quick Slides ซึ่งเป็นเอกสาร สเปรดชีต และงานนำเสนอแบบ AI-native ที่พนักงานกับเอเจนต์ AI แก้ไขไฟล์คลาวด์เดียวกันได้พร้อมกัน เอเจนต์ Quick อัปเดตข้อมูล แสดงความเห็น ตอบฟีดแบ็ก และแก้ไขแบบ tracked changes โดยมีเคอร์เซอร์ของตัวเอง ทั้งยังแจ้งเตือนอีเมล ความเห็น หรือข่าวที่กระทบงานค้างและร่างข้อเสนอแก้ไขให้ Quick Docs เริ่มพรีวิวในเดือนธันวาคม 2569 ตามด้วย Quick Sheets และ Quick Slides ในมกราคม 2570 ราคาเริ่มต้น 20 ดอลลาร์ต่อผู้ใช้ต่อเดือน บทความมองว่าเป็นการท้าทาย Microsoft และ Google ที่ครองตลาดซอฟต์แวร์สำนักงาน ในช่วงที่ OpenAI และ Anthropic ก็ผลักดันเอกสารและสไลด์ที่มี AI เป็นแกนกลางเช่นกัน",
+      "source_url": "https://techsauce.co/ai/aws-quick-ai-office-suite-rival-microsoft-google",
+      "tech_impact": "ซอฟต์แวร์สำนักงานเริ่มออกแบบให้เอเจนต์ AI เป็นผู้ร่วมแก้ไขไฟล์จริง การแข่งขันกับ Microsoft และ Google ขยายสู่ชั้นแอปพลิเคชัน",
+      "tags": [
+        "aws",
+        "aws-quick",
+        "ai-agents",
+        "office-suite",
+        "microsoft"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "productivity",
+        "ai-agents",
+        "cloud"
+      ],
+      "actions_developer": [
+        "ทดลอง Quick Docs ช่วงพรีวิวเพื่อดูความสามารถของเอเจนต์ในเวิร์กโฟลว์เอกสาร",
+        "ออกแบบสิทธิ์และ audit log สำหรับเอเจนต์ที่แก้ไขไฟล์ร่วมกับคน"
+      ],
+      "actions_business": [
+        "เปรียบเทียบต้นทุน 20 ดอลลาร์ต่อผู้ใช้กับชุดสำนักงานปัจจุบัน",
+        "ตั้งนโยบายข้อมูลก่อนให้เอเจนต์เข้าถึงอีเมลและเอกสารองค์กร"
+      ],
+      "entities": {
+        "organizations": [
+          "AWS",
+          "Amazon",
+          "Microsoft",
+          "Google",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "AWS Quick",
+          "Quick Docs",
+          "Quick Sheets",
+          "Quick Slides"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b1-06",
+      "slug": "slopaganda-oxford-word-of-the-year-2026",
+      "title": "Meet 'slopaganda', Oxford's 2026 word of the year on AI-driven attention-farming content",
+      "title_th": "รู้จัก Slopaganda คำแห่งปี 2026 จาก Oxford เทรนด์คอนเทนต์ AI ปั่นกระแสยุคใหม่",
+      "topic_group": "ai-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "urgency": "low",
+      "content": "Oxford University Press ประกาศให้คำว่า slopaganda เป็นคำแห่งปี 2026 หมายถึงโฆษณาชวนเชื่อคุณภาพต่ำที่สร้างด้วย AI และแพร่กระจายบนโซเชียลมีเดีย จากการสำรวจคลังคำ 32,000 ล้านคำ พบว่าการใช้คำนี้เพิ่มขึ้นกว่า 1,300% ในปี 2026 Casper Grathwohl ประธาน Oxford Languages อธิบายว่าต่างจากดีปเฟกที่หลอกให้เชื่อ เพราะ slopaganda ดูไร้สาระอย่างเปิดเผย เช่น ภาพห่านมีมือมนุษย์ถือปืนกล แต่มุ่งกระตุ้นอารมณ์ ทั้งขำ โกรธ หรือสะใจ เพื่อให้คนแชร์ต่อ คำนี้มีที่มาตั้งแต่ทศวรรษ 1920 ปีก่อนหน้า Oxford เลือกคำว่า brain rot (2024) และ rage bait (2025) ส่วนคำที่เข้ารอบสุดท้ายมี doomerism, microdrama และ post-literate",
+      "source_url": "https://techsauce.co/news/slopaganda-oxford-word-of-the-year-2026",
+      "tech_impact": "คอนเทนต์ AI คุณภาพต่ำที่ปั่นอารมณ์กลายเป็นประเด็นวัฒนธรรมหลัก ตอกย้ำความจำเป็นของการกำกับแพลตฟอร์มและการรู้เท่าทันสื่อ",
+      "tags": [
+        "slopaganda",
+        "oxford",
+        "word-of-the-year",
+        "ai-content",
+        "misinformation"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "generative-ai",
+        "media",
+        "society"
+      ],
+      "actions_developer": [
+        "ออกแบบสัญญาณตรวจจับคอนเทนต์ที่สร้างจำนวนมากด้วย AI และถูกปั่นให้แพร่",
+        "เพิ่ม provenance หรือป้ายกำกับสื่อสังเคราะห์ในผลิตภัณฑ์"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบายแบรนด์ไม่ให้เกี่ยวข้องกับคอนเทนต์ slopaganda",
+        "จัดอบรมการรู้เท่าทันสื่อ AI ให้ทีมสื่อสาร"
+      ],
+      "entities": {
+        "organizations": [
+          "Oxford University Press",
+          "Oxford Languages",
+          "Merriam-Webster"
+        ],
+        "people": [
+          "Casper Grathwohl"
+        ],
+        "products": [
+          "Generative AI"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b2-01",
+      "slug": "openai-aws-expand-partnership-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "title_th": "OpenAI ขยายความร่วมมือกับ AWS ที่ re:Invent เปิด GPT-6 Cyber บน Bedrock",
+      "topic_group": "tech-trends",
+      "source_name": "OpenAI News",
+      "category": "International",
+      "urgency": "medium",
+      "content": "OpenAI ประกาศขยายความร่วมมือกับ AWS เมื่อ 1 ธันวาคม 2569 ที่งาน re:Invent เพื่อช่วยองค์กรเสริมการป้องกันไซเบอร์และนำ AI เข้าสู่การใช้งานจริง โดยระบุว่าโมเดล OpenAI บน Amazon Bedrock เติบโตเร็วกว่าผู้ให้บริการรายอื่นภายในไม่ถึงหกเดือน ลูกค้า AWS ที่เข้าเกณฑ์เข้าถึง GPT-6 Cyber ผ่าน Daybreak Red และ GPT-6 Sol กับ GPT-6 Luna ผ่าน Daybreak Blue ส่วน GPT-6.2 Cyber กำลังจะมาบน Bedrock JPMorgan Chase ใช้โมเดล OpenAI Cyber บน Bedrock สำหรับ red teaming และ penetration testing มีเครดิต AWS ที่ OpenAI สนับสนุนสูงสุด 25 ล้านดอลลาร์ รายละ 50,000 ดอลลาร์สำหรับลูกค้าอุตสาหกรรมบริการจำเป็น หมดอายุ 31 มีนาคม 2570 พร้อมโครงการวิศวกร forward deployed ร่วม AWS และ OpenAI Deployment Company ทำงานภายในสภาพแวดล้อม AWS ของลูกค้า และเชื่อม AWS Continuum กับ Daybreak เพื่อจัดลำดับและทดสอบการแก้ช่องโหว่",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "tech_impact": "โมเดล OpenAI สำหรับงานความปลอดภัยไซเบอร์เข้าถึงลูกค้า AWS ผ่าน Bedrock ได้กว้างขึ้น พร้อมเครดิตจูงใจที่หมดอายุ 31 มีนาคม 2570",
+      "tags": [
+        "openai",
+        "aws",
+        "bedrock",
+        "cybersecurity",
+        "gpt-6"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "cloud",
+        "llm"
+      ],
+      "actions_developer": [
+        "ตรวจสิทธิ์เข้าถึง GPT-6 Cyber ผ่าน Daybreak บน Bedrock ในบัญชี AWS ของทีม",
+        "ทดลองเชื่อม AWS Continuum กับ Daybreak สำหรับ triage ช่องโหว่"
+      ],
+      "actions_business": [
+        "ตรวจสอบเกณฑ์รับเครดิต 50,000 ดอลลาร์สำหรับอุตสาหกรรมบริการจำเป็นก่อน 31 มีนาคม 2570",
+        "พิจารณาโครงการ forward deployed engineering กับ AWS และ OpenAI"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "AWS",
+          "Amazon Bedrock",
+          "JPMorgan Chase",
+          "Robinhood Markets",
+          "Notion",
+          "OpenAI Deployment Company"
+        ],
+        "people": [
+          "Evan McHenry",
+          "Jacob Brackett"
+        ],
+        "products": [
+          "GPT-6 Cyber",
+          "GPT-6.2 Cyber",
+          "GPT-6 Sol",
+          "GPT-6 Luna",
+          "Daybreak",
+          "AWS Continuum",
+          "Amazon Bedrock"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b2-02",
+      "slug": "astral-ty-1-0-python-type-checker",
+      "title": "ty 1.0",
+      "title_th": "ty 1.0 ตัวตรวจชนิด Python จาก Astral พร้อมใช้ใน production",
+      "topic_group": "tech-trends",
+      "source_name": "Simon Willison Blog",
+      "category": "International",
+      "urgency": "low",
+      "content": "Astral ประกาศว่า ty ตัวตรวจชนิด (type checker) ของภาษา Python ที่เน้นความเร็วถึงเวอร์ชัน 1.0 แล้ว และแนะนำให้ใช้ใน production ตามที่ Simon Willison อ้างถึงเมื่อ 1 ธันวาคม 2569 Astral ระบุว่า ty เป็นตัวตรวจชนิดค่าเริ่มต้นและถูกใช้แพร่หลายที่สุดที่ OpenAI ครอบคลุมโค้ด Python สำคัญหลายล้านบรรทัด การย้ายมาใช้ ty ภายในช่วยให้เร็วขึ้นเฉลี่ย 24 เท่า และใช้หน่วยความจำสูงสุดลดลง 73% นอกจากนี้ ty รองรับ Django ในตัวเมื่อติดตั้งแพ็กเกจ django-types ร่วมด้วย Willison พบข่าวนี้ผ่าน Hacker News เนื้อหาโพสต์สั้น ตัวเลขข้างต้นมาจากคำประกาศของ Astral ตามที่โพสต์อ้างถึง และยังไม่ได้ตรวจกับแหล่งต้นทางของ Astral โดยตรง",
+      "source_url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "tech_impact": "ตัวตรวจชนิดที่เร็วและเสถียรลงสู่ระดับ 1.0 ช่วยให้ทีม Python ขนาดใหญ่และโค้ดที่ AI ช่วยเขียนตรวจชนิดได้เร็วขึ้น",
+      "tags": [
+        "python",
+        "type-checker",
+        "astral",
+        "ty",
+        "developer-tools"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "developer-tools",
+        "python"
+      ],
+      "actions_developer": [
+        "ทดลอง ty บนโค้ดเบสจริงและเทียบเวลา/หน่วยความจำกับตัวตรวจชนิดเดิมใน CI",
+        "ติดตั้ง django-types หากโปรเจกต์ใช้ Django"
+      ],
+      "actions_business": [
+        "พิจารณาย้ายตัวตรวจชนิดเพื่อลดเวลา CI",
+        "ติดตามประกาศต้นทางของ Astral เพื่อยืนยันตัวเลขประสิทธิภาพ"
+      ],
+      "entities": {
+        "organizations": [
+          "Astral",
+          "OpenAI"
+        ],
+        "people": [
+          "Simon Willison"
+        ],
+        "products": [
+          "ty",
+          "Django",
+          "django-types"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261202-b3-01",
+      "slug": "millie-2-177b-llm-phone-million-token-context",
+      "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+      "title_th": "Millie 2 สตรีมโมเดลภาษา 177 พันล้านพารามิเตอร์บนโทรศัพท์ที่ context 1 ล้านโทเค็น",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv cs.CL",
+      "category": "Research",
+      "urgency": "medium",
+      "content": "งานวิจัย Millie 2 โดย Ben Krause บน arXiv (cs.CL) อ้างว่ารันโมเดลภาษา 177,000 ล้านพารามิเตอร์ที่ context 1 ล้านโทเค็นบนโทรศัพท์ที่มี RAM 12 GB ได้ ทั้งที่น้ำหนักแบบบีบอัดและข้อมูล attention ที่ความยาวนั้นใช้พื้นที่ถึง 69.5 GB บน iPhone 18 Pro ทำความเร็ว 14.1 โทเค็นต่อวินาทีที่ context สั้น และ 9.9 โทเค็นต่อวินาทีเมื่อตอบคำถามจากเอกสารยาว 1 ล้านโทเค็น วิธีการคือสตรีมน้ำหนักโดยทำนายว่าแต่ละเลเยอร์จะใช้ expert ใด และเลือก expert ที่อยู่ใน RAM แล้ว พร้อมเทคนิค Residency-Biased Attention (RBA) ที่เน้นบล็อก attention ซึ่งอยู่ใน RAM ขณะดึงบล็อกที่ขาดระหว่างคำนวณเลเยอร์ก่อนหน้า โมเดลที่ได้ให้คะแนนใกล้เคียงรุ่นต้นแบบทั้งด้านการให้เหตุผล เขียนโค้ด ทำตามคำสั่ง และงานเอเจนต์ ผลนี้ยังเป็นการอ้างสิทธิ์ในเอกสารเดียวที่รอการยืนยันจากผู้อื่น",
+      "source_url": "https://arxiv.org/abs/2611.41874",
+      "tech_impact": "หากผลยืนยัน การรันโมเดลขนาดใหญ่ที่ context ยาวมากบนอุปกรณ์พกพาเป็นไปได้จริง ลดการพึ่งคลาวด์สำหรับงาน on-device",
+      "tags": [
+        "on-device-llm",
+        "long-context",
+        "moe",
+        "arxiv",
+        "iphone"
+      ],
+      "published_at": "2026-12-01",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "on-device-ai",
+        "llm",
+        "moe",
+        "long-context"
+      ],
+      "actions_developer": [
+        "อ่านรายละเอียด RBA และการทำนาย expert เพื่อประเมินการนำไปใช้กับ MoE บนอุปกรณ์",
+        "รอผลทำซ้ำจากชุมชนก่อนนำไปใช้จริง"
+      ],
+      "actions_business": [
+        "ติดตามผลกระทบต่อกลยุทธ์ on-device AI และความเป็นส่วนตัวของข้อมูล",
+        "อย่าอ้างตัวเลขต่อลูกค้าจนกว่าจะมีการยืนยันอิสระ"
+      ],
+      "entities": {
+        "organizations": [],
+        "people": [
+          "Ben Krause"
+        ],
+        "products": [
+          "Millie 2",
+          "iPhone 18 Pro",
+          "Residency-Biased Attention"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
