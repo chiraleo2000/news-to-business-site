@@ -1,0 +1,22 @@
+{
+ "case_id": "20261202-cyber-07",
+ "title": "WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/WhatsApp",
+   "target_title": "WhatsApp",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-07.svg"
+}

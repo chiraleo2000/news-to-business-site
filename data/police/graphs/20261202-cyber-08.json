@@ -1,0 +1,34 @@
+{
+ "case_id": "20261202-cyber-08",
+ "title": "JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/JFrog",
+   "target_title": "JFrog",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Hugging Face",
+   "target_title": "Hugging Face",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/GitHub",
+   "target_title": "GitHub",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-08.svg"
+}

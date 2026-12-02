@@ -1,0 +1,40 @@
+{
+ "case_id": "20261202-cyber-09",
+ "title": "นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Access Now",
+   "target_title": "Access Now",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Citizen Lab",
+   "target_title": "Citizen Lab",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Qurium",
+   "target_title": "Qurium",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อาเซอร์ไบจาน",
+   "target_title": "อาเซอร์ไบจาน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-09.svg"
+}

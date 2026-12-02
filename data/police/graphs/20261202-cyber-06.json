@@ -1,0 +1,28 @@
+{
+ "case_id": "20261202-cyber-06",
+ "title": "JERA บริษัทผลิตไฟฟ้าใหญ่สุดของญี่ปุ่นยืนยันถูกเจาะระบบและข้อมูลถูกขโมย ระบุการผลิตและจ่ายไฟไม่กระทบ",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/JERA",
+   "target_title": "JERA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ญี่ปุ่น",
+   "target_title": "ญี่ปุ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-06.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261202-cyber-05",
+ "title": "ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NebuSec",
+   "target_title": "NebuSec",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Baldur Security",
+   "target_title": "Baldur Security",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-05.svg"
+}

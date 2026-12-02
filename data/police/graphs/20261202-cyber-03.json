@@ -1,0 +1,34 @@
+{
+ "case_id": "20261202-cyber-03",
+ "title": "ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA-2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
+ "generated_at": "2026-12-02T06:08:23.080Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/BSI เยอรมนี",
+   "target_title": "BSI เยอรมนี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เยอรมนี",
+   "target_title": "เยอรมนี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-03.svg"
+}

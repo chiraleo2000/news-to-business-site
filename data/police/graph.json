@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-01T07:00:05.945Z",
+ "generated_at": "2026-12-02T07:09:58.480Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 4010,
-  "edges": 6654,
+  "nodes": 4030,
+  "edges": 6682,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1190,
-   "entity": 2685,
+   "case": 1199,
+   "entity": 2696,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1423,
+   "หน่วย": 1433,
    "บุคคล": 393,
-   "สถานที่": 790,
+   "สถานที่": 791,
    "ข่ายเครือข่าย": 45,
    "บัญชี": 21,
    "ผู้ต้องหา": 13
@@ -27,9 +27,9 @@
    "สืบสวนโดย": 634,
    "จับโดย": 790,
    "สั่งการโดย": 590,
-   "แจ้งโดย": 754,
+   "แจ้งโดย": 769,
    "บัญชี": 34,
-   "เกิดที่": 1324,
+   "เกิดที่": 1328,
    "เป้าหมายเครือข่าย": 44,
    "เกี่ยวข้องกับบุคคล": 860,
    "ผู้ต้องหา": 69,
@@ -37,7 +37,7 @@
    "ภายใต้โครงการ": 1,
    "เกี่ยวข้องกับ": 27,
    "ติดตามจาก": 122,
-   "ประเภท": 1188
+   "ประเภท": 1197
   }
  },
  "unresolved_samples": [
@@ -21158,6 +21158,159 @@
    "degree": 4
   },
   {
+   "id": "20_Cases/20261202-cyber-01",
+   "title": "ThaiCERT เตือนแคมเปญ React2Keys ใช้ AI ช่วยโจมตีช่องโหว่ React2Shell ขโมยข้อมูลรับรองกว่า 50,000 รายการจากเซิร์ฟเวอร์ราว 19,000 เครื่อง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-02",
+   "case_id": "20261202-cyber-01",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status": "เตือนภัย · แนะนำอัปเดตแพตช์และเปลี่ยนข้อมูลรับรอง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) เผยแพร่ประกาศเตือนเมื่อวันที่ 2 ธันวาคม 2569 ถึงแคมเปญโจมตีชื่อ React2Keys ซึ่งผู้โจมตีใช้เทคโนโลยีปัญญาประดิษฐ์ช่วยทำงานแบบอัตโนมัติ โดยอาศัยช่องโหว่ระดับ Critical หมายเลข CVE 2025 55182 หรือ React2Shell ใน React Server Components และเฟ…",
+   "path": "20_Cases/20261202-cyber-01.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261202-cyber-02",
+   "title": "ThaiCERT เตือนช่องโหว่ NFS2ROOT (CVSS 9.8) ในเซิร์ฟเวอร์ NFS ของลินุกซ์เคอร์เนล ผู้โจมตียึดสิทธิ์ Root ได้โดยไม่ต้องมีบัญชี",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-02",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status": "เตือนภัย · แนะนำอัปเดตเคอร์เนลหรือจำกัดพอร์ต 2049",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT ThaiCERT ประกาศเตือนเมื่อวันที่ 1 ธันวาคม 2569 ถึงช่องโหว่ระดับ Critical หมายเลข CVE 2026 99362 (CVSS v3.0 9.8) ชื่อ NFS2ROOT ในบริการเซิร์ฟเวอร์แชร์ไฟล์เครือข่าย (nfsd) ของลินุกซ์ ซึ่งมีอยู่ตั้งแต่เคอร์เนลรุ่น 3.16 ช่องโหว่นี้เปิดทางให้ผู้โจมตีสั่งรันคำสั่งจากระยะไกลและยึดสิทธิ์สูงสุดระดับ Root ได้โดยไม่ต้…",
+   "path": "20_Cases/20261202-cyber-02.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261202-cyber-03",
+   "title": "ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA-2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-03",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "BSI เยอรมนี / ThaiCERT",
+   "area": "เยอรมนี / ทั่วโลก",
+   "status": "อยู่ระหว่างตรวจสอบข้อเท็จจริง · ยังไม่ยืนยัน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: BSI เยอรมนี / ThaiCERT ThaiCERT เผยแพร่ข่าวเมื่อวันที่ 1 ธันวาคม 2569 ว่าสำนักงานความมั่นคงปลอดภัยสารสนเทศแห่งสหพันธรัฐเยอรมนี (BSI) กำลังตรวจสอบกระแสข่าวที่อ้างว่าห้องปฏิบัติการ AI แห่งหนึ่งถอดรหัสมาตรฐาน RSA 2048 ได้สำเร็จ ข่าวเริ่มจากโพสต์ของนักพัฒนาแอปรายหนึ่งบนแพลตฟอร์ม X เมื่อวันที่ 28 พฤศจิกายน และยังไม่มีการ…",
+   "path": "20_Cases/20261202-cyber-03.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261202-cyber-04",
+   "title": "CISA เตือนแฮกเกอร์ใช้เครื่องมือโจมตีที่ขับเคลื่อนด้วย AI โจมตีหน่วยงานรัฐบาลกลางสหรัฐ เร่งความเร็วและขนาดการโจมตี",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "CISA",
+   "area": "สหรัฐอเมริกา",
+   "status": "CISA ออกคำแนะนำให้หน่วยงานรัฐป้องกัน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CISA BleepingComputer รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่าสำนักงานความมั่นคงปลอดภัยไซเบอร์และโครงสร้างพื้นฐานของสหรัฐ (CISA) เตือนว่าผู้โจมตีใช้เครื่องมือ AI โจมตีเครือข่ายของหน่วยงานรัฐบาลกลาง CISA เรียกเครื่องมือกลุ่มนี้ว่า agentic offensive frameworks ซึ่งใช้โมเดลภาษาขนาดใหญ่ขับเคลื่อนการโจมตีแบบอัตโนมัติ เช่น AR…",
+   "path": "20_Cases/20261202-cyber-04.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261202-cyber-05",
+   "title": "ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ARTEX (เครื่องมือ) / NebuSec / Baldur Security",
+   "area": "ทั่วโลก",
+   "status": "ผลทดสอบห้องแล็บ ยังไม่พบการโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ARTEX (เครื่องมือ) / NebuSec / Baldur Security The Hacker News รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่าเครื่องมือเจาะระบบอัตโนมัติด้วย AI ชื่อ ARTEX ซึ่งอาชญากรใช้บุกรุกธนาคารและองค์กรทั่วโลกในปีนี้ ถูกเป้าหมายที่มันสแกนเข้ามาควบคุมกลับได้ ผลทดสอบในห้องแล็บที่เผยแพร่ปลายสัปดาห์ก่อนโดยสองทีมแยกกันทำให้ ARTEX รันโค้ดที่ฝ่…",
+   "path": "20_Cases/20261202-cyber-05.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261202-cyber-06",
+   "title": "JERA บริษัทผลิตไฟฟ้าใหญ่สุดของญี่ปุ่นยืนยันถูกเจาะระบบและข้อมูลถูกขโมย ระบุการผลิตและจ่ายไฟไม่กระทบ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "JERA",
+   "area": "ญี่ปุ่น",
+   "status": "บริษัทแถลงยืนยันเหตุ อยู่ระหว่างสอบสวนขอบเขตข้อมูล",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: JERA BleepingComputer รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่า JERA บริษัทผลิตไฟฟ้าใหญ่ที่สุดของญี่ปุ่น เปิดเผยเมื่อสุดสัปดาห์ว่าถูกเจาะระบบและข้อมูลถูกขโมย JERA เป็นกิจการร่วมทุนที่ Chubu Electric Power และ Tokyo Electric Power Company ถือหุ้นทั้งหมด มีกำลังผลิตติดตั้งราว 67 กิกะวัตต์ และผลิตไฟฟ้าราวหนึ่งในสามของประเทศ…",
+   "path": "20_Cases/20261202-cyber-06.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261202-cyber-07",
+   "title": "WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "WhatsApp (Meta)",
+   "area": "ทั่วโลก",
+   "status": "WhatsApp ออกคำเตือนและจะบังคับอัปเดตในอีกไม่กี่สัปดาห์",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: WhatsApp (Meta) The Hacker News รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่า WhatsApp ในเครือ Meta เรียกร้องให้ผู้ใช้ iOS อัปเดตเครื่องเป็นรุ่นล่าสุด หลังพบมัลแวร์ที่ใช้ติด iPhone ซึ่งใช้ iOS รุ่นเก่า หัวหน้า WhatsApp ระบุในโพสต์บน X ว่าช่องโหว่ใน iOS รุ่นเก่าทำให้มัลแวร์เข้ายึดเครื่องได้เพียงแค่เปิดเว็บไซต์อันตราย ทำให้ทุก…",
+   "path": "20_Cases/20261202-cyber-07.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261202-cyber-08",
+   "title": "JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "JFrog / Hugging Face / GitHub",
+   "area": "ทั่วโลก",
+   "status": "รายงานถึงสองแพลตฟอร์มแล้ว กำลังตรวจสอบ · GitHub ลบคลื่นแรกราว 500 รีโป",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: JFrog / Hugging Face / GitHub The Hacker News รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่าบริษัทความปลอดภัยห่วงโซ่อุปทานซอฟต์แวร์ JFrog พบเครือข่ายหน้าหลอกที่โปรโมตโปรแกรมโกงเกมและบอตปลอม ใช้ Hugging Face Spaces 3,501 หน้า เชื่อมกับรีโพซิทอรีบน GitHub 1,559 รายการ เพื่อล่อให้ผู้ใช้ติดมัลแวร์ ตัวอย่างที่วิเคราะห์ได้เป็นโปรแก…",
+   "path": "20_Cases/20261202-cyber-08.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261202-cyber-09",
+   "title": "นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-01",
+   "case_id": "20261202-cyber-09",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Access Now / Citizen Lab / Qurium",
+   "area": "อาเซอร์ไบจาน",
+   "status": "เครือข่ายนักวิจัยเผยแพร่ผลสอบสวน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Access Now / Citizen Lab / Qurium The Hacker News รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่าการสอบสวนร่วมของศูนย์ช่วยเหลือด้านความปลอดภัยดิจิทัลของ Access Now, Citizen Lab มหาวิทยาลัยโทรอนโต และโครงการ DIE ของ Qurium พบแคมเปญที่ส่งมัลแวร์ Windows ตัวใหม่ชื่อ Protopterus ให้สมาชิกภาคประชาสังคมของอาเซอร์ไบจาน ผู้ตกเป็นเป้าห…",
+   "path": "20_Cases/20261202-cyber-09.md",
+   "degree": 5
+  },
+  {
    "id": "30_Entities/People/AFNC",
    "title": "AFNC",
    "kind": "entity",
@@ -30095,9 +30248,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261120 cyber 13 — SBC Medical Group กลุ่มคลินิกญี่ปุ่นแจ้ง ก.ล.ต. สหรัฐฯ ถูกเจาะฐานข้อมูล ข้อมูลส่วนบุคคลลูกค้า 1.6 ล้านคนและบัญชีพนักงานราว 2 หมื่นรายการรั่วไหล 20261125 cyber 10 — McDonald's ญี่ปุ่นเผยผู้โจมตีเข้าถึงฐานข้อมูลแอปทางการ ข้อมูลประวัติการซื้อ IP และตำแหน่งอุปกรณ์ของผู้ใช้รั่ว ต่อเนื่องคลื่นการโจมตีบริษัทญี่ปุ่นปีนี้",
+   "excerpt": "20261120 cyber 13 — SBC Medical Group กลุ่มคลินิกญี่ปุ่นแจ้ง ก.ล.ต. สหรัฐฯ ถูกเจาะฐานข้อมูล ข้อมูลส่วนบุคคลลูกค้า 1.6 ล้านคนและบัญชีพนักงานราว 2 หมื่นรายการรั่วไหล 20261125 cyber 10 — McDonald's ญี่ปุ่นเผยผู้โจมตีเข้าถึงฐานข้อมูลแอปทางการ ข้อมูลประวัติการซื้อ IP และตำแหน่งอุปกรณ์ของผู้ใช้รั่ว ต่อเนื่องคลื่นการโจมตีบริษัทญี่ปุ่นปีนี้ 20261202 cyber 06 — JERA…",
    "path": "30_Entities/Places/ญี่ปุ่น.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Places/ฐานปฏิบัติการ ร้อย.ทพ.4810 อ.สุไหงปาดี",
@@ -37662,7 +37815,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261118 cyber 16 — ศาลสหรัฐฯ จำคุก 6 ปี แกนนำ Scattered Spider ชาวอังกฤษ คดีส่ง SMS ฟิชชิงและสลับซิมขโมยคริปโตกว่า 11.6 ล้านดอลลาร์ 20261117 cyber 05 — แคมเปญ Trigram แอบอ้างแบรนด์ AI และบล็อกเชนราว 50 ราย…",
    "path": "30_Entities/Places/สหรัฐอเมริกา.md",
-   "degree": 17
+   "degree": 18
   },
   {
    "id": "30_Entities/Places/สหราชอาณาจักร",
@@ -39977,6 +40130,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Places/อาเซอร์ไบจาน",
+   "title": "อาเซอร์ไบจาน",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "path": "30_Entities/Places/อาเซอร์ไบจาน.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Places/อำนาจเจริญ",
    "title": "อำนาจเจริญ",
    "kind": "entity",
@@ -41691,7 +41861,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 11 — โรงพยาบาล Greiz Ronneburg ในเยอรมนีถูกโจมตีเรียกค่าไถ่ ระบบไอทีขัดข้องจนต้องระงับห้องฉุกเฉินชั่วคราว 20261117 cyber 04 — Quantum Systems ผู้ผลิตโดรนทหารเยอรมนียืนยันถูกโจมตีไซเบอร์ สื่อรายงานกองทัพระงับใช้โดรนชั่วคราว 20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.…",
    "path": "30_Entities/Places/เยอรมนี.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Places/เรือนจำกลางคลองเปรม เขตจตุจักร กรุงเทพมหานคร",
@@ -43054,6 +43224,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Access Now",
+   "title": "Access Now",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "path": "30_Entities/Units/Access Now.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/AhnLab",
    "title": "AhnLab",
    "kind": "entity",
@@ -43136,6 +43323,23 @@
    "tags": [],
    "excerpt": "20261123 cyber 08 — นักวิจัยสาธิตไฟล์อัปโหลดที่ประดิษฐ์ขึ้นเจาะช่องโหว่ Ghostscript หลุดแซนด์บ็อกซ์และสั่งรันคำสั่งบนเซิร์ฟเวอร์ผ่านแอปยอดนิยมราว 10 ตัว รวมถึงปลั๊กอิน WordPress และเว็บเมล Roundcube",
    "path": "30_Entities/Units/Artifex.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Baldur Security",
+   "title": "Baldur Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
+   "path": "30_Entities/Units/Baldur Security.md",
    "degree": 1
   },
   {
@@ -43258,6 +43462,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/BSI เยอรมนี",
+   "title": "BSI เยอรมนี",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 03 — ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA 2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
+   "path": "30_Entities/Units/BSI เยอรมนี.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/CERT-EU",
    "title": "CERT-EU",
    "kind": "entity",
@@ -43340,7 +43561,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
    "path": "30_Entities/Units/CISA.md",
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "30_Entities/Units/Cisco Talos",
@@ -43357,6 +43578,23 @@
    "tags": [],
    "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน",
    "path": "30_Entities/Units/Cisco Talos.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Citizen Lab",
+   "title": "Citizen Lab",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "path": "30_Entities/Units/Citizen Lab.md",
    "degree": 1
   },
   {
@@ -43717,6 +43955,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/GitHub",
+   "title": "GitHub",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+   "path": "30_Entities/Units/GitHub.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/GL.iNet",
    "title": "GL.iNet",
    "kind": "entity",
@@ -43853,6 +44108,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Hugging Face",
+   "title": "Hugging Face",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+   "path": "30_Entities/Units/Hugging Face.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Huntress",
    "title": "Huntress",
    "kind": "entity",
@@ -43935,6 +44207,40 @@
    "tags": [],
    "excerpt": "20261201 cyber 06 — Jagex ผู้พัฒนา RuneScape แจ้งผู้เล่นให้เปลี่ยนรหัสผ่านหลังระบบถูกเจาะ อีเมล ข้อมูลโทเค็นยืนยันตัวตน และรหัสผ่านแบบแฮชอาจรั่ว เตือนระวังฟิชชิง",
    "path": "30_Entities/Units/Jagex.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/JERA",
+   "title": "JERA",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 06 — JERA บริษัทผลิตไฟฟ้าใหญ่สุดของญี่ปุ่นยืนยันถูกเจาะระบบและข้อมูลถูกขโมย ระบุการผลิตและจ่ายไฟไม่กระทบ",
+   "path": "30_Entities/Units/JERA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/JFrog",
+   "title": "JFrog",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+   "path": "30_Entities/Units/JFrog.md",
    "degree": 1
   },
   {
@@ -44103,9 +44409,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261122 cyber 07 — นักวิจัยสาธิตหน้าเว็บอันตรายหน้าเดียวดึงบทสนทนาส่วนตัวและความจำของผู้ช่วย AI Meta Muse ออกไปได้โดยไม่ขึ้นคำขออนุญาต ก่อนต่อยอดยึดเครื่องคลาวด์ของผู้ใช้ บริษัทวิจัยระบุแก้ไขแล้ว",
+   "excerpt": "20261122 cyber 07 — นักวิจัยสาธิตหน้าเว็บอันตรายหน้าเดียวดึงบทสนทนาส่วนตัวและความจำของผู้ช่วย AI Meta Muse ออกไปได้โดยไม่ขึ้นคำขออนุญาต ก่อนต่อยอดยึดเครื่องคลาวด์ของผู้ใช้ บริษัทวิจัยระบุแก้ไขแล้ว 20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
    "path": "30_Entities/Units/NebuSec.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/NGA",
@@ -44394,6 +44700,23 @@
    "tags": [],
    "excerpt": "20261119 cyber 15 — แพ็กเกจ agent framework ของ Microsoft บน PyPI ถูกฝังโค้ดขโมยข้อมูลรับรองคลาวด์ในรุ่น 1.26.1 และ 1.26.2 ทำงานทุกครั้งที่เปิด Python",
    "path": "30_Entities/Units/PyPI.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Qurium",
+   "title": "Qurium",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "path": "30_Entities/Units/Qurium.md",
    "degree": 1
   },
   {
@@ -44717,7 +45040,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 59
+   "degree": 62
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -44904,6 +45227,23 @@
    "tags": [],
    "excerpt": "20261121 cyber 13 — WhatsApp แก้ 3 ช่องโหว่ หนึ่งในนั้นบนแอป Android (CVE 2026 23871) ถูกสงสัยว่ามิจฉาชีพใช้ทำให้ข้อความหลอกลวงดูน่าเชื่อและเผยที่อยู่ IP ของเหยื่อ แนะอัปเดตเป็น 2.26.17.4 ขึ้นไป",
    "path": "30_Entities/Units/WhatsApp (Meta).md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/WhatsApp",
+   "title": "WhatsApp",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 07 — WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
+   "path": "30_Entities/Units/WhatsApp.md",
    "degree": 1
   },
   {
@@ -62108,7 +62448,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 297
+   "degree": 306
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -91711,6 +92051,101 @@
    "label": "เกิดที่"
   },
   {
+   "source": "20_Cases/20261202-cyber-01",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-02",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-03",
+   "target": "30_Entities/Units/BSI เยอรมนี",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-03",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-03",
+   "target": "30_Entities/Places/เยอรมนี",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-04",
+   "target": "30_Entities/Units/CISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-04",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-05",
+   "target": "30_Entities/Units/NebuSec",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-05",
+   "target": "30_Entities/Units/Baldur Security",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-06",
+   "target": "30_Entities/Units/JERA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-06",
+   "target": "30_Entities/Places/ญี่ปุ่น",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-07",
+   "target": "30_Entities/Units/WhatsApp",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-08",
+   "target": "30_Entities/Units/JFrog",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-08",
+   "target": "30_Entities/Units/Hugging Face",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-08",
+   "target": "30_Entities/Units/GitHub",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-09",
+   "target": "30_Entities/Units/Access Now",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-09",
+   "target": "30_Entities/Units/Citizen Lab",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-09",
+   "target": "30_Entities/Units/Qurium",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-09",
+   "target": "30_Entities/Places/อาเซอร์ไบจาน",
+   "label": "เกิดที่"
+  },
+  {
    "source": "20_Cases/20261022-gamble-sattahip-resort",
    "target": "30_Entities/สถานที่/สัตหีบ",
    "label": "เกิดที่"
@@ -101738,6 +102173,51 @@
   {
    "source": "20_Cases/20261201-violent-02",
    "target": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-01",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-02",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261202-cyber-09",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   }
  ]
