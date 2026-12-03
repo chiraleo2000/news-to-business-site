@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-cyber-01",
+ "title": "ThaiCERT เตือนแคมเปญ TrojanPony ปล่อยส่วนเสริม AI ปลอมผ่าน GitHub แฝงมัลแวร์ MopsStealer ขโมยรหัสผ่านบนเครื่อง Windows",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/AIR Research Lab",
+   "target_title": "AIR Research Lab",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-01.svg"
+}

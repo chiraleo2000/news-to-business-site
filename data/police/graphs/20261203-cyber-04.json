@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-cyber-04",
+ "title": "Foxconn ยืนยันถูกเจาะระบบ หลังกลุ่ม WhiteArmor อ้างขโมยข้อมูล 55 GB เรียกค่าไถ่ 15 ล้านดอลลาร์",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Foxconn",
+   "target_title": "Foxconn",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ไต้หวัน",
+   "target_title": "ไต้หวัน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-04.svg"
+}

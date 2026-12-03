@@ -1,0 +1,34 @@
+{
+ "case_id": "20261203-cyber-02",
+ "title": "ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ESET",
+   "target_title": "ESET",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/โรมาเนีย",
+   "target_title": "โรมาเนีย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอาหรับเอมิเรตส์",
+   "target_title": "สหรัฐอาหรับเอมิเรตส์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-02.svg"
+}

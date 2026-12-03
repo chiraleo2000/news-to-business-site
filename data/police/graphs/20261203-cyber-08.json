@@ -1,0 +1,40 @@
+{
+ "case_id": "20261203-cyber-08",
+ "title": "Unit 42 เผยกลุ่มสนับสนุนอิหร่าน TGR-STA-1128 ยกระดับโจมตีระบบควบคุมอุตสาหกรรมที่เปิดสู่อินเทอร์เน็ต ภาคน้ำและพลังงานสหรัฐ-อังกฤษ",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Palo Alto Networks Unit 42",
+   "target_title": "Palo Alto Networks Unit 42",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/DomainTools",
+   "target_title": "DomainTools",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหราชอาณาจักร",
+   "target_title": "สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-08.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-cyber-06",
+ "title": "กลุ่ม Redwire อ้างเจาะข้อมูล LifeStance แพลตฟอร์มโทรเวชด้านสุขภาพจิต 2.1 ล้านราย ส่งอีเมลกดดันถึงผู้ป่วยโดยตรง",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/LifeStance Health",
+   "target_title": "LifeStance Health",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-06.svg"
+}

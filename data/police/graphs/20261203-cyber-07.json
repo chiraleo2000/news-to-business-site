@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-cyber-07",
+ "title": "FBI เตือนสตาร์ทอัพสหรัฐ มิจฉาชีพแอบอ้างเป็นนักลงทุนร่วมทุนยุโรป หลอกให้พิสูจน์เงินด้วยกุญแจส่วนตัวคริปโต",
+ "generated_at": "2026-12-03T06:09:49.382Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/FBI",
+   "target_title": "FBI",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-cyber-07.svg"
+}
