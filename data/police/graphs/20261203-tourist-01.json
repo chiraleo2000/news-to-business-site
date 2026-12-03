@@ -1,0 +1,58 @@
+{
+ "case_id": "20261203-tourist-01",
+ "title": "ตำรวจท่องเที่ยวค้นคอนโดฯ ห้วยขวาง พบชาวเวียดนาม 23 รายถูกกล่าวหาทำงานตลาดเว็บพนันออนไลน์โดยไม่มีใบอนุญาตทำงาน",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทท.1",
+   "target_title": "บก.ทท.1",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตห้วยขวาง กรุงเทพมหานคร",
+   "target_title": "เขตห้วยขวาง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.สุรพงษ์ ไทยประเสริฐ ผบก.ทท.1",
+   "target_title": "พล.ต.ต.สุรพงษ์ ไทยประเสริฐ ผบก.ทท.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สุรพงษ์ ไทยประเสริฐ",
+   "target_title": "สุรพงษ์ ไทยประเสริฐ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ภูมิ มั่นเมือง",
+   "target_title": "ภูมิ มั่นเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-tourist-01.svg"
+}

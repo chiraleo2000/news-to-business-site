@@ -1,0 +1,40 @@
+{
+ "case_id": "20261203-econ-03",
+ "title": "ปปง. แถลงผลประชุมคณะกรรมการธุรกรรม 12/2569 ยึด-อายัด 12 รายคดีราว 51 ล้านบาท รวมทรัพย์ JKN 39 รายการ และขยายผลเว็บพนัน Fbc189",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ปปง.",
+   "target_title": "ปปง.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายเว็บพนันออนไลน์ Fbc189",
+   "target_title": "เครือข่ายเว็บพนันออนไลน์ Fbc189",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/Fbc189",
+   "target_title": "Fbc189",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-econ-03.svg"
+}

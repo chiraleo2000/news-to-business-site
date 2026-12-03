@@ -1,0 +1,58 @@
+{
+ "case_id": "20261203-tourist-02",
+ "title": "ตำรวจท่องเที่ยวเกาะพะงันจับชายตุรกีที่เดินขอเงินนักท่องเที่ยว พบอยู่เกินกำหนด 2,440 วัน",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทท.3",
+   "target_title": "บก.ทท.3",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เกาะพะงัน",
+   "target_title": "สภ.เกาะพะงัน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เกาะพะงัน จ.สุราษฎร์ธานี",
+   "target_title": "อ.เกาะพะงัน จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.ณรภณ วัฒนะกรทวี ผกก.2 บก.ทท.3",
+   "target_title": "พ.ต.อ.ณรภณ วัฒนะกรทวี ผกก.2 บก.ทท.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ณรภณ วัฒนะกรทวี",
+   "target_title": "ณรภณ วัฒนะกรทวี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/วินิจ บุญชิต",
+   "target_title": "วินิจ บุญชิต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/พงษ์สยาม มีขันทอง",
+   "target_title": "พงษ์สยาม มีขันทอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-tourist-02.svg"
+}

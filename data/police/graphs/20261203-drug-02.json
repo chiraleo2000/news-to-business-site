@@ -1,0 +1,64 @@
+{
+ "case_id": "20261203-drug-02",
+ "title": "สืบนครบาล 1 จับ \"เล็ก คลองโยง\" ที่พุทธมณฑล ยึดยาบ้า 390,000 เม็ดและปืนพก เตรียมประสาน ป.ป.ส. ยึดทรัพย์",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.1",
+   "target_title": "กก.สส.บก.น.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.พุทธมณฑล จ.นครปฐม",
+   "target_title": "อ.พุทธมณฑล จ.นครปฐม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "target_title": "พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/ชรินนทร์ (เล็ก)",
+   "target_title": "ชรินนทร์ (เล็ก)",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/สยาม บุญสม",
+   "target_title": "สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธีรเดช ธรรมสุธีร์",
+   "target_title": "ธีรเดช ธรรมสุธีร์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/เล็ก คลองโยง",
+   "target_title": "เล็ก คลองโยง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-drug-02.svg"
+}

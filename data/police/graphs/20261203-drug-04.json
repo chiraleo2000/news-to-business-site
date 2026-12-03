@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-drug-04",
+ "title": "สน.บางขุนเทียนจับชายอายุ 41 ปีที่คอนโดฯ บางหว้า ถูกกล่าวหาแบ่งบรรจุไอซ์ส่งลูกค้าผ่านไรเดอร์ ได้ค่าจ้างวันละ 500 บาท",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.บางขุนเทียน",
+   "target_title": "สน.บางขุนเทียน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงบางหว้า เขตภาษีเจริญ",
+   "target_title": "แขวงบางหว้า เขตภาษีเจริญ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-drug-04.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-public-01",
+ "title": "ปะทะที่บันนังสตา ยะลา ผู้ก่อเหตุรุนแรงที่มีหมายจับปี 2562 เสียชีวิต 1 ราย เจ้าหน้าที่บาดเจ็บ 2 นาย ยึดปืนพก",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/กอ.รมน.ภาค 4 ส่วนหน้า",
+   "target_title": "กอ.รมน.ภาค 4 ส่วนหน้า",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บันนังสตา จ.ยะลา",
+   "target_title": "อ.บันนังสตา จ.ยะลา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "target_title": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-public-01.svg"
+}

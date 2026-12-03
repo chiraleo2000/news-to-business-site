@@ -1,0 +1,46 @@
+{
+ "case_id": "20261203-drug-05",
+ "title": "อดีตแอร์โฮสเตสที่พ้นข้อกล่าวหาคดียาเสพติดในออสเตรเลีย รับรถยนต์และโน้ตบุ๊กคืนที่ บช.น. หลังตำรวจไทยตรวจแล้วไม่พบสิ่งผิดกฎหมาย",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ศอ.ปส.บช.น.",
+   "target_title": "ศอ.ปส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กองพิสูจน์หลักฐานกลาง",
+   "target_title": "กองพิสูจน์หลักฐานกลาง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าอากาศยานสุวรรณภูมิ",
+   "target_title": "ท่าอากาศยานสุวรรณภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "target_title": "พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธีรเดช ธรรมสุธีร์",
+   "target_title": "ธีรเดช ธรรมสุธีร์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-drug-05.svg"
+}

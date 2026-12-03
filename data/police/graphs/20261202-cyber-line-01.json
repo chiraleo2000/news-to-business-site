@@ -1,0 +1,40 @@
+{
+ "case_id": "20261202-cyber-line-01",
+ "title": "บก.ปอท. จับหญิงอายุ 24 ปีที่สถานีขนส่งจตุจักร ตามหมายจับศาลจังหวัดนครปฐม ข้อหาฉ้อโกงทางคอมพิวเตอร์ ถูกกล่าวหาพาคนข้ามแดนไปสแกนใบหน้าโอนเงินออกจากบัญชีม้า ความเสียหายหลอกลงทุนเทรดทองกว่า 6 ล้านบาท",
+ "generated_at": "2026-12-03T02:17:32.621Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปอท.",
+   "target_title": "บก.ปอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนครปฐม",
+   "target_title": "ศาลจังหวัดนครปฐม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สถานีขนส่งผู้โดยสาร เขตจตุจักร กรุงเทพมหานคร",
+   "target_title": "สถานีขนส่งผู้โดยสาร เขตจตุจักร กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-cyber-line-01.svg"
+}

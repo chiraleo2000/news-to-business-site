@@ -1,0 +1,46 @@
+{
+ "case_id": "20261203-property-02",
+ "title": "ตำรวจท่ามะกาตรวจร้านรับซื้อของเก่าตามหาพระพุทธรูปทองเหลืองกว่า 20 องค์และระฆัง 8 ลูกที่ถูกลักและชำแหละบนเขาตะพั้น กาญจนบุรี",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ท่ามะกา",
+   "target_title": "สภ.ท่ามะกา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.กาญจนบุรี",
+   "target_title": "ภ.จว.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขาตะพั้น อ.ท่ามะกา จ.กาญจนบุรี",
+   "target_title": "เขาตะพั้น อ.ท่ามะกา จ.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.พศวีร์ เรื่องภู่ ผบก.ภ.จว.กาญจนบุรี",
+   "target_title": "พล.ต.ต.พศวีร์ เรื่องภู่ ผบก.ภ.จว.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/พศวีร์ เรื่องภู่",
+   "target_title": "พศวีร์ เรื่องภู่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-property-02.svg"
+}

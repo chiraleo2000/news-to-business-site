@@ -1,0 +1,40 @@
+{
+ "case_id": "20261203-violent-02",
+ "title": "สภ.ภูพิงคราชนิเวศน์ควบคุมตัวไกด์อายุ 26 ปี หลังคนขับรถรับส่งผ่านแอปถูกแทงเสียชีวิตที่ลานจอดรถห้างในเชียงใหม่ ปมค่าโดยสาร",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ภูพิงคราชนิเวศน์",
+   "target_title": "สภ.ภูพิงคราชนิเวศน์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมือง จ.เชียงใหม่",
+   "target_title": "อ.เมือง จ.เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.สิโณทัย ลิลิตธรรม ผกก.สภ.ภูพิงคราชนิเวศน์",
+   "target_title": "พ.ต.อ.สิโณทัย ลิลิตธรรม ผกก.สภ.ภูพิงคราชนิเวศน์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/สิโณทัย ลิลิตธรรม",
+   "target_title": "สิโณทัย ลิลิตธรรม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-violent-02.svg"
+}

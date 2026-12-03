@@ -1,0 +1,40 @@
+{
+ "case_id": "20261202-tourist-line-01",
+ "title": "ตม.เชียงแสนร่วม นรข.เชียงราย จับชายชาวจีน 4 ราย ริมแม่น้ำโขง บ้านสบคำ อ.เชียงแสน พบ 3 รายอยู่เกินกำหนด 809–860 วัน อีก 1 รายไม่มีหนังสือเดินทาง",
+ "generated_at": "2026-12-03T02:17:32.621Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.5",
+   "target_title": "ตม.5",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ด่าน ตม.เชียงแสน",
+   "target_title": "ด่าน ตม.เชียงแสน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/นรข.",
+   "target_title": "นรข.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บ้านสบคำ ต.เวียง อ.เชียงแสน จ.เชียงราย",
+   "target_title": "บ้านสบคำ ต.เวียง อ.เชียงแสน จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-tourist-line-01.svg"
+}

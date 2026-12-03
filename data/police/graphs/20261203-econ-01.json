@@ -1,0 +1,58 @@
+{
+ "case_id": "20261203-econ-01",
+ "title": "DSI ค้นร้านตู้คีบตุ๊กตาและบริษัทในนนทบุรีตามเรื่องสืบสวน 127/2569 ระบุ พิมพิมล-สามี ยอมรับเป็นนอมินี เงินมูลนิธิเหลือราว 50 ล้านบาท",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนนทบุรี",
+   "target_title": "ศาลจังหวัดนนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สถาบันนิติวิทยาศาสตร์",
+   "target_title": "สถาบันนิติวิทยาศาสตร์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ตำบลบางกระสอ นนทบุรี",
+   "target_title": "ตำบลบางกระสอ นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ร.ต.อ.วิษณุ ฉิมตระกูล รองอธิบดี DSI",
+   "target_title": "ร.ต.อ.วิษณุ ฉิมตระกูล รองอธิบดี DSI",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/วิษณุ ฉิมตระกูล",
+   "target_title": "วิษณุ ฉิมตระกูล",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261201-econ-01",
+   "target_title": "ทนายตั้มส่งหลักฐานบัญชีรายที่ 2 ให้ DSI ขณะคนบันเทิงหลายรายเข้าชี้แจงเส้นเงินโอนเกี่ยวกับกัน จอมพลัง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-econ-01.svg"
+}

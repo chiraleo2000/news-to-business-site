@@ -1,0 +1,46 @@
+{
+ "case_id": "20261203-drug-03",
+ "title": "ภ.จว.กาฬสินธุ์ ซุ่มจับ 2 ผู้ต้องหาขี่จักรยานยนต์ขนยาบ้า 102,000 เม็ดบริเวณสะพานเทพสุดา",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.กาฬสินธุ์",
+   "target_title": "ภ.จว.กาฬสินธุ์",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.สหัสขันธ์",
+   "target_title": "สภ.สหัสขันธ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สะพานเทพสุดา จ.กาฬสินธุ์",
+   "target_title": "สะพานเทพสุดา จ.กาฬสินธุ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ทรงพล บริบาลประสิทธิ์ ผบก.ภ.จว.กาฬสินธุ์",
+   "target_title": "พล.ต.ต.ทรงพล บริบาลประสิทธิ์ ผบก.ภ.จว.กาฬสินธุ์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/ทรงพล บริบาลประสิทธิ์",
+   "target_title": "ทรงพล บริบาลประสิทธิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-drug-03.svg"
+}

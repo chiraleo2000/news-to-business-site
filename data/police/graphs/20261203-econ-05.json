@@ -1,0 +1,40 @@
+{
+ "case_id": "20261203-econ-05",
+ "title": "กองปราบปรามจับอดีตพนักงานบัญชีที่บึงกุ่ม ตามหมายจับศาลจังหวัดภูเก็ต 3 หมาย ถูกกล่าวหาปลอมลายมือชื่อถอนเงินนายจ้างราว 5 ล้านบาท",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดภูเก็ต",
+   "target_title": "ศาลจังหวัดภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองภูเก็ต",
+   "target_title": "สภ.เมืองภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตบึงกุ่ม กรุงเทพมหานคร",
+   "target_title": "เขตบึงกุ่ม กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-econ-05.svg"
+}

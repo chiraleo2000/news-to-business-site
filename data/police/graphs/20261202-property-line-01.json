@@ -1,0 +1,28 @@
+{
+ "case_id": "20261202-property-line-01",
+ "title": "สภ.รัตนาธิเบศร์จับชายอายุ 34 ปีที่คอนโดฯ ย่านงามวงศ์วาน-แคราย นนทบุรี ตามหมายจับข้อหายักยอกทรัพย์ คดีรับฝากขายการ์ดเกมแล้วคืนเงินผู้เสียหายเพียงบางส่วน",
+ "generated_at": "2026-12-03T02:17:32.621Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.รัตนาธิเบศร์",
+   "target_title": "สภ.รัตนาธิเบศร์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางกระสอ อ.เมืองนนทบุรี จ.นนทบุรี",
+   "target_title": "ต.บางกระสอ อ.เมืองนนทบุรี จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261202-property-line-01.svg"
+}

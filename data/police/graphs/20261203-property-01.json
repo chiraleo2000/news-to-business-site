@@ -1,0 +1,28 @@
+{
+ "case_id": "20261203-property-01",
+ "title": "คนร้ายตัดไฟแล้วงัดหน้าต่างบ้านใน อ.หนองหาน อุดรธานี ยกตู้เซฟที่มีสร้อยทองและพระเครื่องรวมราว 5 แสนบาท",
+ "generated_at": "2026-12-03T01:47:06.196Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.หนองหาน",
+   "target_title": "สภ.หนองหาน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.หนองหาน จ.อุดรธานี",
+   "target_title": "อ.หนองหาน จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261203-property-01.svg"
+}
