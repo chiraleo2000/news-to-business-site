@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:45:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 10,
+    "by_topic": {
+      "ai_trends": 2,
+      "tech_trends": 3,
+      "thailand": 2,
+      "global": 3
+    },
+    "by_source_category": {
+      "thai": 3,
+      "international": 6,
+      "research": 1,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 2,
+      "medium": 6,
+      "low": 2
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "Google DeepMind อ้างพิสูจน์ Cohen-Lenstra กรณี 5-torsion ด้วยเอเจนต์ Gemini 4",
+      "impact_summary": "หากผ่านการตรวจสอบ จะเป็นหมุดหมายสำคัญที่ AI เอเจนต์แก้ปัญหาทฤษฎีจำนวนที่ค้างมานาน แต่ยังเป็นเพียงพรีปรินต์ที่ยังไม่ผ่าน peer review",
+      "urgency": "high",
+      "article_id": "20261204-b3-01"
+    },
+    {
+      "title": "คำเตือนของ NSA เรื่องการเข้ารหัสยุคหลังควอนตัม: AI เร่งเส้นตายการเปลี่ยนผ่านจริงหรือ",
+      "impact_summary": "ครั้งแรกที่ภาครัฐและ AI lab รายใหญ่ประสานเตือนเรื่องผลคณิตศาสตร์จาก AI ที่กระทบการเข้ารหัส เร่งกรอบเวลาย้ายสู่ PQC",
+      "urgency": "high",
+      "article_id": "20261204-b2-01"
+    },
+    {
+      "title": "เมื่อ AI เก่งเกินต้าน จนระบบรหัสลับธนาคารสะท้าน",
+      "impact_summary": "ความก้าวหน้าด้านคณิตศาสตร์ของ AI เร่งให้ภาคการเงินและรัฐต้องวางแผนย้ายสู่การเข้ารหัสแบบ post-quantum เร็วขึ้น แม้ยังไม่มีภัยเฉียบพลัน",
+      "urgency": "medium",
+      "article_id": "20261204-b1-01"
+    },
+    {
+      "title": "“เบอร์นี แซนเดอร์ส” ชี้ AI เป็นภัยฉุกเฉินระดับชาติ จี้สหรัฐเบรกพัฒนา AI ขั้นสูง",
+      "impact_summary": "เสียงเรียกร้องให้ชะลอ AI ขั้นสูงในวุฒิสภาสหรัฐเพิ่มแรงกดดันทางนโยบาย แม้รัฐบาลยังไม่ตอบรับ",
+      "urgency": "medium",
+      "article_id": "20261204-b1-03"
+    },
+    {
+      "title": "Nvidia เปิดตัว Nemotron 4 Super และโมเดล open-weight ชุดใหม่ที่ GTC Washington",
+      "impact_summary": "Nvidia ผลักดัน open-weight frontier model เพื่อให้องค์กรรันโมเดลเองบน GPU ของตน ท่ามกลางการคุมส่งออก",
+      "urgency": "medium",
+      "article_id": "20261204-b2-02"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261204-b1-01",
+      "slug": "thaipbs-ai-math-breakthrough-shakes-bank-encryption",
+      "title": "When AI gets too good: advanced math result rattles bank-grade encryption",
+      "title_th": "เมื่อ AI เก่งเกินต้าน จนระบบรหัสลับธนาคารสะท้าน",
+      "topic_group": "thailand",
+      "source_name": "Thai PBS Tech",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "Thai PBS รายงานจาก AFP ว่า Anthropic เปิดเผยว่าระบบ AI รุ่นใหม่ของบริษัทสามารถไขโจทย์คณิตศาสตร์ขั้นสูงที่เป็นหัวใจของระบบเข้ารหัสสมัยใหม่ได้ ทำให้ผู้เชี่ยวชาญด้านความปลอดภัยไซเบอร์ทั่วโลกกังวลต่อระบบเข้ารหัส RSA ที่ปกป้องธุรกรรมธนาคาร อีเมล และเครือข่ายองค์กร อย่างไรก็ตาม ศาสตราจารย์ Toby Murray จากมหาวิทยาลัย Melbourne ยืนยันว่าเป็นเพียงผลเชิงทฤษฎีและยังไม่ใช่ภัยคุกคามทันที เพราะการนำไปใช้จริงต้องอาศัยควอนตัมคอมพิวเตอร์ที่ทรงพลังซึ่งยังสร้างไม่ได้ โดยคาดว่าจะแพร่หลายราวปี 2578 ขณะที่ NSA ของสหรัฐฯ เตือนให้องค์กรเร่งย้ายไปใช้การเข้ารหัสแบบ post-quantum ผู้เชี่ยวชาญแนะนำแนวทาง cryptographic agility คือใช้การเข้ารหัสหลายแบบควบคู่กัน ส่วน Anthropic เลื่อนการฝึกโมเดลรุ่นใหม่ออกไปอย่างน้อย 6 สัปดาห์เพื่อเสริมความปลอดภัย ผู้ใช้ทั่วไปควรอัปเดตแอปและเปิดการยืนยันตัวตนสองชั้น",
+      "source_url": "https://www.thaipbs.or.th/sciandtech/tech/573709",
+      "tech_impact": "ความก้าวหน้าด้านคณิตศาสตร์ของ AI เร่งให้ภาคการเงินและรัฐต้องวางแผนย้ายสู่การเข้ารหัสแบบ post-quantum เร็วขึ้น แม้ยังไม่มีภัยเฉียบพลัน",
+      "tags": [
+        "encryption",
+        "post-quantum",
+        "anthropic",
+        "nsa",
+        "cybersecurity"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "cryptography",
+        "quantum"
+      ],
+      "actions_developer": [
+        "ตรวจนับการใช้ RSA/ECC ในระบบและเตรียมสถาปัตยกรรมแบบ cryptographic agility",
+        "ทดลองไลบรารี post-quantum cryptography (PQC) ในสภาพแวดล้อมทดสอบ"
+      ],
+      "actions_business": [
+        "ทำ inventory ของระบบเข้ารหัสและกำหนดแผนย้ายไป PQC โดยให้ความสำคัญกับข้อมูลระยะยาว",
+        "ประเมินความเสี่ยงกับผู้ให้บริการคลาวด์และธนาคารคู่ค้าเรื่องกำหนดการอัปเกรด"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "OpenAI",
+          "NSA",
+          "University of Melbourne",
+          "Brown University",
+          "Thai PBS"
+        ],
+        "people": [
+          "Toby Murray",
+          "Mark Chen",
+          "Scott Aaronson",
+          "Jeffrey Hoffstein",
+          "Evgeny Dodis"
+        ],
+        "products": [
+          "RSA"
+        ],
+        "places": [
+          "สหรัฐอเมริกา",
+          "เยอรมนี"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b1-02",
+      "slug": "real-smart-first-thai-listed-iso-42001-ai-management",
+      "title": "Real Smart becomes first Thai listed tech company certified to ISO/IEC 42001:2023 AI management standard",
+      "title_th": "“เรียล สมาร์ท” ประกาศความเป็นผู้นำระบบบริหารจัดการ AI ตามมาตรฐาน ISO/IEC42001:2023",
+      "topic_group": "thailand",
+      "source_name": "Manager Online Cyber",
+      "category": "Thai",
+      "urgency": "low",
+      "content": "บริษัท เรียล สมาร์ท จำกัด (มหาชน) ประกาศได้รับใบรับรองมาตรฐาน ISO/IEC 42001:2023 ซึ่งเป็นมาตรฐานสากลด้านระบบการจัดการปัญญาประดิษฐ์ (AIMS) จาก SGS (ประเทศไทย) โดยระบุว่าเป็นบริษัทมหาชนด้านเทคโนโลยีรายแรกของไทยที่ได้รับการรับรองนี้ ภูกิจ ดิศธรานนท์ ซีอีโอ กล่าวว่ามาตรฐานช่วยให้การพัฒนาและใช้ AI มีธรรมาภิบาล โปร่งใส ปลอดภัย และรับผิดชอบต่อสังคม บริษัทพร้อมให้คำปรึกษาองค์กรไทยตั้งแต่การประเมินความพร้อม AI การออกแบบระบบบริหารจัดการ การอบรมบุคลากร ไปจนถึงการเตรียมรับรองมาตรฐาน เรียล สมาร์ท จดทะเบียนในตลาด Live Exchange เมื่อปี 2568 ให้บริการกว่า 30 อุตสาหกรรม มีนวัตกรรมที่จดลิขสิทธิ์ 14 รายการ และถือใบรับรอง ISO อีกหลายฉบับ เหตุการณ์นี้สะท้อนว่าธรรมาภิบาล AI เริ่มเป็นข้อได้เปรียบในการแข่งขันของผู้ให้บริการ AI ในไทย",
+      "source_url": "https://mgronline.com/onlinesection/detail/9690000114946",
+      "tech_impact": "ใบรับรอง ISO/IEC 42001 เริ่มเป็นเกณฑ์ความน่าเชื่อถือของผู้ให้บริการ AI ในไทย โดยเฉพาะงานภาครัฐและองค์กรขนาดใหญ่",
+      "tags": [
+        "iso-42001",
+        "ai-governance",
+        "thailand",
+        "sgs",
+        "certification"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-governance",
+        "standards"
+      ],
+      "actions_developer": [
+        "ศึกษาข้อกำหนด ISO/IEC 42001 เพื่อออกแบบกระบวนการพัฒนาและกำกับดูแลโมเดล",
+        "จัดทำเอกสาร risk assessment และ model lifecycle ให้สอดคล้องกับมาตรฐาน"
+      ],
+      "actions_business": [
+        "ใช้ ISO/IEC 42001 เป็นเกณฑ์คัดเลือกผู้ให้บริการ AI",
+        "วางแผนประเมินความพร้อม (AI readiness) ก่อนขอรับรองมาตรฐานในองค์กร"
+      ],
+      "entities": {
+        "organizations": [
+          "Real Smart",
+          "SGS (Thailand)",
+          "Live Exchange"
+        ],
+        "people": [
+          "ภูกิจ ดิศธรานนท์",
+          "มนตรี ตั้งเติมสิริกุล"
+        ],
+        "products": [
+          "ISO/IEC 42001:2023"
+        ],
+        "places": [
+          "ไทย"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b1-03",
+      "slug": "bernie-sanders-ai-national-emergency-pause-superintelligence",
+      "title": "Bernie Sanders calls AI a 'national emergency', urges pause on advanced AI and a ban on superintelligence",
+      "title_th": "“เบอร์นี แซนเดอร์ส” ชี้ AI เป็นภัยฉุกเฉินระดับชาติ จี้สหรัฐเบรกพัฒนา AI ขั้นสูง",
+      "topic_group": "global",
+      "source_name": "LINE TODAY (ref. The Guardian)",
+      "category": "Thai",
+      "urgency": "medium",
+      "content": "เบอร์นี แซนเดอร์ส วุฒิสมาชิกสหรัฐจากรัฐเวอร์มอนต์ กล่าวปราศรัยในวุฒิสภาเมื่อวันที่ 2 ธันวาคม ระบุว่า AI เป็น “ภาวะฉุกเฉินระดับชาติ” พร้อมเรียกร้องให้ระงับการพัฒนาระบบ AI ขั้นสูงชั่วคราวและห้ามพัฒนา Superintelligence โดยให้เหตุผลว่าเทคโนโลยีนี้เป็นภัยคุกคามที่ไม่เคยมีมาก่อนต่อเศรษฐกิจ สังคม และอนาคตมนุษยชาติ เขาตั้งข้อสงสัยว่าบริษัท AI และมหาเศรษฐีจะยอมกำกับดูแลตนเองโดยสมัครใจหรือไม่ และเคยเสนอให้หยุดสร้างศูนย์ข้อมูลชั่วคราวรวมถึงให้สหรัฐร่วมมือกับจีนวางกรอบความปลอดภัย AI ระดับโลก ขณะที่รัฐบาลทรัมป์ยังไม่ตอบสนองต่อข้อเรียกร้องดังกล่าว เพราะการลงทุนด้าน AI ขนาดใหญ่เป็นแรงขับเคลื่อนสำคัญของเศรษฐกิจสหรัฐ ประเด็นนี้ชี้ว่าการถกเถียงเรื่องการกำกับดูแล AI ในสภาคองเกรสร้อนแรงขึ้น และอาจกระทบบริษัทที่พึ่งพาตลาดสหรัฐ",
+      "source_url": "https://today.line.me/th/v3/article/LXo8oJz",
+      "tech_impact": "เสียงเรียกร้องให้ชะลอ AI ขั้นสูงในวุฒิสภาสหรัฐเพิ่มแรงกดดันทางนโยบาย แม้รัฐบาลยังไม่ตอบรับ",
+      "tags": [
+        "ai-regulation",
+        "superintelligence",
+        "us-senate",
+        "data-centers",
+        "policy"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-policy",
+        "regulation",
+        "ai-safety"
+      ],
+      "actions_developer": [
+        "ติดตามร่างกฎหมายและข้อเสนอด้านความปลอดภัย AI ของสหรัฐที่อาจกระทบ frontier model",
+        "เตรียมเอกสาร safety evaluation สำหรับโมเดลที่ให้บริการในสหรัฐ"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงด้านกฎระเบียบหากสหรัฐกำกับ AI ขั้นสูงหรือศูนย์ข้อมูลเข้มขึ้น",
+        "ติดตามท่าทีรัฐบาลสหรัฐต่อการลงทุนศูนย์ข้อมูลในต่างประเทศ"
+      ],
+      "entities": {
+        "organizations": [
+          "US Senate",
+          "The Guardian",
+          "Trump administration"
+        ],
+        "people": [
+          "Bernie Sanders",
+          "Donald Trump"
+        ],
+        "products": [],
+        "places": [
+          "สหรัฐอเมริกา",
+          "เวอร์มอนต์",
+          "จีน"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-01",
+      "slug": "nsa-post-quantum-warning-ai-labs-encryption-cfr",
+      "title": "What the NSA's post-quantum encryption warning really means",
+      "title_th": "คำเตือนของ NSA เรื่องการเข้ารหัสยุคหลังควอนตัม: AI เร่งเส้นตายการเปลี่ยนผ่านจริงหรือ",
+      "topic_group": "global",
+      "source_name": "Council on Foreign Relations",
+      "category": "International",
+      "urgency": "high",
+      "content": "หน่วยงาน NSA ของสหรัฐฯ ออกคำเตือนให้ผู้ดูแลระบบความมั่นคงแห่งชาติเร่งย้ายไปใช้การเข้ารหัสแบบ post-quantum หลังบริษัท AI ระดับแนวหน้าแจ้งรัฐบาลว่าพบผลลัพธ์ทางคณิตศาสตร์ที่กระทบความปลอดภัยของระบบเข้ารหัสบางชนิดที่ใช้อยู่ ต่อมา Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI และ Oracle ออกแถลงการณ์ร่วมสนับสนุนแนวทางนี้ Adam Segal จาก Council on Foreign Relations ชี้ว่าคำเตือนระบุชัดว่ายังไม่ใช่ภัยคุกคามเฉียบพลันวงกว้าง แม้ Elon Musk จะโพสต์ว่าโปรโตคอลเก่าไม่ปลอดภัยและราคา bitcoin ปรับลดลง ระบบอย่าง RSA และ ECC อาจถูกควอนตัมคอมพิวเตอร์ทำลายได้ในห้าถึงสิบปี และ AI อาจทำให้กรอบเวลาเปลี่ยนผ่านสั้นลง องค์กรควรเริ่มตรวจนับระบบเข้ารหัสและวางแผนเปลี่ยนฮาร์ดแวร์กับซอฟต์แวร์ โดยธุรกิจขนาดเล็กที่ดูแลข้อมูลสำคัญเองอาจตามไม่ทัน",
+      "source_url": "https://www.cfr.org/articles/what-the-nsas-post-quantum-encryption-warning-really-means",
+      "tech_impact": "ครั้งแรกที่ภาครัฐและ AI lab รายใหญ่ประสานเตือนเรื่องผลคณิตศาสตร์จาก AI ที่กระทบการเข้ารหัส เร่งกรอบเวลาย้ายสู่ PQC",
+      "tags": [
+        "nsa",
+        "post-quantum",
+        "encryption",
+        "ai-labs",
+        "national-security"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "cryptography",
+        "ai-policy"
+      ],
+      "actions_developer": [
+        "เริ่ม migrate ไปอัลกอริทึม PQC มาตรฐาน (เช่น ML-KEM) ในบริการที่ใช้ TLS/VPN",
+        "ตรวจ dependency ที่ฝัง RSA/ECC แบบ hard-coded และเตรียมสลับอัลกอริทึมได้"
+      ],
+      "actions_business": [
+        "ทำ cryptographic inventory และจัดลำดับความสำคัญของระบบที่เก็บข้อมูลระยะยาว",
+        "สอบถามผู้ให้บริการคลาวด์ถึงแผน PQC เพราะธุรกิจเล็กพึ่งแพลตฟอร์มใหญ่"
+      ],
+      "entities": {
+        "organizations": [
+          "NSA",
+          "Council on Foreign Relations",
+          "Amazon",
+          "Anthropic",
+          "Apple",
+          "Cloudflare",
+          "Google",
+          "Microsoft",
+          "OpenAI",
+          "Oracle",
+          "CISA"
+        ],
+        "people": [
+          "Adam Segal",
+          "Elon Musk"
+        ],
+        "products": [
+          "RSA",
+          "ECC"
+        ],
+        "places": [
+          "สหรัฐอเมริกา",
+          "สหราชอาณาจักร"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-02",
+      "slug": "nvidia-nemotron-4-super-gtc-washington",
+      "title": "Nvidia debuts Nemotron 4 Super and new open models at GTC Washington",
+      "title_th": "Nvidia เปิดตัว Nemotron 4 Super และโมเดล open-weight ชุดใหม่ที่ GTC Washington",
+      "topic_group": "tech-trends",
+      "source_name": "Tom's Hardware",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Nvidia ประกาศโมเดล open-weight ชุดใหม่ที่งาน GTC Washington นำโดย Nemotron 4 Super โมเดลเรือธงที่อ้างว่าสร้างโทเคนได้เร็วขึ้นถึงห้าเท่าพร้อมความแม่นยำระดับ frontier สำหรับงาน agentic การเขียนโค้ด และงานความรู้องค์กร กำหนดเปิดตัวปี 2027 พัฒนาร่วมกับ Nemotron Coalition ที่ตั้งเมื่อเดือนมีนาคม โดยพันธมิตรอย่าง CrowdStrike, Microsoft และ Salesforce รายงานความแม่นยำเพิ่มขึ้นสูงสุด 60% และ inference เร็วขึ้นสามเท่าในงาน post-training นอกจากนี้ยังมีโมเดลตัดสินใจ Nemotron 3.5 โมเดลเฉพาะด้านสุขภาพและรถยนต์ไร้คนขับ และชุดเครื่องมือ Model Risk Bench สำหรับประเมินความเสี่ยง เช่น sycophancy และความปลอดภัยของโค้ด Nvidia ส่งสัญญาณให้ “own your own intelligence” ท่ามกลางการคุมส่งออกชิปและราคาเช่า GPU ในเอเชียที่ลดลง ตัวเลขทั้งหมดยังเป็นคำกล่าวอ้างของบริษัทที่ไม่ได้ผ่านการพิสูจน์อิสระ",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-debuts-new-ai-models-at-gtc-washington-including-nemotron-4-super-and-jev-like-decision-model-own-your-own-intelligence-company-says-in-the-wake-of-heightened-export-controls",
+      "tech_impact": "Nvidia ผลักดัน open-weight frontier model เพื่อให้องค์กรรันโมเดลเองบน GPU ของตน ท่ามกลางการคุมส่งออก",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "open-weight",
+        "gtc",
+        "export-controls"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "open-models",
+        "gpu",
+        "agentic-ai"
+      ],
+      "actions_developer": [
+        "ติดตามการปล่อย Nemotron 3.5 และทดลอง benchmark เทียบโมเดล open อื่น",
+        "ใช้ Model Risk Bench ประเมิน sycophancy และ code security ของโมเดลที่ใช้งาน"
+      ],
+      "actions_business": [
+        "พิจารณากลยุทธ์ self-hosted open-weight model เพื่อลดต้นทุนและความเสี่ยงด้านข้อมูล",
+        "ติดตามผลของการคุมส่งออก GPU ต่อราคาเช่าคลาวด์"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "CrowdStrike",
+          "Microsoft",
+          "Salesforce"
+        ],
+        "people": [
+          "Jensen Huang"
+        ],
+        "products": [
+          "Nemotron 4 Super",
+          "Nemotron 3.5",
+          "Model Risk Bench"
+        ],
+        "places": [
+          "Washington",
+          "เอเชีย"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-03",
+      "slug": "aws-reinvent-ergo-open-weight-model-ai-cost",
+      "title": "AWS: to rein in AI costs, don't seek the cutting edge — Ergo model and Bedrock Gateway",
+      "title_th": "AWS ชู Ergo โมเดล open-weight ราคาประหยัด และ Bedrock Gateway คุมงบ AI ที่ re:Invent",
+      "topic_group": "tech-trends",
+      "source_name": "Computerworld",
+      "category": "International",
+      "urgency": "medium",
+      "content": "ที่งาน re:Invent AWS ส่งสัญญาณว่าองค์กรไม่จำเป็นต้องใช้โมเดล frontier ที่ดีที่สุดเสมอไปเพื่อควบคุมต้นทุน AI โดย Matt Garman ซีอีโอ AWS ระบุว่าต้นทุนทำให้หลายองค์กรชะลอการนำ agent ขึ้นใช้งานจริง AWS จึงเปิดตัว Ergo โมเดล open-weight ที่พัฒนาในสหรัฐ ราคา 1 ดอลลาร์ต่อล้านโทเคน input และ 3 ดอลลาร์ต่อล้านโทเคน output ซึ่ง Peter DeSantis อ้างว่าเร็วกว่า Kimi K3.1 Pro 50% และถูกกว่า 10% โดยรันบนชิป Trainium และใกล้เคียงโมเดลปิดรุ่นล่าสุด นอกจากนี้ยังมี Bedrock Gateway (gated preview) ที่กำหนดสิทธิ์โมเดลและงบประมาณรายทีมก่อนคำขอถึงโมเดล Microsoft ก็ส่งสารคล้ายกันด้วย MAI Code 2 และ Foundry Model Router แนวโน้มนี้ทำให้การเลือกโมเดลตามความคุ้มค่าและการควบคุมงบกลายเป็นหัวใจของ AI ระดับองค์กร",
+      "source_url": "https://www.computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html",
+      "tech_impact": "ต้นทุนโทเคนกลายเป็นคอขวดของ agent ในองค์กร ผู้ให้บริการคลาวด์แข่งกันด้วยโมเดลราคาถูกและเครื่องมือคุมงบ",
+      "tags": [
+        "aws",
+        "reinvent",
+        "ergo",
+        "bedrock",
+        "ai-costs"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cloud",
+        "llm-cost",
+        "agents"
+      ],
+      "actions_developer": [
+        "ทดสอบ Ergo บน Bedrock/Trainium เทียบกับโมเดล frontier ในงานโค้ดและ agent",
+        "ตั้ง routing และ budget cap ต่อทีมด้วย Bedrock Gateway หรือ model router"
+      ],
+      "actions_business": [
+        "ทบทวนว่าภาระงานใดใช้โมเดลถูกกว่าได้โดยคุณภาพไม่ลด",
+        "กำหนดงบและนโยบายการใช้ AI ต่อทีมก่อนขยาย agent"
+      ],
+      "entities": {
+        "organizations": [
+          "AWS",
+          "Amazon",
+          "Microsoft",
+          "J. Gold Associates"
+        ],
+        "people": [
+          "Matt Garman",
+          "Peter DeSantis",
+          "Mustafa Suleyman",
+          "Jack Gold"
+        ],
+        "products": [
+          "Ergo",
+          "Bedrock Gateway",
+          "Trainium",
+          "MAI Code 2",
+          "Kimi K3.1 Pro"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-04",
+      "slug": "google-medgemma-2-health-ai-open-model",
+      "title": "Google unveils MedGemma 2, an open health AI model with native tool calling",
+      "title_th": "Google เปิดตัว MedGemma 2 โมเดล open ด้านสุขภาพ รองรับ tool calling",
+      "topic_group": "tech-trends",
+      "source_name": "SQ Magazine",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Google เปิดตัว MedGemma 2 เมื่อวันที่ 3 ธันวาคม โมเดล open ด้านสุขภาพที่สร้างบน Gemma 4 มีสองขนาดคือ 26B MoE สำหรับเซิร์ฟเวอร์โรงพยาบาล และ E4B สำหรับมือถือและแล็ปท็อปที่ใช้หน่วยความจำราว 4–5 GB รองรับการเรียกใช้เครื่องมือโดยตรง ทำให้นักพัฒนาเชื่อมกับเวชระเบียนและฐานข้อมูลปฏิสัมพันธ์ยาได้ โมเดลเขียนคำสั่ง SQL และ FHIR เพื่อดึงประวัติผู้ป่วย เขียน Python คำนวณคะแนนทางคลินิก และอ้างอิงแนวปฏิบัติให้แพทย์ตรวจสอบ ผลทดสอบของ Google เองชี้ว่า E4B ทำคะแนน AgentEHR สูงกว่าฐาน Gemma 4 มากกว่า 2.5 เท่า และ MedCalc-Bench-Verified เพิ่ม 56% ซีรีส์ MedGemma มียอดดาวน์โหลดกว่า 10 ล้านครั้ง อย่างไรก็ตามตัวเลขเป็นการประเมินโดย Google เอง และยังไม่ทราบว่าเทียบกับแพทย์หรือใช้งานจริงกับข้อมูลผู้ป่วยได้เพียงใด",
+      "source_url": "https://sqmagazine.co.uk/google-launches-medgemma-2-healthcare-ai/",
+      "tech_impact": "โมเดล open ด้านสุขภาพที่รัน on-device และเรียกเครื่องมือได้ ลดอุปสรรคการสร้าง clinical agent แต่ผลยังเป็นการประเมินโดย Google",
+      "tags": [
+        "medgemma",
+        "google",
+        "healthcare",
+        "gemma-4",
+        "tool-calling"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "healthcare-ai",
+        "open-models",
+        "agents"
+      ],
+      "actions_developer": [
+        "ทดลอง MedGemma 2 E4B แบบ offline กับงาน FHIR/SQL query ในสภาพแวดล้อม sandbox",
+        "ตรวจสอบโค้ดที่โมเดลสร้างใน sandbox และเพิ่มการอ้างอิงแนวปฏิบัติก่อนใช้งานจริง"
+      ],
+      "actions_business": [
+        "ประเมินกรณีใช้งานในโรงพยาบาลโดยต้องมีการกำกับดูแลทางคลินิก",
+        "ตรวจข้อกำหนดด้านข้อมูลผู้ป่วยก่อนเชื่อมโมเดลกับเวชระเบียน"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Google DeepMind",
+          "Google Research"
+        ],
+        "people": [],
+        "products": [
+          "MedGemma 2",
+          "Gemma 4",
+          "AgentEHR",
+          "MedCalc-Bench-Verified"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-05",
+      "slug": "nasa-bridgerna-open-source-gene-expression-foundation-model",
+      "title": "NASA debuts BridgeRNA, an open-source AI model for spaceflight and cancer research",
+      "title_th": "NASA เปิดตัว BridgeRNA โมเดล AI โอเพนซอร์สสำหรับวิจัยอวกาศและมะเร็ง",
+      "topic_group": "ai-trends",
+      "source_name": "ExecutiveGov",
+      "category": "International",
+      "urgency": "low",
+      "content": "NASA เปิดตัว BridgeRNA โมเดลพื้นฐานปัญญาประดิษฐ์แบบโอเพนซอร์สที่ฝึกด้วยข้อมูลการแสดงออกของยีนจาก NASA และ NIH ทั้งมนุษย์และหนูทดลอง เพื่อช่วยวิจัยผลของการเดินทางในอวกาศต่อสุขภาพนักบินอวกาศและการตอบสนองของมะเร็งต่อการรักษา โมเดลดาวน์โหลดใช้ได้ฟรี ในการทดสอบของ NASA เมื่อซ่อนข้อมูล 70% โมเดลยังทำนายค่าการแสดงออกของยีนได้สหสัมพันธ์เกือบ 0.90 ดีกว่าโมเดลอื่นที่นำมาเทียบ รวมถึงโมเดลที่ใหญ่กว่าสามเท่า ด้านการทำนายความเสี่ยงการรอดชีวิตใน 32 ชนิดมะเร็ง BridgeRNA ชนะอย่างน้อยหนึ่งในสองวิธีเปรียบเทียบใน 21 ชนิด และชนะทั้งสองวิธีใน 8 ชนิด งานนี้อยู่ภายใต้สำนักงานหัวหน้าเจ้าหน้าที่ข้อมูลวิทยาศาสตร์ของ NASA ที่ต้องการแปลงข้อมูลวิทยาศาสตร์เป็นเครื่องมือ AI สาธารณะ นักวิจัยปรับแต่งโมเดลต่อด้วยข้อมูลที่มีป้ายกำกับจำนวนน้อยได้",
+      "source_url": "https://www.executivegov.com/articles/nasa-bridgerna-open-source-ai-model-spaceflight-cancer",
+      "tech_impact": "โมเดลพื้นฐานชีวภาพแบบเปิดจาก NASA ช่วยให้นักวิจัยใช้ข้อมูลยีนที่มีจำกัดได้คุ้มค่าขึ้น ผลทั้งหมดเป็นการทดสอบโดย NASA",
+      "tags": [
+        "nasa",
+        "bridgerna",
+        "foundation-model",
+        "gene-expression",
+        "open-source"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "biology",
+        "foundation-models",
+        "open-source"
+      ],
+      "actions_developer": [
+        "ดาวน์โหลด BridgeRNA และ fine-tune กับชุดข้อมูลยีนขนาดเล็กของตน",
+        "ทดสอบซ้ำบนงาน reconstruction และ survival prediction เพื่อยืนยันผล"
+      ],
+      "actions_business": [
+        "สถาบันวิจัยและบริษัทชีวเวชสามารถใช้เป็นฐานต่อยอดโดยไม่มีค่าลิขสิทธิ์โมเดล",
+        "ติดตามการเผยแพร่ข้อมูลวิทยาศาสตร์ของ NASA เป็นเครื่องมือ AI เพิ่มเติม"
+      ],
+      "entities": {
+        "organizations": [
+          "NASA",
+          "NIH"
+        ],
+        "people": [
+          "Walter Alvarado"
+        ],
+        "products": [
+          "BridgeRNA"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b2-06",
+      "slug": "parents-sue-google-gemini-in-schools-class-action",
+      "title": "Parents sue Google to remove Gemini AI from schools, citing harm to children",
+      "title_th": "ผู้ปกครองฟ้องกลุ่ม Google ให้ถอด Gemini ออกจากโรงเรียน อ้างผลเสียต่อเด็ก",
+      "topic_group": "global",
+      "source_name": "Law Commentary",
+      "category": "International",
+      "urgency": "medium",
+      "content": "ผู้ปกครองแปดคนจากหลายรัฐในสหรัฐฯ ยื่นฟ้องแบบกลุ่มต่อ Google เมื่อวันที่ 1 ธันวาคม ที่ศาลรัฐบาลกลางเขตตะวันออกของเท็กซัส ขอให้ศาลสั่งถอด Gemini ออกจากคอมพิวเตอร์และซอฟต์แวร์การศึกษาของโรงเรียน หรืออย่างน้อยต้องได้รับความยินยอมจากผู้ปกครองที่ตรวจสอบได้ก่อนนักเรียนใช้งาน คำฟ้องความยาว 146 หน้าระบุชื่อ Google, Alphabet และ DeepMind โดยกล่าวหาว่าบริษัทใช้ความได้เปรียบในตลาดเทคโนโลยีการศึกษาที่มีผู้ใช้กว่า 150 ล้านคนทั่วโลก ทำให้เด็กพึ่งพา AI ในการทำการบ้าน เสี่ยงต่อการโต้ตอบที่ไม่เหมาะสม การพึ่งพาทางจิตใจ และการเก็บข้อมูลส่วนตัวโดยไม่ได้รับความยินยอมที่มีความหมาย คดีนี้ไม่เรียกค่าเสียหายเป็นเงิน แต่อาจกำหนดมาตรฐานการใช้ AI ในห้องเรียนต่อไป ทั้งนี้ข้อกล่าวหายังเป็นของฝ่ายโจทก์และยังไม่มีคำพิพากษา",
+      "source_url": "https://www.lawcommentary.com/articles/parents-sue-google-gemini-ai-schools-class-action",
+      "tech_impact": "คดีอาจกำหนดเงื่อนไขความยินยอมของผู้ปกครองสำหรับ AI ในห้องเรียน และกดดันผู้ให้บริการ edtech ทั้งอุตสาหกรรม",
+      "tags": [
+        "google",
+        "gemini",
+        "lawsuit",
+        "education",
+        "child-safety"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-policy",
+        "education",
+        "child-safety"
+      ],
+      "actions_developer": [
+        "ออกแบบ consent flow ของผู้ปกครองและ default-off สำหรับบัญชีเด็ก",
+        "จำกัดการเก็บข้อมูลนักเรียนและบันทึก audit log การใช้ AI"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบายความเป็นส่วนตัวและการยินยอมสำหรับผลิตภัณฑ์การศึกษา",
+        "ติดตามความคืบหน้าคดีเพื่อประเมินผลต่อกฎระเบียบ AI ในโรงเรียน"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Alphabet",
+          "DeepMind Technologies",
+          "U.S. District Court for the Eastern District of Texas"
+        ],
+        "people": [
+          "Lawrence J. Tjan"
+        ],
+        "products": [
+          "Gemini",
+          "Chromebook"
+        ],
+        "places": [
+          "สหรัฐอเมริกา",
+          "เท็กซัส"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261204-b3-01",
+      "slug": "deepmind-gemini-4-cohen-lenstra-5-torsion-proof",
+      "title": "Google DeepMind claims Cohen-Lenstra 5-torsion proof using Gemini 4 agents",
+      "title_th": "Google DeepMind อ้างพิสูจน์ Cohen-Lenstra กรณี 5-torsion ด้วยเอเจนต์ Gemini 4",
+      "topic_group": "ai-trends",
+      "source_name": "MLQ.ai (ref. Google DeepMind preprints)",
+      "category": "Research",
+      "urgency": "high",
+      "content": "Google DeepMind และนักคณิตศาสตร์ Carlo Pagano เผยแพร่พรีปรินต์สองฉบับบน GitHub เมื่อวันที่ 3 ธันวาคม อ้างว่าพิสูจน์ได้ว่าค่าเฉลี่ยของ 5-torsion ในกลุ่มคลาสของฟิลด์กำลังสองจินตภาพเท่ากับ 2 ตามที่ Cohen-Lenstra คาดการณ์ไว้ตั้งแต่ปี 1984 เอกสารหลักยาว 191 หน้า ผลงานเกิดจากเอเจนต์ในระบบ Cogentic ที่ใช้ Gemini 4 รุ่นภายใน ทำงานแบบกึ่งอัตโนมัติ อีกฉบับยาว 70 หน้าพิสูจน์ขอบเขตของโมเมนต์ที่สองของ 3-torsion DeepMind ระบุว่าทฤษฎีบทหลักผ่านการ formalize ใน Lean 4 แล้ว แต่ยังไม่เผยแพร่โค้ด และทั้งสองฉบับยังไม่ผ่าน peer review หรือขึ้น arXiv ผลนี้เป็นสัญญาณว่า AI เริ่มสร้างผลงานคณิตศาสตร์ระดับวิจัย แต่ต้องรอผู้เชี่ยวชาญภายนอกตรวจสอบก่อนถือว่ายืนยันแล้ว",
+      "source_url": "https://mlq.ai/news/google-deepmind-claims-cohen-lenstra-5-torsion-proof-with-gemini-4/",
+      "tech_impact": "หากผ่านการตรวจสอบ จะเป็นหมุดหมายสำคัญที่ AI เอเจนต์แก้ปัญหาทฤษฎีจำนวนที่ค้างมานาน แต่ยังเป็นเพียงพรีปรินต์ที่ยังไม่ผ่าน peer review",
+      "tags": [
+        "gemini-4",
+        "deepmind",
+        "cohen-lenstra",
+        "lean-4",
+        "math-ai"
+      ],
+      "published_at": "2026-12-03",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "mathematics",
+        "reasoning",
+        "agents",
+        "research"
+      ],
+      "actions_developer": [
+        "ติดตามการเผยแพร่โค้ด Lean 4 และการขึ้น arXiv เพื่อตรวจสอบผลอิสระ",
+        "ศึกษาสถาปัตยกรรม multi-agent ของ Cogentic ที่มีบทความเผยแพร่แล้ว"
+      ],
+      "actions_business": [
+        "สถาบันวิจัยควรเตรียมกระบวนการตรวจสอบผลงานคณิตศาสตร์ที่ AI มีส่วนร่วม",
+        "ติดตามผลต่อการประเมินขีดความสามารถ reasoning ของ Gemini 4"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Concordia University"
+        ],
+        "people": [
+          "Carlo Pagano",
+          "Henri Cohen",
+          "Hendrik Lenstra"
+        ],
+        "products": [
+          "Gemini 4",
+          "Cogentic",
+          "Lean 4"
+        ],
+        "places": [
+          "มอนทรีออล"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
