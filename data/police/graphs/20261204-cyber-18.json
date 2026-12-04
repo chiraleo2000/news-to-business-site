@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-cyber-18",
+ "title": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Apiiro",
+   "target_title": "Apiiro",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/ปฏิบัติการ MIOU",
+   "target_title": "ปฏิบัติการ MIOU",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-18.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-cyber-17",
+ "title": "DoorDash แจ้งข้อมูลผู้ใช้รั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่เปิดเผยเป็นข้อมูลติดต่อและที่อยู่จัดส่ง",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/DoorDash",
+   "target_title": "DoorDash",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-17.svg"
+}

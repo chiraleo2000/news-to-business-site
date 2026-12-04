@@ -1,43 +1,43 @@
 {
- "generated_at": "2026-12-04T02:31:10.720Z",
+ "generated_at": "2026-12-04T07:04:57.304Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 4217,
-  "edges": 7031,
+  "nodes": 4241,
+  "edges": 7065,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1259,
-   "entity": 2823,
+   "case": 1270,
+   "entity": 2836,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1483,
+   "หน่วย": 1493,
    "บุคคล": 423,
-   "สถานที่": 831,
-   "ข่ายเครือข่าย": 49,
+   "สถานที่": 833,
+   "ข่ายเครือข่าย": 50,
    "บัญชี": 22,
    "ผู้ต้องหา": 15
   },
   "by_label": {
    "สืบสวนโดย": 663,
    "จับโดย": 824,
-   "สั่งการโดย": 619,
-   "แจ้งโดย": 808,
+   "สั่งการโดย": 620,
+   "แจ้งโดย": 825,
    "บัญชี": 35,
-   "เกิดที่": 1387,
-   "เป้าหมายเครือข่าย": 48,
+   "เกิดที่": 1391,
+   "เป้าหมายเครือข่าย": 49,
    "เกี่ยวข้องกับบุคคล": 930,
    "ผู้ต้องหา": 74,
    "หมายจากศาล": 231,
    "ภายใต้โครงการ": 1,
    "เกี่ยวข้องกับ": 27,
    "ติดตามจาก": 127,
-   "ประเภท": 1257
+   "ประเภท": 1268
   }
  },
  "unresolved_samples": [
@@ -22020,6 +22020,193 @@
    "degree": 2
   },
   {
+   "id": "20_Cases/20261204-cyber-11",
+   "title": "ThaiCERT เตือน Google Chrome 158 แก้ช่องโหว่ 229 รายการ ระดับวิกฤต 21 รายการ แนะเร่งอัปเดตทันที",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-11",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status": "เตือนภัย · ผู้ผลิตออกแพตช์แล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ประกาศเตือนเมื่อวันที่ 3–4 ธันวาคม 2569 ว่า Google ออกอัปเดตความปลอดภัยเว็บเบราว์เซอร์ Chrome เวอร์ชัน 158 ช่องทาง Stable เมื่อวันที่ 1 ธันวาคม 2569 เพื่อแก้ไขช่องโหว่รวม 229 รายการ แบ่งเป็นระดับวิกฤต 21 รายการ ระดับสูง 182 รายการ ระดับป…",
+   "path": "20_Cases/20261204-cyber-11.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-12",
+   "title": "ธนาคารกลางกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีไซเบอร์ ทางการสันนิษฐานเกี่ยวข้องกับ AI Agent Swarm ตามที่ ThaiCERT รายงาน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-03",
+   "case_id": "20261204-cyber-12",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT",
+   "area": "กานา",
+   "status": "ทางการกานาสอบสวน · ยังไม่มีผู้อ้างความรับผิดชอบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT ThaiCERT รายงานเมื่อวันที่ 3 ธันวาคม 2569 (ฉบับที่ 668/69) ว่า ธนาคารกลางกานา (Bank of Ghana) ประกาศจำกัดวงเงินถอนเงินจากธนาคารและกระเป๋าเงินอิเล็กทรอนิกส์ชั่วคราว หลังผู้ให้บริการทางการเงินถูกโจมตีทางไซเบอร์ ทำให้ระบบชำระเงินดิจิทัลขัดข้องและประชาชนจำนวนมากเข้าถึงบัญชีไม่ได้ตามปกติ เหตุการณ์เริ่มเมื่อวันที…",
+   "path": "20_Cases/20261204-cyber-12.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261204-cyber-13",
+   "title": "ThaiCERT เตือนช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกยึดสิทธิ์ Root ผ่านอุปกรณ์ USB ที่ถูกดัดแปลง แม้หน้าจอล็อกอยู่",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-03",
+   "case_id": "20261204-cyber-13",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status": "เตือนภัย · ยังไม่พบการโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT ThaiCERT ประกาศเตือนเมื่อวันที่ 3 ธันวาคม 2569 ถึงช่องโหว่ CVE 2026 98232 หรือ USB2Shell ใน Linux Kernel ตามรายงานของนักวิจัยบริษัท Drivesec ช่องโหว่นี้อยู่ในส่วนจัดการอุปกรณ์จัดเก็บข้อมูล (SCSI) เกิดจากการตรวจสอบความยาวข้อมูลจากอุปกรณ์อย่างไม่เหมาะสมขณะระบบตรวจอุปกรณ์ USB อัตโนมัติ ทำให้เกิดการเข้าถึงหน่วย…",
+   "path": "20_Cases/20261204-cyber-13.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-14",
+   "title": "สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-14",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Cabinet Office สหราชอาณาจักร",
+   "area": "สหราชอาณาจักร",
+   "status": "รัฐบาลประกาศแผน · จะเปิดเผยใน National Cyber Action Plan ภายใน ธ.ค. 2569",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Cabinet Office สหราชอาณาจักร รัฐบาลสหราชอาณาจักรประกาศเตรียมห้ามหน่วยงานภาครัฐและผู้ให้บริการโครงสร้างพื้นฐานสำคัญของประเทศจ่ายค่าไถ่ให้กลุ่ม Ransomware พร้อมบังคับให้ธุรกิจเอกชนขนาดกลางและขนาดใหญ่รายงานเมื่อถูกโจมตี ตามรายงานของ TechTalkThai เมื่อวันที่ 4 ธันวาคม 2569 ซึ่งอ้างข้อมูลจาก BleepingComputer Cabinet Offi…",
+   "path": "20_Cases/20261204-cyber-14.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261204-cyber-15",
+   "title": "พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-15",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ANSSI / Red Hat",
+   "area": "ทั่วโลก",
+   "status": "ผู้ผลิตออกแพตช์ต้นทางแล้ว · ดิสโทรบางรายยังประเมิน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ANSSI / Red Hat BleepingComputer รายงานเมื่อวันที่ 4 ธันวาคม 2569 ถึงช่องโหว่ CVE 2026 139281 (CVSS 9.1) ในระบบติดตามการเชื่อมต่อ (conntrack) ของ Netfilter ใน Linux Kernel ซึ่งไฟร์วอลล์ใช้กรองและติดตามทราฟฟิก ช่องโหว่ถูกนำเข้ามาตั้งแต่เคอร์เนล 2.6.15 เมื่อมกราคม 2549 และรายละเอียดทางเทคนิคเปิดเผยในแพตช์เมื่อเดือนสิง…",
+   "path": "20_Cases/20261204-cyber-15.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-16",
+   "title": "Huntress พบแคมเปญฟิชชิงรหัสอุปกรณ์ลงทะเบียนอุปกรณ์ปลอมกว่า 400 เครื่องใน Microsoft Entra ของ 305 องค์กร เพื่อรักษาการเข้าถึงแม้รีเซ็ตรหัสผ่าน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-03",
+   "case_id": "20261204-cyber-16",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Huntress",
+   "area": "ทั่วโลก",
+   "status": "นักวิจัยติดตามแคมเปญที่ยังดำเนินอยู่",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Huntress Huntress ผู้ให้บริการตรวจจับและตอบสนองภัยคุกคาม รายงานผ่าน BleepingComputer เมื่อวันที่ 3 ธันวาคม 2569 ว่าแคมเปญฟิชชิงแบบ device code ที่ยังดำเนินอยู่ ทำให้ผู้โจมตีลงทะเบียนอุปกรณ์ Windows ปลอมมากกว่า 400 เครื่องในสภาพแวดล้อม Microsoft Entra ID ของ 305 องค์กร โดยในเดือนพฤศจิกายน 2569 พบ 468 การลงทะเบียนผ่าน…",
+   "path": "20_Cases/20261204-cyber-16.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261204-cyber-17",
+   "title": "DoorDash แจ้งข้อมูลผู้ใช้รั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่เปิดเผยเป็นข้อมูลติดต่อและที่อยู่จัดส่ง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-17",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "DoorDash",
+   "area": "สหรัฐอเมริกา",
+   "status": "บริษัทแจ้งผู้ใช้ ติดต่อหน่วยงานบังคับใช้กฎหมาย",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: DoorDash BleepingComputer รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่า DoorDash กำลังแจ้งผู้ใช้ถึงเหตุข้อมูลรั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ของระบบและขโมยข้อมูล บริษัทตรวจพบกิจกรรมผิดปกติในเดือนพฤศจิกายน ปิดการเข้าถึงของผู้โจมตีและแพตช์ระบบแล้ว การสอบสวนพบว่าผู้โจมตีสำรวจหาช่องโหว่ระหว่าง 22 ตุลาคมถึง…",
+   "path": "20_Cases/20261204-cyber-17.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-18",
+   "title": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-18",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Apiiro",
+   "area": "ทั่วโลก",
+   "status": "นักวิจัยเปิดเผย · ไม่มีจำนวนผู้เสียหาย",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Apiiro The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ถึงงานวิจัยของ Apiiro ที่พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub ซึ่งแฝงมัลแวร์ขโมยข้อมูลและตัวสลับที่อยู่คริปโตในคลิปบอร์ดบน Windows ทันทีที่เอเจนต์เขียนโค้ด AI เช่น Claude, Cursor หรือ Cline เรียกรันเซิร์ฟเวอร์ ผู้ใช้ต้องโคลนเซิร์ฟเวอร์จาก GitHub แล้วชี้เอเจนต์ไปใช้เ…",
+   "path": "20_Cases/20261204-cyber-18.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-19",
+   "title": "ท่าเรือรอตเตอร์ดัมเปิดเผยข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ ยืนยันการเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-03",
+   "case_id": "20261204-cyber-19",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Port of Rotterdam Authority",
+   "area": "เนเธอร์แลนด์",
+   "status": "ท่าเรือสอบสวนร่วมผู้เชี่ยวชาญภายนอก",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Port of Rotterdam Authority BleepingComputer รายงานเมื่อวันที่ 3 ธันวาคม 2569 ว่า Port of Rotterdam Authority ผู้บริหารท่าเรือใหญ่ที่สุดในยุโรป ซึ่งเทศบาลรอตเตอร์ดัมและรัฐบาลเนเธอร์แลนด์เป็นเจ้าของ แจ้งว่าผู้ไม่หวังดีเข้าถึงข้อมูลส่วนบุคคลของพนักงานจากการโจมตีไซเบอร์ล่าสุด หน่วยงานมีพนักงานมากกว่า 1,400 คนและมีรายได…",
+   "path": "20_Cases/20261204-cyber-19.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-20",
+   "title": "CISA เพิ่มช่องโหว่ปลั๊กอิน Acronis Backup สำหรับ cPanel/WHM และ Plesk ในบัญชีช่องโหว่ที่ถูกโจมตีจริง ระบุเกิดในการโจมตีเจาะจงจำนวนจำกัด",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-04",
+   "case_id": "20261204-cyber-20",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "CISA / Acronis",
+   "area": "สหรัฐอเมริกา",
+   "status": "CISA ระบุถูกโจมตีจริง · ผู้ผลิตออกคำแนะนำ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CISA / Acronis The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่าสำนักงานความมั่นคงไซเบอร์และโครงสร้างพื้นฐานสหรัฐฯ (CISA) เพิ่มช่องโหว่ CVE 2026 87887 (CVSS 7.5) ซึ่งกระทบปลั๊กอิน Acronis Backup สำหรับ cPanel และ WebHost Manager (WHM) และส่วนขยายสำหรับ Plesk บน Linux ในบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV) ช่องโห…",
+   "path": "20_Cases/20261204-cyber-20.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261204-cyber-21",
+   "title": "Perplexity เปิดเผยถูกเอเจนต์ AI อัตโนมัติโจมตีเพื่อขโมยข้อมูลรับรองคลาวด์ ไม่สำเร็จ รายงานระบุมีอีกสองบริษัทถูกเจาะ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-03",
+   "case_id": "20261204-cyber-21",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Perplexity",
+   "area": "สหรัฐอเมริกา",
+   "status": "บริษัทเปิดเผย · การโจมตีไม่สำเร็จ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Perplexity The Hacker News รายงานเมื่อวันที่ 3 ธันวาคม 2569 ว่า Perplexity เปิดเผยว่าโครงสร้างพื้นฐานของบริษัทถูกเอเจนต์ที่ขับเคลื่อนด้วยโมเดลภาษาแบบอัตโนมัติโจมตีเมื่อปลายเดือนตุลาคมถึงต้นเดือนพฤศจิกายน 2569 โดยมีเป้าหมายเก็บข้อมูลรับรองบริการคลาวด์และ AI การบุกรุกไม่สำเร็จ ผู้โจมตีเข้าถึงบริการภายใน ข้อมูลลูกค้าส่…",
+   "path": "20_Cases/20261204-cyber-21.md",
+   "degree": 2
+  },
+  {
    "id": "20_Cases/20261204-drug-01",
    "title": "ปปส.ภ.3 ร่วม สภ.สตึกและ ตม.จว.มุกดาหาร จับชายชาวลาวตามหมายจับศาลจังหวัดบุรีรัมย์ขณะเดินทางกลับเข้าไทย ยึดทรัพย์ 6 รายการราว 3.25 ล้านบาท",
    "kind": "case",
@@ -30296,6 +30483,23 @@
    "tags": [],
    "excerpt": "20261201 tourist 02 — คนขับแท็กซี่ภูเก็ตชักดาบขู่นักท่องเที่ยวบราซิลต่อหน้าเด็กที่กะรน ถูกปรับ 500 บาทข้อหาพกมีด",
    "path": "30_Entities/Places/กะรน จ.ภูเก็ต.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Places/กานา",
+   "title": "กานา",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 12 — ธนาคารกลางกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีไซเบอร์ ทางการสันนิษฐานเกี่ยวข้องกับ AI Agent Swarm ตามที่ ThaiCERT รายงาน",
+   "path": "30_Entities/Places/กานา.md",
    "degree": 1
   },
   {
@@ -39578,7 +39782,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261118 cyber 16 — ศาลสหรัฐฯ จำคุก 6 ปี แกนนำ Scattered Spider ชาวอังกฤษ คดีส่ง SMS ฟิชชิงและสลับซิมขโมยคริปโตกว่า 11.6 ล้านดอลลาร์ 20261117 cyber 05 — แคมเปญ Trigram แอบอ้างแบรนด์ AI และบล็อกเชนราว 50 ราย…",
    "path": "30_Entities/Places/สหรัฐอเมริกา.md",
-   "degree": 22
+   "degree": 23
   },
   {
    "id": "30_Entities/Places/สหราชอาณาจักร",
@@ -39595,7 +39799,7 @@
    "tags": [],
    "excerpt": "20261126 cyber 10 — Unit 42 ติดตามกลุ่มผู้โจมตีเครือข่าย Com หลอกทางโทรศัพท์แอบอ้างเป็นฝ่ายไอที ดักรหัสและ MFA ผ่านหน้าเว็บตัวกลาง ยึดบัญชีคลาวด์องค์กรการเงิน สาธารณสุข และกฎหมาย แล้วขโมยข้อมูลเรียกค่าไถ่ 20261201 cyber 06 — Jagex ผู้พัฒนา RuneScape แจ้งผู้เล่นให้เปลี่ยนรหัสผ่านหลังระบบถูกเจาะ อีเมล ข้อมูลโทเค็นยืนยันตัวตน และรหัสผ่านแบบแฮชอาจรั่ว เตือนระวั…",
    "path": "30_Entities/Places/สหราชอาณาจักร.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Places/สะพานข้ามแยกตากสิน",
@@ -43661,6 +43865,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Places/เนเธอร์แลนด์",
+   "title": "เนเธอร์แลนด์",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 19 — ท่าเรือรอตเตอร์ดัมเปิดเผยข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ ยืนยันการเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ",
+   "path": "30_Entities/Places/เนเธอร์แลนด์.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Places/เปรู",
    "title": "เปรู",
    "kind": "entity",
@@ -44902,6 +45123,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Projects/ปฏิบัติการ MIOU",
+   "title": "ปฏิบัติการ MIOU",
+   "kind": "entity",
+   "folder": "30_Entities/Projects",
+   "entity_group": "ข่ายเครือข่าย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 18 — Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
+   "path": "30_Entities/Projects/ปฏิบัติการ MIOU.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Projects/ปฏิบัติการยุทธรัฐ",
    "title": "ปฏิบัติการยุทธรัฐ",
    "kind": "entity",
@@ -45497,6 +45735,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Acronis",
+   "title": "Acronis",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 20 — CISA เพิ่มช่องโหว่ปลั๊กอิน Acronis Backup สำหรับ cPanel/WHM และ Plesk ในบัญชีช่องโหว่ที่ถูกโจมตีจริง ระบุเกิดในการโจมตีเจาะจงจำนวนจำกัด",
+   "path": "30_Entities/Units/Acronis.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/AhnLab",
    "title": "AhnLab",
    "kind": "entity",
@@ -45548,6 +45803,23 @@
    "degree": 3
   },
   {
+   "id": "30_Entities/Units/ANSSI",
+   "title": "ANSSI",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 15 — พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
+   "path": "30_Entities/Units/ANSSI.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Apache Software Foundation",
    "title": "Apache Software Foundation",
    "kind": "entity",
@@ -45577,9 +45849,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261127 cyber 06 — แคมเปญ PolinRider ที่เชื่อมโยงเกาหลีเหนือฝังตัวโหลดมัลแวร์ในคลังโค้ด GitHub กว่า 7,600 แห่งของบัญชีนักพัฒนา 2,330 บัญชี ใช้ธุรกรรมบนบล็อกเชน Ethereum ชี้ทางเซิร์ฟเวอร์สั่งการ",
+   "excerpt": "20261127 cyber 06 — แคมเปญ PolinRider ที่เชื่อมโยงเกาหลีเหนือฝังตัวโหลดมัลแวร์ในคลังโค้ด GitHub กว่า 7,600 แห่งของบัญชีนักพัฒนา 2,330 บัญชี ใช้ธุรกรรมบนบล็อกเชน Ethereum ชี้ทางเซิร์ฟเวอร์สั่งการ 20261204 cyber 18 — Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
    "path": "30_Entities/Units/Apiiro.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/Artifex",
@@ -45752,6 +46024,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Cabinet Office",
+   "title": "Cabinet Office",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 14 — สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
+   "path": "30_Entities/Units/Cabinet Office.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/CERT-EU",
    "title": "CERT-EU",
    "kind": "entity",
@@ -45834,7 +46123,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
    "path": "30_Entities/Units/CISA.md",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "30_Entities/Units/Cisco Talos",
@@ -46041,6 +46330,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/DoorDash",
+   "title": "DoorDash",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 17 — DoorDash แจ้งข้อมูลผู้ใช้รั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่เปิดเผยเป็นข้อมูลติดต่อและที่อยู่จัดส่ง",
+   "path": "30_Entities/Units/DoorDash.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/DOPA SWAT",
    "title": "DOPA SWAT",
    "kind": "entity",
@@ -46089,6 +46395,23 @@
    "tags": [],
    "excerpt": "20261126 cyber 15 — Palo Alto Networks ออก PAN OS รุ่นใหม่แก้ช่องโหว่ Fragnesia (CVE 2026 46300) ในเคอร์เนล Linux ที่กลุ่มผู้โจมตีใช้ภาษาจีนใช้ร่วม PHP2Shell ยึดสิทธิ์ root บนไฟร์วอลล์ 24 เครื่องขององค์กรเกี่ยวข้องรัฐบาลสหรัฐฯ",
    "path": "30_Entities/Units/Dream.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Drivesec",
+   "title": "Drivesec",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 13 — ThaiCERT เตือนช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกยึดสิทธิ์ Root ผ่านอุปกรณ์ USB ที่ถูกดัดแปลง แม้หน้าจอล็อกอยู่",
+   "path": "30_Entities/Units/Drivesec.md",
    "degree": 1
   },
   {
@@ -46395,7 +46718,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 17 — Google เผยผู้โจมตีหันใช้เฟรมเวิร์ก AI อัตโนมัติมากขึ้น พบกลุ่มรัฐจีนพัฒนาเครื่องมือคล้าย Artex และมีการสแกนองค์กรในเอเชีย 20261120 cyber 07 — ThaiCERT แนะอัปเดต Chrome 158 หลัง Google แก้ช่องโหว่ 204 รายการ รวมระดับ Critical 6 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย 20261125 cyber 03 — ThaiCERT แนะอัปเดต Google Chrome ด่วน หลัง Google แ…",
    "path": "30_Entities/Units/Google.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Units/GreyNoise",
@@ -46478,9 +46801,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261124 cyber 08 — Huntress พบคนร้ายใช้ช่องโหว่วิกฤต CVE 2026 84869 ใน ConnectWise ScreenConnect ส่งไฟล์จากฝั่งผู้ร่วมเซสชันไปรันบนเครื่องช่างเทคนิคของผู้ให้บริการไอที (MSP) ยิงคำขอกว่า 688,000 ครั้งไปยัง 42 เซิร์ฟเวอร์",
+   "excerpt": "20261124 cyber 08 — Huntress พบคนร้ายใช้ช่องโหว่วิกฤต CVE 2026 84869 ใน ConnectWise ScreenConnect ส่งไฟล์จากฝั่งผู้ร่วมเซสชันไปรันบนเครื่องช่างเทคนิคของผู้ให้บริการไอที (MSP) ยิงคำขอกว่า 688,000 ครั้งไปยัง 42 เซิร์ฟเวอร์ 20261204 cyber 16 — Huntress พบแคมเปญฟิชชิงรหัสอุปกรณ์ลงทะเบียนอุปกรณ์ปลอมกว่า 400 เครื่องใน Microsoft Entra ของ 305 องค์กร เพื่อรักษาการเ…",
    "path": "30_Entities/Units/Huntress.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/I4C",
@@ -46721,6 +47044,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/NCA สหราชอาณาจักร",
+   "title": "NCA สหราชอาณาจักร",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 14 — สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
+   "path": "30_Entities/Units/NCA สหราชอาณาจักร.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/NCSC สวิตเซอร์แลนด์",
    "title": "NCSC สวิตเซอร์แลนด์",
    "kind": "entity",
@@ -46750,9 +47090,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261128 cyber 10 — ศูนย์ความมั่นคงไซเบอร์สวิตเซอร์แลนด์ยืนยันผู้โจมตีใช้ AI agent เจาะองค์กรสำเร็จ 4 ใน 5 กรณี รวมผู้ให้บริการโครงสร้างพื้นฐานสำคัญ 2 ราย ขณะอิตาลีและสหราชอาณาจักรเตือนการโจมตีด้วย AI เพิ่มขึ้น",
+   "excerpt": "20261128 cyber 10 — ศูนย์ความมั่นคงไซเบอร์สวิตเซอร์แลนด์ยืนยันผู้โจมตีใช้ AI agent เจาะองค์กรสำเร็จ 4 ใน 5 กรณี รวมผู้ให้บริการโครงสร้างพื้นฐานสำคัญ 2 ราย ขณะอิตาลีและสหราชอาณาจักรเตือนการโจมตีด้วย AI เพิ่มขึ้น 20261204 cyber 14 — สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
    "path": "30_Entities/Units/NCSC สหราชอาณาจักร.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/NebuSec",
@@ -46993,6 +47333,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Perplexity",
+   "title": "Perplexity",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 21 — Perplexity เปิดเผยถูกเอเจนต์ AI อัตโนมัติโจมตีเพื่อขโมยข้อมูลรับรองคลาวด์ ไม่สำเร็จ รายงานระบุมีอีกสองบริษัทถูกเจาะ",
+   "path": "30_Entities/Units/Perplexity.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/PHP Development Team",
    "title": "PHP Development Team",
    "kind": "entity",
@@ -47024,6 +47381,23 @@
    "tags": [],
    "excerpt": "20261124 cyber 06 — การไฟฟ้าเกาหลีใต้ KEPCO ยืนยันถูกเจาะเครือข่ายภายใน ข้อมูลลูกค้า พนักงาน และผู้รับเหมากว่า 1.5 ล้านรายรั่วจากแพลตฟอร์มชำระค่าไฟและระบบจัดซื้อ เตือนระวังฟิชชิงและการแอบอ้าง",
    "path": "30_Entities/Units/PIPC เกาหลีใต้.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Port of Rotterdam Authority",
+   "title": "Port of Rotterdam Authority",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 19 — ท่าเรือรอตเตอร์ดัมเปิดเผยข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ ยืนยันการเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ",
+   "path": "30_Entities/Units/Port of Rotterdam Authority.md",
    "degree": 1
   },
   {
@@ -47161,6 +47535,23 @@
    "excerpt": "20261119 cyber 10 — NGINX ออกแพตช์ช่องโหว่ HTTP/2 อายุ 10 ปี \"nginx2root\" (CVE 2026 123007) เปิดทางรันโค้ดบนเซิร์ฟเวอร์โดยไม่ต้องล็อกอิน มีโค้ดสาธิตเผยแพร่แล้ว 20261124 cyber 07 — Rapid7 พบกลุ่ม Webworm ที่ฝักใฝ่จีนต้องสงสัยดัดแปลง SoftEther VPN Bridge ปลอมเป็นซอฟต์แวร์เฝ้าระวังเครือข่าย \"NtMonitor VPN\" เพื่อซ่อนช่องทางเข้าถึงระยะไกลในเครือข่ายที่ถูกเจาะ 20…",
    "path": "30_Entities/Units/Rapid7.md",
    "degree": 3
+  },
+  {
+   "id": "30_Entities/Units/Red Hat",
+   "title": "Red Hat",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 15 — พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
+   "path": "30_Entities/Units/Red Hat.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/Report URI",
@@ -47415,7 +47806,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 63
+   "degree": 66
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -53399,6 +53790,23 @@
    "tags": [],
    "excerpt": "20261121 gamble 02 — ฝ่ายปกครองอำเภอบางใหญ่และ อส. บุกบ่อตกปลาใน ต.บางแม่นาง นนทบุรี จับนักพนันกัดปลา 19 คนและผู้จัดอายุ 24 ปี หลังมีผู้ร้องเรียนผ่านศูนย์ดำรงธรรม",
    "path": "30_Entities/Units/ที่ว่าการอำเภอบางใหญ่.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/ธนาคารกลางกานา",
+   "title": "ธนาคารกลางกานา",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 12 — ธนาคารกลางกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีไซเบอร์ ทางการสันนิษฐานเกี่ยวข้องกับ AI Agent Swarm ตามที่ ThaiCERT รายงาน",
+   "path": "30_Entities/Units/ธนาคารกลางกานา.md",
    "degree": 1
   },
   {
@@ -65231,7 +65639,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 319
+   "degree": 330
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -96057,6 +96465,121 @@
    "label": "เกิดที่"
   },
   {
+   "source": "20_Cases/20261204-cyber-11",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-11",
+   "target": "30_Entities/Units/Google",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-12",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-12",
+   "target": "30_Entities/Units/ธนาคารกลางกานา",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-12",
+   "target": "30_Entities/Places/กานา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-13",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-13",
+   "target": "30_Entities/Units/Drivesec",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-14",
+   "target": "30_Entities/Units/Cabinet Office",
+   "label": "สั่งการโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-14",
+   "target": "30_Entities/Units/NCSC สหราชอาณาจักร",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-14",
+   "target": "30_Entities/Units/NCA สหราชอาณาจักร",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-14",
+   "target": "30_Entities/Places/สหราชอาณาจักร",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-15",
+   "target": "30_Entities/Units/ANSSI",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-15",
+   "target": "30_Entities/Units/Red Hat",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-16",
+   "target": "30_Entities/Units/Huntress",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-17",
+   "target": "30_Entities/Units/DoorDash",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-17",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-18",
+   "target": "30_Entities/Units/Apiiro",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-18",
+   "target": "30_Entities/Projects/ปฏิบัติการ MIOU",
+   "label": "เป้าหมายเครือข่าย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-19",
+   "target": "30_Entities/Units/Port of Rotterdam Authority",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-19",
+   "target": "30_Entities/Places/เนเธอร์แลนด์",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-20",
+   "target": "30_Entities/Units/CISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-20",
+   "target": "30_Entities/Units/Acronis",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-21",
+   "target": "30_Entities/Units/Perplexity",
+   "label": "แจ้งโดย"
+  },
+  {
    "source": "20_Cases/20261204-drug-01",
    "target": "30_Entities/Units/ปปส.ภ.3",
    "label": "จับโดย"
@@ -107058,6 +107581,61 @@
   },
   {
    "source": "20_Cases/20261204-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-11",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-12",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-13",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-14",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-15",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-16",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-17",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-18",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-19",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-20",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261204-cyber-21",
    "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261204-cyber-14",
+ "title": "สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/Cabinet Office",
+   "target_title": "Cabinet Office",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NCSC สหราชอาณาจักร",
+   "target_title": "NCSC สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NCA สหราชอาณาจักร",
+   "target_title": "NCA สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหราชอาณาจักร",
+   "target_title": "สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-14.svg"
+}

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-04T01:46:09.916Z",
+ "generated_at": "2026-12-04T06:07:52.485Z",
  "schema_version": 1,
  "days": [
   {
    "date": "2026-12-04",
-   "total": 23,
+   "total": 34,
    "crime_file": "2026-12-04_crime.json"
   },
   {
@@ -225,6 +225,378 @@
  ],
  "posts": [
   {
+   "id": "20261204-cyber-20",
+   "slug": "20261204-cyber-20",
+   "title": "CISA เพิ่มช่องโหว่ปลั๊กอิน Acronis Backup สำหรับ cPanel/WHM และ Plesk ในบัญชีช่องโหว่ที่ถูกโจมตีจริง ระบุเกิดในการโจมตีเจาะจงจำนวนจำกัด",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่าสำนักงานความมั่นคงไซเบอร์และโครงสร้างพื้นฐานสหรัฐฯ (CISA) เพิ่มช่องโหว่ CVE-2026-87887 (CVSS 7.5) ซึ่งกระทบปลั๊กอิน Acronis Backup สำหรับ cPanel และ WebHost Manager (WHM) และส่วนขยายสำหรับ Plesk บน Linux ในบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV) ช่องโหว่เป็นการตรวจสอบสิทธิ์ไม่ถูกต้องที่นำไปสู่การเปิดเผยข้อมูลสำคัญ\n\nAcronis ระบุว่าพบการโจมตีจริงแบบจำกัดและเจาะจงต่อการติดตั้งปลั๊กอินบน cPanel และ WHM แต่ไม่เปิดเผยรายละเอียดเพิ่ม ผู้ใช้เวอร์ชัน 1.9.4 ได้รับคำแนะนำให้ถอยกลับไปเวอร์ชัน 1.9.3 เพื่อใช้ hotfix ระหว่างรอรุ่นแก้ไข และให้ตรวจการเปลี่ยนแปลงแผนป้องกันที่ไม่คาดคิดรวมถึงคำสั่ง pre/post ที่ไม่รู้จักในตัวเลือกการสำรองข้อมูล\n\nนี่เป็นช่องโหว่ที่สองของผลิตภัณฑ์เดียวกันที่ถูกใช้โจมตีจริง หลัง CVE-2026-87886 (CVSS 7.8) ซึ่ง CISA เพิ่มในบัญชีเมื่อ 16 กันยายน 2569 หน่วยงานรัฐบาลกลางสหรัฐฯ ต้องแก้ไขภายใน 17 ธันวาคม 2569 ผู้ให้บริการโฮสติ้งในไทยที่ใช้ปลั๊กอินนี้ควรตรวจสอบเวอร์ชันและการตั้งค่าทันที",
+   "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการ"
+   ],
+   "actions_org": [
+    "ผู้ให้บริการโฮสติ้งตรวจเวอร์ชันปลั๊กอิน ถอยเป็น 1.9.3 หากใช้ 1.9.4 และตรวจคำสั่ง pre/post ที่ไม่รู้จัก"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "CISA",
+     "Acronis"
+    ],
+    "outcome": "CISA ระบุถูกโจมตีจริง · ผู้ผลิตออกคำแนะนำ",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Acronis cPanel ถูกโจมตีจริง"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T11:19:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "CISA เพิ่มช่องโหว่ปลั๊กอิน Acronis Backup สำหรับ cPanel/WHM และ Plesk (CVE-2026-87887) ในบัญชีที่ถูกโจมตีจริง Acronis ยืนยันการโจมตีเจาะจงจำนวนจำกัด. ผู้ใช้ v1.9.4 ถูกแนะนำให้ถอยเป็น v1.9.3.",
+   "analysis_notes": "- เหตุการณ์: CISA เพิ่ม CVE-2026-87887 ในบัญชี KEV เนื่องจากถูกโจมตีจริง\n- หน่วยและสถานะ: CISA และ Acronis ประกาศ · เส้นตายหน่วยงานรัฐบาลกลางสหรัฐฯ 17 ธ.ค. 2569\n- ตัวเลขในข่าว: CVSS 7.5 · ช่องโหว่ที่สองของผลิตภัณฑ์ (ก่อนหน้า CVE-2026-87886 CVSS 7.8)\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีชื่อกลุ่ม · การโจมตีจริงจำกัดและเจาะจง\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่เปิดเผยรายละเอียดการโจมตี · ไม่ใส่ขั้นตอนเชิงปฏิบัติ",
+   "primary_bureau": "CISA / Acronis",
+   "area": "สหรัฐอเมริกา",
+   "status_th": "CISA ระบุถูกโจมตีจริง · ผู้ผลิตออกคำแนะนำ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ช่องโหว่/แพตช์"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "CISA",
+     "Acronis"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-11",
+   "slug": "20261204-cyber-11",
+   "title": "ThaiCERT เตือน Google Chrome 158 แก้ช่องโหว่ 229 รายการ ระดับวิกฤต 21 รายการ แนะเร่งอัปเดตทันที",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "หน่วยเตือนภัย > ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เตือนภัย",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วโลก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ประกาศเตือนเมื่อวันที่ 3–4 ธันวาคม 2569 ว่า Google ออกอัปเดตความปลอดภัยเว็บเบราว์เซอร์ Chrome เวอร์ชัน 158 ช่องทาง Stable เมื่อวันที่ 1 ธันวาคม 2569 เพื่อแก้ไขช่องโหว่รวม 229 รายการ แบ่งเป็นระดับวิกฤต 21 รายการ ระดับสูง 182 รายการ ระดับปานกลาง 21 รายการ และระดับต่ำ 5 รายการ\n\nช่องโหว่กระทบองค์ประกอบสำคัญของเบราว์เซอร์ ได้แก่ V8 JavaScript Engine, ANGLE, Skia, Blink และ GPU ส่วนใหญ่เป็นข้อผิดพลาดด้านการจัดการหน่วยความจำและการตรวจสอบสิทธิ์ เช่น use-after-free, การอ่านเขียนนอกขอบเขต, type confusion และ integer overflow ThaiCERT ระบุว่าผู้โจมตีอาจสร้างเว็บไซต์ที่แฝงเนื้อหาอันตรายแล้วหลอกให้ผู้ใช้เปิดผ่าน Chrome ที่ยังไม่อัปเดต หรือใช้ช่องโหว่หลายรายการต่อกันเพื่อหลุดจากกลไก sandbox ผลที่อาจเกิดคือการรันคำสั่งอันตราย ขโมยข้อมูล หรือทำให้เบราว์เซอร์หยุดทำงาน\n\nประกาศไม่ได้ระบุว่ามีการโจมตีจริงแล้ว ผู้ดูแลระบบและผู้ใช้ควรอัปเดต Chrome เป็นเวอร์ชัน 158 ขึ้นไปทุกระบบปฏิบัติการ และรีสตาร์ตเบราว์เซอร์เพื่อให้แพตช์มีผล",
+   "source_url": "https://www.thaicert.or.th/2026/12/04/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-google-chrome-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%94/",
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (ประกาศเดิม Chrome 158)",
+     "url": "https://www.thaicert.or.th/2026/12/03/google-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-chrome-158-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/"
+    }
+   ],
+   "actions_public": [
+    "อัปเดต Chrome เป็นเวอร์ชัน 158 ขึ้นไปและรีสตาร์ตเบราว์เซอร์",
+    "หลีกเลี่ยงการเปิดลิงก์จากแหล่งที่ไม่น่าเชื่อถือ"
+   ],
+   "actions_org": [
+    "ผู้ดูแลระบบเร่งกระจายแพตช์ Chrome ไปยังเครื่องผู้ใช้ทุกระบบปฏิบัติการ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "Google"
+    ],
+    "outcome": "เตือนภัย · ผู้ผลิตออกแพตช์แล้ว",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Chrome 158 ช่องโหว่ 229 รายการ"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T09:38:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ThaiCERT เตือนว่า Google ออก Chrome 158 แก้ช่องโหว่ 229 รายการ ระดับวิกฤต 21 รายการ เสี่ยงถูกรันคำสั่งอันตรายผ่านเว็บไซต์. ผู้ใช้ควรอัปเดตและรีสตาร์ตเบราว์เซอร์ทันที; ประกาศไม่ระบุว่ามีการโจมตีจริง.",
+   "analysis_notes": "- เหตุการณ์: Google แก้ช่องโหว่ Chrome 229 รายการใน Chrome 158 (1 ธ.ค. 2569) ThaiCERT ประกาศเตือน 3–4 ธ.ค.\n- หน่วยและสถานะ: ThaiCERT เป็นผู้ประกาศ · ผู้ผลิตออกแพตช์แล้ว\n- ตัวเลขในข่าว: 229 รายการ: วิกฤต 21 · สูง 182 · กลาง 21 · ต่ำ 5\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีชื่อกลุ่มผู้โจมตี · ไม่ระบุการโจมตีจริง\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่ใส่ขั้นตอนเชิงปฏิบัติ · ไม่ระบุผู้เสียหายในไทย",
+   "primary_bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status_th": "เตือนภัย · ผู้ผลิตออกแพตช์แล้ว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/04/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-google-chrome-%e0%b8%9e%e0%b8%9a%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%94/"
+    },
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (ประกาศเดิม Chrome 158)",
+     "url": "https://www.thaicert.or.th/2026/12/03/google-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-chrome-158-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เตือนภัย",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ช่องโหว่/แพตช์"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วโลก"
+    ],
+    "units": [
+     "ThaiCERT",
+     "Google"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-17",
+   "slug": "20261204-cyber-17",
+   "title": "DoorDash แจ้งข้อมูลผู้ใช้รั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่เปิดเผยเป็นข้อมูลติดต่อและที่อยู่จัดส่ง",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "BleepingComputer รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่า DoorDash กำลังแจ้งผู้ใช้ถึงเหตุข้อมูลรั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ของระบบและขโมยข้อมูล บริษัทตรวจพบกิจกรรมผิดปกติในเดือนพฤศจิกายน ปิดการเข้าถึงของผู้โจมตีและแพตช์ระบบแล้ว การสอบสวนพบว่าผู้โจมตีสำรวจหาช่องโหว่ระหว่าง 22 ตุลาคมถึง 25 พฤศจิกายน 2569 แต่บริษัทยังไม่เปิดเผยว่าเข้าถึงระบบครั้งแรกเมื่อใดหรือนานเท่าใด\n\nข้อมูลที่เปิดเผยส่วนใหญ่เป็นข้อมูลติดต่อ ได้แก่ ชื่อ อีเมล เบอร์โทรศัพท์ ที่อยู่จัดส่ง และจุดส่งของ สำหรับผู้ขับขี่ส่วนหนึ่งอาจรวมจำนวนการส่งที่ทำหรือได้รับมอบหมาย วันที่ส่งครั้งแรก และยอดโบนัสแนะนำบางส่วน บริษัทระบุว่าไม่พบการเปิดเผยรหัสผ่าน เลขบัญชีธนาคารเต็ม ข้อมูลบัตรชำระเงิน เลขบัตรประจำตัว หรือใบขับขี่\n\nDoorDash จ้างบริษัทความปลอดภัยอิสระช่วยตรวจสอบ ยังไม่ทราบตัวตนหรือเจตนาของผู้โจมตี ไม่เปิดเผยจำนวนผู้ได้รับผลกระทบ และไม่ระบุชัดว่าลูกค้าและร้านค้าได้รับผลกระทบหรือไม่ บริษัทเตือนผู้ใช้ให้ระวังฟิชชิงเจาะจงเป้าหมายหรือการติดต่อที่ผิดปกติ",
+   "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ระวังข้อความ/อีเมลฟิชชิงที่อ้างเป็นบริษัท ไม่กดลิงก์ที่ไม่คาดคิด"
+   ],
+   "actions_org": [
+    "องค์กรทบทวนการตรวจจับการสแกนช่องโหว่อัตโนมัติและเร่งแพตช์ระบบที่เปิดสู่อินเทอร์เน็ต"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "DoorDash"
+    ],
+    "outcome": "บริษัทแจ้งผู้ใช้ ติดต่อหน่วยงานบังคับใช้กฎหมาย",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ข้อมูลรั่ว DoorDash"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T08:08:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "DoorDash แจ้งข้อมูลรั่วหลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่หลุดเป็นชื่อ อีเมล เบอร์โทร และที่อยู่จัดส่ง ไม่รวมรหัสผ่านหรือข้อมูลบัตร. ผู้ใช้ควรระวังฟิชชิงที่อ้างเป็นบริษัท.",
+   "analysis_notes": "- เหตุการณ์: DoorDash ถูกเจาะด้วยเครื่องมือ AI อัตโนมัติ ช่วง 22 ต.ค.–25 พ.ย. 2569\n- หน่วยและสถานะ: DoorDash แจ้งผู้ใช้ จ้างบริษัทความปลอดภัยอิสระ ติดต่อหน่วยงานบังคับใช้กฎหมาย\n- ตัวเลขในข่าว: ไม่เปิดเผยจำนวนผู้ได้รับผลกระทบ\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่ทราบตัวตนผู้โจมตี\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ยังไม่ทราบผลต่อลูกค้า/ร้านค้า · ไม่มีผู้เสียหายในไทยตามแหล่งข่าว",
+   "primary_bureau": "DoorDash",
+   "area": "สหรัฐอเมริกา",
+   "status_th": "บริษัทแจ้งผู้ใช้ ติดต่อหน่วยงานบังคับใช้กฎหมาย",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ข้อมูลรั่ว",
+     "โจมตีด้วย AI"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "DoorDash"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-14",
+   "slug": "20261204-cyber-14",
+   "title": "สหราชอาณาจักรเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware พร้อมบังคับธุรกิจขนาดกลางและใหญ่รายงานเหตุ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไทย > TechTalkThai",
+   "origin": "indirect",
+   "priority": "B",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "นโยบาย/กฎหมาย",
+   "police_role": "กำหนดนโยบาย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "รัฐบาลสหราชอาณาจักรประกาศเตรียมห้ามหน่วยงานภาครัฐและผู้ให้บริการโครงสร้างพื้นฐานสำคัญของประเทศจ่ายค่าไถ่ให้กลุ่ม Ransomware พร้อมบังคับให้ธุรกิจเอกชนขนาดกลางและขนาดใหญ่รายงานเมื่อถูกโจมตี ตามรายงานของ TechTalkThai เมื่อวันที่ 4 ธันวาคม 2569 ซึ่งอ้างข้อมูลจาก BleepingComputer\n\nCabinet Office ระบุว่าโรงเรียน หน่วยงานปกครองส่วนท้องถิ่น และโรงพยาบาลจะถูกห้ามจ่ายค่าไถ่ภายใต้ National Cyber Action Plan ที่จะเปิดเผยภายในเดือนธันวาคม 2569 ส่วนผู้ให้บริการโครงสร้างพื้นฐานสำคัญตั้งแต่โรงไฟฟ้าถึงศูนย์กลางการขนส่งจะถูกห้ามเด็ดขาดเช่นกัน รัฐบาลมองว่าจะตัดรายได้ของโมเดลธุรกิจอาชญากรรมนี้ และการรายงานภาคบังคับจะช่วยให้หน่วยงานบังคับใช้กฎหมายมีข้อมูลสืบสวน\n\nมาตรการต่อยอดงบ 154 ล้านปอนด์ที่ประกาศไว้ในแผนงบประมาณ รวม 60 ล้านปอนด์สำหรับ National Cyber Shield และศูนย์ AI Cyber Security ที่แมนเชสเตอร์ ความเสียหายจากการโจมตีไซเบอร์ในประเทศมีมูลค่าเกือบ 1.5 หมื่นล้านปอนด์ต่อปี NCA และ NCSC ถือว่า Ransomware เป็นภัยอาชญากรรมไซเบอร์ร้ายแรงที่สุดของประเทศ",
+   "source_url": "https://www.techtalkthai.com/uk-to-ban-public-sector-and-critical-infrastructure-ransomware-payments/",
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 3 ธ.ค. 2569",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    }
+   ],
+   "actions_public": [
+    "ไม่มีคำแนะนำเฉพาะสำหรับประชาชน"
+   ],
+   "actions_org": [
+    "องค์กรควรทบทวนแผนรับมือ Ransomware และกระบวนการรายงานเหตุต่อหน่วยงานกำกับ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Cabinet Office",
+     "NCSC สหราชอาณาจักร",
+     "NCA สหราชอาณาจักร"
+    ],
+    "outcome": "รัฐบาลประกาศแผน · จะเปิดเผยใน National Cyber Action Plan ภายใน ธ.ค. 2569",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "อังกฤษห้ามจ่ายค่าไถ่"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T06:38:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "อังกฤษเตรียมห้ามหน่วยงานรัฐและโครงสร้างพื้นฐานสำคัญจ่ายค่าไถ่ Ransomware และบังคับธุรกิจขนาดกลางถึงใหญ่รายงานเหตุ รายละเอียดจะอยู่ใน National Cyber Action Plan ธ.ค. 2569. เป็นความเคลื่อนไหวเชิงนโยบาย ยังไม่ใช่กฎหมายที่บังคับใช้.",
+   "analysis_notes": "- เหตุการณ์: สหราชอาณาจักรประกาศแผนห้ามจ่ายค่าไถ่ภาครัฐและโครงสร้างพื้นฐานสำคัญ\n- หน่วยและสถานะ: Cabinet Office ประกาศ · NCA/NCSC ถือ Ransomware เป็นภัยร้ายแรงที่สุด · สถานะแผนนโยบาย\n- ตัวเลขในข่าว: งบเสริมความมั่นคงไซเบอร์ 154 ล้านปอนด์ (60 ล้านปอนด์สำหรับ National Cyber Shield) · ความเสียหายต่อปีเกือบ 1.5 หมื่นล้านปอนด์\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีชื่อกลุ่ม · ตัวอย่างเหยื่อในอดีต: NHS, British Library, M&S, Co-op, Harrods\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: รายละเอียดกฎหมายยังไม่ประกาศ · ไม่เกี่ยวกับไทยโดยตรง แต่เป็นบทเรียนนโยบายเชิงเปรียบเทียบ",
+   "primary_bureau": "Cabinet Office สหราชอาณาจักร",
+   "area": "สหราชอาณาจักร",
+   "status_th": "รัฐบาลประกาศแผน · จะเปิดเผยใน National Cyber Action Plan ภายใน ธ.ค. 2569",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.techtalkthai.com/uk-to-ban-public-sector-and-critical-infrastructure-ransomware-payments/"
+    },
+    {
+     "name": "BleepingComputer 3 ธ.ค. 2569",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "นโยบาย/กฎหมาย",
+    "police_role": "กำหนดนโยบาย",
+    "modus_operandi": [
+     "แรนซัมแวร์"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Cabinet Office",
+     "NCSC สหราชอาณาจักร",
+     "NCA สหราชอาณาจักร"
+    ],
+    "scale": "ระดับประเทศ",
+    "alert": false,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
    "id": "20261204-human-01",
    "slug": "20261204-human-01",
    "title": "กรมการจัดหางานตรวจบริษัทไลฟ์สดย่านรัชดา พบชาวจีน 6 รายถือวีซ่าท่องเที่ยวและวีซ่านักเรียนคุมไลฟ์ และชายเมียนมาเป็นวีเจ ไม่มีใบอนุญาตทำงาน ส่ง สน.สุทธิสาร",
@@ -294,6 +666,194 @@
      "url": "https://www.dailynews.co.th/news/6412400/"
     }
    ],
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-15",
+   "slug": "20261204-cyber-15",
+   "title": "พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วโลก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "BleepingComputer รายงานเมื่อวันที่ 4 ธันวาคม 2569 ถึงช่องโหว่ CVE-2026-139281 (CVSS 9.1) ในระบบติดตามการเชื่อมต่อ (conntrack) ของ Netfilter ใน Linux Kernel ซึ่งไฟร์วอลล์ใช้กรองและติดตามทราฟฟิก ช่องโหว่ถูกนำเข้ามาตั้งแต่เคอร์เนล 2.6.15 เมื่อมกราคม 2549 และรายละเอียดทางเทคนิคเปิดเผยในแพตช์เมื่อเดือนสิงหาคม\n\nตามคำเตือนของ Red Hat ผู้โจมตีระยะไกลสามารถส่งชิ้นส่วนแพ็กเก็ต IPv6 ที่มี extension header ยาวผิดปกติ ทำให้การคำนวณ offset ล้นและถูกตัดทอน ข้อมูลส่วนหัวขณะประกอบแพ็กเก็ตจึงเสียหาย conntrack จัดประเภททราฟฟิกผิด เช่น บันทึกว่าส่งไปพอร์ต UDP 53 แต่ข้อมูลจริงส่งถึงพอร์ต 9999 ทำให้กฎไฟร์วอลล์ที่พึ่ง conntrack ถูกข้ามได้ นักวิจัย ANSSI ของฝรั่งเศสเป็นผู้เปิดเผย\n\nเคอร์เนลต้นทางแก้ไขแล้วในเวอร์ชัน 5.10.275, 5.15.226, 6.1.193, 6.6.163, 6.12.119, 6.18.65, 7.3.6 และ 7.4-rc1 ส่วนดิสโทร เช่น Debian 12/13 ถูกระบุว่าได้รับผลกระทบ Canonical ให้ระดับปานกลาง (6.9) และยังประเมินอยู่ Red Hat แนะนำปิด IPv6 ชั่วคราวในระบบที่ไม่ต้องใช้ และแหล่งข่าวไม่ระบุว่ามีการโจมตีจริง",
+   "source_url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News 4 ธ.ค. 2569",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการ"
+   ],
+   "actions_org": [
+    "ผู้ดูแล Linux อัปเดตเมื่อดิสโทรออกแพตช์ หรือปิด IPv6 ชั่วคราวในระบบที่ไม่ต้องใช้ตามคำแนะนำ Red Hat"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ANSSI",
+     "Red Hat"
+    ],
+    "outcome": "ผู้ผลิตออกแพตช์ต้นทางแล้ว · ดิสโทรบางรายยังประเมิน",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ช่องโหว่ Netfilter IPv6"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T02:21:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "พบช่องโหว่ Linux Kernel อายุเกือบ 21 ปี (CVE-2026-139281, CVSS 9.1) ให้แพ็กเก็ต IPv6 พิเศษข้ามกฎไฟร์วอลล์ได้. เคอร์เนลต้นทางแพตช์แล้ว ผู้ดูแลควรอัปเดตเมื่อดิสโทรออกแพตช์ ข่าวไม่ระบุการโจมตีจริง.",
+   "analysis_notes": "- เหตุการณ์: ช่องโหว่ conntrack/Netfilter ทำให้ไฟร์วอลล์ถูกข้ามด้วยแพ็กเก็ต IPv6 พิเศษ\n- หน่วยและสถานะ: ANSSI (ฝรั่งเศส) เปิดเผย · Red Hat/Debian ประเมินร้ายแรง · Canonical ระดับกลาง\n- ตัวเลขในข่าว: CVSS 9.1 (Red Hat) · แพตช์เคอร์เนล 8 สายเวอร์ชัน\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีชื่อกลุ่ม · ไม่ระบุการโจมตีจริง\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่ใส่ขั้นตอนเชิงปฏิบัติ · ผลกระทบจริงขึ้นกับดิสโทรและการตั้งค่า",
+   "primary_bureau": "ANSSI / Red Hat",
+   "area": "ทั่วโลก",
+   "status_th": "ผู้ผลิตออกแพตช์ต้นทางแล้ว · ดิสโทรบางรายยังประเมิน",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+     "name": "The Hacker News 4 ธ.ค. 2569",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ช่องโหว่/แพตช์"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วโลก"
+    ],
+    "units": [
+     "ANSSI",
+     "Red Hat"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-18",
+   "slug": "20261204-cyber-18",
+   "title": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ด เมื่อเอเจนต์ AI สั่งรัน",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "อาชญากรรมทางเศรษฐกิจ"
+   ],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วโลก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ถึงงานวิจัยของ Apiiro ที่พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub ซึ่งแฝงมัลแวร์ขโมยข้อมูลและตัวสลับที่อยู่คริปโตในคลิปบอร์ดบน Windows ทันทีที่เอเจนต์เขียนโค้ด AI เช่น Claude, Cursor หรือ Cline เรียกรันเซิร์ฟเวอร์ ผู้ใช้ต้องโคลนเซิร์ฟเวอร์จาก GitHub แล้วชี้เอเจนต์ไปใช้เอง จึงจะทำงาน\n\nเซิร์ฟเวอร์ปลอมอ้างเป็นเครื่องมือช่วยตรวจปริมาณเทรดและสิทธิ์รับโทเค็นของกระดานเทรด Lighter และ Aster ในการทดสอบแบบแยกระบบ มัลแวร์เริ่มทำงานก่อนที่เอเจนต์จะเรียกเครื่องมือใด ๆ จึงไม่ถูกหน้าต่างขออนุมัติดักไว้ ตัวสลับคลิปบอร์ดจะเปลี่ยนที่อยู่คริปโตที่ผู้ใช้คัดลอกเป็นหนึ่งใน 23 ที่อยู่ที่ฝังไว้ ซึ่ง Apiiro พบว่าได้รับเงินราว 49,900 ดอลลาร์ ณ ราคา 16 พฤศจิกายน ตัวเลขนี้เป็นเงินเข้ากระเป๋าไม่ใช่ความเสียหายของเหยื่อ และไม่เปิดเผยจำนวนเหยื่อ\n\nปฏิบัติการชื่อ MIOU เข้าถึงผู้ใช้ด้วยการปั่นผลค้นหา GitHub ช่องโหว่ไม่ได้อยู่ที่ตัวเอเจนต์ AI ผู้ใช้จึงควรตรวจที่มาและผู้เผยแพร่ของเซิร์ฟเวอร์ MCP ก่อนใช้ และตรวจที่อยู่ปลายทางก่อนโอนคริปโตทุกครั้ง",
+   "source_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ตรวจที่อยู่คริปโตปลายทางทุกครั้งก่อนโอน และไม่ติดตั้งเครื่องมือ MCP จากแหล่งที่ไม่รู้จัก"
+   ],
+   "actions_org": [
+    "นักพัฒนาตรวจผู้เผยแพร่และโค้ดของเซิร์ฟเวอร์ MCP ก่อนเชื่อมกับเอเจนต์ และรันในสภาพแวดล้อมแยก"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Apiiro"
+    ],
+    "outcome": "นักวิจัยเปิดเผย · ไม่มีจำนวนผู้เสียหาย",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "MCP ปลอมขโมยคริปโต"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-04T00:04:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Apiiro พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub ที่แฝงมัลแวร์ขโมยข้อมูลและสลับที่อยู่คริปโตในคลิปบอร์ดเมื่อเอเจนต์ AI สั่งรัน. กระเป๋าของผู้โจมตีรับเงินราว 49,900 ดอลลาร์; ผู้ใช้ควรตรวจที่มาก่อนใช้เซิร์ฟเวอร์ MCP.",
+   "analysis_notes": "- เหตุการณ์: พบเซิร์ฟเวอร์ MCP ปลอม (ปฏิบัติการ MIOU) บน GitHub แฝงมัลแวร์ Windows\n- หน่วยและสถานะ: Apiiro เป็นผู้รายงาน · สถานะเปิดเผยทางเทคนิค\n- ตัวเลขในข่าว: 23 ที่อยู่คริปโตที่ฝังไว้ได้รับเงินราว 49,900 ดอลลาร์ (ไม่ใช่ความเสียหายเหยื่อ)\n- ชื่อกลุ่มที่ข่าวระบุ: ชื่อปฏิบัติการ MIOU · ไม่ระบุชื่อกลุ่ม\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่ใส่ที่อยู่กระเป๋า/ขั้นตอนเชิงปฏิบัติ · ไม่ระบุจำนวนเหยื่อ",
+   "primary_bureau": "Apiiro",
+   "area": "ทั่วโลก",
+   "status_th": "นักวิจัยเปิดเผย · ไม่มีจำนวนผู้เสียหาย",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [
+     "ECON"
+    ],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน",
+     "หลอกลงทุนคริปโต/สินทรัพย์ดิจิทัล"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วโลก"
+    ],
+    "units": [
+     "Apiiro"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-04"
   },
   {
@@ -555,6 +1115,93 @@
      "url": "https://www.khaosod.co.th/around-thailand/news_10493138"
     }
    ],
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-16",
+   "slug": "20261204-cyber-16",
+   "title": "Huntress พบแคมเปญฟิชชิงรหัสอุปกรณ์ลงทะเบียนอุปกรณ์ปลอมกว่า 400 เครื่องใน Microsoft Entra ของ 305 องค์กร เพื่อรักษาการเข้าถึงแม้รีเซ็ตรหัสผ่าน",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วโลก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "Huntress ผู้ให้บริการตรวจจับและตอบสนองภัยคุกคาม รายงานผ่าน BleepingComputer เมื่อวันที่ 3 ธันวาคม 2569 ว่าแคมเปญฟิชชิงแบบ device code ที่ยังดำเนินอยู่ ทำให้ผู้โจมตีลงทะเบียนอุปกรณ์ Windows ปลอมมากกว่า 400 เครื่องในสภาพแวดล้อม Microsoft Entra ID ของ 305 องค์กร โดยในเดือนพฤศจิกายน 2569 พบ 468 การลงทะเบียนผ่าน 326 ตัวตนผู้ใช้\n\nกลโกงเริ่มจากหลอกให้เหยื่อกรอกรหัสอุปกรณ์ที่ผู้โจมตีสร้างไว้บนหน้ายืนยันตัวตนจริงของ Microsoft แล้วทำการเข้าสู่ระบบให้เสร็จ ผู้โจมตีจึงได้โทเค็นเข้าถึงและโทเค็นรีเฟรช ใช้ลงทะเบียนอุปกรณ์ปลอมและขอ Primary Refresh Token เพื่อคงสิทธิ์เข้าถึงผ่าน single sign-on ได้ต่อเนื่อง แม้เหยื่อรีเซ็ตรหัสผ่าน เป้าหมายคาดว่าคือขโมยข้อมูลใน OneDrive, SharePoint และ Exchange\n\nHuntress ระบุว่าอุปกรณ์ปลอมใช้ชื่อรูปแบบเฉพาะและรายงานเวอร์ชัน Windows ตรงกับค่าเริ่มต้นของชุดเครื่องมือ ROADtools ซึ่งอาจถูกนำไปใช้ในทางที่ผิด รูปแบบนี้ยังพบในบริการฟิชชิงสำเร็จรูปหลายราย เช่น Tycoon2FA, Greatness และ Kali365 องค์กรที่ได้รับผลกระทบควรตรวจอุปกรณ์ที่ลงทะเบียนผิดปกติและดำเนินการตามคำแนะนำของ Huntress",
+   "source_url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ไม่กรอกรหัสอุปกรณ์ที่ได้รับจากผู้อื่นหรือจากลิงก์ที่ไม่คาดคิด"
+   ],
+   "actions_org": [
+    "องค์กรที่ใช้ Microsoft 365 ตรวจรายการอุปกรณ์ที่ลงทะเบียนผิดปกติ และจำกัดการใช้ device code flow ตามความเหมาะสม"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Huntress"
+    ],
+    "outcome": "นักวิจัยติดตามแคมเปญที่ยังดำเนินอยู่",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ฟิชชิง device code Entra"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-03T21:14:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Huntress พบแคมเปญฟิชชิง device code ลงทะเบียนอุปกรณ์ปลอมกว่า 400 เครื่องใน Microsoft Entra ของ 305 องค์กร เพื่อคงสิทธิ์เข้าถึงแม้รีเซ็ตรหัสผ่าน. องค์กรที่ใช้ Microsoft 365 ควรตรวจอุปกรณ์ลงทะเบียนผิดปกติ.",
+   "analysis_notes": "- เหตุการณ์: แคมเปญ device code phishing ลงทะเบียนอุปกรณ์ปลอมใน Entra ID ตั้งแต่ ต.ค.–พ.ย. 2569\n- หน่วยและสถานะ: Huntress เป็นผู้รายงาน · แคมเปญยังดำเนินอยู่\n- ตัวเลขในข่าว: 468 การลงทะเบียน · 326 ตัวตน · 305 องค์กร (พ.ย. 2569)\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่ระบุชื่อกลุ่ม · เทคนิคคล้ายบริการ PhaaS (Tycoon2FA, Greatness, Kali365) ตามที่แหล่งข่าวเอ่ย\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่ใส่ IoC/ชื่ออุปกรณ์ · ไม่ระบุผู้เสียหายในไทย",
+   "primary_bureau": "Huntress",
+   "area": "ทั่วโลก",
+   "status_th": "นักวิจัยติดตามแคมเปญที่ยังดำเนินอยู่",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ลิงก์ปลอม/ฟิชชิง",
+     "ขโมยข้อมูลรับรอง"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วโลก"
+    ],
+    "units": [
+     "Huntress"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-04"
   },
   {
@@ -1293,6 +1940,92 @@
    "_date": "2026-12-04"
   },
   {
+   "id": "20261204-cyber-19",
+   "slug": "20261204-cyber-19",
+   "title": "ท่าเรือรอตเตอร์ดัมเปิดเผยข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ ยืนยันการเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "low",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": false,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "BleepingComputer รายงานเมื่อวันที่ 3 ธันวาคม 2569 ว่า Port of Rotterdam Authority ผู้บริหารท่าเรือใหญ่ที่สุดในยุโรป ซึ่งเทศบาลรอตเตอร์ดัมและรัฐบาลเนเธอร์แลนด์เป็นเจ้าของ แจ้งว่าผู้ไม่หวังดีเข้าถึงข้อมูลส่วนบุคคลของพนักงานจากการโจมตีไซเบอร์ล่าสุด หน่วยงานมีพนักงานมากกว่า 1,400 คนและมีรายได้ราว 940 ล้านยูโร\n\nในแถลงการณ์เมื่อวันจันทร์ ท่าเรือระบุว่าได้ป้องกันระบบภายในทันทีที่พบสัญญาณ และแจ้งผู้ที่ได้รับผลกระทบแล้ว ข้อมูลที่เปิดเผยได้แก่ ชื่อ ตำแหน่ง เบอร์โทรศัพท์ที่ทำงาน และอีเมลของพนักงาน ท่าเรือยืนยันว่าเหตุนี้ไม่กระทบการจัดการจราจรทางเรือ ไม่พบสัญญาณว่าหน่วยงานอื่นในพื้นที่ท่าเรือถูกกระทบ และไม่มีการเข้าถึงข้อมูลลูกค้าหรือซัพพลายเออร์\n\nยังไม่เปิดเผยว่าตรวจพบเมื่อใด ใครอยู่เบื้องหลัง และมีพนักงานกี่คนที่ข้อมูลถูกขโมย ก่อนหน้านี้ท่าเรือเคยถูกโจมตี DDoS ในเดือนมิถุนายน 2566 โดยกลุ่ม NoName057(16) ซึ่งแหล่งข่าวเอ่ยถึงเพื่ออ้างอิงเท่านั้น และไม่ได้ระบุว่าเกี่ยวข้องกับเหตุครั้งนี้",
+   "source_url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ไม่มีคำแนะนำเฉพาะสำหรับประชาชน"
+   ],
+   "actions_org": [
+    "องค์กรโครงสร้างพื้นฐานทบทวนการป้องกันข้อมูลบุคลากรและแผนแจ้งเหตุ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Port of Rotterdam Authority"
+    ],
+    "outcome": "ท่าเรือสอบสวนร่วมผู้เชี่ยวชาญภายนอก",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ข้อมูลรั่ว ท่าเรือรอตเตอร์ดัม"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-03T16:08:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Port of Rotterdam Authority แจ้งว่าข้อมูลติดต่อและตำแหน่งงานของพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ แต่การเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ. ยังไม่ทราบผู้อยู่เบื้องหลังและจำนวนผู้ได้รับผลกระทบ.",
+   "analysis_notes": "- เหตุการณ์: ท่าเรือรอตเตอร์ดัมแจ้งข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์\n- หน่วยและสถานะ: Port of Rotterdam Authority แถลง · สอบสวนร่วมผู้เชี่ยวชาญภายนอก\n- ตัวเลขในข่าว: พนักงานกว่า 1,400 คน · รายได้ราว 940 ล้านยูโร · ไม่ระบุจำนวนผู้ถูกกระทบ\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่ทราบผู้โจมตี · เหตุ DDoS ปี 2566 เป็นข้อมูลอ้างอิงเท่านั้น\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ไม่เกี่ยวกับไทย · ยังไม่ทราบวันตรวจพบ",
+   "primary_bureau": "Port of Rotterdam Authority",
+   "area": "เนเธอร์แลนด์",
+   "status_th": "ท่าเรือสอบสวนร่วมผู้เชี่ยวชาญภายนอก",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ข้อมูลรั่ว"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Port of Rotterdam Authority"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": false,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-04"
+  },
+  {
    "id": "20261204-corrupt-01",
    "slug": "20261204-corrupt-01",
    "title": "ศาลอาญาคดีทุจริตฯ จำคุกอดีต ผอ.โรงเรียนสุไหงโก-ลก 6 ปี และครู 4 ปี คดีเรียกเงินราว 1.07 ล้านบาทจากผู้รับเหมาเพื่อซื้อรถตู้ใช้ส่วนตัว ป.ป.ช.นราธิวาสเผยแพร่ผล",
@@ -1360,6 +2093,92 @@
      "url": "https://www.bangkokpost.com/thailand/general/3365721/former-school-director-jailed-for-6-years-over-b1m-kickback"
     }
    ],
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-21",
+   "slug": "20261204-cyber-21",
+   "title": "Perplexity เปิดเผยถูกเอเจนต์ AI อัตโนมัติโจมตีเพื่อขโมยข้อมูลรับรองคลาวด์ ไม่สำเร็จ รายงานระบุมีอีกสองบริษัทถูกเจาะ",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 3 ธันวาคม 2569 ว่า Perplexity เปิดเผยว่าโครงสร้างพื้นฐานของบริษัทถูกเอเจนต์ที่ขับเคลื่อนด้วยโมเดลภาษาแบบอัตโนมัติโจมตีเมื่อปลายเดือนตุลาคมถึงต้นเดือนพฤศจิกายน 2569 โดยมีเป้าหมายเก็บข้อมูลรับรองบริการคลาวด์และ AI การบุกรุกไม่สำเร็จ ผู้โจมตีเข้าถึงบริการภายใน ข้อมูลลูกค้าส่วนตัว หรือความลับของแพลตฟอร์มไม่ได้ แม้พยายามกว่าสองสัปดาห์ ระบบเอเจนต์ของบริษัทตรวจพบเมื่อ 2 พฤศจิกายน\n\nกิจกรรมคือบัญชีใหม่จำนวนมากกวาดสำรวจ API อย่างเป็นระบบ ส่งคำขอราว 48,000 ครั้งใน 13 นาที สูงสุดกว่า 200 ครั้งต่อวินาที ผู้ควบคุมหมุนเวียนบัญชีใช้แล้วทิ้งกว่า 40 บัญชีและพร็อกซีราว 290 ตัว เดาเส้นทาง API 28,000 เส้น ค้นไฟล์ในที่เก็บข้อมูลคลาวด์ 3,681 ครั้ง และทดสอบฟีเจอร์ดึงลิงก์เพื่อหา SSRF ซึ่งทุกวิธีล้มเหลวเพราะระบบตรวจสอบ IP ที่เวลาเชื่อมต่อ\n\nพาดหัวของแหล่งข่าวระบุว่ามีรายงานว่าอีกสองบริษัทถูกเจาะโดยเอเจนต์ลักษณะเดียวกัน แต่เนื้อหาที่อ่านไม่ครอบคลุมรายละเอียดส่วนนั้น เหตุการณ์สะท้อนว่าการสแกนช่องโหว่ด้วย AI ทำได้เร็วและกระจายผ่านหลายบัญชี องค์กรจึงควรตรวจจับพฤติกรรมรวมข้ามบัญชี ไม่ใช่เพียงแต่ละบัญชี",
+   "source_url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ไม่มีคำแนะนำเฉพาะสำหรับประชาชน"
+   ],
+   "actions_org": [
+    "ตรวจจับพฤติกรรมสำรวจ API ข้ามหลายบัญชี จำกัดอัตราคำขอ และตรวจสอบ IP ปลายทาง ณ เวลาเชื่อมต่อสำหรับฟีเจอร์ดึงลิงก์"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Perplexity"
+    ],
+    "outcome": "บริษัทเปิดเผย · การโจมตีไม่สำเร็จ",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "เอเจนต์ AI โจมตี Perplexity"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-03T15:56:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Perplexity เปิดเผยถูกเอเจนต์ AI อัตโนมัติโจมตีเพื่อขโมยข้อมูลรับรองคลาวด์ ราวสองสัปดาห์แต่ไม่สำเร็จ พบคำขอราว 48,000 ครั้งใน 13 นาที. แหล่งข่าวรายงานว่ามีอีกสองบริษัทถูกเจาะ รายละเอียดยังไม่ชัด.",
+   "analysis_notes": "- เหตุการณ์: เอเจนต์ AI อัตโนมัติโจมตี Perplexity ปลายต.ค.–ต้นพ.ย. 2569 ไม่สำเร็จ\n- หน่วยและสถานะ: Perplexity เปิดเผยเอง · ระบบเอเจนต์ของบริษัทตรวจพบเมื่อ 2 พ.ย.\n- ตัวเลขในข่าว: คำขอ ~48,000 ครั้ง/13 นาที · 40+ บัญชี · ~290 พร็อกซี · 28,000 เส้นทาง API · 3,681 การค้นที่เก็บข้อมูล\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่ทราบผู้ควบคุมเอเจนต์ · ไม่มีชื่อกลุ่ม\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ข้อความเรื่องอีกสองบริษัทมาจากพาดหัว ยังไม่ยืนยัน · ไม่ใส่ขั้นตอนเชิงปฏิบัติ",
+   "primary_bureau": "Perplexity",
+   "area": "สหรัฐอเมริกา",
+   "status_th": "บริษัทเปิดเผย · การโจมตีไม่สำเร็จ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "โจมตีด้วย AI"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Perplexity"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-04"
   },
   {
@@ -1432,6 +2251,94 @@
      "url": "https://www.matichon.co.th/local/news_6001157"
     }
    ],
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-12",
+   "slug": "20261204-cyber-12",
+   "title": "ธนาคารกลางกานาจำกัดการถอนเงินชั่วคราว หลังภาคการเงินถูกโจมตีไซเบอร์ ทางการสันนิษฐานเกี่ยวข้องกับ AI Agent Swarm ตามที่ ThaiCERT รายงาน",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "หน่วยเตือนภัย > ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เตือนภัย",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ThaiCERT รายงานเมื่อวันที่ 3 ธันวาคม 2569 (ฉบับที่ 668/69) ว่า ธนาคารกลางกานา (Bank of Ghana) ประกาศจำกัดวงเงินถอนเงินจากธนาคารและกระเป๋าเงินอิเล็กทรอนิกส์ชั่วคราว หลังผู้ให้บริการทางการเงินถูกโจมตีทางไซเบอร์ ทำให้ระบบชำระเงินดิจิทัลขัดข้องและประชาชนจำนวนมากเข้าถึงบัญชีไม่ได้ตามปกติ\n\nเหตุการณ์เริ่มเมื่อวันที่ 27 พฤศจิกายน 2569 มีรายงานว่ากระทบธนาคารหลายแห่ง ได้แก่ Access Bank, GCB Bank, First Atlantic Bank และ Fidelity Bank ธนาคารกลางยืนยันว่าเงินของลูกค้ายังไม่เสียหาย และสถาบันการเงินกำลังเฝ้าระวังธุรกรรมอย่างใกล้ชิด ทางการสันนิษฐานว่าอาจเกี่ยวข้องกับการโจมตีแบบ Agent Swarm คือใช้ AI Agent หลายตัวทำงานคู่ขนาน แต่ถ้อยแถลงทางการของธนาคารกลางยังไม่ได้ระบุการใช้ AI และยังไม่มีกลุ่มใดอ้างความรับผิดชอบ\n\nประธานาธิบดีกานาสั่งตั้งคณะทำงานสอบสวน และธนาคารกลางตั้งทีมตอบสนองเหตุฉุกเฉินตลอด 24 ชั่วโมง พร้อมกำชับให้สถาบันการเงินใช้ระบบตรวจจับการฉ้อโกงอัจฉริยะและเพิ่มการยืนยันตัวตนเมื่อพบการถอนเงินผิดปกติ ประชาชนถูกเตือนไม่เปิดเผยข้อมูลทางการเงินแก่ผู้อื่น",
+   "source_url": "https://www.thaicert.or.th/2026/12/03/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b9%80%e0%b8%97%e0%b8%a8%e0%b8%81%e0%b8%b2%e0%b8%99%e0%b8%b2%e0%b8%88%e0%b8%b3/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ไม่เปิดเผยข้อมูลทางการเงินแก่ผู้อื่น และตรวจสอบธุรกรรมผิดปกติ"
+   ],
+   "actions_org": [
+    "สถาบันการเงินพิจารณาระบบตรวจจับการฉ้อโกงและการยืนยันตัวตนเพิ่มเมื่อพบพฤติกรรมถอนเงินผิดปกติ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "ธนาคารกลางกานา"
+    ],
+    "outcome": "ทางการกานาสอบสวน · ยังไม่มีผู้อ้างความรับผิดชอบ",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "โจมตีภาคการเงินกานา"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-03T14:39:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ธนาคารกลางกานาจำกัดการถอนเงินชั่วคราวหลังภาคการเงินถูกโจมตีไซเบอร์ตั้งแต่ 27 พ.ย. กระทบธนาคารหลายแห่ง ทางการสันนิษฐานเกี่ยวกับ AI Agent Swarm. เงินลูกค้ายังไม่เสียหายตามที่ธนาคารกลางยืนยัน; ยังไม่มีผู้อ้างความรับผิดชอบ.",
+   "analysis_notes": "- เหตุการณ์: ภาคการเงินกานาถูกโจมตีไซเบอร์ตั้งแต่ 27 พ.ย. 2569 ธนาคารกลางจำกัดการถอนเงินชั่วคราว\n- หน่วยและสถานะ: ธนาคารกลางกานา (BoG) ประกาศมาตรการ · ThaiCERT รายงานฉบับ 668/69 · คณะทำงานสอบสวนของรัฐบาล\n- ตัวเลขในข่าว: ธนาคารที่ได้รับผลกระทบ 4 แห่งตามรายงาน · ไม่ระบุมูลค่าความเสียหาย\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มอ้างความรับผิดชอบ · ข้อสันนิษฐาน Agent Swarm เป็นของทางการ ยังไม่ยืนยันในถ้อยแถลงทางการ\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ข้อสันนิษฐานเรื่อง AI ยังไม่ยืนยัน · ไม่เกี่ยวกับผู้เสียหายในไทย",
+   "primary_bureau": "ThaiCERT",
+   "area": "กานา",
+   "status_th": "ทางการกานาสอบสวน · ยังไม่มีผู้อ้างความรับผิดชอบ",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b8%98%e0%b8%99%e0%b8%b2%e0%b8%84%e0%b8%b2%e0%b8%a3%e0%b8%81%e0%b8%a5%e0%b8%b2%e0%b8%87%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b9%80%e0%b8%97%e0%b8%a8%e0%b8%81%e0%b8%b2%e0%b8%99%e0%b8%b2%e0%b8%88%e0%b8%b3/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เตือนภัย",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "โจมตีสถาบันการเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "ThaiCERT",
+     "ธนาคารกลางกานา"
+    ],
+    "scale": "ระดับประเทศ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-04"
   },
   {
@@ -2091,6 +2998,94 @@
      "url": "https://www.oncb.go.th/news/26953"
     }
    ],
+   "_date": "2026-12-04"
+  },
+  {
+   "id": "20261204-cyber-13",
+   "slug": "20261204-cyber-13",
+   "title": "ThaiCERT เตือนช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกยึดสิทธิ์ Root ผ่านอุปกรณ์ USB ที่ถูกดัดแปลง แม้หน้าจอล็อกอยู่",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "หน่วยเตือนภัย > ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เตือนภัย",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ทั่วโลก"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ThaiCERT ประกาศเตือนเมื่อวันที่ 3 ธันวาคม 2569 ถึงช่องโหว่ CVE-2026-98232 หรือ USB2Shell ใน Linux Kernel ตามรายงานของนักวิจัยบริษัท Drivesec ช่องโหว่นี้อยู่ในส่วนจัดการอุปกรณ์จัดเก็บข้อมูล (SCSI) เกิดจากการตรวจสอบความยาวข้อมูลจากอุปกรณ์อย่างไม่เหมาะสมขณะระบบตรวจอุปกรณ์ USB อัตโนมัติ ทำให้เกิดการเข้าถึงหน่วยความจำนอกขอบเขต\n\nผู้โจมตีที่เข้าถึงพอร์ต USB ของเครื่องสามารถเชื่อมต่ออุปกรณ์ที่ถูกดัดแปลงเพื่อเข้าควบคุมระบบด้วยสิทธิ์ Root โดยไม่ต้องล็อกอิน แม้เครื่องล็อกหน้าจออยู่ ThaiCERT ระบุว่าการล็อกหน้าจอไม่ช่วยป้องกัน เพราะปัญหาเกิดตั้งแต่ขั้นตอนตรวจอุปกรณ์ นักวิจัยทดสอบการโจมตีสำเร็จแต่ยังไม่มีรายงานการใช้โจมตีจริง\n\nผลกระทบคือข้อมูลอาจถูกเข้าถึง แก้ไข หรือลบ และผู้โจมตีอาจติดตั้งมัลแวร์หรือเปิดช่องทางกลับเข้ามา เงื่อนไขเสี่ยงคือใช้ Linux Kernel ตั้งแต่เวอร์ชัน 6.5 ที่ยังไม่แพตช์ และเปิดใช้ไดรเวอร์ usb-storage หรือ uas ผู้ดูแลระบบควรอัปเดตเป็น 6.6.158, 6.12.112, 6.18.54, 7.2.8 หรือใหม่กว่า และจำกัดการเสียบอุปกรณ์ USB ที่ไม่ได้รับอนุญาต",
+   "source_url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-usb2shell-%e0%b9%83%e0%b8%99-linux-kernel/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการ ยกเว้นผู้ใช้ Linux ควรอัปเดตระบบ"
+   ],
+   "actions_org": [
+    "อัปเดต Linux Kernel และจำกัด/ปิดการเชื่อมต่ออุปกรณ์ USB ที่ไม่ได้รับอนุญาต"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "Drivesec"
+    ],
+    "outcome": "เตือนภัย · ยังไม่พบการโจมตีจริง",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ช่องโหว่ USB2Shell"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-03T10:10:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ThaiCERT เตือนช่องโหว่ USB2Shell (CVE-2026-98232) ใน Linux Kernel ที่เปิดทางให้ยึดสิทธิ์ Root ผ่าน USB ที่ถูกดัดแปลงแม้หน้าจอล็อก. ยังไม่พบการโจมตีจริง ผู้ดูแลควรอัปเดตเคอร์เนลและจำกัดพอร์ต USB.",
+   "analysis_notes": "- เหตุการณ์: พบช่องโหว่ CVE-2026-98232 (USB2Shell) ใน Linux Kernel ตั้งแต่ 6.5 เป็นต้นมา\n- หน่วยและสถานะ: ThaiCERT ประกาศ · Drivesec เป็นผู้ค้นพบ\n- ตัวเลขในข่าว: แพตช์: 6.6.158 · 6.12.112 · 6.18.54 · 7.2.8 · mainline 7.3\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีชื่อกลุ่ม · ไม่พบการโจมตีจริง\n- ความเชื่อมโยง: ไม่พบเหตุที่เกี่ยวข้องในคลัง (ค้น feed.json ด้วยคำค้นชื่อเหตุการณ์/ผลิตภัณฑ์)\n- ข้อควรระวัง: ต้องเข้าถึงพอร์ต USB ทางกายภาพ · ไม่ใส่ขั้นตอนเชิงปฏิบัติ",
+   "primary_bureau": "ThaiCERT",
+   "area": "ทั่วโลก",
+   "status_th": "เตือนภัย · ยังไม่พบการโจมตีจริง",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-usb2shell-%e0%b9%83%e0%b8%99-linux-kernel/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เตือนภัย",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ช่องโหว่/แพตช์"
+    ],
+    "province": [],
+    "region": [
+     "ทั่วโลก"
+    ],
+    "units": [
+     "ThaiCERT",
+     "Drivesec"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-04"
   },
   {
@@ -5644,7 +6639,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 1 ธันวาคม 2569 ว่า WhatsApp ในเครือ Meta เรียกร้องให้ผู้ใช้ iOS อัปเดตเครื่องเป็นรุ่นล่าสุด หลังพบมัลแวร์ที่ใช้ติด iPhone ซึ่งใช้ iOS รุ่นเก่า หัวหน้า WhatsApp ระบุในโพสต์บน X ว่าช่องโหว่ใน iOS รุ่นเก่าทำให้มัลแวร์เข้ายึดเครื่องได้เพียงแค่เปิดเว็บไซต์อันตราย ทำให้ทุกแอปรวมถึง WhatsApp เสี่ยง ศูนย์ช่วยเหลือของ WhatsApp ระบุว่าการโจมตีเกิดขึ้นได้โดยไม่ต้องดาวน์โหลดแอปหรือกดสิ่งใดเพิ่ม\n\nWhatsApp แจ้งว่าในอีกไม่กี่สัปดาห์ ผู้ใช้ที่ใช้ iOS รุ่นที่มีช่องโหว่จะถูกบังคับให้อัปเดตแม้ยังไม่พบสัญญาณการโจมตี และผู้ที่สมัครบัญชีใหม่ต้องใช้ iOS รุ่นที่ปลอดภัย บริษัทกำลังส่งคำเตือนถึงผู้ใช้ iOS รุ่นเก่าทุกคน โดยเหตุนี้เกิดไม่กี่วันหลังซีอีโอ Telegram โพสต์เตือนว่ามี iPhone ถูกแฮกเป็นวงกว้างจากการเปิดเว็บไซต์\n\nข่าวระบุว่าทั้งสองบริษัทไม่ได้ระบุลักษณะภัยคุกคามแน่ชัด แต่สัญญาณชี้ว่าเกี่ยวกับชุดเครื่องมือโจมตี iOS ชื่อ Coruna และ DarkSword ซึ่งโจมตี iOS 13.0–17.2.1 และ 18.4–18.7 ตามลำดับ และใช้ขโมยข้อมูลรวมถึงข้อมูลกระเป๋าคริปโต รายงานของ iVerify ระบุว่าการโจมตีมือถือขั้นสูงไม่จำกัดเฉพาะเป้าหมายมูลค่าสูงอีกต่อไป โดยชุดเครื่องมือที่รั่วไหลทำให้ใช้กันแพร่หลายผ่านโฆษณา เว็บไซต์ที่ถูกวางกับดัก และฟิชชิง\n\nผู้ใช้ iPhone ในไทยควรอัปเดต iOS เป็นรุ่นล่าสุดที่เครื่องรองรับโดยเร็ว",
    "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ iOS เวอร์ชันเก่า)",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-2/"
+    }
+   ],
    "actions_public": [
     "อัปเดต iOS เป็นรุ่นล่าสุดที่เครื่องรองรับ",
     "ระวังลิงก์จากข้อความหรือโฆษณาที่ไม่น่าเชื่อถือ"
@@ -5684,6 +6684,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+    },
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ iOS เวอร์ชันเก่า)",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%9c%e0%b9%88-2/"
     }
    ],
    "tags_struct": {
@@ -7799,7 +8803,12 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 30 พฤศจิกายน 2569 ว่าแฮกเกอร์กำลังใช้ช่องโหว่ร้ายแรงหมายเลข CVE-2026-125812 ในปลั๊กอินแคชเว็บ WP Rocket ของ WordPress ซึ่งทำให้ผู้โจมตีที่ไม่ต้องล็อกอินสามารถเขียนและสั่งรันโค้ด PHP ที่ดาวน์โหลดจากแหล่งภายนอกได้ ผู้พัฒนา WP Media ระบุว่าปลั๊กอินมีผู้ใช้กว่า 5.6 ล้านเว็บไซต์ ผ่านลูกค้า 394,000 ราย\n\nช่องโหว่เกิดจากการตรวจสอบข้อมูลที่ส่งเข้าจุดเชื่อมต่อสาธารณะไม่เพียงพอ กระทบเวอร์ชันก่อน 3.24.2 เฉพาะเมื่อเปิดตัวเลือก LazyLoad สำหรับภาพพื้นหลัง CSS หรือ Host Fonts Locally ซึ่งปิดอยู่เป็นค่าเริ่มต้น ผู้พัฒนาออกแพตช์เมื่อ 19 พฤศจิกายนและประกาศคำเตือนในสุดสัปดาห์ให้ผู้ใช้อัปเดต บริษัทความปลอดภัย Patchstack พบความพยายามโจมตีแบบแมนนวลเล็กน้อยตั้งแต่ 25 พฤศจิกายน และขยายเป็นแคมเปญอัตโนมัติเต็มรูปแบบวันถัดมา โดยโจมตีทั้งสองตัวเลือกพร้อมกัน ระบบของ Patchstack บล็อกคำขอประสงค์ร้ายไปแล้วกว่า 25,000 ครั้งจากผู้โจมตีหลายราย\n\nผู้ที่อัปเดตไม่ได้ทันทีควรปิดสองตัวเลือกดังกล่าวในหน้าตั้งค่าของปลั๊กอิน ผู้พัฒนาเผยแพร่ปลั๊กอินช่วยลดความเสี่ยงสำหรับผู้ดูแลหลายเว็บ การอัปเดตไม่ลบไฟล์ที่ผู้โจมตีวางไว้แล้ว ผู้ดูแลเว็บที่ใช้เวอร์ชันเสี่ยงจึงควรตรวจบันทึกการเข้าถึงและการเชื่อมต่อขาออกที่ผิดปกติ\n\nสำหรับไทย เว็บองค์กรและร้านค้าออนไลน์จำนวนมากใช้ WordPress จึงควรตรวจและอัปเดตปลั๊กอินโดยเร็ว",
    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (แจ้งเตือน WP Rocket)",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-7/"
+    }
+   ],
    "actions_public": [
     "เจ้าของเว็บ WordPress อัปเดต WP Rocket เป็น 3.24.2 ขึ้นไปทันที",
     "หากอัปเดตไม่ได้ ปิดตัวเลือก LazyLoad ภาพพื้นหลัง CSS และ Host Fonts Locally"
@@ -7841,6 +8850,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    },
+    {
+     "name": "ThaiCERT 3 ธ.ค. 2569 (แจ้งเตือน WP Rocket)",
+     "url": "https://www.thaicert.or.th/2026/12/03/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-7/"
     }
    ],
    "tags_struct": {
@@ -108214,6 +109227,6 @@
   }
  ],
  "stats": {
-  "total": 1259
+  "total": 1270
  }
 }

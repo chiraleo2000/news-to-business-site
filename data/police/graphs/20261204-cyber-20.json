@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-cyber-20",
+ "title": "CISA เพิ่มช่องโหว่ปลั๊กอิน Acronis Backup สำหรับ cPanel/WHM และ Plesk ในบัญชีช่องโหว่ที่ถูกโจมตีจริง ระบุเกิดในการโจมตีเจาะจงจำนวนจำกัด",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Acronis",
+   "target_title": "Acronis",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-20.svg"
+}

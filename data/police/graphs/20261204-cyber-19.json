@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-cyber-19",
+ "title": "ท่าเรือรอตเตอร์ดัมเปิดเผยข้อมูลพนักงานถูกเข้าถึงจากการโจมตีไซเบอร์ ยืนยันการเดินเรือและข้อมูลลูกค้าไม่ได้รับผลกระทบ",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Port of Rotterdam Authority",
+   "target_title": "Port of Rotterdam Authority",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เนเธอร์แลนด์",
+   "target_title": "เนเธอร์แลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-19.svg"
+}

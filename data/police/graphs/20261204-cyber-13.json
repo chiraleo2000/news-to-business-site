@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-cyber-13",
+ "title": "ThaiCERT เตือนช่องโหว่ USB2Shell ใน Linux Kernel เสี่ยงถูกยึดสิทธิ์ Root ผ่านอุปกรณ์ USB ที่ถูกดัดแปลง แม้หน้าจอล็อกอยู่",
+ "generated_at": "2026-12-04T06:09:24.149Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Drivesec",
+   "target_title": "Drivesec",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-13.svg"
+}
