@@ -1,0 +1,64 @@
+{
+ "case_id": "20261204-drug-03",
+ "title": "ปปส.ภ.3 ค้นบ้านเป้าหมายในเมืองอุดรธานี ยึดทรัพย์ราว 3.47 ล้านบาท ก่อนตามจับผู้ต้องหาตามหมายจับศาลจังหวัดภูเขียวที่กบดานในรีสอร์ทร้อยเอ็ด",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.3",
+   "target_title": "ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ชป.ปส.ภ.จว.ชัยภูมิ",
+   "target_title": "ชป.ปส.ภ.จว.ชัยภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดภูเขียว",
+   "target_title": "ศาลจังหวัดภูเขียว",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดอุดรธานี",
+   "target_title": "ศาลจังหวัดอุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.หนองบัวแดง",
+   "target_title": "สภ.หนองบัวแดง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองขอนกว้าง อ.เมือง จ.อุดรธานี",
+   "target_title": "ต.หนองขอนกว้าง อ.เมือง จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.ร้อยเอ็ด",
+   "target_title": "จ.ร้อยเอ็ด",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "target_title": "นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-drug-03.svg"
+}

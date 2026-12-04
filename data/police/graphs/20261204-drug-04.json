@@ -1,0 +1,46 @@
+{
+ "case_id": "20261204-drug-04",
+ "title": "ปปส.ภ.7 ตรวจเรื่องร้องเรียนสายด่วน 1386 พบเจ้าหน้าที่รัฐในสุพรรณบุรีมีสารเมทแอมเฟตามีน ขยายผลจับผู้ค้า 1 รายในเมืองสุพรรณบุรี ยึดยาบ้า 46 เม็ด ไอซ์ 7.56 กรัม",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.7",
+   "target_title": "ปปส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสุพรรณบุรี",
+   "target_title": "สภ.เมืองสุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมือง จ.สุพรรณบุรี",
+   "target_title": "อ.เมือง จ.สุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายพีรพงศ์ รำพึงจิตต์ ผอ.ปปส.ภ.7",
+   "target_title": "นายพีรพงศ์ รำพึงจิตต์ ผอ.ปปส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/โอภาส วงษ์หงษ์",
+   "target_title": "โอภาส วงษ์หงษ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-drug-04.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261204-econ-02",
+ "title": "พนักงานรับทำบัญชีย่านดอนเมืองร้อง ผบก.น.2 กล่าวหาคู่สามีภรรยาซึ่งสามีเป็นนายทหารยศพลตรีปล่อยกู้ดอกเบี้ยเกินกฎหมาย จ่ายดอกแล้วกว่า 10 ล้านบาท และร้องการทำสำนวนของ สน.ดอนเมือง",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บก.น.2",
+   "target_title": "บก.น.2",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ดอนเมือง",
+   "target_title": "สน.ดอนเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตดอนเมือง กรุงเทพฯ",
+   "target_title": "เขตดอนเมือง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ทนงศิลป์ มณีโชติ ผบก.น.2",
+   "target_title": "พล.ต.ต.ทนงศิลป์ มณีโชติ ผบก.น.2",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ทนงศิลป์ มณีโชติ",
+   "target_title": "ทนงศิลป์ มณีโชติ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-econ-02.svg"
+}

@@ -1,0 +1,112 @@
+{
+ "case_id": "20261204-cyber-01",
+ "title": "ACSC แถลงปฏิบัติการ \"ปิดเกมลวงนักศึกษา\" 18 พ.ย.–3 ธ.ค. จับ 54 ผู้ต้องหาใน 5 ปฏิบัติการ ยึด-อายัดทรัพย์ราว 18.7 ล้านบาท",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 18,
+ "edge_count": 17,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ศูนย์ต่อต้านการฉ้อโกงออนไลน์ (ACSC)",
+   "target_title": "ศูนย์ต่อต้านการฉ้อโกงออนไลน์ (ACSC)",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.3",
+   "target_title": "บก.สส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.5",
+   "target_title": "บก.สส.ภ.5",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.2",
+   "target_title": "บก.สส.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.4",
+   "target_title": "บก.สส.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปอศ.",
+   "target_title": "บก.ปอศ.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมือง จ.นครราชสีมา",
+   "target_title": "อ.เมือง จ.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.จันทบุรี",
+   "target_title": "จ.จันทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.ชัยภูมิ",
+   "target_title": "จ.ชัยภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "target_title": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.จิรภพ ภูริเดช ผู้ช่วย ผบ.ตร.",
+   "target_title": "พล.ต.ท.จิรภพ ภูริเดช ผู้ช่วย ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/ปฏิบัติการ ACSC SAVES STUDENTS",
+   "target_title": "ปฏิบัติการ ACSC SAVES STUDENTS",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/จิรภพ ภูริเดช",
+   "target_title": "จิรภพ ภูริเดช",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/ปิดเกมลวงนักศึกษา",
+   "target_title": "ปิดเกมลวงนักศึกษา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-cyber-01.svg"
+}

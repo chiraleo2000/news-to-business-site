@@ -1,0 +1,52 @@
+{
+ "case_id": "20261204-drug-01",
+ "title": "ปปส.ภ.3 ร่วม สภ.สตึกและ ตม.จว.มุกดาหาร จับชายชาวลาวตามหมายจับศาลจังหวัดบุรีรัมย์ขณะเดินทางกลับเข้าไทย ยึดทรัพย์ 6 รายการราว 3.25 ล้านบาท",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.3",
+   "target_title": "ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.สตึก",
+   "target_title": "สภ.สตึก",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.มุกดาหาร",
+   "target_title": "ตม.จว.มุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดบุรีรัมย์",
+   "target_title": "ศาลจังหวัดบุรีรัมย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.มุกดาหาร (จุดเข้าเมือง)",
+   "target_title": "จ.มุกดาหาร (จุดเข้าเมือง)",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "target_title": "นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-drug-01.svg"
+}

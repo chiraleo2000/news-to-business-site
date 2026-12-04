@@ -1,0 +1,58 @@
+{
+ "case_id": "20261204-tourist-01",
+ "title": "สตม. เพิกถอนการอนุญาตให้อยู่ของครูมวยชาวจีนที่โพสต์คลิปโจมตีไทยว่าสกปรกและอันตราย ควบคุมตัวที่ห้องกักเพื่อส่งกลับและขึ้นบัญชีเฝ้าระวัง",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.3",
+   "target_title": "ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บางบ่อ จ.สมุทรปราการ",
+   "target_title": "อ.บางบ่อ จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.เชิงรณ ริมผดี โฆษก สตม.",
+   "target_title": "พล.ต.ต.เชิงรณ ริมผดี โฆษก สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/เชิงรณ ริมผดี",
+   "target_title": "เชิงรณ ริมผดี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/นพศิลป์ พูลสวัสดิ์",
+   "target_title": "นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-tourist-01.svg"
+}

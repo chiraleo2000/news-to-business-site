@@ -1,0 +1,46 @@
+{
+ "case_id": "20261204-road-01",
+ "title": "ศาลฎีกาพิพากษาจำคุก 3 ปี 1 เดือน ไม่รอลงอาญา อดีตตำรวจ อคฝ. ที่ขี่บิ๊กไบค์ชนจักษุแพทย์ \"หมอกระต่าย\" เสียชีวิตบนทางม้าลายถนนพญาไทเมื่อปี 2565",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลฎีกา",
+   "target_title": "ศาลฎีกา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการฝ่ายคดีอาญา 3",
+   "target_title": "สำนักงานอัยการฝ่ายคดีอาญา 3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางม้าลายถนนพญาไท เขตราชเทวี",
+   "target_title": "ทางม้าลายถนนพญาไท เขตราชเทวี",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/ส.ต.ต.นรวิชญ์ บัวดก",
+   "target_title": "ส.ต.ต.นรวิชญ์ บัวดก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/นรวิชญ์ บัวดก",
+   "target_title": "นรวิชญ์ บัวดก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-road-01.svg"
+}

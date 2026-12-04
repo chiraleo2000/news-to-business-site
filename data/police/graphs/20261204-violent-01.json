@@ -1,0 +1,46 @@
+{
+ "case_id": "20261204-violent-01",
+ "title": "ยิงในห้างโรบินสัน สุพรรณบุรี หญิงตั้งครรภ์อายุ 26 ปีเสียชีวิต เด็กชาย 10 ขวบบาดเจ็บ ตำรวจคุมตัวนักศึกษาอายุ 20 ปีที่ สภ.เมืองสุพรรณบุรี",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสุพรรณบุรี",
+   "target_title": "สภ.เมืองสุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ศูนย์การค้าโรบินสัน สุพรรณบุรี",
+   "target_title": "ศูนย์การค้าโรบินสัน สุพรรณบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ศิริวัฒน์ ดีพอ โฆษก ตร.",
+   "target_title": "พล.ต.ต.ศิริวัฒน์ ดีพอ โฆษก ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/ศิริวัฒน์ ดีพอ",
+   "target_title": "ศิริวัฒน์ ดีพอ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-violent-01.svg"
+}

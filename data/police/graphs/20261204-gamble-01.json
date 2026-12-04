@@ -1,0 +1,58 @@
+{
+ "case_id": "20261204-gamble-01",
+ "title": "อธิบดีอัยการสำนักงานการสอบสวนเสนอ อสส. ชี้ว่าคดีเว็บพนัน Shuffle เป็นคดีนอกราชอาณาจักร ขณะ DSI ยุติการสืบสวนในชั้น DSI และส่งเรื่องให้ตำรวจไซเบอร์",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ดร.วัชรินทร์ ภาณุรัตน์ อธิบดีอัยการสำนักงานการสอบสวน",
+   "target_title": "ดร.วัชรินทร์ ภาณุรัตน์ อธิบดีอัยการสำนักงานการสอบสวน",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ร.ต.อ.ปิยะ รักสกุล อธิบดี DSI",
+   "target_title": "ร.ต.อ.ปิยะ รักสกุล อธิบดี DSI",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ปิยะ รักสกุล",
+   "target_title": "ปิยะ รักสกุล",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261118-gamble-01",
+   "target_title": "ตำรวจไซเบอร์ส่งสำนวนคดีเว็บพนัน Shuffle ให้อธิบดีอัยการสำนักงานการสอบสวน พิจารณาเสนออัยการสูงสุดว่าเป็นคดีนอกราชอาณาจักร ขณะที่ทนายผู้ร้องยื่นเอกสารเพิ่มกว่า 100 แผ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-gamble-01.svg"
+}

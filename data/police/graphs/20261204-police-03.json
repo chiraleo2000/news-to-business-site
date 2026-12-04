@@ -1,0 +1,52 @@
+{
+ "case_id": "20261204-police-03",
+ "title": "ปปส.ภ.3 ร่วมตำรวจภูธรภาค 3 ฝ่ายปกครอง และสาธารณสุข 8 จังหวัดอีสานตอนล่าง ประกาศแผน \"สงครามยาเสพติด\" 6 เดือน เน้นยึดทรัพย์ ดำเนินคดีเจ้าหน้าที่รัฐที่เกี่ยวข้อง และบำบัดผู้เสพเรื้อรัง",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.3",
+   "target_title": "ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.3",
+   "target_title": "ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.นครราชสีมา",
+   "target_title": "จ.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "target_title": "นายมานพ แสงโสทร ผอ.ปปส.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ชูสวัสดิ์ จันทร์โรจนกิจ รอง ผบช.ภ.3",
+   "target_title": "พล.ต.ต.ชูสวัสดิ์ จันทร์โรจนกิจ รอง ผบช.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ชูสวัสดิ์ จันทร์โรจนกิจ",
+   "target_title": "ชูสวัสดิ์ จันทร์โรจนกิจ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-police-03.svg"
+}

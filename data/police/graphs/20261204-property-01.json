@@ -1,0 +1,28 @@
+{
+ "case_id": "20261204-property-01",
+ "title": "สภ.หนองบุญมากตามภาพกล้องวงจรปิดจับชายอายุ 41 ปี ถูกกล่าวหาลักข้าวโพดของเพื่อนบ้านราว 50 กิโลกรัมไปขายโรงงาน",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.หนองบุญมาก",
+   "target_title": "สภ.หนองบุญมาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.หนองบุญมาก จ.นครราชสีมา",
+   "target_title": "อ.หนองบุญมาก จ.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-property-01.svg"
+}

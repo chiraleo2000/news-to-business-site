@@ -1,0 +1,46 @@
+{
+ "case_id": "20261204-police-02",
+ "title": "ผบ.ตร. นำคณะเข้าประชุมสมัชชาใหญ่ INTERPOL ครั้งที่ 94 ที่ฮ่องกง หารือทวิภาคี 5 ฝ่าย รวมจีน ฮ่องกง สิงคโปร์ เบลเยียม และแอฟริกาใต้ เรื่องส่งผู้ร้ายข้ามแดนและติดตามผู้หลบหนี",
+ "generated_at": "2026-12-04T01:46:36.766Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตบริหารพิเศษฮ่องกง",
+   "target_title": "เขตบริหารพิเศษฮ่องกง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "target_title": "พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261204-police-02.svg"
+}
