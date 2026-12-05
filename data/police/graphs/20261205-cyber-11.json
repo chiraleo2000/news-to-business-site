@@ -1,0 +1,34 @@
+{
+ "case_id": "20261205-cyber-11",
+ "title": "เว็บไซต์ทางการ G.SKILL ถูกเจาะ ลิงก์ดาวน์โหลดซอฟต์แวร์ถูกเปลี่ยนไปยังโดเมนภายนอกที่แจกมัลแวร์แบบ Backdoor บน Windows",
+ "generated_at": "2026-12-05T10:07:50.455Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/G.SKILL",
+   "target_title": "G.SKILL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ไต้หวัน",
+   "target_title": "ไต้หวัน",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/มัลแวร์เว็บ G.SKILL",
+   "target_title": "มัลแวร์เว็บ G.SKILL",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-cyber-11.svg"
+}

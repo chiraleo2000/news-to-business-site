@@ -499,6 +499,10 @@
     {
      "name": "BleepingComputer 3 ธ.ค. 2569",
      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    },
+    {
+     "name": "The Hacker News 4 ธ.ค. 2569 (ติดตามผล มาตรการค่าไถ่อังกฤษ)",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
    ],
    "actions_public": [
@@ -545,6 +549,10 @@
     {
      "name": "BleepingComputer 3 ธ.ค. 2569",
      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    },
+    {
+     "name": "The Hacker News 4 ธ.ค. 2569 (ติดตามผล มาตรการค่าไถ่อังกฤษ)",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
    ],
    "tags_struct": {
@@ -769,7 +777,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่าสำนักงานความมั่นคงไซเบอร์และโครงสร้างพื้นฐานสหรัฐฯ (CISA) เพิ่มช่องโหว่ CVE-2026-87887 (CVSS 7.5) ซึ่งกระทบปลั๊กอิน Acronis Backup สำหรับ cPanel และ WebHost Manager (WHM) และส่วนขยายสำหรับ Plesk บน Linux ในบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV) ช่องโหว่เป็นการตรวจสอบสิทธิ์ไม่ถูกต้องที่นำไปสู่การเปิดเผยข้อมูลสำคัญ\n\nAcronis ระบุว่าพบการโจมตีจริงแบบจำกัดและเจาะจงต่อการติดตั้งปลั๊กอินบน cPanel และ WHM แต่ไม่เปิดเผยรายละเอียดเพิ่ม ผู้ใช้เวอร์ชัน 1.9.4 ได้รับคำแนะนำให้ถอยกลับไปเวอร์ชัน 1.9.3 เพื่อใช้ hotfix ระหว่างรอรุ่นแก้ไข และให้ตรวจการเปลี่ยนแปลงแผนป้องกันที่ไม่คาดคิดรวมถึงคำสั่ง pre/post ที่ไม่รู้จักในตัวเลือกการสำรองข้อมูล\n\nนี่เป็นช่องโหว่ที่สองของผลิตภัณฑ์เดียวกันที่ถูกใช้โจมตีจริง หลัง CVE-2026-87886 (CVSS 7.8) ซึ่ง CISA เพิ่มในบัญชีเมื่อ 16 กันยายน 2569 หน่วยงานรัฐบาลกลางสหรัฐฯ ต้องแก้ไขภายใน 17 ธันวาคม 2569 ผู้ให้บริการโฮสติ้งในไทยที่ใช้ปลั๊กอินนี้ควรตรวจสอบเวอร์ชันและการตั้งค่าทันที",
    "source_url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 4 ธ.ค. 2569 (ติดตามผล Acronis)",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการ"
    ],
@@ -809,6 +822,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+     "name": "BleepingComputer 4 ธ.ค. 2569 (ติดตามผล Acronis)",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
     }
    ],
    "tags_struct": {
