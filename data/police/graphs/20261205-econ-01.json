@@ -1,0 +1,64 @@
+{
+ "case_id": "20261205-econ-01",
+ "title": "ACSC ปฏิบัติการล่าสุดสายเส้นเงิน จับเครือข่ายไทย–จีน 6 ราย ถูกกล่าวหานำเงินจากบัญชีม้าซื้อสินค้าห้างค้าส่งกว่า 150 ล้านบาท แล้วขายลดราคาผ่านเพจเฟซบุ๊กเพื่อแปลงเป็นเงินสดส่งกลุ่มนายทุนจีน",
+ "generated_at": "2026-12-05T01:50:01.159Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ACSC (ศตฉอ.ตร.)",
+   "target_title": "ACSC (ศตฉอ.ตร.)",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปอศ.",
+   "target_title": "บก.ปอศ.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.บางรัก",
+   "target_title": "สน.บางรัก",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญากรุงเทพใต้",
+   "target_title": "ศาลอาญากรุงเทพใต้",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตลาดกระบัง กรุงเทพมหานคร",
+   "target_title": "เขตลาดกระบัง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "target_title": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-econ-01.svg"
+}

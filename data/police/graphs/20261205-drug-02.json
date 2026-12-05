@@ -1,0 +1,40 @@
+{
+ "case_id": "20261205-drug-02",
+ "title": "ตำรวจท่องเที่ยวเกาะพะงันล่อซื้อจับชายฝรั่งเศสอายุ 46 ปีที่บ้านเช่า ถูกกล่าวหาขายโคเคนให้นักท่องเที่ยวผ่านวอตส์แอป พบโคเคน เคตามีน และเห็ดขี้ควาย ผู้ต้องหาเคยถูกจับคดียาเสพติดมาก่อน",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทท.3",
+   "target_title": "บก.ทท.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เกาะพะงัน จ.สุราษฎร์ธานี",
+   "target_title": "อ.เกาะพะงัน จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.พงษ์สยาม มีขันทอง ผบช.ทท.",
+   "target_title": "พล.ต.ท.พงษ์สยาม มีขันทอง ผบช.ทท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/พงษ์สยาม มีขันทอง",
+   "target_title": "พงษ์สยาม มีขันทอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-drug-02.svg"
+}

@@ -1,0 +1,64 @@
+{
+ "case_id": "20261205-drug-01",
+ "title": "สืบนครบาลซุ่มจับชายอายุ 30 ปีชาวสุราษฎร์ธานี ขณะขนไอซ์ราว 294 กิโลกรัมด้วยกระบะตู้ทึบในอำเภอสามพราน นครปฐม ตำรวจระบุเป็นเครือข่าย \"เต้ย สุราษฎร์\" และผู้ต้องหารับว่าขนลงใต้มาแล้ว 5 ครั้ง",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.บช.น.",
+   "target_title": "บก.สส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นครปฐม",
+   "target_title": "ภ.จว.นครปฐม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางกระทึก อ.สามพราน จ.นครปฐม",
+   "target_title": "ต.บางกระทึก อ.สามพราน จ.นครปฐม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.โชติวัฒน์ เหลืองวิลัย ผบก.สส.บช.น.",
+   "target_title": "พล.ต.ต.โชติวัฒน์ เหลืองวิลัย ผบก.สส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่าย เต้ย สุราษฎร์",
+   "target_title": "เครือข่าย เต้ย สุราษฎร์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สยาม บุญสม",
+   "target_title": "สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/โชติวัฒน์ เหลืองวิลัย",
+   "target_title": "โชติวัฒน์ เหลืองวิลัย",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/เต้ย สุราษฎร์",
+   "target_title": "เต้ย สุราษฎร์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-drug-01.svg"
+}

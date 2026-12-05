@@ -1,0 +1,46 @@
+{
+ "case_id": "20261205-env-01",
+ "title": "DSI เปิดปฏิบัติการ \"ปราจีนบุรีใสสะอาด\" ตามคดีพิเศษที่ 162/2569 ค้นบริษัทในอำเภอศรีมหาโพธิ 3 วัน พร้อมผู้แทน EU และ UNODC เก็บตัวอย่างขยะอิเล็กทรอนิกส์และขยะนำเข้าไม่น้อยกว่า 1,221 ตัน",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดปราจีนบุรี",
+   "target_title": "ศาลจังหวัดปราจีนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.กรอกสมบูรณ์ อ.ศรีมหาโพธิ จ.ปราจีนบุรี",
+   "target_title": "ต.กรอกสมบูรณ์ อ.ศรีมหาโพธิ จ.ปราจีนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ร.ต.อ.ปิยะ รักสกุล อธิบดี DSI",
+   "target_title": "ร.ต.อ.ปิยะ รักสกุล อธิบดี DSI",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ปิยะ รักสกุล",
+   "target_title": "ปิยะ รักสกุล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "target_title": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-env-01.svg"
+}

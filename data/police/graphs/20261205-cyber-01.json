@@ -1,0 +1,64 @@
+{
+ "case_id": "20261205-cyber-01",
+ "title": "ตำรวจไซเบอร์ บก.สอท.3 ค้น 4 จุดในเชียงรายและอุดรธานี จับเครือข่ายหลอกลงทุนเทรดทองที่แอบอ้างเป็นผู้กำกับตำรวจไซเบอร์ เชื่อมโยง 26 คดี ความเสียหายรวมราว 9.83 ล้านบาท",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สอท.3",
+   "target_title": "บก.สอท.3",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดอุบลราชธานี",
+   "target_title": "ศาลจังหวัดอุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดเชียงราย",
+   "target_title": "ศาลจังหวัดเชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดอุดรธานี",
+   "target_title": "ศาลจังหวัดอุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.พาน จ.เชียงราย",
+   "target_title": "อ.พาน จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บ้านผือ จ.อุดรธานี",
+   "target_title": "อ.บ้านผือ จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.อรุษ แสงจันทร์ รอง ผบช.สอท.",
+   "target_title": "พล.ต.ต.อรุษ แสงจันทร์ รอง ผบช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.คัมภีร์ พรหมสนธิ รอง ผบก.สอท.3",
+   "target_title": "พ.ต.อ.คัมภีร์ พรหมสนธิ รอง ผบก.สอท.3",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-cyber-01.svg"
+}

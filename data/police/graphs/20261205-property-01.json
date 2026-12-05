@@ -1,0 +1,58 @@
+{
+ "case_id": "20261205-property-01",
+ "title": "กองปราบปราม กก.6 จับชายอายุ 30 ปีตามหมายจับศาลจังหวัดสตูลที่พัทลุง ถูกกล่าวหาแฝงตัวเป็นญาติผู้ป่วยลักโทรศัพท์ของผู้ปกครองที่หลับระหว่างเฝ้าไข้ลูกในโรงพยาบาลสตูล",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสตูล",
+   "target_title": "สภ.เมืองสตูล",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสตูล",
+   "target_title": "ศาลจังหวัดสตูล",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/โรงพยาบาลสตูล จ.สตูล",
+   "target_title": "โรงพยาบาลสตูล จ.สตูล",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เขาชัยสน จ.พัทลุง",
+   "target_title": "อ.เขาชัยสน จ.พัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ณัฐศักดิ์ เชาวนาศัย",
+   "target_title": "ณัฐศักดิ์ เชาวนาศัย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-property-01.svg"
+}

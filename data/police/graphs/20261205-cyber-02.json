@@ -1,0 +1,52 @@
+{
+ "case_id": "20261205-cyber-02",
+ "title": "บก.สส.สตม. ร่วม สน.พหลโยธิน จับชายชาวจีนตามหมายจับศาลอาญา ถูกกล่าวหาหลอกหญิงไทยให้หลงรักทางออนไลน์ แอบบันทึกคลิปลับระหว่างเที่ยวจีน แล้วใช้ข่มขู่รีดเงินและเผยแพร่",
+ "generated_at": "2026-12-05T01:48:18.760Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.สตม.",
+   "target_title": "บก.สส.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.พหลโยธิน",
+   "target_title": "สน.พหลโยธิน",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตห้วยขวาง กรุงเทพมหานคร",
+   "target_title": "เขตห้วยขวาง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นพศิลป์ พูลสวัสดิ์",
+   "target_title": "นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261205-cyber-02.svg"
+}
