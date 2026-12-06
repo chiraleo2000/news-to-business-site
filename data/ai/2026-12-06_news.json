@@ -1,0 +1,775 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:45:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 12,
+    "by_topic": {
+      "ai_trends": 3,
+      "tech_trends": 4,
+      "thailand": 1,
+      "global": 4
+    },
+    "by_source_category": {
+      "thai": 6,
+      "international": 6,
+      "research": 0,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 2,
+      "medium": 9,
+      "low": 1
+    },
+    "breakthrough_count": 2
+  },
+  "top_insights": [
+    {
+      "title": "Anthropic and OpenAI say AI-found cryptography weaknesses are not an immediate public threat, speed up post-quantum migration",
+      "impact_summary": "AI ถูกใช้ค้นพบจุดอ่อนเชิงคณิตศาสตร์ในการเข้ารหัสได้ ทำให้กรอบเวลาการย้ายสู่ post-quantum สั้นลงและกลายเป็นวาระเร่งด่วนของทั้งภาครัฐและเอกชน",
+      "urgency": "high",
+      "article_id": "20261206-b1-03"
+    },
+    {
+      "title": "FBI warns hackers are using AI to automate attacks on US government agencies and companies",
+      "impact_summary": "การโจมตีไซเบอร์แบบอัตโนมัติด้วย AI ทำให้ผู้โจมตีขยายขนาดได้เร็วขึ้น องค์กรต้องเร่งตรวจจับและแพตช์ช่องโหว่ให้ทันรอบการโจมตีที่สั้นลง",
+      "urgency": "high",
+      "article_id": "20261206-b2-01"
+    },
+    {
+      "title": "Alibaba opens Bermuda, a Qwen-based AI research system, to scientists worldwide",
+      "impact_summary": "ระบบ AI วิจัยที่ให้มนุษย์กำกับและตรวจสอบขั้นตอนได้กำลังกลายเป็นสนามแข่งใหม่ของห้องปฏิบัติการ AI ใหญ่ โดยผลของ Alibaba ยังต้องรอการยืนยันอิสระ",
+      "urgency": "medium",
+      "article_id": "20261206-b2-06"
+    },
+    {
+      "title": "Google DeepMind open-sources Science Skills, linking AI agents to 30+ biology databases (49% to 93% task success)",
+      "impact_summary": "ชุดทักษะ (Agent Skills) ช่วยให้โมเดลขนาดเล็กทำงานวิจัยได้เทียบรุ่นใหญ่และลดต้นทุนโทเคนราวครึ่งหนึ่ง เป็นแนวทางที่นำไปใช้กับงานเฉพาะทางอื่นได้",
+      "urgency": "medium",
+      "article_id": "20261206-b1-01"
+    },
+    {
+      "title": "Dex Horthy's 12-Factor Factories: designing software factories for AI coding agents without producing slop",
+      "impact_summary": "การใช้ Agent เขียนโค้ดแบบไม่มีแรงต้านกลับทำให้ Slop และบั๊กสะสม ทีมที่วางระบบรีวิวและตรวจอัตโนมัติก่อนจะได้เปรียบด้านคุณภาพ",
+      "urgency": "medium",
+      "article_id": "20261206-b1-02"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261206-b1-01",
+      "slug": "techsauce-google-deepmind-science-skills-biology-agent",
+      "title": "Google DeepMind open-sources Science Skills, linking AI agents to 30+ biology databases (49% to 93% task success)",
+      "title_th": "Google DeepMind เปิดซอร์ส Science Skills เชื่อม AI Agent กับฐานข้อมูลชีววิทยากว่า 30 แหล่ง ดันอัตราทำโจทย์วิจัยสำเร็จจาก 49% เป็น 93%",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Google DeepMind ปล่อยชุด Science Skills แบบโอเพนซอร์สภายใต้สัญญา Apache 2.0 ที่เชื่อม AI Agent เข้ากับฐานข้อมูลและเครื่องมือด้านชีววิทยากว่า 30 แหล่ง เช่น AlphaFold, AlphaGenome, UniProt, PubChem, ClinVar และ PubMed ในการทดสอบโจทย์วิจัย 67 ข้อ Gemini 3 Flash ที่ทำงานผ่าน Google Antigravity สำเร็จเพียง 49% แต่เมื่อติดตั้ง Science Skills อัตราพุ่งเป็น 93% สูงกว่า Gemini 3.1 Pro ที่ไม่มีชุดทักษะนี้ซึ่งได้ 67% และใช้โทเคนต่องานลดลงจากราว 13,952 เหลือ 6,827 ทีมวิจัยระบุว่ารุ่นแรกครอบคลุมเฉพาะชีววิทยา และเอเจนต์ยังต้องมีนักวิจัยตรวจซ้ำ นักพัฒนาติดตั้งได้ผ่าน Antigravity หรือคำสั่ง npx skills add ผลนี้สะท้อนว่าคู่มือการทำงานที่ดีสำคัญไม่แพ้ขนาดของโมเดลในงานวิทยาศาสตร์",
+      "source_url": "https://techsauce.co/ai/google-deepmind-science-skills-ai-agent-research-assistant",
+      "tech_impact": "ชุดทักษะ (Agent Skills) ช่วยให้โมเดลขนาดเล็กทำงานวิจัยได้เทียบรุ่นใหญ่และลดต้นทุนโทเคนราวครึ่งหนึ่ง เป็นแนวทางที่นำไปใช้กับงานเฉพาะทางอื่นได้",
+      "tags": [
+        "agent-skills",
+        "google-deepmind",
+        "alphafold",
+        "biology-ai",
+        "open-source"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-agents",
+        "life-sciences",
+        "open-source"
+      ],
+      "actions_developer": [
+        "ลองติดตั้ง Science Skills ผ่าน npx skills add เพื่อต่อยอดเอเจนต์วิจัยชีววิทยา",
+        "ใช้แนวคิด Agent Skills แทนการเพิ่มขนาดโมเดลเมื่อต้องการลดต้นทุนโทเคน"
+      ],
+      "actions_business": [
+        "ทีมวิจัยและสตาร์ทอัพชีวเทคโนโลยีไทยประเมินใช้เป็นผู้ช่วยเตรียมข้อมูลได้ฟรี",
+        "ตรวจเงื่อนไขของฐานข้อมูลภายนอกแต่ละแห่งก่อนนำไปใช้เชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "Techsauce"
+        ],
+        "people": [],
+        "products": [
+          "Science Skills",
+          "Gemini 3 Flash",
+          "Gemini 3.1 Pro",
+          "Gemini 4 Argon",
+          "Google Antigravity",
+          "AlphaFold",
+          "AlphaGenome",
+          "UniProt",
+          "PubChem",
+          "ChEMBL",
+          "ClinVar"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b1-02",
+      "slug": "techsauce-dex-horthy-12-factor-software-factories-no-ai-slop",
+      "title": "Dex Horthy's 12-Factor Factories: designing software factories for AI coding agents without producing slop",
+      "title_th": "12 หลักสร้างโรงงานซอฟต์แวร์ให้ AI Agent เขียนโค้ดโดยไม่ปั่น Slop จาก Dex Horthy",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Dex Horthy อดีตซีอีโอ HumanLayer ซึ่งเพิ่งเข้าร่วม Factory นำเสนอหลักปฏิบัติ 12 ข้อสำหรับ โรงงานซอฟต์แวร์ ที่ให้ AI Agent เขียนโค้ดแทนคน บนเวที AI Engineer Code Summit 2026 พร้อมเปิดตัว No AI Slop Manifesto เขาชี้ว่าต้นทุนสร้าง PR พันบรรทัดใกล้ศูนย์ แต่เวลารีวิวยังเท่าเดิม ทีมจึงต้องเสริมทั้งแรงผลักไปข้างหน้าและแรงต้านกลับ เช่น CI/CD, Linter และ Agent ช่วยรีวิว ข้อมูลจาก SlopCodeBench พบว่า GPT-5.5 ทำได้ราว 15% และ Astra สูงสุดเพียง 16.3% ขณะที่รายงานของ Faros พบ PR ที่รวมเข้าโค้ดหลักโดยไม่ผ่านรีวิวเพิ่มขึ้น 31.3% ข้อสรุปคือทีมต้องเข้าใจโค้ดของตัวเอง วางแผนให้พอดี ใช้เครื่องมือตรวจแบบตายตัว และยังต้องรับผิดชอบผลงานที่ AI สร้าง",
+      "source_url": "https://techsauce.co/ai/dex-horthy-software-factory-12-rules-no-ai-slop-manifesto",
+      "tech_impact": "การใช้ Agent เขียนโค้ดแบบไม่มีแรงต้านกลับทำให้ Slop และบั๊กสะสม ทีมที่วางระบบรีวิวและตรวจอัตโนมัติก่อนจะได้เปรียบด้านคุณภาพ",
+      "tags": [
+        "software-factory",
+        "ai-coding",
+        "code-review",
+        "slop",
+        "ai-agents"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "software-engineering",
+        "ai-agents",
+        "devtools"
+      ],
+      "actions_developer": [
+        "เพิ่ม Linter และกฎตรวจแบบตายตัวเพื่อกัน Agent เขียนโค้ดชุ่ย",
+        "ให้ Agent ตรวจงานตัวเองผ่านภาพหน้าจอ เบราว์เซอร์ และคำสั่งทดสอบ"
+      ],
+      "actions_business": [
+        "กำหนดนโยบายรีวิวโค้ดที่ AI สร้างตามระดับความเสี่ยงของงาน",
+        "วัดผลจากสิ่งที่ส่งมอบถึงผู้ใช้ ไม่ใช่จำนวนบรรทัดหรือ PR"
+      ],
+      "entities": {
+        "organizations": [
+          "HumanLayer",
+          "Factory",
+          "Faros",
+          "Cloudflare",
+          "University of Wisconsin-Madison",
+          "Techsauce"
+        ],
+        "people": [
+          "Dex Horthy",
+          "Eno Reyes",
+          "Dillon Mulroy",
+          "Gabe Orlanski"
+        ],
+        "products": [
+          "12-Factor Factories",
+          "No AI Slop Manifesto",
+          "SlopCodeBench",
+          "GPT-5.5",
+          "Astra",
+          "Claude",
+          "Fable 5.2"
+        ],
+        "places": [
+          "San Francisco"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b1-03",
+      "slug": "bitcoin-news-th-anthropic-openai-ai-found-crypto-weakness-pqc-2027",
+      "title": "Anthropic and OpenAI say AI-found cryptography weaknesses are not an immediate public threat, speed up post-quantum migration",
+      "title_th": "Anthropic-OpenAI ชี้ข้อบกพร่องที่ AI พบ ยังไม่ใช่ภัยคุกคามทันทีต่อประชาชน",
+      "topic_group": "ai-trends",
+      "source_name": "Bitcoin.com News TH",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "high",
+      "content": "Anthropic และ OpenAI แถลงร่วมเมื่อวันที่ 5 ธันวาคมว่านักวิจัยของทั้งสองบริษัทค้นพบจุดอ่อนทางคณิตศาสตร์ในระบบเข้ารหัสที่ปกป้องอินเทอร์เน็ตแยกกัน ขณะทดสอบโมเดลที่ยังไม่เปิดตัว โดยไม่เปิดเผยอัลกอริทึม ระดับความรุนแรง หรือวิธีการค้นพบ บริษัทระบุว่าผลดังกล่าวไม่กระทบมาตรฐาน post-quantum ของ NIST และไม่ใช่ภัยคุกคามทันทีต่อสาธารณะ NSA อ้างอิงผลนี้ในประกาศวันที่ 2 ธันวาคมเพื่อเร่งการย้ายสู่การเข้ารหัสหลังยุคควอนตัม ทั้งสองบริษัทจึงเร่งแผนย้ายระบบของตนเองให้เสร็จภายในครึ่งแรกของปี 2027 โดยเริ่มจากโครงสร้างพื้นฐานสำคัญก่อน พร้อมจำกัดการเข้าถึงผลวิจัยและเสริมความปลอดภัยภายใน ขณะที่ราคาบิตคอยน์ผันผวนหนัก แม้ยังไม่มีการยืนยันว่าอัลกอริทึมของบิตคอยน์ถูกเจาะ",
+      "source_url": "https://news.bitcoin.com/th/crypto-news/anthropic-openai-chi-khobokphrong-thi-ai-phop-yang-mai-chai-phai-khukkham-thanthi-to-prachachon",
+      "tech_impact": "AI ถูกใช้ค้นพบจุดอ่อนเชิงคณิตศาสตร์ในการเข้ารหัสได้ ทำให้กรอบเวลาการย้ายสู่ post-quantum สั้นลงและกลายเป็นวาระเร่งด่วนของทั้งภาครัฐและเอกชน",
+      "tags": [
+        "post-quantum",
+        "cryptography",
+        "anthropic",
+        "openai",
+        "nist"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "cybersecurity",
+        "cryptography",
+        "ai-safety"
+      ],
+      "actions_developer": [
+        "สำรวจระบบที่พึ่งพา RSA/ECC และวางแผนย้ายสู่มาตรฐาน post-quantum ของ NIST",
+        "ติดตามประกาศ NSA/CISA และผู้ให้บริการคลาวด์เรื่องกำหนดการย้ายระบบ"
+      ],
+      "actions_business": [
+        "จัดลำดับความสำคัญระบบสำคัญเพื่อย้ายสู่การเข้ารหัสแบบ post-quantum ภายในปี 2027",
+        "ประเมินความเสี่ยงของสินทรัพย์ดิจิทัลที่ใช้ลายเซ็น elliptic curve"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "OpenAI",
+          "NSA",
+          "NIST",
+          "CISA",
+          "Bitcoin.com News"
+        ],
+        "people": [
+          "Jamie Redman",
+          "Martin Shkreli"
+        ],
+        "products": [
+          "Claude",
+          "ChatGPT",
+          "Bitcoin",
+          "post-quantum cryptography"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b1-04",
+      "slug": "investing-th-mi6-chief-warns-ai-outpacing-human-control",
+      "title": "MI6 chief warns AI is advancing faster than human control, urges global cooperation",
+      "title_th": "หัวหน้าสายลับอังกฤษเตือน AI เติบโตเร็วเกินการควบคุมของมนุษย์",
+      "topic_group": "global",
+      "source_name": "Investing.com Thailand",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "เบลส เมเทรเวลี หัวหน้าหน่วยข่าวกรองต่างประเทศ MI6 ของอังกฤษ กล่าวที่เวทีโดฮาเมื่อวันเสาร์ เตือนถึงความเสี่ยงที่อาจก่อให้เกิดหายนะจาก AI และคาดว่าโลกจะเผชิญช่วงการหยุดชะงักทางไซเบอร์ที่กว้างขวางและซับซ้อน เธอระบุว่า AI ถูกใช้เร่งความขัดแย้งและสร้างความไม่ไว้วางใจ ขณะที่ MI6 เฝ้าระวังการนำ AI ไปพัฒนาอาวุธเคมี ชีวภาพ หรืออาวุธอัตโนมัติ รวมถึงการโจมตีโครงสร้างพื้นฐานสำคัญและระบบเข้ารหัส เธอเรียกร้องให้มีกลไกรองรับการพัฒนาตนเองแบบเรียกซ้ำของ AI เพื่อไม่ให้ความสามารถเกินกว่าที่มนุษย์จะกำกับดูแลได้ และย้ำว่าไม่มีชาติใดทำให้เทคโนโลยีนี้ปลอดภัยได้ลำพัง อังกฤษจะใช้ตำแหน่งประธานกลุ่ม G20 ผลักดัน AI เพื่อสิ่งที่ดี ซึ่งสอดคล้องกับคำเตือนจากภาคอุตสาหกรรมและ NSA ในสัปดาห์นี้",
+      "source_url": "https://th.investing.com/news/economy-news/article-851092",
+      "tech_impact": "ผู้นำหน่วยข่าวกรองยกความเสี่ยงจาก AI ขึ้นเป็นวาระความมั่นคง เพิ่มแรงกดดันให้เกิดกลไกกำกับดูแลและการทดสอบความปลอดภัยโดยความร่วมมือระหว่างประเทศ",
+      "tags": [
+        "ai-safety",
+        "mi6",
+        "geopolitics",
+        "g20",
+        "cyber"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "policy",
+        "cybersecurity"
+      ],
+      "actions_developer": [
+        "เปิดให้ห้องปฏิบัติการอิสระทดสอบความปลอดภัยของโมเดลก่อนเผยแพร่",
+        "ออกแบบระบบอัตโนมัติให้มีมนุษย์ร่วมตัดสินใจในจุดสำคัญ"
+      ],
+      "actions_business": [
+        "ติดตามแนวนโยบาย G20 ว่าด้วย AI ที่อังกฤษเป็นประธาน",
+        "ทบทวนแผนรับมือการหยุดชะงักทางไซเบอร์ของโครงสร้างพื้นฐานสำคัญ"
+      ],
+      "entities": {
+        "organizations": [
+          "MI6",
+          "G20",
+          "Investing.com",
+          "NSA"
+        ],
+        "people": [
+          "Blaise Metreweli"
+        ],
+        "products": [],
+        "places": [
+          "อังกฤษ",
+          "โดฮา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b1-05",
+      "slug": "thereporter-cloudflare-project-quantum-leap-post-quantum-2027",
+      "title": "Cloudflare launches Project Quantum Leap to complete post-quantum migration by 2027, two years early",
+      "title_th": "Cloudflare เปิดตัว Project Quantum Leap เร่งสู่ Post-Quantum ปี 2027 เร็วขึ้น 2 ปี",
+      "topic_group": "tech-trends",
+      "source_name": "The Reporter Asia",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Cloudflare ประกาศ Project Quantum Leap เมื่อวันที่ 3 ธันวาคม 2026 เร่งย้ายโครงสร้างพื้นฐานและผลิตภัณฑ์ทั้งหมดสู่ Post-Quantum Cryptography ภายในปี 2027 เร็วขึ้น 2 ปีจากเป้าเดิมปี 2029 โดยให้เหตุผลว่างานวิจัยที่ขับเคลื่อนด้วย AI อาจกระทบการเข้ารหัสแบบเดิมเร็วกว่าที่คาด ปัจจุบัน 73% ของการเชื่อมต่อจากเบราว์เซอร์ผู้ใช้ทั่วไปผ่านเครือข่ายของบริษัทได้รับการปกป้องแบบ post-quantum แล้ว แต่การยืนยันตัวตนยังพึ่ง RSA และ ECC แผนใหม่จะย้ายไปใช้ Merkle Tree Certificates เปิด Post-Quantum Certificate Authority แบบไม่คิดค่าบริการในไตรมาส 1 ปี 2027 และรองรับ JWT, TLS, SSH แบบ post-quantum ในไตรมาส 2 ลูกค้าที่เซิร์ฟเวอร์ต้นทางยังไม่พร้อมใช้ Cloudflare Tunnel เพื่อเชื่อมต่อแบบ post-quantum ได้ทันที",
+      "source_url": "https://thereporter.asia/2026/12/cloudflare-project-quantum-leap-2027/",
+      "tech_impact": "ผู้ให้บริการโครงสร้างพื้นฐานรายใหญ่เร่งกำหนดการ post-quantum สองปี สะท้อนว่าความเสี่ยงจากการวิจัยด้วย AI ถูกนำไปตัดสินใจเชิงปฏิบัติแล้ว",
+      "tags": [
+        "cloudflare",
+        "post-quantum",
+        "webpki",
+        "mtc",
+        "encryption"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "cryptography",
+        "cloud-infrastructure"
+      ],
+      "actions_developer": [
+        "ตรวจว่าการเชื่อมต่อจากผู้ใช้และจาก Cloudflare ถึง origin ใช้ post-quantum หรือไม่ แล้วพิจารณา Cloudflare Tunnel",
+        "ติดตามการเปิดตัว Merkle Tree Certificates และ Post-Quantum CA ในไตรมาส 1 ปี 2027"
+      ],
+      "actions_business": [
+        "กำหนดให้ผู้ให้บริการสำคัญ (critical vendors) ปฏิบัติตามมาตรฐาน post-quantum",
+        "จัดงบและแผนอัปเกรดใบรับรองดิจิทัลภายในปี 2027"
+      ],
+      "entities": {
+        "organizations": [
+          "Cloudflare",
+          "NSA",
+          "CISA",
+          "ONCD",
+          "Chrome"
+        ],
+        "people": [],
+        "products": [
+          "Project Quantum Leap",
+          "Merkle Tree Certificates",
+          "Cloudflare Tunnel",
+          "Cloudflare One"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b1-06",
+      "slug": "chiangrai-times-tourist-police-ai-drone-ccoc-mobile-mae-sai",
+      "title": "Chiang Rai Tourist Police deploy AI surveillance drone and mobile command vehicle at Mae Sai border",
+      "title_th": "ตำรวจท่องเที่ยวเชียงรายเสริมโดรน AI-รถบัญชาการแม่สาย",
+      "topic_group": "thailand",
+      "source_name": "Chiang Rai Times (TH)",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "กองบังคับการตำรวจท่องเที่ยว 2 เปิดตัวโดรนตรวจการณ์อัจฉริยะระบบปัญญาประดิษฐ์ (AI) และรถศูนย์ปฏิบัติการและควบคุมสั่งการเคลื่อนที่ (CCOC Mobile) เมื่อวันที่ 5 ธันวาคม 2569 บริเวณชายแดนอำเภอแม่สาย จังหวัดเชียงราย เพื่อยกระดับความปลอดภัยนักท่องเที่ยวและสกัดจับผู้ต้องหา โดรนช่วยตรวจจับความผิดปกติจากมุมสูง วิเคราะห์ข้อมูลแบบเรียลไทม์ และส่งภาพสดมายังรถบัญชาการเพื่อสั่งการสายตรวจภาคพื้นดินได้ภายในไม่กี่นาที เป้าหมายคือติดตามเครือข่ายอาชญากรรมข้ามชาติและแก๊งหลอกลวงออนไลน์ที่แฝงตัวมากับนักท่องเที่ยวช่วงฤดูหนาว รวมถึงเฝ้าระวังภัยพิบัติในลุ่มน้ำสาย ทั้งนี้เจ้าหน้าที่ต้องปฏิบัติตาม PDPA และข้อกำหนดการบินของสำนักงานการบินพลเรือนแห่งประเทศไทย นักท่องเที่ยวแจ้งเหตุได้ที่สายด่วน 1155",
+      "source_url": "https://chiangraitimes.com/th/news/49771",
+      "tech_impact": "ตัวอย่างการใช้ AI และโดรนในงานความปลอดภัยชายแดนของไทย ที่ต้องถ่วงดุลกับการคุ้มครองข้อมูลส่วนบุคคลตาม PDPA",
+      "tags": [
+        "thailand",
+        "ai-drone",
+        "tourist-police",
+        "border-security",
+        "pdpa"
+      ],
+      "published_at": "2026-12-06",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "public-safety",
+        "computer-vision",
+        "tourism"
+      ],
+      "actions_developer": [
+        "ออกแบบระบบวิเคราะห์ภาพจากโดรนให้เก็บข้อมูลเท่าที่จำเป็นตาม PDPA",
+        "ผสานสัญญาณภาพโดรนเข้าศูนย์สั่งการแบบเรียลไทม์"
+      ],
+      "actions_business": [
+        "ผู้ประกอบการท่องเที่ยวชายแดนใช้ข้อมูลช่องทางแจ้งเหตุ 1155 สร้างความเชื่อมั่นนักท่องเที่ยว",
+        "ภาครัฐประเมินการลงทุนโดรน AI สำหรับเฝ้าระวังภัยพิบัติควบคู่งานความปลอดภัย"
+      ],
+      "entities": {
+        "organizations": [
+          "กองบังคับการตำรวจท่องเที่ยว 2",
+          "กองบัญชาการตำรวจท่องเที่ยว",
+          "สำนักงานการบินพลเรือนแห่งประเทศไทย",
+          "Chiang Rai Times"
+        ],
+        "people": [],
+        "products": [
+          "CCOC Mobile",
+          "โดรนตรวจการณ์ AI",
+          "Thailand Tourist Police app"
+        ],
+        "places": [
+          "แม่สาย",
+          "เชียงราย",
+          "ไทย",
+          "เมียนมา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-01",
+      "slug": "newsweek-fbi-warns-ai-cyberattacks-us-government",
+      "title": "FBI warns hackers are using AI to automate attacks on US government agencies and companies",
+      "title_th": "FBI เตือนแฮกเกอร์ใช้ AI อัตโนมัติโจมตีหน่วยงานรัฐและบริษัทในสหรัฐฯ",
+      "topic_group": "global",
+      "source_name": "Newsweek",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "FBI เตือนเมื่อวันเสาร์ว่าแฮกเกอร์กำลังใช้ AI โจมตีหน่วยงานรัฐและบริษัทเอกชนทั่วโลก รวมถึงสหรัฐฯ ทำให้เจาะระบบและขโมยข้อมูลได้ง่ายขึ้น โดยระบุว่าตั้งแต่ราวเดือนตุลาคม 2026 มีแคมเปญที่ใช้ AI โจมตีองค์กรในหลายภาคส่วนโครงสร้างพื้นฐานสำคัญ รวมถึงรัฐบาลและหน่วยงานบังคับใช้กฎหมาย แต่ไม่ระบุหน่วยงานที่ถูกโจมตี ผู้กระทำ หรือการจับกุม ก่อนหน้านี้ FBI เคยออกประกาศเรื่อง ARTEX เครื่องมือแฮกอัตโนมัติที่ถูกใช้ตั้งแต่เดือนสิงหาคม 2026 กับองค์กรอย่างน้อย 10 อุตสาหกรรม และ CISA ระบุว่าตอบสนองการโจมตีด้วยเครื่องมือ AI อัตโนมัติจำนวนมาก FBI แนะนำให้องค์กรเสริมการตรวจจับกิจกรรมน่าสงสัย อุดช่องโหว่ และรายงานเหตุผ่าน ic3.gov",
+      "source_url": "https://www.newsweek.com/fbi-issues-new-warning-over-ai-cyberattacks-targeting-us-government-12797302",
+      "tech_impact": "การโจมตีไซเบอร์แบบอัตโนมัติด้วย AI ทำให้ผู้โจมตีขยายขนาดได้เร็วขึ้น องค์กรต้องเร่งตรวจจับและแพตช์ช่องโหว่ให้ทันรอบการโจมตีที่สั้นลง",
+      "tags": [
+        "fbi",
+        "ai-cyberattack",
+        "artex",
+        "cisa",
+        "critical-infrastructure"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "ai-safety",
+        "policy"
+      ],
+      "actions_developer": [
+        "เฝ้าระวังทราฟฟิกผิดปกติที่แอปบนเว็บ คลาวด์ และระบบที่ซัพพลายเออร์เข้าถึง",
+        "แพตช์ช่องโหว่ที่เปิดสู่ภายนอกก่อนและใช้ red-team ด้วยเครื่องมือ AI"
+      ],
+      "actions_business": [
+        "ทบทวนแผนรับมือเหตุไซเบอร์และเส้นทางรายงาน IC3",
+        "ประเมินความเสี่ยงของซัพพลายเออร์ที่เชื่อมระบบกับองค์กร"
+      ],
+      "entities": {
+        "organizations": [
+          "FBI",
+          "CISA",
+          "Cloudflare",
+          "National Security Agency",
+          "Department of Agriculture",
+          "Microsoft",
+          "Newsweek"
+        ],
+        "people": [
+          "Matthew Prince",
+          "Erica Portnoy"
+        ],
+        "products": [
+          "ARTEX"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-02",
+      "slug": "the-decoder-chinese-developers-distill-gemini-4-carbon-neon",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "title_th": "นักพัฒนา AI จีนหันไป distill Gemini 4 หลัง Anthropic และ OpenAI ล็อกโมเดลของตน",
+      "topic_group": "global",
+      "source_name": "The Decoder",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "The Information รายงานผ่าน The Decoder ว่านักพัฒนา AI ชาวจีนหันมาทำ distillation หรือการฝึกโมเดลจากเอาต์พุตของโมเดลอื่นกับ Gemini 4 Carbon และ Gemini 4 Neon ของ Google หลัง Anthropic และ OpenAI เพิ่มมาตรการป้องกัน Anthropic ระบุว่าลดการสกัด reasoning token ของ Claude ได้ 90 ถึง 99 เปอร์เซ็นต์และแบนบัญชีนับหมื่น ขณะที่ OpenAI ลดอัตราสำเร็จของการสกัดเหตุผลภายในบน GPT-6.2 Astra จาก 54% เหลือ 0.2% ในการทดสอบอัตโนมัติ Google DeepMind พบรูปแบบการเข้าถึงผิดปกติ กำลังบล็อกบัญชีน่าสงสัยรวมถึงบัญชีองค์กรและเตรียมมาตรการเพิ่ม พนักงานบริษัทจีนบอกว่าความพยายามกับ Gemini ได้ผลน้อยจนถึงตอนนี้ นักวิจัย DeepSeek ประเมินว่าช่องว่างจากโมเดลสหรัฐฯ อาจขยายเป็น 9 เดือนหากไม่มี distillation",
+      "source_url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "tech_impact": "การแข่งขัน AI สหรัฐฯ-จีนย้ายจากชิปไปสู่การป้องกันการสกัดความสามารถของโมเดล ผู้ให้บริการโมเดลต้องลงทุนระบบตรวจจับการใช้งานผิดปกติมากขึ้น",
+      "tags": [
+        "distillation",
+        "gemini-4",
+        "china-ai",
+        "anti-distillation",
+        "export-controls"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-policy",
+        "geopolitics",
+        "model-security"
+      ],
+      "actions_developer": [
+        "ออกแบบ API ให้ตรวจจับรูปแบบคำขอจำนวนมากที่เข้าข่ายการทำ distillation",
+        "ซ่อนหรือจำกัดการเปิดเผย reasoning trace ที่ไม่จำเป็นต่อผู้ใช้ปลายทาง"
+      ],
+      "actions_business": [
+        "ตรวจสอบข้อกำหนดการใช้งานโมเดลของผู้ให้บริการก่อนใช้เอาต์พุตไปฝึกโมเดลอื่น",
+        "ติดตามผลต่อห่วงโซ่อุปทานโมเดลและความเสี่ยงด้านภูมิรัฐศาสตร์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "Anthropic",
+          "OpenAI",
+          "DeepSeek",
+          "The Information",
+          "The Decoder",
+          "Google Threat Intelligence Group"
+        ],
+        "people": [],
+        "products": [
+          "Gemini 4 Carbon",
+          "Gemini 4 Neon",
+          "Claude",
+          "GPT-6 Astra",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol"
+        ],
+        "places": [
+          "จีน",
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-03",
+      "slug": "newsweek-trump-demanded-50-percent-nvidia-china-chip-sales",
+      "title": "Trump initially demanded 50% of Nvidia's China chip sales, CEO Jensen Huang tells lawmakers",
+      "title_th": "Jensen Huang เผยทรัมป์เคยเรียกส่วนแบ่ง 50% จากยอดขายชิป Nvidia ไปจีน ก่อนตกลงที่ 25%",
+      "topic_group": "global",
+      "source_name": "Newsweek",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Jensen Huang ซีอีโอ Nvidia บอกสมาชิกสภาคองเกรสว่าประธานาธิบดีทรัมป์เคยเรียกร้องส่วนแบ่ง 50% จากรายได้ขายชิป H200 ให้จีน ก่อนที่เขาจะเสนอ 15% และตกลงที่ 25% ตามบันทึกการให้ปากคำที่คณะกรรมาธิการของสภาผู้แทนราษฎรเผยแพร่เมื่อวันศุกร์ Huang เรียกโอกาสเข้าตลาดจีนว่า ของขวัญชิ้นใหญ่ โดยตลาดที่ Nvidia ทิ้งไปมีมูลค่าราว 1 แสนล้านดอลลาร์ต่อปี และบอกว่าจะปฏิบัติตามหากรัฐบาลเก็บค่าธรรมเนียม 25% กับชิป Blackwell เช่นกัน เอกสารวันที่ 19 พฤศจิกายนระบุว่ากระทรวงพาณิชย์อนุมัติขาย H200 เกือบ 580,000 ชิ้นให้บริษัทจีน เกรกอรี มีกส์ ส.ส.ระดับสูงของพรรคเดโมแครตวิจารณ์ว่าคำให้การสะท้อนว่าความมั่นคงของชาติถูกนำมาขาย",
+      "source_url": "https://www.newsweek.com/trump-initially-demanded-50-of-nvidias-china-chip-sales-ceo-says-12796720",
+      "tech_impact": "ข้อตกลงแบ่งรายได้ชิป AI ไปจีนและแรงกดดันจากรัฐสภาทำให้นโยบายส่งออกชิปไม่แน่นอน กระทบห่วงโซ่อุปทานและแผนลงทุนศูนย์ข้อมูลทั่วโลก",
+      "tags": [
+        "nvidia",
+        "h200",
+        "export-controls",
+        "china",
+        "jensen-huang"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "semiconductors",
+        "policy",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "วางแผนกำลังประมวลผลโดยคำนึงถึงความเสี่ยงจากกฎส่งออกชิปที่เปลี่ยนเร็ว",
+        "ติดตามกฎหมายควบคุมชิป Blackwell ที่รัฐสภากำลังพิจารณา"
+      ],
+      "actions_business": [
+        "ประเมินผลกระทบต่อราคาและการจัดสรรชิป GPU สำหรับโครงการ AI",
+        "ติดตามคำตัดสินนโยบายก่อนผูกสัญญาเช่ากำลังประมวลผลระยะยาว"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "House Foreign Affairs Committee",
+          "Department of Commerce",
+          "AMD",
+          "Alibaba",
+          "Tencent",
+          "Newsweek"
+        ],
+        "people": [
+          "Jensen Huang",
+          "Donald Trump",
+          "Gregory Meeks",
+          "Raja Krishnamoorthi"
+        ],
+        "products": [
+          "H200",
+          "H20",
+          "Blackwell"
+        ],
+        "places": [
+          "จีน",
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-04",
+      "slug": "infobae-amazon-far-1-robot-foundation-model-500-warehouse-robots",
+      "title": "Amazon unveils FAR-1, a 62-billion-parameter robot foundation model already running on about 500 warehouse robots",
+      "title_th": "Amazon เปิดตัว FAR-1 โมเดล AI สำหรับหุ่นยนต์ 62,000 ล้านพารามิเตอร์ ใช้งานจริงกับหุ่นยนต์คลังสินค้า 500 ตัว",
+      "topic_group": "ai-trends",
+      "source_name": "Infobae",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Amazon เปิดตัว FAR-1 โมเดล AI ขนาด 62,000 ล้านพารามิเตอร์ที่ออกแบบให้หุ่นยนต์เข้าใจโลกกายภาพ และระบุว่าใช้งานจริงแล้วกับหุ่นยนต์ในคลังสินค้าประมาณ 500 ตัว พร้อมแผนขยายการใช้งานราว 10 เท่าในปี 2027 โมเดลประกอบด้วย vision encoder 1,000 ล้านพารามิเตอร์ ตัวถอดรหัสอีก 1,000 ล้าน และโมเดลหลัก 60,000 ล้านที่เปิดใช้เฉพาะส่วนผู้เชี่ยวชาญในแต่ละขั้นเพื่อลดต้นทุนคำนวณ รองรับข้อความ ภาพ แผนที่ขอบเขตวัตถุ และแผนที่ความลึก รวมทั้งสร้างเฟรมอนาคตของฉากเหมือนตัวจำลอง ตอบคำถามเกี่ยวกับภาพใหม่ได้ในไม่ถึง 200 มิลลิวินาที Amazon อ้างว่าเทียบเท่าหรือดีกว่าโมเดลเฉพาะทาง แต่เป็นผลเปรียบเทียบจากรายงานของบริษัทเองและยังไม่มีการประเมินจากภายนอก ทั้งไม่ระบุงานที่หุ่นยนต์ทำหรือวันที่เปิดให้นักพัฒนาภายนอก",
+      "source_url": "https://infobae.com/tecno/2026/12/06/amazon-presento-far-1-una-ia-para-robots-que-ya-funciona-en-unos-500-equipos-de-sus-almacenes",
+      "tech_impact": "โมเดลฐานสำหรับหุ่นยนต์ที่ใช้งานจริงในระดับร้อยตัวบอกว่า physical AI เข้าสู่การผลิตจริง ผลกระทบต่อแรงงานคลังสินค้ายังไม่ชัดเจน",
+      "tags": [
+        "amazon",
+        "far-1",
+        "robotics",
+        "foundation-model",
+        "warehouse"
+      ],
+      "published_at": "2026-12-06",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "robotics",
+        "physical-ai",
+        "logistics"
+      ],
+      "actions_developer": [
+        "ติดตามว่า Amazon จะเปิด FAR-1 ให้นักพัฒนาหุ่นยนต์ภายนอกเมื่อใด",
+        "ศึกษาสถาปัตยกรรม mixture-of-experts สำหรับโมเดล physical AI ที่ต้องตอบสนองเวลาจริง"
+      ],
+      "actions_business": [
+        "ประเมินโอกาสใช้หุ่นยนต์ที่ขับเคลื่อนด้วย foundation model ในคลังสินค้าและโลจิสติกส์",
+        "วางแผนทักษะแรงงานรองรับระบบอัตโนมัติที่ขยายตัวในปี 2027"
+      ],
+      "entities": {
+        "organizations": [
+          "Amazon",
+          "Amazon Robotics",
+          "Lila Sciences",
+          "Infobae"
+        ],
+        "people": [],
+        "products": [
+          "FAR-1",
+          "DeepFleet"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-05",
+      "slug": "androidheadlines-gemini-4-neon-search-ai-mode-pro-ultra",
+      "title": "Google brings Gemini 4 Neon to Search AI Mode for AI Pro and Ultra subscribers worldwide",
+      "title_th": "Google ทยอยเปิด Gemini 4 Neon ใน AI Mode ของ Search ให้สมาชิก AI Pro และ Ultra ทั่วโลก",
+      "topic_group": "tech-trends",
+      "source_name": "Android Headlines",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Google ประกาศเมื่อวันที่ 4 ธันวาคม 2026 ว่า Gemini 4 Neon กำลังทยอยเปิดทั่วโลกใน AI Mode ของ Google Search สำหรับสมาชิก Google AI Pro และ AI Ultra โดยผู้ใช้เลือก Neon ได้จากเมนูโมเดลผ่านปุ่มบวกใน Search ทั้งบนเดสก์ท็อปและมือถือ ขณะที่ค่าเริ่มต้นของ AI Mode ยังเป็น Gemini 4 Hydrogen เพื่อความเร็ว และมี Gemini 4 Carbon ที่เปิดก่อนหน้าในเดือนพฤศจิกายนเป็นตัวเลือกคู่กัน Robby Stein รองประธานฝ่าย Search ของ Google ระบุว่า Neon ช่วยตอบคำถามหลายขั้นตอนที่ซับซ้อนพร้อมข้อมูลใหม่และลิงก์กลับสู่เว็บ ทำให้สมาชิกไม่ต้องสลับไปใช้แชตบอตแยกเพื่อรวมการค้นเว็บสดกับการให้เหตุผลเชิงลึก โดยคำถามทั่วไปยังใช้ Hydrogen ได้เพื่อประหยัดเวลา",
+      "source_url": "https://androidheadlines.com/2026/12/gemini-4-neon-google-search-ai-mode-subscribers.html",
+      "tech_impact": "Google ผนวกโมเดลเรือธงเข้ากับ Search โดยตรง เพิ่มการแข่งขันกับแชตบอตเฉพาะทางและเปลี่ยนวิธีที่ผู้ใช้ค้นหาข้อมูลซับซ้อน",
+      "tags": [
+        "gemini-4-neon",
+        "google-search",
+        "ai-mode",
+        "google-ai-pro",
+        "ai-ultra"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "search",
+        "llm-products",
+        "consumer-ai"
+      ],
+      "actions_developer": [
+        "ทดลองเลือกโมเดลใน AI Mode เพื่อเทียบคุณภาพคำตอบหลายขั้นตอนกับ Hydrogen",
+        "ปรับเนื้อหาเว็บให้พร้อมถูกอ้างอิงเป็นลิงก์ใน AI Mode"
+      ],
+      "actions_business": [
+        "ประเมินผลกระทบต่อทราฟฟิก SEO เมื่อผู้ใช้จ่ายเงินได้คำตอบเชิงลึกใน Search",
+        "พิจารณาแพ็กเกจ AI Pro/Ultra สำหรับงานค้นคว้าของทีม"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Android Headlines",
+          "Search Engine Roundtable"
+        ],
+        "people": [
+          "Robby Stein"
+        ],
+        "products": [
+          "Gemini 4 Neon",
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Carbon",
+          "Google AI Pro",
+          "Google AI Ultra",
+          "AI Mode"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261206-b2-06",
+      "slug": "elcomercio-alibaba-bermuda-ai-scientist-qwen-open",
+      "title": "Alibaba opens Bermuda, a Qwen-based AI research system, to scientists worldwide",
+      "title_th": "Alibaba เปิด Bermuda ระบบ AI ช่วยวิจัยบนโมเดล Qwen ให้นักวิทยาศาสตร์ทั่วโลก",
+      "topic_group": "ai-trends",
+      "source_name": "El Comercio (Peru) via EFE",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Alibaba ประกาศเมื่อวันศุกร์ว่าเปิดให้นักวิทยาศาสตร์ทั่วโลกใช้ Bermuda ระบบ AI ที่สร้างบนตระกูลโมเดล Qwen เพื่อช่วยแก้ปัญหาซับซ้อนด้วยการตั้งสมมติฐาน พัฒนาอัลกอริทึม และวิเคราะห์ผล โดยนักวิจัยป้อนข้อมูลการทดลองและกำกับทิศทางการค้นหาคำตอบได้ บริษัทเผยว่าทดสอบกับผู้เชี่ยวชาญหลายสาขามา 2 เดือน และระบุว่า Bermuda ทำได้ดีกว่าคำตอบที่ดีที่สุดที่รู้จักใน 105 โจทย์ของชุด MIPLIB ซึ่งใช้วัดวิธีหาค่าเหมาะสมที่สุดทางคณิตศาสตร์ รวมทั้งได้คะแนนสูงสุดในหลายระดับของ FrontierMath อย่างไรก็ตามผลที่ประกาศยังไม่ได้รับการยืนยันจากภายนอก Zhou Jingren หัวหน้านักวิทยาศาสตร์ AI ของ Alibaba กล่าวว่าผู้ใช้ตรวจสอบขั้นตอนระหว่างทางได้ ระบบนี้แข่งกับ AI Co-Scientist ของ Google และ FutureHouse",
+      "source_url": "https://elcomercio.pe/mag/data/la-nueva-carrera-de-la-ciencia-con-ia-alibaba-desafia-a-google-con-una-herramienta-abierta-nnda-nnni-noticia",
+      "tech_impact": "ระบบ AI วิจัยที่ให้มนุษย์กำกับและตรวจสอบขั้นตอนได้กำลังกลายเป็นสนามแข่งใหม่ของห้องปฏิบัติการ AI ใหญ่ โดยผลของ Alibaba ยังต้องรอการยืนยันอิสระ",
+      "tags": [
+        "alibaba",
+        "bermuda",
+        "qwen",
+        "ai-scientist",
+        "frontiermath"
+      ],
+      "published_at": "2026-12-05",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "ai-for-science",
+        "optimization",
+        "research-agents"
+      ],
+      "actions_developer": [
+        "ทดสอบ Bermuda กับโจทย์ optimization ของตนเองและเทียบผลกับ solver เดิม",
+        "ตรวจขั้นตอนระหว่างทางของเอเจนต์วิจัยเพื่อยืนยันความถูกต้องก่อนอ้างผล"
+      ],
+      "actions_business": [
+        "ติดตามผลทดสอบอิสระก่อนนำไปใช้ในงานวิจัยและพัฒนาเชิงพาณิชย์",
+        "เปรียบเทียบเครื่องมือผู้ช่วยวิจัยของ Alibaba, Google และ FutureHouse"
+      ],
+      "entities": {
+        "organizations": [
+          "Alibaba",
+          "Google",
+          "FutureHouse",
+          "Chinese Academy of Sciences",
+          "Fudan University",
+          "EFE",
+          "El Comercio"
+        ],
+        "people": [
+          "Zhou Jingren"
+        ],
+        "products": [
+          "Bermuda",
+          "Qwen",
+          "AI Co-Scientist",
+          "ScienceOne",
+          "NovaInspire",
+          "MIPLIB",
+          "FrontierMath"
+        ],
+        "places": [
+          "จีน"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
