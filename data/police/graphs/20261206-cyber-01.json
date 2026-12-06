@@ -1,0 +1,94 @@
+{
+ "case_id": "20261206-cyber-01",
+ "title": "กองปราบปรามจับผู้ต้องหาชาวไทย 4 รายในนราธิวาส กาฬสินธุ์ และชลบุรี ตามหมายจับศาลอาญา คดีเครือข่ายติดตั้งเครื่องซิมบ็อกซ์ในคอนโดชั้นสูงให้แก๊งคอลเซ็นเตอร์ ตำรวจระบุมีนายทุนชาวมาเลเซียอยู่เบื้องหลัง ยังหลบหนีอีก 3 ราย",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 15,
+ "edge_count": 14,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ศปรฟ.บช.ก.",
+   "target_title": "ศปรฟ.บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.9",
+   "target_title": "บก.สส.ภ.9",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ศูนย์ AOC 1441",
+   "target_title": "ศูนย์ AOC 1441",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.สุไหงโก-ลก จ.นราธิวาส",
+   "target_title": "อ.สุไหงโก-ลก จ.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.กมลาไสย จ.กาฬสินธุ์",
+   "target_title": "อ.กมลาไสย จ.กาฬสินธุ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.สัตหีบ จ.ชลบุรี",
+   "target_title": "อ.สัตหีบ จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ ผบก.ป.",
+   "target_title": "พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ ผบก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/น.ส.หทัยกาญจน์ (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "target_title": "น.ส.หทัยกาญจน์ (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นางวฤนดา (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "target_title": "นางวฤนดา (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นางสุบรรณ (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "target_title": "นางสุบรรณ (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายอัสรี (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "target_title": "นายอัสรี (ผู้ต้องหาคดีซิมบ็อกซ์)",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-cyber-01.svg"
+}

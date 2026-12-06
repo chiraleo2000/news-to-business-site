@@ -1,0 +1,64 @@
+{
+ "case_id": "20261206-cyber-02",
+ "title": "กก.สส.บก.น.6 ร่วม สภ.แสนสุข และ ภ.7 จับชายชาวจีนที่โรงแรมย่านพระราม 9 ตามหมายจับศาลจังหวัดชลบุรี ข้อหาร่วมฉ้อโกงแสดงตนเป็นผู้อื่น หลังเงินผู้เสียหาย 1.4 ล้านบาทถูกนำไปซื้อทองผ่านแอปของร้านทอง ยึดเงินสดและทองรวมกว่า 1.6 ล้านบาท",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.6",
+   "target_title": "กก.สส.บก.น.6",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.แสนสุข",
+   "target_title": "สภ.แสนสุข",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.7",
+   "target_title": "ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดชลบุรี",
+   "target_title": "ศาลจังหวัดชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตห้วยขวาง กรุงเทพมหานคร",
+   "target_title": "เขตห้วยขวาง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "target_title": "พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/Li Chunda (ผู้ต้องหาชาวจีน คดีฉ้อโกง สภ.แสนสุข)",
+   "target_title": "Li Chunda (ผู้ต้องหาชาวจีน คดีฉ้อโกง สภ.แสนสุข)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สยาม บุญสม",
+   "target_title": "สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-cyber-02.svg"
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "20261206-drug-01",
+ "title": "สืบนครบาล 6 ร่วมหน่วยข่าวกรองทหารบก สกัดรถเอ็กซ์แพนเดอร์ก่อนขึ้นด่านทางพิเศษบางปะอิน จับชายอายุ 19 ปี ยึดยาบ้า 2 ล้านเม็ดในกระสอบ 10 ใบ ผู้ต้องหารับจ้างขนเที่ยวละ 1 แสนบาท",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.6",
+   "target_title": "กก.สส.บก.น.6",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.น.6",
+   "target_title": "บก.น.6",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/หน่วยข่าวกรองทางทหาร กองทัพบก",
+   "target_title": "หน่วยข่าวกรองทางทหาร กองทัพบก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ด่านทางพิเศษบางปะอิน อ.บางไทร จ.พระนครศรีอยุธยา",
+   "target_title": "ด่านทางพิเศษบางปะอิน อ.บางไทร จ.พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "target_title": "พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/สยาม บุญสม",
+   "target_title": "สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-drug-01.svg"
+}

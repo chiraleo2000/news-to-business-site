@@ -1,0 +1,64 @@
+{
+ "case_id": "20261206-property-02",
+ "title": "สภ.บางบัวทอง ร่วม สภ.องครักษ์ แกะสัญญาณ GPS ตามจับชายอายุ 28 ปีที่นครนายก ข้อหาลักรถบรรทุกดัมพ์หกล้อที่เสียบกุญแจคาไว้ในบริษัทวัสดุก่อสร้างย่านพิมลราช",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.บางบัวทอง",
+   "target_title": "สภ.บางบัวทอง",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.องครักษ์",
+   "target_title": "สภ.องครักษ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.พิมลราช อ.บางบัวทอง จ.นนทบุรี",
+   "target_title": "ต.พิมลราช อ.บางบัวทอง จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.องครักษ์ จ.นครนายก",
+   "target_title": "อ.องครักษ์ จ.นครนายก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.ท.ศิโรดม ศรีปัญญา สว.สส.สภ.บางบัวทอง",
+   "target_title": "พ.ต.ท.ศิโรดม ศรีปัญญา สว.สส.สภ.บางบัวทอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ประสพศิลป์ พิมพ์มีลาย",
+   "target_title": "ประสพศิลป์ พิมพ์มีลาย",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ศิโรดม ศรีปัญญา",
+   "target_title": "ศิโรดม ศรีปัญญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธีรเมธ ทองดี",
+   "target_title": "ธีรเมธ ทองดี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-property-02.svg"
+}

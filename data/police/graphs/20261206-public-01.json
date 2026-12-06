@@ -1,0 +1,52 @@
+{
+ "case_id": "20261206-public-01",
+ "title": "คนร้าย 2–3 คนใช้ปืนขู่ไล่พนักงานร้านสะดวกซื้อใน อ.โคกโพธิ์ จ.ปัตตานี แล้ววางระเบิดแสวงเครื่องผูกแกลลอนน้ำมัน ระเบิดและไฟไหม้ร้านเสียหายหนัก ไม่มีผู้บาดเจ็บ",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.นาประดู่",
+   "target_title": "สภ.นาประดู่",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ปัตตานี",
+   "target_title": "ภ.จว.ปัตตานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.นาประดู่ อ.โคกโพธิ์ จ.ปัตตานี",
+   "target_title": "ต.นาประดู่ อ.โคกโพธิ์ จ.ปัตตานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.สุวโรจน์ ลุนหวิทยานนท์ ผบก.ภ.จว.ปัตตานี",
+   "target_title": "พล.ต.ต.สุวโรจน์ ลุนหวิทยานนท์ ผบก.ภ.จว.ปัตตานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ทศม ม่วงเกษม",
+   "target_title": "ทศม ม่วงเกษม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/สุวโรจน์ ลุนหวิทยานนท์",
+   "target_title": "สุวโรจน์ ลุนหวิทยานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "target_title": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-public-01.svg"
+}

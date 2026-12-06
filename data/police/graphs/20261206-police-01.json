@@ -1,0 +1,70 @@
+{
+ "case_id": "20261206-police-01",
+ "title": "ผู้ช่วย ผบ.ตร. พล.ต.ท.ไตรรงค์ ผิวพรรณ ตรวจเยี่ยม ภ.จว.ลพบุรี มอบนโยบายสายตรวจเชิงรุก และมอบรางวัล Top Cop ให้ตำรวจ 8 นายที่จับผู้ต้องหาพร้อมอาวุธปืนและยาบ้าจากจุดตรวจ",
+ "generated_at": "2026-12-06T02:17:41.532Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ลพบุรี",
+   "target_title": "ภ.จว.ลพบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/สำนักงานผู้บัญชาการตำรวจแห่งชาติ",
+   "target_title": "สำนักงานผู้บัญชาการตำรวจแห่งชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.ลพบุรี",
+   "target_title": "จ.ลพบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ไตรรงค์ ผิวพรรณ ผู้ช่วย ผบ.ตร.",
+   "target_title": "พล.ต.ท.ไตรรงค์ ผิวพรรณ ผู้ช่วย ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.บรรจง สันติปรีชาวัฒน์ ผบก.ภ.จว.ลพบุรี",
+   "target_title": "พล.ต.ต.บรรจง สันติปรีชาวัฒน์ ผบก.ภ.จว.ลพบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ไตรรงค์ ผิวพรรณ",
+   "target_title": "ไตรรงค์ ผิวพรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/บรรจง สันติปรีชาวัฒน์",
+   "target_title": "บรรจง สันติปรีชาวัฒน์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธัชชัย ปิตะนีละบุตร",
+   "target_title": "ธัชชัย ปิตะนีละบุตร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-police-01.svg"
+}
