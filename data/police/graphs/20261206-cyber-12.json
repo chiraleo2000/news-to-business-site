@@ -1,0 +1,22 @@
+{
+ "case_id": "20261206-cyber-12",
+ "title": "ThaiCERT เตือนช่องโหว่ vBulletin2Shell ระดับ Critical เว็บบอร์ดเสี่ยงถูกสั่งรันคำสั่งและขโมยข้อมูลผู้ใช้โดยไม่ต้องยืนยันตัวตน",
+ "generated_at": "2026-12-06T06:08:22.033Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-cyber-12.svg"
+}

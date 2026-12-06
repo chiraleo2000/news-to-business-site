@@ -1,0 +1,28 @@
+{
+ "case_id": "20261206-cyber-14",
+ "title": "Mixpanel แจ้งเหตุละเมิดความปลอดภัยครั้งใหม่ ผู้โจมตีใช้ช่องโหว่ซอฟต์แวร์โอเพนซอร์สของบุคคลที่สาม กระทบลูกค้าบางส่วน",
+ "generated_at": "2026-12-06T06:08:22.033Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Mixpanel",
+   "target_title": "Mixpanel",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261206-cyber-14.svg"
+}
