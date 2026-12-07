@@ -1,0 +1,40 @@
+{
+ "case_id": "20261207-property-01",
+ "title": "สภ.เมืองพิจิตร เร่งติดตามหญิงวัยกลางคนที่ทำทีขอดูสร้อยทองในห้างทองย่าน ต.ท่าหลวง จ.พิจิตร แล้วฉวยสร้อยคอ 2 เส้นน้ำหนักรวม 5 บาท มูลค่ากว่า 300,000 บาท วิ่งหนีขึ้นรถจักรยานยนต์ไม่ติดป้ายทะเบียน",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพิจิตร",
+   "target_title": "สภ.เมืองพิจิตร",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.พิจิตร",
+   "target_title": "ภ.จว.พิจิตร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ท่าหลวง อ.เมือง จ.พิจิตร",
+   "target_title": "ต.ท่าหลวง อ.เมือง จ.พิจิตร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.สภ.เมืองพิจิตร",
+   "target_title": "ผกก.สภ.เมืองพิจิตร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-property-01.svg"
+}

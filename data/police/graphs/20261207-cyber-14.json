@@ -1,0 +1,34 @@
+{
+ "case_id": "20261207-cyber-14",
+ "title": "Monash IVF ออสเตรเลียแจ้งเหตุถูกเจาะระบบ ผู้โจมตีเข้าถึงและคัดลอกข้อมูลสุขภาพและการรักษาภาวะมีบุตรยากของผู้ป่วยบางราย",
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Monash IVF Group",
+   "target_title": "Monash IVF Group",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Australian Cyber Security Centre",
+   "target_title": "Australian Cyber Security Centre",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-cyber-14.svg"
+}

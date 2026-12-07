@@ -1,0 +1,64 @@
+{
+ "case_id": "20261207-tourist-02",
+ "title": "ตม.จว.สุราษฎร์ธานี จับชายสัญชาติอังกฤษอายุ 26 ปีที่วิลล่าในหาดละไม เกาะสมุย ตามหมายจับศาลจังหวัดภูเก็ต 2 หมาย คดีบุกรุกลักทรัพย์บาร์ในราไวย์ หนีประกันคดีทำร้ายร่างกายสาหัส และขับรถชนแล้วหนี พบอยู่เกินกำหนด 94 วัน",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.สุราษฎร์ธานี",
+   "target_title": "ตม.จว.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.ฉลอง",
+   "target_title": "สภ.ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.บ่อผุด",
+   "target_title": "สภ.บ่อผุด",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดภูเก็ต",
+   "target_title": "ศาลจังหวัดภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/หาดละไม อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "target_title": "หาดละไม อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ราไวย์ อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "target_title": "ต.ราไวย์ อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/โฆษก บก.ตม.6",
+   "target_title": "โฆษก บก.ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เกาะสมุย",
+   "target_title": "เกาะสมุย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-tourist-02.svg"
+}

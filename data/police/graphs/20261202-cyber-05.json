@@ -1,9 +1,9 @@
 {
  "case_id": "20261202-cyber-05",
  "title": "ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
- "generated_at": "2026-12-02T06:08:23.080Z",
- "node_count": 4,
- "edge_count": 3,
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 5,
+ "edge_count": 4,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -16,6 +16,12 @@
    "target_id": "30_Entities/Units/Baldur Security",
    "target_title": "Baldur Security",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261207-cyber-12",
+   "target_title": "NebuSec เปิดตัว ArtexPot ฮันนีพอตโอเพนซอร์สใช้จุดอ่อนของ ARTEX ย้อนเข้าสู่ระบบผู้โจมตีด้วย AI ทดสอบสำเร็จ 33 จาก 36 ครั้ง",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

@@ -1,0 +1,64 @@
+{
+ "case_id": "20261207-drug-02",
+ "title": "กก.2 บก.ป. จับชายสัญชาติอังกฤษอายุ 40 ปีที่บ้านพักในบางละมุง จ.ชลบุรี ตามหมายจับศาลอาญา หลัง NCA ของสหราชอาณาจักรขอความร่วมมือ ถูกกล่าวหาสมคบผลิตและจำหน่ายยาเสพติดอีทิโซแลม หลบหนีมาอยู่ไทยกว่า 2 ปี",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NCA สหราชอาณาจักร",
+   "target_title": "NCA สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.โป่ง อ.บางละมุง จ.ชลบุรี",
+   "target_title": "ต.โป่ง อ.บางละมุง จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายเบนจามิน (ผู้ต้องหาสัญชาติอังกฤษ)",
+   "target_title": "นายเบนจามิน (ผู้ต้องหาสัญชาติอังกฤษ)",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางละมุง",
+   "target_title": "บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-drug-02.svg"
+}

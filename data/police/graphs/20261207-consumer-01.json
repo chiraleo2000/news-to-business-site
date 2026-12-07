@@ -1,0 +1,46 @@
+{
+ "case_id": "20261207-consumer-01",
+ "title": "สรรพสามิตพื้นที่สระแก้ว ร่วม ตชด.125 และ ฉก.ตาพระยา สกัดรถกระบะตู้ทึบบนถนนธนะวิถี แล้วค้นบ้านเช่าใน อ.ตาพระยา ตามหมายศาล ยึดบุหรี่ต่างประเทศหนีภาษี 308,320 ซองและรถ 4 คัน จับชายอายุ 41 ปีชาวกำแพงเพชร",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตชด.125",
+   "target_title": "ตชด.125",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กรมสรรพสามิต",
+   "target_title": "กรมสรรพสามิต",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสระแก้ว",
+   "target_title": "ศาลจังหวัดสระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ตาพระยา อ.ตาพระยา จ.สระแก้ว",
+   "target_title": "ต.ตาพระยา อ.ตาพระยา จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/อธิบดีกรมสรรพสามิต",
+   "target_title": "อธิบดีกรมสรรพสามิต",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-consumer-01.svg"
+}

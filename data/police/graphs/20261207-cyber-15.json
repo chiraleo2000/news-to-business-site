@@ -1,0 +1,28 @@
+{
+ "case_id": "20261207-cyber-15",
+ "title": "Principal Financial Group ยืนยันถูกโจมตีไซเบอร์ ต้องปิดระบบทั้งหมดหลายวัน กระทบเว็บไซต์ แอป และศูนย์บริการลูกค้า ยังไม่พบผลต่อข้อมูลลูกค้า",
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Principal Financial Group",
+   "target_title": "Principal Financial Group",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-cyber-15.svg"
+}

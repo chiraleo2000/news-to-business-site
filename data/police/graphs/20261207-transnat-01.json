@@ -1,0 +1,52 @@
+{
+ "case_id": "20261207-transnat-01",
+ "title": "สตม. และ บก.ตม.5 ค้น 3 จุดในอำเภอดอยสะเก็ดและสันทราย จ.เชียงใหม่ ตามหมายศาล คาดเกี่ยวกับเครือข่ายคอลเซ็นเตอร์ที่มีชาวจีนเป็นแกนนำ ระบุชาวต่างชาติเกี่ยวข้อง 18 ราย ยึดคอมพิวเตอร์และโทรศัพท์กว่า 70 เครื่อง",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ตม.5",
+   "target_title": "บก.ตม.5",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สตม.",
+   "target_title": "บช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดเชียงใหม่",
+   "target_title": "ศาลจังหวัดเชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ดอยสะเก็ด จ.เชียงใหม่",
+   "target_title": "อ.ดอยสะเก็ด จ.เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.สันทราย จ.เชียงใหม่",
+   "target_title": "อ.สันทราย จ.เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "target_title": "พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-transnat-01.svg"
+}

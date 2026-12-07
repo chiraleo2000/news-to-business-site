@@ -1,9 +1,9 @@
 {
  "case_id": "20261205-cyber-17",
  "title": "รายงานพบคอนโซลเฟรมเวิร์กเจาะระบบด้วย AI ชื่อ ARTEX เปิดสู่อินเทอร์เน็ต 7,596 เครื่องหลังผู้พัฒนาถอนโค้ดออกจาก GitHub ชี้การป้องกันยึดตัวชี้วัดเฉพาะชื่อล้าสมัยเร็ว",
- "generated_at": "2026-12-05T10:07:50.455Z",
- "node_count": 4,
- "edge_count": 3,
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -16,6 +16,18 @@
    "target_id": "30_Entities/Units/ReversingLabs",
    "target_title": "ReversingLabs",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261207-cyber-11",
+   "target_title": "FBI ออกประกาศเตือนแฮกเกอร์ใช้เฟรมเวิร์กโจมตีด้วย AI แบบอัตโนมัติโจมตีหน่วยงานรัฐ ผู้บังคับใช้กฎหมาย และโครงสร้างพื้นฐานสำคัญทั่วโลก",
+   "direction": "in"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261207-cyber-12",
+   "target_title": "NebuSec เปิดตัว ArtexPot ฮันนีพอตโอเพนซอร์สใช้จุดอ่อนของ ARTEX ย้อนเข้าสู่ระบบผู้โจมตีด้วย AI ทดสอบสำเร็จ 33 จาก 36 ครั้ง",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

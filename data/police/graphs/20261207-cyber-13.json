@@ -1,0 +1,28 @@
+{
+ "case_id": "20261207-cyber-13",
+ "title": "Liberty Mutual สอบสวนเหตุข้อมูลลูกค้ารั่วผ่านผู้ให้บริการภายนอก หลังกลุ่มเรียกค่าไถ่หน้าใหม่ Redwire ส่งอีเมลหาลูกค้าอ้างปล่อยข้อมูลบนดาร์กเว็บ",
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Liberty Mutual",
+   "target_title": "Liberty Mutual",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-cyber-13.svg"
+}

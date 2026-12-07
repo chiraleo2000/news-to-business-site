@@ -1,0 +1,34 @@
+{
+ "case_id": "20261207-cyber-03",
+ "title": "นักท่องเที่ยวต่างชาติ 2 รายแจ้งความ สภ.เมืองพัทยา หลังโอนเงิน 48,000 บาทตามอีเมลที่แอบอ้างเป็นโรงแรมซึ่งจองห้องไว้ 3 เดือน โรงแรมยืนยันไม่เคยเรียกเก็บเงินล่วงหน้า",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทยา",
+   "target_title": "สภ.เมืองพัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เมืองพัทยา จ.ชลบุรี",
+   "target_title": "เมืองพัทยา จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทยา",
+   "target_title": "พัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-cyber-03.svg"
+}

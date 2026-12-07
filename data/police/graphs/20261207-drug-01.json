@@ -1,0 +1,82 @@
+{
+ "case_id": "20261207-drug-01",
+ "title": "สำนักงาน ป.ป.ส. รายงานผลตามเบาะแสสายด่วน 1386 ร่วมตำรวจและฝ่ายปกครองใน 4 จังหวัด ระงับเหตุชายคลั่งยาทำร้ายครอบครัวที่สระแก้ว จับผู้เสพที่ระยองและนครพนม และส่งต่อผู้ป่วยจิตเวชขาดยาที่สุราษฎร์ธานี",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 13,
+ "edge_count": 12,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ป.ป.ส.",
+   "target_title": "ป.ป.ส.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.4",
+   "target_title": "ปปส.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.4",
+   "target_title": "ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เพ",
+   "target_title": "สภ.เพ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสระแก้ว",
+   "target_title": "สภ.เมืองสระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมืองสระแก้ว จ.สระแก้ว",
+   "target_title": "อ.เมืองสระแก้ว จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เพ อ.เมืองระยอง จ.ระยอง",
+   "target_title": "ต.เพ อ.เมืองระยอง จ.ระยอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ท่าอุเทน จ.นครพนม",
+   "target_title": "อ.ท่าอุเทน จ.นครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ดอนสัก จ.สุราษฎร์ธานี",
+   "target_title": "อ.ดอนสัก จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผอ.ปปส.ภ.4",
+   "target_title": "ผอ.ปปส.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ภ.4",
+   "target_title": "ผบช.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-drug-01.svg"
+}

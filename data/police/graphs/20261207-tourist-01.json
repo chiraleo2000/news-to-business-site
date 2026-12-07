@@ -1,0 +1,58 @@
+{
+ "case_id": "20261207-tourist-01",
+ "title": "ตม.จว.ชลบุรี ร่วมตำรวจหลายหน่วยจับชายสัญชาติอังกฤษ 3 รายในชลบุรีและภูเก็ตตามหมายจับศาลจังหวัดพัทยา ถูกกล่าวหาล่อเพื่อนร่วมชาติเข้าร้านกัญชาย่านหนองปรือ ใช้ปืนขู่ ทำร้าย และปล้นนาฬิกาโรเล็กซ์กับทรัพย์สินรวมกว่า 1.2 ล้านบาท",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ชลบุรี",
+   "target_title": "ตม.จว.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทยา",
+   "target_title": "สภ.เมืองพัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ทท.",
+   "target_title": "บช.ทท.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดพัทยา",
+   "target_title": "ศาลจังหวัดพัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองปรือ อ.บางละมุง จ.ชลบุรี",
+   "target_title": "ต.หนองปรือ อ.บางละมุง จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.วสันต์ เตชะอัครเกษม ผบช.ภ.2",
+   "target_title": "พล.ต.ท.วสันต์ เตชะอัครเกษม ผบช.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทยา",
+   "target_title": "พัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-tourist-01.svg"
+}

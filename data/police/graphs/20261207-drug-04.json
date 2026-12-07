@@ -1,0 +1,46 @@
+{
+ "case_id": "20261207-drug-04",
+ "title": "สภ.กะปาง จ.นครศรีธรรมราช ปะทะกับผู้ต้องสงสัยค้ายาขณะเข้าปิดล้อมจับกุมใน อ.ทุ่งสง ผู้ต้องสงสัยอายุ 31 ปีเสียชีวิต ตำรวจระบุว่าเขายิงก่อน ค้นรถพบยาบ้า 300,000 เม็ด ปืนพก และระเบิดมือ",
+ "generated_at": "2026-12-07T04:36:42.099Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.กะปาง",
+   "target_title": "สภ.กะปาง",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นครศรีธรรมราช",
+   "target_title": "ภ.จว.นครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เขาโร อ.ทุ่งสง จ.นครศรีธรรมราช",
+   "target_title": "ต.เขาโร อ.ทุ่งสง จ.นครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ภ.จว.นครศรีธรรมราช",
+   "target_title": "ผบก.ภ.จว.นครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ทุ่งสง",
+   "target_title": "ทุ่งสง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-drug-04.svg"
+}

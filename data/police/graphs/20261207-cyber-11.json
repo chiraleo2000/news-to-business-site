@@ -1,0 +1,46 @@
+{
+ "case_id": "20261207-cyber-11",
+ "title": "FBI ออกประกาศเตือนแฮกเกอร์ใช้เฟรมเวิร์กโจมตีด้วย AI แบบอัตโนมัติโจมตีหน่วยงานรัฐ ผู้บังคับใช้กฎหมาย และโครงสร้างพื้นฐานสำคัญทั่วโลก",
+ "generated_at": "2026-12-07T06:10:35.917Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/FBI",
+   "target_title": "FBI",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261205-cyber-17",
+   "target_title": "รายงานพบคอนโซลเฟรมเวิร์กเจาะระบบด้วย AI ชื่อ ARTEX เปิดสู่อินเทอร์เน็ต 7,596 เครื่องหลังผู้พัฒนาถอนโค้ดออกจาก GitHub ชี้การป้องกันยึดตัวชี้วัดเฉพาะชื่อล้าสมัยเร็ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261202-cyber-04",
+   "target_title": "CISA เตือนแฮกเกอร์ใช้เครื่องมือโจมตีที่ขับเคลื่อนด้วย AI โจมตีหน่วยงานรัฐบาลกลางสหรัฐ เร่งความเร็วและขนาดการโจมตี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261207-cyber-11.svg"
+}
