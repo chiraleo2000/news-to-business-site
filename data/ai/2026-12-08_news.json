@@ -1,56 +1,58 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T09:40:00+07:00",
+  "generated_at": "2026-12-08T09:42:09+07:00",
   "schema_version": "combined-1.3",
   "stats": {
-    "total": 12,
+    "total": 14,
     "by_topic": {
-      "tech_trends": 4,
-      "global": 5,
       "ai_trends": 2,
-      "thailand": 1
+      "tech_trends": 5,
+      "thailand": 1,
+      "global": 6
     },
     "by_source_category": {
-      "international": 10,
       "thai": 1,
-      "research": 1
+      "international": 12,
+      "research": 1,
+      "youtube": 0
     },
     "urgency_breakdown": {
-      "high": 3,
-      "medium": 9
+      "high": 4,
+      "medium": 10,
+      "low": 0
     },
-    "breakthrough_count": 1
+    "breakthrough_count": 2
   },
   "top_insights": [
     {
       "title": "Cognition launches Devin Red Teaming to attack live apps and file fix PRs",
-      "impact_summary": "Red team ด้วย coding agent เปลี่ยนการทดสอบความปลอดภัยเป็นการสแกนต่อเนื่องพร้อม remediation อัตโนมัติ",
+      "impact_summary": "Red team ด้วย coding agent เปลี่ยนการทดสอบความปลอดภัยจากรอบเป็นครั้งคราวเป็นการสแกนต่อเนื่องพร้อม remediation อัตโนมัติ",
       "urgency": "high",
       "article_id": "20261208-b2-01"
     },
     {
+      "title": "OpenAI and Anthropic confirm AI-found cryptographic flaws as browsers move away from P-256",
+      "impact_summary": "จุดอ่อนเชิงคณิตศาสตร์ใน P-256 ที่ AI ค้นพบ ทำให้ใบรับรอง TLS และลายเซ็นดิจิทัลจำนวนมากต้องวางแผนย้ายสู่ PQC เร็วกว่ากำหนด",
+      "urgency": "high",
+      "article_id": "20261208-b2-11"
+    },
+    {
       "title": "MiniMax restricts M4 cybersecurity skills and delays open-weight release",
-      "impact_summary": "การจำกัดทักษะไซเบอร์ของ frontier model กลายเป็นบรรทัดฐานใหม่คู่กับการเร่ง PQC ทั่วอุตสาหกรรม",
+      "impact_summary": "การจำกัดทักษะไซเบอร์ของ frontier model กลายเป็นบรรทัดฐานใหม่คู่กับการเร่ง PQC",
       "urgency": "high",
       "article_id": "20261208-b2-05"
     },
     {
       "title": "South Korea National AI Data Center breached via Nvidia GPU driver flaw",
-      "impact_summary": "ช่องโหว่ไดรเวอร์ GPU ในคลาวด์ AI ร่วมใช้เป็นความเสี่ยงโครงสร้างพื้นฐานที่กระทบผู้เช่าคอมพิวต์โดยตรง",
+      "impact_summary": "ช่องโหว่ระดับไดรเวอร์ GPU ในมัลติเทแนนท์ AI cloud เป็นความเสี่ยงระบบต่อระบบที่องค์กรเช่า GPU ต้องติดตามแพตช์อย่างเข้ม",
       "urgency": "high",
       "article_id": "20261208-b2-10"
     },
     {
-      "title": "Agent interoperability push widens as vendors invite API-level participation",
-      "impact_summary": "มาตรฐานบริบทข้าม agent แข่งหลายขั้ว ผู้สร้างผลิตภัณฑ์ต้องรองรับหลายโปรโตคอล",
+      "title": "Cohere opens Transcribe 2 and laptop-ready Transcribe 2 Nano",
+      "impact_summary": "โมเดล ASR เปิดน้ำหนักที่รันบนเครื่องช่วยลดต้นทุนและเพิ่มความเป็นส่วนตัวของงานถอดเสียง",
       "urgency": "medium",
-      "article_id": "20261208-b2-04"
-    },
-    {
-      "title": "Thai FDA registers Ramathibodi RAMAAI CXR Solution for faster chest X-ray reads",
-      "impact_summary": "AI วินิจฉัยที่ฝึกด้วยข้อมูลไทยผ่าน อย. เปิดทางขยายใช้ในระบบสุขภาพในประเทศ",
-      "urgency": "medium",
-      "article_id": "20261208-b1-01"
+      "article_id": "20261208-b2-02"
     }
   ],
   "posts": [
@@ -669,6 +671,130 @@
       "source_url": "https://aiweekly.co/ai-news-today",
       "tech_impact": "ช่องโหว่ระดับไดรเวอร์ GPU ในมัลติเทแนนท์ AI cloud เป็นความเสี่ยงระบบต่อระบบที่องค์กรเช่า GPU ต้องติดตามแพตช์อย่างเข้ม",
       "published_at": "2026-12-06T12:00:00+09:00"
+    },
+    {
+      "id": "20261208-b2-11",
+      "slug": "securityweek-openai-anthropic-cryptographic-flaws-p256",
+      "title": "OpenAI and Anthropic confirm AI-found cryptographic flaws as browsers move away from P-256",
+      "title_th": "OpenAI และ Anthropic ยืนยัน AI ค้นพบจุดอ่อนการเข้ารหัส เบราว์เซอร์เริ่มถอย P-256",
+      "topic_group": "global",
+      "source_name": "SecurityWeek",
+      "category": "International",
+      "urgency": "high",
+      "content": "เมื่อวันเสาร์ที่ผ่านมา OpenAI และ Anthropic ประกาศว่าโมเดล AI ที่ยังไม่เปิดสาธารณะของแต่ละบริษัทค้นพบจุดอ่อนทางคณิตศาสตร์ในระบบเข้ารหัสที่ใช้งานอยู่ ไม่ใช่ช่องโหว่จากการเขียนโปรแกรม และได้แจ้งรัฐบาลสหรัฐฯ เป็นการส่วนตัวแล้ว ทั้งสองบริษัทยังไม่ระบุว่าอัลกอริทึมใดได้รับผลกระทบ และยืนยันว่ามาตรฐาน post-quantum ของ NIST ไม่ถูกกระทบ โฟกัสอยู่ที่เส้นโค้ง P-256 (ECDSA) โดย Chrome และ Edge จะปรับนโยบายความเชื่อถือภายในเดือนมีนาคม 2027 ส่วน Microsoft วางแผนถอนความเชื่อถือรากใบรับรอง P-256 ในเดือนกุมภาพันธ์ 2027 Google ระบุว่ามี CA 8 รายได้รับผลกระทบ และ Bitsight พบว่า 43% ของใบรับรอง 100 ล้านฉบับที่ออกช่วงเมษายนถึงพฤษภาคมใช้กุญแจ P-256 ข่าวนี้สำคัญเพราะเป็นสัญญาณว่า AI เริ่มค้นพบจุดอ่อนระดับรากฐานของการเข้ารหัส องค์กรจึงควรเร่งย้ายสู่ PQC ตั้งแต่ตอนนี้ ทั้งสองบริษัทเลื่อนเป้าหมายย้ายระบบเป็นครึ่งแรกของปี 2027",
+      "source_url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256",
+      "tech_impact": "จุดอ่อนเชิงคณิตศาสตร์ใน P-256 ที่ AI ค้นพบ ทำให้ใบรับรอง TLS และลายเซ็นดิจิทัลจำนวนมากต้องวางแผนย้ายสู่ PQC เร็วกว่ากำหนด",
+      "tags": [
+        "cryptography",
+        "p-256",
+        "post-quantum",
+        "openai",
+        "anthropic",
+        "security"
+      ],
+      "published_at": "2026-12-07T04:35:00-05:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "security",
+        "cryptography",
+        "policy"
+      ],
+      "actions_developer": [
+        "ตรวจสอบการใช้ P-256/ECDSA ในระบบและทำ crypto inventory",
+        "ทดสอบ hybrid PQC และเตรียมกลไก rotate ใบรับรองก่อนเดือนมีนาคม 2027"
+      ],
+      "actions_business": [
+        "จัดทำแผนย้ายสู่ PQC ภายในครึ่งแรกปี 2027 ร่วมกับ CA และผู้ให้บริการคลาวด์",
+        "ประเมินความเสี่ยงสัญญาและการปฏิบัติตามกฎระเบียบด้านการเข้ารหัส"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Anthropic",
+          "NIST",
+          "NSA",
+          "Google",
+          "Microsoft",
+          "Mozilla",
+          "Cloudflare",
+          "Bitsight"
+        ],
+        "people": [
+          "Bruce Schneier",
+          "Eduard Kovacs"
+        ],
+        "products": [
+          "P-256",
+          "ECDSA",
+          "Chrome",
+          "Edge",
+          "Firefox"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261208-b2-12",
+      "slug": "infoq-google-a2ui-1-0-bidirectional-function-calls",
+      "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "title_th": "Google ปล่อย A2UI 1.0 เพิ่มการเรียกฟังก์ชันสองทางให้ agent ส่ง UI โต้ตอบได้",
+      "topic_group": "tech-trends",
+      "source_name": "InfoQ",
+      "category": "International",
+      "urgency": "medium",
+      "content": "Google ปล่อย A2UI 1.0 รุ่นเสถียรแรกของโปรโตคอลเปิดสำหรับ generative UI ที่ให้ AI agent ส่งหน้าจอโต้ตอบ เช่น ฟอร์ม แผนภูมิ และตัวเลือก แทนการตอบเป็นข้อความ จุดใหม่คือการเรียกฟังก์ชันสองทางผ่านข้อความ callRendererFunction และ callAgentFunction ขณะที่รุ่น 0.9 เรียกได้ทิศทางเดียว รองรับการผสมคอมโพเนนต์จากหลายแค็ตตาล็อกและมี accessibility ในตัว ด้านความปลอดภัย แต่ละฟังก์ชันต้องประกาศ allowedCallers การเรียกที่ไม่ได้รับอนุญาตจะล้มด้วย INVALID_FUNCTION_CALL และการกระทำอ่อนไหวอย่าง openUrl ต้องมีผู้ใช้กดยืนยัน มี renderer สำหรับ React, Angular, Lit, Flutter และ SwiftUI ส่วน Jetpack Compose ยังเป็น v0.9.1 ผู้ใช้งานช่วงแรกรวม Atlassian, Alation และ ByteDance แต่ผู้ใช้ Hacker News เตือนเรื่องบั๊กและการปลอมแปลง UI ซึ่งทีมพัฒนาควรประเมินก่อนนำไปใช้จริง",
+      "source_url": "https://www.infoq.com/news/2026/12/google-a2ui-1",
+      "tech_impact": "A2UI 1.0 ทำให้ agent ส่งอินเทอร์เฟซโต้ตอบข้ามเฟรมเวิร์กได้อย่างเป็นมาตรฐาน แต่เพิ่มพื้นผิวความเสี่ยงด้านการปลอมแปลง UI",
+      "tags": [
+        "a2ui",
+        "google",
+        "agents",
+        "generative-ui",
+        "protocol"
+      ],
+      "published_at": "2026-12-07T00:00:00-05:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "agents",
+        "frontend",
+        "protocols"
+      ],
+      "actions_developer": [
+        "ทดลอง renderer ของ A2UI 1.0 และกำหนด allowedCallers ให้เข้มงวด",
+        "ตรวจ migration: prefix @, ฟิลด์ value ใน updateDataModel และ protocolVersion 1.0"
+      ],
+      "actions_business": [
+        "ประเมินการใช้ agent ที่ตอบเป็น UI โต้ตอบในผลิตภัณฑ์ลูกค้า",
+        "กำหนดนโยบายความปลอดภัยสำหรับ UI ที่สร้างโดย agent"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Atlassian",
+          "Alation",
+          "ByteDance",
+          "InfoQ"
+        ],
+        "people": [
+          "Daniel Curtis"
+        ],
+        "products": [
+          "A2UI",
+          "Flutter",
+          "SwiftUI",
+          "React",
+          "Angular",
+          "Lit",
+          "Jetpack Compose"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
     }
   ]
 }

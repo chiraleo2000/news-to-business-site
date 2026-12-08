@@ -1,0 +1,28 @@
+{
+ "case_id": "20261208-violent-05",
+ "title": "สภ.ชะอำ รับแจ้งเหตุชายอายุ 61 ปีใช้มีดแทงเพื่อนร่วมงานอายุ 34 ปี 11 แผลหน้าโรงแรมแห่งหนึ่งใน อ.ชะอำ จ.เพชรบุรี หลังนัดดื่มคุยเรื่องงานแล้วมีปากเสียง ผู้ก่อเหตุรอมอบตัวที่จุดเกิดเหตุ",
+ "generated_at": "2026-12-08T02:48:32.759Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ชะอำ",
+   "target_title": "สภ.ชะอำ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ชะอำ จ.เพชรบุรี",
+   "target_title": "อ.ชะอำ จ.เพชรบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-violent-05.svg"
+}

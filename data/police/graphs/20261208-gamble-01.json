@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-gamble-01",
+ "title": "ตำรวจจังหวัดคยองกีใต้ของเกาหลีใต้แถลงร่วมปฏิบัติการกับกองบัญชาการตำรวจสอบสวนกลาง (CIB) จับเครือข่ายเว็บพนันข้ามชาติ 9 ราย รวมผู้ดำเนินเว็บในกรุงเทพฯ 3 ราย คาดเงินเดิมพันราว 50,000 ล้านวอน",
+ "generated_at": "2026-12-08T02:48:32.759Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตำรวจจังหวัดคยองกีใต้ เกาหลีใต้",
+   "target_title": "ตำรวจจังหวัดคยองกีใต้ เกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/หน่วยข่าวกรองแห่งชาติเกาหลีใต้ (NIS)",
+   "target_title": "หน่วยข่าวกรองแห่งชาติเกาหลีใต้ (NIS)",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กรุงเทพมหานคร",
+   "target_title": "กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-gamble-01.svg"
+}
