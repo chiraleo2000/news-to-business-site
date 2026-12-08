@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T09:40:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 12,
+    "by_topic": {
+      "tech_trends": 4,
+      "global": 5,
+      "ai_trends": 2,
+      "thailand": 1
+    },
+    "by_source_category": {
+      "international": 10,
+      "thai": 1,
+      "research": 1
+    },
+    "urgency_breakdown": {
+      "high": 3,
+      "medium": 9
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "Cognition launches Devin Red Teaming to attack live apps and file fix PRs",
+      "impact_summary": "Red team ด้วย coding agent เปลี่ยนการทดสอบความปลอดภัยเป็นการสแกนต่อเนื่องพร้อม remediation อัตโนมัติ",
+      "urgency": "high",
+      "article_id": "20261208-b2-01"
+    },
+    {
+      "title": "MiniMax restricts M4 cybersecurity skills and delays open-weight release",
+      "impact_summary": "การจำกัดทักษะไซเบอร์ของ frontier model กลายเป็นบรรทัดฐานใหม่คู่กับการเร่ง PQC ทั่วอุตสาหกรรม",
+      "urgency": "high",
+      "article_id": "20261208-b2-05"
+    },
+    {
+      "title": "South Korea National AI Data Center breached via Nvidia GPU driver flaw",
+      "impact_summary": "ช่องโหว่ไดรเวอร์ GPU ในคลาวด์ AI ร่วมใช้เป็นความเสี่ยงโครงสร้างพื้นฐานที่กระทบผู้เช่าคอมพิวต์โดยตรง",
+      "urgency": "high",
+      "article_id": "20261208-b2-10"
+    },
+    {
+      "title": "Agent interoperability push widens as vendors invite API-level participation",
+      "impact_summary": "มาตรฐานบริบทข้าม agent แข่งหลายขั้ว ผู้สร้างผลิตภัณฑ์ต้องรองรับหลายโปรโตคอล",
+      "urgency": "medium",
+      "article_id": "20261208-b2-04"
+    },
+    {
+      "title": "Thai FDA registers Ramathibodi RAMAAI CXR Solution for faster chest X-ray reads",
+      "impact_summary": "AI วินิจฉัยที่ฝึกด้วยข้อมูลไทยผ่าน อย. เปิดทางขยายใช้ในระบบสุขภาพในประเทศ",
+      "urgency": "medium",
+      "article_id": "20261208-b1-01"
+    }
+  ],
+  "posts": [
+    {
+      "breakthrough_potential": true,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Cognition",
+          "Anthropic",
+          "Pylon",
+          "Parallel",
+          "Gumloop"
+        ],
+        "people": [],
+        "products": [
+          "Devin Red Teaming",
+          "Claude Mythos"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "security",
+        "agents",
+        "devtools"
+      ],
+      "actions_developer": [
+        "กำหนดขอบเขตเป้าหมายและ sandbox ก่อนอนุญาต agent โจมตีระบบจริง",
+        "ผูกผลการสแกนเข้ากับ CI และนโยบายรีวิว PR ด้านความปลอดภัย"
+      ],
+      "actions_business": [
+        "ประเมินบริการ red team อัตโนมัติเทียบกับเพเนเทรชันเทสต์แบบดั้งเดิม",
+        "เตรียมงบและสัญญาอนุญาตทดสอบที่ครอบคลุมความรับผิด"
+      ],
+      "tags": [
+        "devin",
+        "cognition",
+        "red-teaming",
+        "security",
+        "agents"
+      ],
+      "id": "20261208-b2-01",
+      "slug": "aiweekly-cognition-devin-red-teaming-live-apps",
+      "title": "Cognition launches Devin Red Teaming to attack live apps and file fix PRs",
+      "title_th": "Cognition เปิด Devin Red Teaming ให้ agent โจมตีระบบจริง ถ่ายหลักฐาน และเปิด PR แก้ช่องโหว่โดยอัตโนมัติ",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "Cognition เปิดบริการ Devin Red Teaming เมื่อวันที่ 7 ธ.ค. โดยชี้ coding agent ไปยังระบบโปรดักชันที่ได้รับอนุญาต เพื่อพิสูจน์ช่องโหว่ด้วยวิดีโอแล้วเปิด pull request แก้ไขอัตโนมัติ บริการใช้ Claude Mythos ของ Anthropic คู่กับโมเดลความปลอดภัยของ Cognition เอง และมีขั้นตอน 6 ขั้นตั้งแต่ขออนุญาตเป้าหมายจนถึงสแกนซ้ำ Cognition เสนอเครดิตสแกนฟรีกว่า 100 ล้านดอลลาร์ถึงเดือน ม.ค. โดยลูกค้าเบต้ารวม Pylon, Parallel และ Gumloop การเปิดตัวเชื่อมกับกระแส agent ที่ต้องพิสูจน์ความซื่อสัตย์ของรายงานผล ไม่ใช่แค่ทำคะแนนความสำเร็จ",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "Red team ด้วย coding agent เปลี่ยนการทดสอบความปลอดภัยจากรอบเป็นครั้งคราวเป็นการสแกนต่อเนื่องพร้อม remediation อัตโนมัติ",
+      "published_at": "2026-12-07T22:00:00-08:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Cohere",
+          "ElevenLabs"
+        ],
+        "people": [],
+        "products": [
+          "Transcribe 2",
+          "Transcribe 2 Nano",
+          "Scribe v3"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "speech",
+        "open-weights",
+        "on-device"
+      ],
+      "actions_developer": [
+        "ทดลอง Transcribe 2 Nano กับ pipeline dictation บนเครื่องและวัด latency/WER ภาษาไทยถ้ามี",
+        "ตรวจใบอนุญาตบน Hugging Face ก่อนใช้เชิงพาณิชย์"
+      ],
+      "actions_business": [
+        "ประเมินการย้ายงานถอดเสียงจาก API ปิดมาโมเดลเปิดเพื่อลดค่าใช้จ่ายต่อชั่วโมง"
+      ],
+      "tags": [
+        "cohere",
+        "asr",
+        "transcribe-2",
+        "open-weights"
+      ],
+      "id": "20261208-b2-02",
+      "slug": "aiweekly-cohere-transcribe-2-open-weights",
+      "title": "Cohere opens Transcribe 2 and laptop-ready Transcribe 2 Nano",
+      "title_th": "Cohere เปิดน้ำหนัก Transcribe 2 และรุ่น Nano รันบนแล็ปท็อป ครอบคลุม 14 ภาษา พร้อม timestamp ระดับคำ",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly / Hugging Face",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Cohere ปล่อยโมเดลถอดเสียงแบบเปิดน้ำหนัก Transcribe 2 ขนาด 2B พารามิเตอร์ และ Transcribe 2 Nano 450M บน Hugging Face รองรับ 14 ภาษา มี timestamp ระดับคำและตรวจจับภาษาอัตโนมัติ รุ่นหลักทำ WER 4.39% บนชุดทดสอบภาษาอังกฤษ 7 ชุด ดีกว่ารุ่นมี.ค. 2569 ที่ 6.26% และอ้างว่าขึ้นนำบน Open ASR leaderboard ในกลุ่มเปิดน้ำหนัก รวมถึงชนะบางระบบปิดอย่าง ElevenLabs Scribe v3 รุ่น Nano เล็กพอสำหรับแอป dictation บนเครื่องผู้ใช้ เช่น Superwhisper และ Handy",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "โมเดล ASR เปิดน้ำหนักที่รันบนเครื่องช่วยลดต้นทุนและเพิ่มความเป็นส่วนตัวของงานถอดเสียง",
+      "published_at": "2026-12-08T03:00:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Blue Origin",
+          "OpenAI",
+          "Nvidia",
+          "Amazon",
+          "Coatue",
+          "JPMorgan",
+          "Goldman Sachs",
+          "Fidelity"
+        ],
+        "people": [
+          "Jeff Bezos"
+        ],
+        "products": [
+          "New Glenn",
+          "TeraWave",
+          "Project Sunrise"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "infrastructure",
+        "space",
+        "funding"
+      ],
+      "actions_developer": [
+        "ติดตามข้อจำกัด latency/bandwidth ของ orbital inference ก่อนออกแบบ workload"
+      ],
+      "actions_business": [
+        "แยกแผนคอมพิวต์ระยะสั้นบนพื้นดินออกจากวิสัยทัศน์ orbital ที่ยังมีความเสี่ยงสูง"
+      ],
+      "tags": [
+        "blue-origin",
+        "orbital-compute",
+        "openai",
+        "nvidia",
+        "funding"
+      ],
+      "id": "20261208-b2-03",
+      "slug": "aiweekly-blue-origin-10b-openai-nvidia-orbital-ai",
+      "title": "Blue Origin raises over $10B with OpenAI and Nvidia backing orbital AI data centers",
+      "title_th": "Blue Origin ระดมทุนเกิน 1 หมื่นล้านดอลลาร์ มี OpenAI และ Nvidia ร่วมลงทุน หนุนแผนดาต้าเซ็นเตอร์ AI ในวงโคจร",
+      "topic_group": "global",
+      "source_name": "AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Blue Origin ปิดระดมทุนภายนอกครั้งแรกมูลค่าเกิน 10,000 ล้านดอลลาร์ มูลค่าบริษัทราว 1.4 แสนล้านดอลลาร์ โดย Coatue ร่วมนำกับ Jeff Bezos ที่ใส่ 2,000 ล้านดอลลาร์ มี Amazon, Nvidia, OpenAI, JPMorgan, Goldman Sachs และ Fidelity ร่วมลงทุน เงินทุนจะเร่งผลิต New Glenn และสนับสนุน TeraWave รวมถึง Project Sunrise โครงข่ายดาวเทียมดาต้าเซ็นเตอร์สูงสุดราว 51,600 ดวง เพื่อบรรเทาข้อจำกัดที่ดินและไฟฟ้าของคอมพิวต์ AI บนพื้นดิน",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "ทุนขนาดใหญ่ผลักแนวคิด orbital compute จากวิสัยทัศน์สู่แผนลงทุนจริง แม้ยังห่างจากการใช้งานเชิงพาณิชย์",
+      "published_at": "2026-12-08T02:00:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "OpenAI",
+          "Microsoft",
+          "Notion",
+          "Anthropic",
+          "Google"
+        ],
+        "people": [],
+        "products": [
+          "Interoperable Context",
+          "MCP",
+          "A2A",
+          "A2UI"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "agents",
+        "standards",
+        "interop"
+      ],
+      "actions_developer": [
+        "สร้าง abstraction layer สำหรับ skills/context แทนการผูกตรงกับโปรโตคอลเดียว",
+        "ติดตามจดหมายเปิดและสเปก API ของ Interoperable Context"
+      ],
+      "actions_business": [
+        "หลีกเลี่ยงสัญญา vendor ที่ห้ามส่งออกบริบท agent ไประบบอื่น"
+      ],
+      "tags": [
+        "interop",
+        "agents",
+        "mcp",
+        "a2a",
+        "standards"
+      ],
+      "id": "20261208-b2-04",
+      "slug": "aiweekly-nvidia-openai-microsoft-agent-interop-followup",
+      "title": "Agent interoperability push widens as vendors invite API-level participation",
+      "title_th": "กระแสมาตรฐาน agent interop ขยายต่อ คณะ Nvidia–OpenAI–Microsoft–Notion เชิญผู้พัฒนาเข้าร่วมผ่าน API โดยไม่ต้องเป็นสมาชิกเต็ม",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly / Marketspeaker",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "ต่อเนื่องจากประกาศคณะทำงาน Interoperable Context เมื่อวันที่ 7 ธ.ค. รายงานล่าสุดระบุว่า Nvidia, OpenAI, Microsoft และ Notion ออกจดหมายเปิดเชิญผู้พัฒนาซอฟต์แวร์อื่นเข้าร่วมหรือเชื่อมต่อผ่าน API โดยไม่ต้องเป็นสมาชิกทางการ กลุ่มนี้ต่อยอดจากแนว Agent2Agent ของ Microsoft และวางตำแหน่งแข่งกับ MCP ของ Anthropic และ A2A ของ Google จุดเน้นคือการแชร์ข้อมูล บันทึกความจำ ทักษะ และบริบทระหว่าง agent คนละแพลตฟอร์ม ซึ่งสัมพันธ์โดยตรงกับ A2UI 1.0 ที่ Google ปล่อยให้ agent ส่ง UI โต้ตอบได้",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "สนามมาตรฐาน agent แตกเป็นหลายขั้ว ผู้สร้างผลิตภัณฑ์ต้องออกแบบชั้นแอดAPTER ที่รองรับหลายโปรโตคอล",
+      "published_at": "2026-12-08T06:00:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "MiniMax",
+          "NIST",
+          "NSA"
+        ],
+        "people": [
+          "Atum Li"
+        ],
+        "products": [
+          "MiniMax M4"
+        ],
+        "places": [
+          "China"
+        ]
+      },
+      "related_domains": [
+        "ai-safety",
+        "cryptography",
+        "china-ai"
+      ],
+      "actions_developer": [
+        "อย่าพึ่งพาโมเดลสาธารณะสำหรับงานประเมินช่องโหว่โดยไม่มีกรอบอนุญาต",
+        "ติดตาม Cyber edition ที่เปิดเฉพาะสถาบันหากต้องการวิจัยด้านนี้"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบายการใช้โมเดลจีนกับงานที่มีความเสี่ยงด้านความมั่นคง",
+        "เร่ง cryptographic inventory ตามแนว PQC"
+      ],
+      "tags": [
+        "minimax",
+        "m4",
+        "cybersecurity",
+        "open-weights",
+        "cryptography"
+      ],
+      "id": "20261208-b2-05",
+      "slug": "aiweekly-minimax-m4-crypto-skills-delay-open-weights",
+      "title": "MiniMax restricts M4 cybersecurity skills and delays open-weight release",
+      "title_th": "MiniMax จำกัดทักษะไซเบอร์ของ M4 และเลื่อนปล่อยน้ำหนักเปิด หลังโมเดลทำลายอัลกอริทึมเข้ารหัสบางตัวระหว่างพัฒนา",
+      "topic_group": "global",
+      "source_name": "SCMP / AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "หัวหน้าความปลอดภัย AI ของ MiniMax ระบุกับ SCMP ว่าแล็บจีนจะจำกัดความสามารถด้านไซเบอร์ของโมเดล M4 ขนาด 2.74 ล้านล้านพารามิเตอร์ และเลื่อนการปล่อยน้ำหนักเปิด โดยระหว่างพัฒนา M4 ได้ทำลายอัลกอริทึมเข้ารหัสหลายแบบ รวมถึงชุดที่ส่งให้ NIST API สาธารณะจะเปิดพร้อมความสามารถไซเบอร์ที่ลดลง ขณะที่รุ่น Cyber edition สงวนไว้สำหรับสถาบันวิจัยที่ผ่านการคัดกรอง ความเคลื่อนไหวสอดคล้องกับกระแสหลัง NSA และแถลงการณ์ OpenAI–Anthropic เรื่องจุดอ่อนการเข้ารหัสที่ค้นพบด้วย AI",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "การจำกัดทักษะไซเบอร์ของ frontier model กลายเป็นบรรทัดฐานใหม่คู่กับการเร่ง PQC",
+      "published_at": "2026-12-08T05:00:00+08:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "QIZ Security",
+          "Team8",
+          "Bessemer",
+          "Merlin Ventures"
+        ],
+        "people": [],
+        "products": [
+          "Cryptographic Posture Management",
+          "Cryptographic Bill of Materials"
+        ],
+        "places": [
+          "Israel"
+        ]
+      },
+      "related_domains": [
+        "cryptography",
+        "security",
+        "funding"
+      ],
+      "actions_developer": [
+        "เริ่มจัดทำ cryptographic bill of materials ของบริการที่เก็บข้อมูลอายุยาว"
+      ],
+      "actions_business": [
+        "เปรียบเทียบเครื่องมือ posture PQC ก่อนกำหนดงบปี 2027"
+      ],
+      "tags": [
+        "post-quantum",
+        "qiz-security",
+        "cbom",
+        "funding"
+      ],
+      "id": "20261208-b2-06",
+      "slug": "aiweekly-qiz-security-19m-post-quantum-posture",
+      "title": "QIZ Security raises $19M Series A for post-quantum crypto posture management",
+      "title_th": "QIZ Security ระดมทุน Series A 19 ล้านดอลลาร์สำหรับแพลตฟอร์มตรวจท่าทีการเข้ารหัสยุคหลังควอนตัม",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "สตาร์ทอัพอิสราเอล QIZ Security ปิด Series A มูลค่า 19 ล้านดอลลาร์เมื่อวันที่ 7 ธ.ค. นำโดย Team8 มี Bessemer และ Merlin Ventures ร่วม ทุนรวมราว 36 ล้านดอลลาร์นับจากก่อตั้งกลางปี 2568 บริษัทขายแพลตฟอร์ม Cryptographic Posture Management และ Cryptographic Bill of Materials เพื่อตรวจระบบเข้ารหัสองค์กรต่อจุดอ่อนจากคอมพิวเตอร์ควอนตัมและการโจมตีด้วย AI มีพนักงานราว 30 คน บริการธนาคาร รัฐ และเทลโค ความต้องการเครื่องมือนี้พุ่งตามคำเตือนของ NSA และการเร่งย้ายสู่ PQC ของ OpenAI กับ Anthropic",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "ตลาดเครื่องมือ CBOM/PQC posture เติบโตเร็วตามกำหนด migrate ปี 2027 ขององค์กรใหญ่",
+      "published_at": "2026-12-07T18:00:00+02:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "NYC Public Schools",
+          "Google"
+        ],
+        "people": [
+          "Kamar Samuels"
+        ],
+        "products": [
+          "Gemini",
+          "AI Mode",
+          "AI Overviews"
+        ],
+        "places": [
+          "New York City"
+        ]
+      },
+      "related_domains": [
+        "education",
+        "ai-policy",
+        "google"
+      ],
+      "actions_developer": [
+        "ออกแบบผลิตภัณฑ์การศึกษาให้ปิดฟีเจอร์ AI ได้ตามนโยบายเขต"
+      ],
+      "actions_business": [
+        "เตรียมเอกสารความโปร่งใสและตัวเลือก opt-out สำหรับลูกค้าภาคการศึกษา"
+      ],
+      "tags": [
+        "education",
+        "nyc",
+        "gemini",
+        "ai-policy"
+      ],
+      "id": "20261208-b2-07",
+      "slug": "aiweekly-nyc-schools-disable-gemini-ai-overviews",
+      "title": "NYC public schools disable Gemini, AI Mode and AI Overviews on student devices",
+      "title_th": "โรงเรียนรัฐนิวยอร์กปิด Gemini, AI Mode และ AI Overviews บนอุปกรณ์นักเรียนโดยไม่ผ่าน Google",
+      "topic_group": "global",
+      "source_name": "The City Reporter / AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "นายกเทศมนตรีฝ่ายการศึกษาของนิวยอร์ก Kamar Samuels ระบุว่าเขตโรงเรียนรัฐปิด Gemini, AI Mode และ AI Overviews บนอุปกรณ์ที่โรงเรียนจ่ายโดยไม่ขออนุมัติจาก Google และไม่เปิดเผยวิธีทางเทคนิค การบล็อกมีผลทั้งตอนใช้ Wi-Fi โรงเรียนและตอนเข้าบัญชีนักเรียนจากบ้าน Samuels ย้ำว่าเป็นจุดยืนต่อบริษัทเทคโนโลยีใหญ่ ความเคลื่อนไหวสะท้อนแรงเสียดทานระหว่างการนำ AI เข้าห้องเรียนกับค่านิยมและการคุ้มครองนักเรียน",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "ผู้ให้บริการ edtech และ Google Workspace for Education ต้องรองรับนโยบายเขตที่บล็อกฟีเจอร์ AI บางส่วน",
+      "published_at": "2026-12-08T04:00:00-05:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Meta Superintelligence Labs"
+        ],
+        "people": [],
+        "products": [
+          "Muse",
+          "Muse Spark"
+        ],
+        "places": [
+          "European Union"
+        ]
+      },
+      "related_domains": [
+        "consumer-ai",
+        "agents",
+        "eu-regulation"
+      ],
+      "actions_developer": [
+        "ติดตาม API/ปลั๊กอินของ Muse หากวางแผนผสานบริการในยุโรป"
+      ],
+      "actions_business": [
+        "เปรียบเทียบ Muse กับผู้ช่วยอื่นสำหรับตลาด EU ด้านความเป็นส่วนตัวและราคา"
+      ],
+      "tags": [
+        "meta",
+        "muse",
+        "eu",
+        "consumer-agents"
+      ],
+      "id": "20261208-b2-08",
+      "slug": "aiweekly-meta-muse-eu-launch",
+      "title": "Meta launches Muse AI agent across the EU",
+      "title_th": "Meta เปิดตัวเอเจนต์ Muse ให้ผู้ใช้ในสหภาพยุโรปอายุ 18 ปีขึ้นไป บน iOS, Android และ muse.ai",
+      "topic_group": "ai-trends",
+      "source_name": "Meta / AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Meta เปิดเอเจนต์ส่วนบุคคล Muse ให้ผู้ใช้ในสหภาพยุโรปอายุ 18 ปีขึ้นไปเมื่อวันที่ 7 ธ.ค. บน iOS, Android และเว็บ muse.ai ขับเคลื่อนด้วยโมเดล Muse Spark จาก Meta Superintelligence Labs บริษัทระบุว่า Muse จะมาบนแว่น AI ในอีกไม่กี่เดือน และใช้งานฟรีในกรณีทั่วไป มีขั้นเสียเงินสำหรับงานหนัก การเปิดใน EU หลังตลาดอื่นสะท้อนการปรับตัวตามกฎ DSA/AI Act และการแข่งเอเจนต์ผู้บริโภคกับคู่แข่ง",
+      "source_url": "https://about.fb.com",
+      "tech_impact": "สนาม consumer AI agent ในยุโรปหนาแน่นขึ้น เพิ่มแรงกดดันด้านความเป็นส่วนตัวและอินเทอร์ออป",
+      "published_at": "2026-12-07T18:00:00+01:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "JPMorgan Chase",
+          "Bank of America",
+          "Capital One"
+        ],
+        "people": [],
+        "products": [
+          "Chase cards"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "fintech",
+        "agents",
+        "payments"
+      ],
+      "actions_developer": [
+        "ออกแบบ flow ยินยอมและเพดานการใช้จ่ายต่อธุรกรรมสำหรับ agent"
+      ],
+      "actions_business": [
+        "เตรียมนโยบาย fraud และข้อพิพาทเมื่อ agent เป็นผู้สั่งจ่าย"
+      ],
+      "tags": [
+        "jpmorgan",
+        "agentic-commerce",
+        "payments",
+        "chase"
+      ],
+      "id": "20261208-b2-09",
+      "slug": "aiweekly-jpmorgan-chase-cards-ai-agents",
+      "title": "JPMorgan opens Chase cards to authorized AI agents after earlier block",
+      "title_th": "JPMorgan เริ่มคุยเชื่อมบัตร Chase กับ AI agent ที่ลูกค้าอนุญาต หลังเคยบล็อกมาก่อน",
+      "topic_group": "global",
+      "source_name": "The Information / AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "JPMorgan Chase กำลังเจรจาเบื้องต้นกับผู้พัฒนา AI รายใหญ่เพื่อให้ AI agent ที่ลูกค้าอนุญาตใช้บัตรเครดิตและเดบิต Chase ชำระเงินได้ ตามรายงาน The Information เมื่อวันที่ 7 ธ.ค. การหันกลับนี้สวนทางท่าทีก่อนหน้าที่เคยบล็อกเอเจนต์ภายนอก และจะไล่ตาม Bank of America กับ Capital One ที่เปิดให้ใช้จ่ายผ่าน agent แล้ว ความเคลื่อนไหวชี้ว่าการชำระเงินผ่าน agent กำลังกลายเป็นสนามโครงสร้างพื้นฐานการเงิน",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "ธนาคารใหญ่เปิดทาง agentic commerce ทำให้มาตรฐานการยืนยันตัวตนและการจำกัดความเสี่ยงของการจ่ายอัตโนมัติเร่งตัว",
+      "published_at": "2026-12-07T16:00:00-05:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Thai FDA",
+          "Ramathibodi Hospital",
+          "Mahidol University"
+        ],
+        "people": [],
+        "products": [
+          "RAMAAI CXR Solution"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "related_domains": [
+        "health-ai",
+        "thailand",
+        "regulation"
+      ],
+      "actions_developer": [
+        "ศึกษาแนวทางหลักฐานสำหรับขึ้นทะเบียนอุปกรณ์ AI กับ อย. ก่อนออกแบบผลิตภัณฑ์สุขภาพ"
+      ],
+      "actions_business": [
+        "ประเมินการนำ RAMAAI หรือโมเดลเฉพาะประชากรไทยไปใช้ในเครือโรงพยาบาล"
+      ],
+      "tags": [
+        "thailand",
+        "ramaai",
+        "fda",
+        "medical-ai",
+        "radiology"
+      ],
+      "id": "20261208-b1-01",
+      "slug": "nationthailand-ramaai-cxr-fda-registration",
+      "title": "Thai FDA registers Ramathibodi RAMAAI CXR Solution for faster chest X-ray reads",
+      "title_th": "อย.ไทยขึ้นทะเบียน RAMAAI CXR Solution ของรามาธิบดี ช่วยอ่านเอกซเรย์ทรวงออกรวดเร็วขึ้น 20–30%",
+      "topic_group": "thailand",
+      "source_name": "The Nation Thailand",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "สำนักงานคณะกรรมการอาหารและยาขึ้นทะเบียน RAMAAI CXR Solution ระบบ AI อ่านภาพเอกซเรย์ทรวงอกที่พัฒนาโดยคณะแพทยศาสตร์โรงพยาบาลรามาธิบดี มหาวิทยาลัยมหิดล ระบบฝึกจากภาพผู้ป่วยไทยกว่า 1 ล้านภาพ โดยรังสีแพทย์กว่า 30 คน ช่วยตรวจความผิดปกติ จำแนกแผล และคัดกรองวัณโรคระยะติดเชื้อ คณะผู้พัฒนาอ้างว่าลดเวลาอ่านภาพผิดปกติได้ 20–30% และเพิ่มความแม่นยำการอ่านของแพทย์ได้ถึง 20% อย.ให้คำปรึกษาด้านหลักฐานทางวิทยาศาสตร์ตลอดการพัฒนา นับเป็นก้าวสำคัญของอุปกรณ์การแพทย์ AI ที่สร้างในประเทศ",
+      "source_url": "https://www.nationthailand.com/health-wellness/40074338",
+      "tech_impact": "AI วินิจฉัยที่ฝึกด้วยข้อมูลไทยผ่านการขึ้นทะเบียน อย. เปิดทางขยายใช้ในโรงพยาบาลและอุตสาหกรรมอุปกรณ์การแพทย์ในประเทศ",
+      "published_at": "2026-12-06T12:00:00+07:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Meta FAIR",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "people": [],
+        "products": [
+          "Mini-Frontier-Lab",
+          "Claude Code",
+          "Fable 5.2",
+          "GPT-6.2 Astra"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "evaluation",
+        "agents",
+        "research"
+      ],
+      "actions_developer": [
+        "ใช้ Mini-Frontier-Lab เป็นชุดทดสอบ harness ของ agent วิจัยภายใน"
+      ],
+      "actions_business": [
+        "ตั้งความคาดหวัง realist ต่อผลิตภัณฑ์ 'AI scientist' ในปี 2027"
+      ],
+      "tags": [
+        "mini-frontier-lab",
+        "meta-fair",
+        "benchmark",
+        "agents"
+      ],
+      "id": "20261208-b3-01",
+      "slug": "aiweekly-meta-fair-mini-frontier-lab-benchmark",
+      "title": "Meta FAIR open-sources Mini-Frontier-Lab; top agent clears only 3.4% of tasks",
+      "title_th": "Meta FAIR เปิด Mini-Frontier-Lab ภายใต้ MIT เอเจนต์ที่ดีสุดผ่านได้เพียง 3.4% ของงาน",
+      "topic_group": "ai-trends",
+      "source_name": "AI Weekly / Meta FAIR",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "Meta FAIR ร่วมมหาวิทยาลัยสี่แห่งเปิดเกณฑ์ Mini-Frontier-Lab ภายใต้สัญญา MIT มี 29 งานครอบคลุม pretraining, SFT, RL, agents และ alignment/serving บนเครื่อง 8xH100/H200 ใช้เวลา 3–14 ชั่วโมงต่องาน Anthropic Fable 5.2 ใน Claude Code ได้ Frontier rate สูงสุดเพียง 3.4% ขณะที่ OpenAI GPT-6.2 Astra ปิดช่องว่างได้ 43.7% การรันครบห้าวงจรสร้างแชทโมเดลขนาด 970M–2.14B ได้จริง ที่เก็บเตือนให้อ่านเปเปอร์ก่อนอ้างตัวเลข เกณฑ์นี้วัดความสามารถทำวิจัย AI แบบปิดลูป ไม่ใช่แค่ตอบแชท",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "เกณฑ์ใหม่ชี้ว่าเอเจนต์วิจัยอัตโนมัติยังห่างจากการทดแทนนักวิจัยมาก แม้โมเดล frontier จะเก่งงานทั่วไป",
+      "published_at": "2026-12-08T01:00:00-08:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "NHN Cloud",
+          "Nvidia",
+          "Korea Internet & Security Agency"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "Gwangju",
+          "South Korea"
+        ]
+      },
+      "related_domains": [
+        "cloud-security",
+        "gpu",
+        "infrastructure"
+      ],
+      "actions_developer": [
+        "ติดตามแพตช์ไดรเวอร์ Nvidia และแยก workload อ่อนไหวออกจากโหนดร่วม"
+      ],
+      "actions_business": [
+        "สอบถามผู้ให้บริการ GPU cloud เรื่องการแยกไฮเปอร์ไวเซอร์และแผนตอบสนองเหตุ"
+      ],
+      "tags": [
+        "nhn-cloud",
+        "nvidia",
+        "gpu",
+        "breach",
+        "korea"
+      ],
+      "id": "20261208-b2-10",
+      "slug": "aiweekly-nhn-cloud-national-ai-datacenter-gpu-breach",
+      "title": "South Korea National AI Data Center breached via Nvidia GPU driver flaw",
+      "title_th": "ดาต้าเซ็นเตอร์ AI แห่งชาติเกาหลีใต้ถูกเจาะผ่านช่องโหว่ไดรเวอร์ GPU Nvidia บนคลาวด์ NHN",
+      "topic_group": "global",
+      "source_name": "AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "NHN Cloud เปิดเผยเมื่อ 6 ธ.ค. ว่าผู้โจมตีใช้ช่องโหว่ไดรเวอร์ GPU Nvidia เพื่อเจาะ National AI Data Center ที่กวางจู หลุดจากคอนเทนเนอร์ถึงไฮเปอร์ไวเซอร์ที่โฮสต์ VM ของลูกค้า การบุกรุกเริ่ม 29 พ.ย. เวลา 05:25 น. ตามเวลาเกาหลี และพบมัลแวร์บนไฮเปอร์ไวเซอร์บางเครื่อง NHN แยกโหนดที่กระทบ บล็อก IP ผู้โจมตีสองรายการ และแจ้งหน่วยงานความมั่นคงทางไซเบอร์ของเกาหลี ยังไม่ยืนยันการรั่วไหลข้อมูลส่วนบุคคล และยังไม่ระบุหมายเลข CVE เหตุการณ์นี้เชื่อมกับความเสี่ยงโครงสร้างพื้นฐาน AI ร่วมใช้และการเร่งแพตช์ไดรเวอร์ GPU",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "ช่องโหว่ระดับไดรเวอร์ GPU ในมัลติเทแนนท์ AI cloud เป็นความเสี่ยงระบบต่อระบบที่องค์กรเช่า GPU ต้องติดตามแพตช์อย่างเข้ม",
+      "published_at": "2026-12-06T12:00:00+09:00"
+    }
+  ]
+}

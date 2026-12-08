@@ -1,27 +1,26 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T10:40:00+07:00",
+  "generated_at": "2026-12-08T09:30:00+07:00",
   "schema_version": "combined-1.3",
   "stats": {
-    "total": 6,
+    "total": 12,
     "by_topic": {
-      "ai_trends": 1,
-      "tech_trends": 2,
-      "thailand": 1,
-      "global": 2
+      "thailand": 2,
+      "global": 3,
+      "tech_trends": 5,
+      "ai_trends": 2
     },
     "by_source_category": {
-      "thai": 1,
-      "international": 4,
-      "research": 1,
-      "youtube": 0
+      "thai": 2,
+      "international": 8,
+      "research": 2
     },
     "urgency_breakdown": {
-      "high": 1,
-      "medium": 4,
-      "low": 1
+      "low": 1,
+      "high": 3,
+      "medium": 8
     },
-    "breakthrough_count": 1
+    "breakthrough_count": 3
   },
   "top_insights": [
     {
@@ -31,16 +30,28 @@
       "article_id": "20261207-b2-01"
     },
     {
-      "title": "OpenAI launches GPT-6.1 Terra, a faster, cheaper medium-sized model",
-      "impact_summary": "โมเดลระดับกลางที่ราคาถูกลงครึ่งหนึ่งช่วยลดต้นทุน agent และงานอัตโนมัติปริมาณมาก กดดันราคาของคู่แข่ง",
-      "urgency": "medium",
-      "article_id": "20261207-b2-02"
+      "title": "Nvidia, Microsoft, OpenAI and Notion form Interoperable Context working group for AI agents",
+      "impact_summary": "ค่ายใหญ่รวมตัวผลักดันมาตรฐานบริบท/ทักษะข้าม agent ลดการล็อกแพลตฟอร์มและเร่งระบบนิเวศปลั๊กอิน",
+      "urgency": "high",
+      "article_id": "20261207-b2-05"
     },
     {
-      "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live",
-      "impact_summary": "โมเดลเปิดน้ำหนักขนาดใหญ่และขนาดเล็กเฉพาะทางออกมาถี่ขึ้น ลดการพึ่งพา API ปิดและเพิ่มตัวเลือกสำหรับการ self-host",
+      "title": "California Assure Act would put state auditors inside frontier AI labs",
+      "impact_summary": "การกำกับดูแลแบบมีผู้ตรวจในสถานที่และอำนาจหยุดการฝึกจะเพิ่มต้นทุนคอมไพแอนซ์ของแล็บ frontier",
+      "urgency": "high",
+      "article_id": "20261207-b2-07"
+    },
+    {
+      "title": "Google ships A2UI 1.0 with bidirectional function calls for agent-driven UIs",
+      "impact_summary": "สเปก UI ของ agent เปิดทางให้ผลิตภัณฑ์ตอบด้วยหน้าจอโต้ตอบแทนข้อความ และเริ่มมีผู้ขายใหญ่รับใช้",
       "urgency": "medium",
-      "article_id": "20261207-b2-03"
+      "article_id": "20261207-b2-06"
+    },
+    {
+      "title": "Thailand prepares AiPASS 3.0 with Nvidia: 50,000 free API keys on in-country compute",
+      "impact_summary": "โครงสร้างคอมพิวต์และ API ในประเทศช่วยเร่งนักพัฒนาไทยและลดกำแพงต้นทุนเริ่มต้น",
+      "urgency": "medium",
+      "article_id": "20261207-b1-02"
     }
   ],
   "posts": [
@@ -404,6 +415,324 @@
       },
       "youtube_channel": "",
       "youtube_video": ""
+    },
+    {
+      "breakthrough_potential": true,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "Microsoft",
+          "OpenAI",
+          "Notion",
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "MCP",
+          "AGENTS.md",
+          "Agent Skills",
+          "Agent Plugins"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "agents",
+        "standards",
+        "interop"
+      ],
+      "actions_developer": [
+        "ออกแบบ skills/plugins ให้พกพาได้ตามมาตรฐาน AGENTS.md / Agent Plugins และติดตามสเปก Interoperable Context",
+        "ทดสอบการย้ายบริบทงานระหว่าง agent คนละแพลตฟอร์มก่อนล็อกสถาปัตยกรรม"
+      ],
+      "actions_business": [
+        "หลีกเลี่ยงการผูกกระบวนการสำคัญกับ agent เดียวโดยไม่มีชั้นบริบทกลาง",
+        "วางนโยบายข้อมูลที่ agent แชร์ข้ามระบบให้สอดคล้อง PDPA/ความลับองค์กร"
+      ],
+      "tags": [
+        "agent-interop",
+        "mcp",
+        "openai",
+        "microsoft",
+        "nvidia",
+        "notion"
+      ],
+      "id": "20261207-b2-05",
+      "slug": "verge-nvidia-microsoft-openai-notion-interoperable-context",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form Interoperable Context working group for AI agents",
+      "title_th": "Nvidia, Microsoft, OpenAI และ Notion ตั้งคณะทำงาน Interoperable Context ให้ agent แชร์ทักษะและบริบทข้ามแพลตฟอร์มได้",
+      "topic_group": "tech-trends",
+      "source_name": "The Verge / SiliconANGLE",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "เมื่อวันที่ 7 ธ.ค. 2569 Nvidia, Microsoft, OpenAI และ Notion ประกาศจัดตั้งคณะทำงาน Interoperable Context เพื่อผลักดันมาตรฐานร่วมที่ให้ AI agent แชร์ไฟล์บริบท คำสั่ง ทักษะ และปลั๊กอินข้ามแพลตฟอร์มได้ โดยระบุว่าจะขยายมาตรฐานที่มีอยู่ เช่น MCP, AGENTS.md, Agent Skills และ Agent Plugins และจะพัฒนาร่วมกันในจุดที่ยังไม่มีมาตรฐาน กลุ่มนี้ตั้งเป้าลดต้นทุนการแปลงบริบทด้วยมือหรือผ่านโมเดล ซึ่งเสี่ยงทั้งเวลา ค่าใช้จ่าย และ hallucination ขณะที่ Anthropic ซึ่งเป็นผู้ริเริ่ม MCP และ Agent Skills ยังไม่ร่วมในคณะทำงานนี้ การเคลื่อนไหวสะท้อนการแข่งมาตรฐานโครงสร้างพื้นฐานของ agent ระหว่างค่ายใหญ่",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "tech_impact": "มาตรฐานบริบทร่วมลดการล็อกอินกับแพลตฟอร์มเดียว และเร่งการแชร์ skills/plugins ระหว่าง agent คนละค่าย",
+      "published_at": "2026-12-07T18:26:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Google",
+          "Atlassian",
+          "ByteDance",
+          "Alation"
+        ],
+        "people": [],
+        "products": [
+          "A2UI 1.0",
+          "Jira",
+          "Lynx",
+          "Claude"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "agents",
+        "ui",
+        "open-source"
+      ],
+      "actions_developer": [
+        "ทดลอง renderer ของ React/Flutter กับ agent ที่ส่งฟอร์ม/ชาร์ตแทนข้อความยาว",
+        "ออกแบบแคตตาล็อกฟังก์ชันให้มี requiresUserActivation สำหรับ action อันตราย"
+      ],
+      "actions_business": [
+        "ประเมินว่าผลิตภัณฑ์ลูกค้าต้องย้ายจากแชทเป็น interactive agent UI ในปี 2027 หรือไม่",
+        "ติดตามการรองรับจากผู้ขาย SaaS ที่เริ่มผูก A2UI"
+      ],
+      "tags": [
+        "a2ui",
+        "google",
+        "agent-ui",
+        "atlassian",
+        "bytedance"
+      ],
+      "id": "20261207-b2-06",
+      "slug": "infoq-google-a2ui-1-0-agent-driven-uis",
+      "title": "Google ships A2UI 1.0 with bidirectional function calls for agent-driven UIs",
+      "title_th": "Google ปล่อย A2UI 1.0 ให้ agent ส่ง UI โต้ตอบได้ พร้อม RPC สองทาง และมี Atlassian/ByteDance เริ่มใช้",
+      "topic_group": "tech-trends",
+      "source_name": "InfoQ / AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Google ปล่อย A2UI 1.0 เมื่อวันที่ 7 ธ.ค. เป็นสเปกเปิดที่ให้ AI agent ตอบด้วยหน้าจอโต้ตอบ เช่น ฟอร์ม กราฟ หรือตัวเลือก แทนข้อความล้วน จุดเด่นคือข้อความ callRendererFunction และ callAgentFunction ที่ทำให้ renderer เรียกกลับไปยัง agent ได้โดยไม่ต้องวนผ่านแชททั้งหมด มีแคตตาล็อกคอมโพเนนต์ผสมและการเข้าถึง (accessibility) ในตัว พร้อม renderer ทางการสำหรับ React, Angular, Lit, Flutter และ SwiftUI Atlassian เริ่มผูก A2UI กับงานใน Jira ขณะที่ ByteDance ส่ง renderer สำหรับ Lynx และ Alation ใช้แสดงการ์ดเมตริกใน Claude โมเดลความปลอดภัยอิงแคตตาล็อกที่ประกาศ allowedCallers เพื่อไม่ส่งโค้ดดิบข้ามสาย",
+      "source_url": "https://aiweekly.co/alerts/google-ships-a2ui-10-atlassian-wires-protocol-into-jira",
+      "tech_impact": "Agent-UI กลายเป็นเลเยอร์มาตรฐานใหม่คู่กับ MCP ทำให้ผลิตภัณฑ์แชทอย่างเดียวต้องตัดสินใจรับสเปกนี้หรือรอคู่แข่ง",
+      "published_at": "2026-12-07T16:00:00+00:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Anthropic"
+        ],
+        "people": [],
+        "products": [
+          "Assure Act"
+        ],
+        "places": [
+          "California",
+          "United States"
+        ]
+      },
+      "related_domains": [
+        "ai-policy",
+        "regulation",
+        "ai-safety"
+      ],
+      "actions_developer": [
+        "เตรียมบันทึกการฝึกโมเดลและการแจ้งเหตุความปลอดภัยให้ตรวจสอบได้",
+        "ติดตามเกณฑ์ 'critical safety thresholds' ที่ร่างจะกำหนด"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงด้านที่ตั้งและโครงสร้างนิติบุคคลหากแล็บอยู่ในแคลิฟอร์เนีย",
+        "จัดงบประมาณคอมไพแอนซ์และแผนสื่อสารหากมีการตรวจในสถานที่"
+      ],
+      "tags": [
+        "assure-act",
+        "california",
+        "ai-regulation",
+        "frontier-labs"
+      ],
+      "id": "20261207-b2-07",
+      "slug": "aiweekly-california-assure-act-auditors-inside-ai-labs",
+      "title": "California Assure Act would put state auditors inside frontier AI labs",
+      "title_th": "แคลิฟอร์เนียเสนอ Assure Act ให้ผู้ตรวจสอบของรัฐเข้าไปในห้องปฏิบัติการ AI และมีอำนาจหยุดการฝึกโมเดลฉุกเฉิน",
+      "topic_group": "global",
+      "source_name": "AI Weekly",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "เมื่อวันที่ 7 ธ.ค. 2569 สมาชิกสภาแคลิฟอร์เนียเสนอร่าง Assure Act ที่จะวางผู้ตรวจสอบอิสระของรัฐภายใน OpenAI, Anthropic และห้องปฏิบัติการ frontier อื่นที่ดำเนินการในรัฐ พร้อมให้อำนาจฉุกเฉินหยุดการฝึกโมเดลเมื่อถึงเกณฑ์ความปลอดภัยวิกฤต ร่างนี้ก้าวเกินกรอบ SB 53 / SB 813 / AB 1405 ที่เน้นความโปร่งใสและคำมั่นแบบสมัครใจ ไปสู่การกำกับดูแลแบบติดตามปฏิบัติการจริง การเสนอเกิดขึ้นท่ามกลางแรงกดดันหลังการค้นพบจุดอ่อนการเข้ารหัสด้วย AI และการถกเถียงเรื่องความรับผิดชอบของห้องแล็บขนาดใหญ่",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "หากผ่านจะเปลี่ยนต้นทุนคอมไพแอนซ์และจังหวะปล่อยโมเดลของแล็บในแคลิฟอร์เนียอย่างมีนัยสำคัญ",
+      "published_at": "2026-12-07T20:00:00-08:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "GitHub",
+          "Microsoft",
+          "Anthropic",
+          "Artificial Analysis"
+        ],
+        "people": [],
+        "products": [
+          "Copilot Fusion",
+          "Claude Code",
+          "Claude Opus 5.5"
+        ],
+        "places": []
+      },
+      "related_domains": [
+        "coding-agents",
+        "devtools",
+        "pricing"
+      ],
+      "actions_developer": [
+        "เทียบ Fusion Max กับ Claude Code บนชุดทดสอบภายในก่อนย้ายโปรเจกต์สำคัญ",
+        "ใช้ช่วงส่วนลดสิ้นปีทดลอง workload ที่ใช้ Max effort"
+      ],
+      "actions_business": [
+        "ทบทวนงบเครื่องมือพัฒนาและเจรจาต่อสัญญา vendor coding agent",
+        "ติดตามตัวชี้วัดต้นทุนต่อ PR/งานที่ปิดได้จริง"
+      ],
+      "tags": [
+        "github-copilot",
+        "copilot-fusion",
+        "coding-agents",
+        "pricing"
+      ],
+      "id": "20261207-b2-08",
+      "slug": "aiweekly-github-copilot-fusion-coding-agent-index",
+      "title": "GitHub Copilot Fusion GA tops coding agent index at about one-third Claude Code cost",
+      "title_th": "GitHub เปิดทั่วไป Copilot Fusion ขึ้นที่ 1 ดัชนี coding agent ด้วยต้นทุนราวหนึ่งในสามของ Claude Code",
+      "topic_group": "tech-trends",
+      "source_name": "AI Weekly / Artificial Analysis",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "GitHub เปิดให้ใช้ Copilot Fusion ทั่วไปเมื่อวันที่ 7 ธ.ค. โดยส่งแต่ละเทิร์นไปยังโมเดลหลายตัวตามระดับความพยายาม Standard, High หรือ Max บน Artificial Analysis Coding Agent Index v2.1 รุ่น Fusion Max ได้คะแนน 60 ด้วยต้นทุนประมาณ 4.13 ดอลลาร์ต่องาน ซึ่งราวหนึ่งในสามของ Claude Code กับ Opus 5.5 ที่ราว 12.61 ดอลลาร์ แผนแบบเสียเงินได้ส่วนลดต้นทุนโมเดล 30% ถึงสิ้นเดือน ธ.ค. การเปิดตัวนี้กดดันตลาด coding agent ให้แข่งทั้งคุณภาพและราคาต่องาน",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "การเร้าติ้งข้ามโมเดลแบบ Fusion ทำให้ต้นทุนต่องานของ agent เขียนโค้ดลดลงและเร่งการย้าย workload จากตัวเลือกแพง",
+      "published_at": "2026-12-07T17:00:00-08:00"
+    },
+    {
+      "breakthrough_potential": true,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "DeepSeek"
+        ],
+        "people": [],
+        "products": [
+          "Nemotron-Cascade",
+          "DeepSeek-R1-0528"
+        ],
+        "places": [
+          "Sydney"
+        ]
+      },
+      "related_domains": [
+        "rl",
+        "coding-models",
+        "research"
+      ],
+      "actions_developer": [
+        "ทดลองแนว cascade RL ในไปป์ไลน์ fine-tune งานเฉพาะทางแทนการผสมโดเมนครั้งเดียว",
+        "ติดตามน้ำหนัก/สูตร Nemotron ที่ Nvidia เผยหลังรางวัล"
+      ],
+      "actions_business": [
+        "ประเมินว่าโมเดลขนาดกลางที่ผ่าน cascade RL ทดแทนโมเดลขนาดใหญ่ในงานเขียนโค้ดได้หรือไม่"
+      ],
+      "tags": [
+        "nemotron-cascade",
+        "neurips",
+        "nvidia",
+        "reinforcement-learning"
+      ],
+      "id": "20261207-b3-02",
+      "slug": "aiweekly-nemotron-cascade-neurips-2026-best-paper",
+      "title": "Nvidia Nemotron-Cascade wins NeurIPS 2026 Best Paper; 14B beats DeepSeek-R1 671B on coding benches",
+      "title_th": "Nvidia คว้ารางวัล Best Paper NeurIPS 2026 จาก Nemotron-Cascade รุ่น 14B ชนะ DeepSeek-R1 671B ในเกณฑ์เขียนโค้ด",
+      "topic_group": "ai-trends",
+      "source_name": "AI Weekly / NeurIPS 2026",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "นักวิจัย Nvidia ได้รับรางวัล Main Track Best Paper ของ NeurIPS 2026 เมื่อวันที่ 7 ธ.ค. จากงาน Nemotron-Cascade ที่ใช้การเรียนรู้เสริมแรงทีละโดเมนตามลำดับ แทนการผสมพรอมต์ข้ามโดเมนในรอบเดียว รุ่น 14B ทำผลดีกว่า DeepSeek-R1-0528 ขนาด 671B บน LiveCodeBench v5/v6/Pro ได้ระดับเหรียญเงิน IOI 2025 และทำ 43.1% pass@1 บน SWE-Bench Verified (53.8% เมื่อใช้ test-time scaling) ผลนี้สนับสนุนแนวทาง RL แบบเรียงโดเมนและการย่อขนาดโมเดลโดยไม่เสียสมรรถนะงานเขียนโค้ด",
+      "source_url": "https://aiweekly.co/ai-news-today",
+      "tech_impact": "การ RL ทีละโดเมนกลายเป็นแนวทางสำคัญที่อาจลดขนาดโมเดล coding โดยยังรักษาผลบนเกณฑ์ยาก",
+      "published_at": "2026-12-07T12:00:00+11:00"
+    },
+    {
+      "breakthrough_potential": false,
+      "youtube_channel": "",
+      "youtube_video": "",
+      "entities": {
+        "organizations": [
+          "Ministry of Digital Economy and Society",
+          "Nvidia",
+          "DeepSeek"
+        ],
+        "people": [],
+        "products": [
+          "AiPASS 3.0",
+          "DeepSeek Flash",
+          "Nemotron",
+          "Nvidia B300"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "related_domains": [
+        "thailand-ai",
+        "compute",
+        "developer-ecosystem"
+      ],
+      "actions_developer": [
+        "เตรียมโปรเจกต์และเอกสารสมัครก่อนเปิดลงทะเบียน 4 ม.ค. 2570",
+        "วางแผนย้ายโปรโตไทป์ไป DeepSeek Flash / Nemotron บน B300 ในประเทศ"
+      ],
+      "actions_business": [
+        "ใช้สิทธิ์ AiPASS ลดต้นทุน PoC และวางแผน commercialization หลังช่วงฟรี",
+        "ตรวจสอบเงื่อนไขที่ตั้งข้อมูลในประเทศให้สอดคล้องนโยบายลูกค้า"
+      ],
+      "tags": [
+        "aipass",
+        "thailand",
+        "nvidia",
+        "developers",
+        "des"
+      ],
+      "id": "20261207-b1-02",
+      "slug": "bangkokpost-thailand-aipass-3-0-nvidia-api-keys",
+      "title": "Thailand prepares AiPASS 3.0 with Nvidia: 50,000 free API keys on in-country compute",
+      "title_th": "ไทยเตรียมเปิด AiPASS 3.0 ร่วม Nvidia ให้ API key ฟรี 50,000 สิทธิ์บนคอมพิวต์ในประเทศ",
+      "topic_group": "thailand",
+      "source_name": "Bangkok Post / Thailand Business News",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคมเตรียมเปิดเฟส AiPASS 3.0 ร่วมกับ Nvidia โดยจะจัดสรร API key ฟรีสูงสุด 50,000 สิทธิ์ให้นักพัฒนาและสตาร์ทอัพเข้าถึงโมเดลและทรัพยากรคอมพิวต์ที่โฮสต์ในประเทศไทย ลงทะเบียนเปิด 4 ม.ค. 2570 และเริ่มใช้บริการ 1 ก.พ. 2570 ผู้เข้าร่วมจะได้เข้าถึงโมเดลบนโครงสร้าง Nvidia B300 ในประเทศ รวม DeepSeek Flash และ Nvidia Nemotron เป้าคือขยายระบบนิเวศนักพัฒนาในประเทศ ไม่ใช่แค่ดึงลงทุนดาต้าเซ็นเตอร์ต่างชาติ",
+      "source_url": "https://www.bangkokpost.com/business/general/3366750/nvidia-joins-third-phase-of-thai-ai-initiative",
+      "tech_impact": "นักพัฒนาไทยเข้าถึงคอมพิวต์และโมเดลในประเทศได้ง่ายขึ้น ลดกำแพงต้นทุนเริ่มต้นของแอป AI",
+      "published_at": "2026-12-05T05:03:00+07:00"
     }
   ]
 }
