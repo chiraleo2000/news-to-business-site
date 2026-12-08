@@ -1,9 +1,9 @@
 {
  "case_id": "20261205-cyber-14",
  "title": "แคนาดาเตือนช่องโหว่วิกฤต Veeam Service Provider Console สองรายการที่แพตช์ตั้งแต่สิงหาคม ถูกโจมตีใช้งานจริงแล้ว",
- "generated_at": "2026-12-05T10:07:50.455Z",
- "node_count": 5,
- "edge_count": 4,
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -22,6 +22,12 @@
    "target_id": "30_Entities/Places/แคนาดา",
    "target_title": "แคนาดา",
    "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261208-cyber-11",
+   "target_title": "ThaiCERT เตือนพบการโจมตีผ่านช่องโหว่ 10 รายการใน Veeam Service Provider Console และ OpenEMR เสี่ยงถูกขโมยข้อมูลรับรองและเข้าควบคุมระบบ",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

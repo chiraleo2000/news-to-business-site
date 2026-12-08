@@ -1,0 +1,28 @@
+{
+ "case_id": "20261208-cyber-21",
+ "title": "TeamViewer ออกอัปเดตแก้ช่องโหว่ CVSS 10.0 ที่อาจให้ผู้โจมตีสั่งรันโค้ดผ่านเครือข่าย ยังไม่พบการโจมตีจริง เปิดมาตรการฝั่งเซิร์ฟเวอร์จำกัดการเชื่อมต่อใหม่",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/TeamViewer",
+   "target_title": "TeamViewer",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/watchTowr",
+   "target_title": "watchTowr",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-21.svg"
+}

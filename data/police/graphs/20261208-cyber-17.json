@@ -1,0 +1,34 @@
+{
+ "case_id": "20261208-cyber-17",
+ "title": "NHN Cloud ผู้ให้บริการคลาวด์รายใหญ่ของเกาหลีใต้ยืนยันถูกเจาะผ่านช่องโหว่ไดรเวอร์ NVIDIA ติดตั้งมัลแวร์ในไฮเปอร์ไวเซอร์ แจ้ง KISA แล้ว",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NHN Cloud",
+   "target_title": "NHN Cloud",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/KISA",
+   "target_title": "KISA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เกาหลีใต้",
+   "target_title": "เกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-17.svg"
+}

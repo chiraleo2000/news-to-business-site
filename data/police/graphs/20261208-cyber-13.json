@@ -1,0 +1,28 @@
+{
+ "case_id": "20261208-cyber-13",
+ "title": "ThaiCERT เตือนพบ 9 ช่องโหว่ระดับ Critical ใน SolarWinds Serv-U เสี่ยงยกระดับสิทธิ์เป็น Root บน Linux ผู้ผลิตออกรุ่น 2026.4 แก้ไขแล้ว",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-13.svg"
+}

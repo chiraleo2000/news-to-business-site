@@ -1,0 +1,28 @@
+{
+ "case_id": "20261208-cyber-22",
+ "title": "NBC รายงานระบบจ่ายเงินต่างประเทศ SHIFTS ของกระทรวงการต่างประเทศสหรัฐฯ ถูกเจาะเมื่อสองสัปดาห์ก่อนและถูกปิดระบบ ยังไม่ทราบผู้ก่อเหตุ",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กระทรวงการต่างประเทศสหรัฐฯ",
+   "target_title": "กระทรวงการต่างประเทศสหรัฐฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-22.svg"
+}

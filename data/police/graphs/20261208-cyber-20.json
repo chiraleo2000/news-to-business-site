@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-cyber-20",
+ "title": "NRG Energy ผู้ผลิตและขายไฟฟ้ารายใหญ่ในสหรัฐฯ แจ้ง ก.ล.ต. ว่าข้อมูลลูกค้ารั่ว ชื่อ ที่อยู่ วันเกิด ยังไม่ทราบจำนวนผู้ได้รับผลกระทบ",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NRG Energy",
+   "target_title": "NRG Energy",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ก.ล.ต. สหรัฐฯ",
+   "target_title": "ก.ล.ต. สหรัฐฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แคนาดา",
+   "target_title": "แคนาดา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-20.svg"
+}

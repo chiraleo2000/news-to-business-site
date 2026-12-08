@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-cyber-14",
+ "title": "ข้อมูลสำนักเลขาธิการนายกรัฐมนตรีรั่วไหลบนเว็บบอร์ดใต้ดิน รัฐยอมรับพบการเข้าถึงโดยไม่ได้รับอนุญาตบางส่วน สกมช. เข้าตรวจ ขณะที่ข้อกล่าวอ้างเรื่องข้อมูลหน่วยราชการในพระองค์ยังไม่ได้รับการยืนยัน",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/สมช.",
+   "target_title": "สมช.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักเลขาธิการนายกรัฐมนตรี",
+   "target_title": "สำนักเลขาธิการนายกรัฐมนตรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-14.svg"
+}

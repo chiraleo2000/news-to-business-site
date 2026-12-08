@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-08T02:48:23.776Z",
+ "generated_at": "2026-12-08T07:00:20.485Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 4507,
-  "edges": 7569,
+  "nodes": 4531,
+  "edges": 7615,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1360,
-   "entity": 3012,
+   "case": 1372,
+   "entity": 3024,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1588,
+   "หน่วย": 1600,
    "บุคคล": 442,
    "สถานที่": 891,
    "ข่ายเครือข่าย": 52,
@@ -24,20 +24,20 @@
    "ผู้ต้องหา": 17
   },
   "by_label": {
-   "สืบสวนโดย": 708,
+   "สืบสวนโดย": 709,
    "จับโดย": 868,
-   "สั่งการโดย": 653,
-   "แจ้งโดย": 873,
+   "สั่งการโดย": 654,
+   "แจ้งโดย": 891,
    "บัญชี": 35,
-   "เกิดที่": 1493,
+   "เกิดที่": 1502,
    "เป้าหมายเครือข่าย": 51,
    "เกี่ยวข้องกับบุคคล": 1021,
    "ผู้ต้องหา": 83,
    "หมายจากศาล": 254,
    "ภายใต้โครงการ": 1,
-   "เกี่ยวข้องกับ": 31,
-   "ติดตามจาก": 140,
-   "ประเภท": 1358
+   "เกี่ยวข้องกับ": 34,
+   "ติดตามจาก": 142,
+   "ประเภท": 1370
   }
  },
  "unresolved_samples": [
@@ -18162,7 +18162,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: 1Password 1Password ผู้ให้บริการโปรแกรมจัดการรหัสผ่านซึ่งมีสำนักงานใหญ่ที่โตรอนโต แคนาดา เปิดเผยเหตุข้อมูลรั่วเมื่อวันที่ 25 พฤศจิกายน 2569 ตามเวลาสหรัฐฯ หลังพบว่าบัญชี GitHub ขององค์กรที่พนักงานคนหนึ่งใช้ถูกผู้โจมตียึด BleepingComputer รายงานว่าบริษัทเริ่มสอบสวนตั้งแต่ 19 พฤศจิกายน 2569 เมื่อพบสัญญาณผิดปกติ. ตามคำช…",
    "path": "20_Cases/20261126-cyber-04.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Cases/20261126-cyber-05",
@@ -22153,7 +22153,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Apiiro The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ถึงงานวิจัยของ Apiiro ที่พบเซิร์ฟเวอร์ MCP ปลอมบน GitHub ซึ่งแฝงมัลแวร์ขโมยข้อมูลและตัวสลับที่อยู่คริปโตในคลิปบอร์ดบน Windows ทันทีที่เอเจนต์เขียนโค้ด AI เช่น Claude, Cursor หรือ Cline เรียกรันเซิร์ฟเวอร์ ผู้ใช้ต้องโคลนเซิร์ฟเวอร์จาก GitHub แล้วชี้เอเจนต์ไปใช้เ…",
    "path": "20_Cases/20261204-cyber-18.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Cases/20261204-cyber-19",
@@ -22646,7 +22646,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Canadian Centre for Cyber Security BleepingComputer รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่าศูนย์ความมั่นคงปลอดภัยไซเบอร์แห่งแคนาดา (Canadian Centre for Cyber Security) เตือนว่าช่องโหว่ระดับวิกฤตสองรายการของ Veeam Service Provider Console ซึ่งแก้ไขแล้วตั้งแต่เดือนสิงหาคม กำลังถูกโจมตีใช้งานจริง ศูนย์อ้างรายงานจากแหล่งข้…",
    "path": "20_Cases/20261205-cyber-14.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "20_Cases/20261205-cyber-15",
@@ -22731,7 +22731,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Rapid7 The Hacker News รายงานเมื่อวันที่ 4 ธันวาคม 2569 ว่าบริษัทความมั่นคงปลอดภัย Rapid7 เปิดเผยช่องโหว่ 9 รายการในระบบอีเมลและปฏิทิน Zimbra Collaboration Suite แบบติดตั้งเอง โดยห้ารายการยังไม่มีแพตช์สาธารณะ หนึ่งในเทคนิคเปิดทางให้ผู้ที่ยึดกล่องจดหมายได้แล้วรักษาสิทธิ์เข้าถึงต่อไปแม้เจ้าของเปลี่ยนรหัสผ่าน Zimbra ออ…",
    "path": "20_Cases/20261205-cyber-19.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Cases/20261205-drug-01",
@@ -23462,7 +23462,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: FBI / CISA สำนักงานสอบสวนกลางสหรัฐ (FBI) ออกประกาศบริการสาธารณะเมื่อวันที่ 5–6 ธันวาคม 2569 เตือนว่ากลุ่มผู้โจมตีกำลังใช้เฟรมเวิร์กโจมตีที่ขับเคลื่อนด้วยปัญญาประดิษฐ์แบบอัตโนมัติ เจาะระบบหน่วยงานรัฐ หน่วยงานบังคับใช้กฎหมาย และผู้ให้บริการโครงสร้างพื้นฐานสำคัญทั่วโลก ตามรายงานของ The Hacker News และ BleepingComputer…",
    "path": "20_Cases/20261207-cyber-11.md",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "20_Cases/20261207-cyber-12",
@@ -23788,6 +23788,210 @@
    "degree": 5
   },
   {
+   "id": "20_Cases/20261208-cyber-11",
+   "title": "ThaiCERT เตือนพบการโจมตีผ่านช่องโหว่ 10 รายการใน Veeam Service Provider Console และ OpenEMR เสี่ยงถูกขโมยข้อมูลรับรองและเข้าควบคุมระบบ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-11",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT / สกมช.",
+   "area": "ประเทศไทย",
+   "status": "ThaiCERT ออกประกาศเตือน · ผู้ผลิตออกอัปเดตแก้ไขแล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT / สกมช. ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) เผยแพร่ประกาศแจ้งเตือนเมื่อวันที่ 8 ธันวาคม 2569 ว่าพบรายงานการใช้ประโยชน์จากช่องโหว่ความปลอดภัยรวม 10 รายการในผลิตภัณฑ์ 2 ตัว ได้แก่ Veeam Service Provider Console (VSPC) ซึ่งเป็นระบบบริหารจัดการบริการสำรองข้อมูลสำหรับผู้ให้บริก…",
+   "path": "20_Cases/20261208-cyber-11.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261208-cyber-12",
+   "title": "ThaiCERT เตือนช่องโหว่ใน Zimbra Collaboration Suite เสี่ยงถูกเข้าถึงอีเมลต่อเนื่องแม้เจ้าของบัญชีเปลี่ยนรหัสผ่านแล้ว โดย 5 รายการยังไม่มีแพตช์",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-12",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT / สกมช.",
+   "area": "ประเทศไทย",
+   "status": "ThaiCERT ออกประกาศเตือน · 5 ช่องโหว่ยังไม่มีแพตช์ตามรายงานที่ตรวจสอบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT / สกมช. ThaiCERT เผยแพร่ประกาศแจ้งเตือนเมื่อวันที่ 8 ธันวาคม 2569 อ้างรายงานของบริษัท Rapid7 เรื่องช่องโหว่หลายรายการใน Zimbra Collaboration Suite (ZCS) ซึ่งเป็นระบบอีเมลและปฏิทินที่องค์กรจำนวนมากใช้งาน ผู้โจมตีอาจใช้ช่องโหว่ Stored Cross Site Scripting ร่วมกับช่องโหว่การมอบสิทธิ์เข้าถึงกล่องจดหมาย เพื่ออ่า…",
+   "path": "20_Cases/20261208-cyber-12.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261208-cyber-13",
+   "title": "ThaiCERT เตือนพบ 9 ช่องโหว่ระดับ Critical ใน SolarWinds Serv-U เสี่ยงยกระดับสิทธิ์เป็น Root บน Linux ผู้ผลิตออกรุ่น 2026.4 แก้ไขแล้ว",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-cyber-13",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT / สกมช.",
+   "area": "ประเทศไทย",
+   "status": "ThaiCERT ออกประกาศเตือน · ผู้ผลิตออกรุ่นแก้ไขแล้ว · ไม่มีรายงานโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT / สกมช. ThaiCERT ออกประกาศแจ้งเตือนเมื่อวันที่ 7 ธันวาคม 2569 ถึงช่องโหว่ระดับ Critical จำนวน 9 รายการใน SolarWinds Serv U ซึ่งเป็นซอฟต์แวร์สำหรับรับส่งและบริหารจัดการไฟล์ที่หลายองค์กรเปิดให้ใช้งานผ่านอินเทอร์เน็ต ช่องโหว่ทั้งหมดอาจเปิดโอกาสให้ผู้โจมตีที่ผ่านการยืนยันตัวตนและมีสิทธิ์ตามเงื่อนไขของแต่ละรายกา…",
+   "path": "20_Cases/20261208-cyber-13.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261208-cyber-14",
+   "title": "ข้อมูลสำนักเลขาธิการนายกรัฐมนตรีรั่วไหลบนเว็บบอร์ดใต้ดิน รัฐยอมรับพบการเข้าถึงโดยไม่ได้รับอนุญาตบางส่วน สกมช. เข้าตรวจ ขณะที่ข้อกล่าวอ้างเรื่องข้อมูลหน่วยราชการในพระองค์ยังไม่ได้รับการยืนยัน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-cyber-14",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "สกมช. / สมช.",
+   "area": "ประเทศไทย",
+   "status": "สกมช. เข้าตรวจสอบและซีลระบบ · รัฐยอมรับการเข้าถึงข้อมูลบางส่วน · ข้อกล่าวอ้างเรื่องหน่วยราชการในพระองค์ยังไม่ยืนยัน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: สกมช. / สมช. บีบีซีไทยรายงานเมื่อวันที่ 7 ธันวาคม 2569 ถึงกรณีข้อมูลที่อ้างว่ามาจากหน่วยงานรัฐไทยถูกเผยแพร่บนเว็บบอร์ดใต้ดิน โดยหน่วยติดตามภัยคุกคามไซเบอร์จากเกาหลีใต้และสหรัฐอเมริกาพบโพสต์ของผู้ใช้ชื่อแฝงรายหนึ่งเมื่อต้นเดือนธันวาคม ซึ่งอ้างว่าเป็นข้อมูลจากสำนักเลขาธิการนายกรัฐมนตรี ขนาดราว 9.5 กิกะไบต์ ประกอบด้วยไ…",
+   "path": "20_Cases/20261208-cyber-14.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261208-cyber-15",
+   "title": "Aikido พบบัญชีบอตของ HashiCorp 2 บัญชีถูกยึดใช้รันเวิร์กโฟลว์ขโมยความลับใน 12 คลังโค้ด เสี่ยงรั่วคีย์ลงนามและโทเคนเผยแพร่ซอฟต์แวร์",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-15",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Aikido Security / HashiCorp",
+   "area": "ทั่วโลก",
+   "status": "นักวิจัยเผยแพร่รายงาน · HashiCorp/IBM ยังไม่แถลง · ยังไม่พบโค้ดอันตรายในรุ่นที่เผยแพร่",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Aikido Security / HashiCorp BleepingComputer รายงานเมื่อวันที่ 8 ธันวาคม 2569 ตามรายงานของบริษัทความปลอดภัยแอปพลิเคชัน Aikido ว่าผู้โจมตียึดบัญชีบอตของ HashiCorp 2 บัญชี แล้วใช้รันเวิร์กโฟลว์ GitHub Actions และชุดทดสอบภาษา Go ที่ออกแบบมาขโมยความลับของระบบ CI/CD และโทเคนยืนยันตัวตนบนคลาวด์ใน 12 คลังโค้ดของบริษัท เมื่…",
+   "path": "20_Cases/20261208-cyber-15.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261208-cyber-16",
+   "title": "Microsoft เตือนช่องโหว่ซีโร่เดย์ใน Outlook Web Access ของ Exchange Server ถูกโจมตีจริง ยังไม่มีแพตช์ ต้องเปิดมาตรการป้องกันชั่วคราวอีกครั้ง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-cyber-16",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Microsoft",
+   "area": "ทั่วโลก",
+   "status": "Microsoft ออกคำเตือน 6 ธ.ค. 2569 · ยังไม่มีแพตช์ถาวร · มีมาตรการลดความเสี่ยงชั่วคราว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Microsoft The Hacker News รายงานเมื่อวันที่ 7 ธันวาคม 2569 ว่า Microsoft ประกาศเมื่อวันอาทิตย์ที่ 6 ธันวาคมว่ามีผู้โจมตีใช้ช่องโหว่ที่ยังไม่เคยเปิดเผยมาก่อน (ซีโร่เดย์) ใน Outlook Web Access ซึ่งเป็นหน้าเว็บเมลของ Exchange Server แบบติดตั้งในองค์กร ช่องโหว่หมายเลข CVE 2026 145693 มีคะแนน CVSS 9.3 อีเมลที่จัดทำขึ้นเป…",
+   "path": "20_Cases/20261208-cyber-16.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261208-cyber-17",
+   "title": "NHN Cloud ผู้ให้บริการคลาวด์รายใหญ่ของเกาหลีใต้ยืนยันถูกเจาะผ่านช่องโหว่ไดรเวอร์ NVIDIA ติดตั้งมัลแวร์ในไฮเปอร์ไวเซอร์ แจ้ง KISA แล้ว",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-17",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "NHN Cloud / KISA",
+   "area": "เกาหลีใต้",
+   "status": "NHN Cloud ยืนยันเหตุ · แจ้ง KISA แล้ว · ยังไม่ยืนยันข้อมูลส่วนบุคคลรั่ว · กู้คืน API ทุกภูมิภาคแล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: NHN Cloud / KISA BleepingComputer รายงานเมื่อวันที่ 8 ธันวาคม 2569 ว่า NHN Cloud ผู้ให้บริการคลาวด์รายใหญ่ของเกาหลีใต้ ยืนยันว่าโครงสร้างพื้นฐานถูกเจาะโดยผู้ไม่หวังดีที่ใช้ช่องโหว่ในไดรเวอร์การ์ดจอ NVIDIA เข้าสู่คอนเทนเนอร์ในภูมิภาคกวางจู บริษัทระบุในประกาศเมื่อวันที่ 7 ธันวาคมว่าตรวจพบการเข้าถึงระบบคลาวด์โดยบุคคลภา…",
+   "path": "20_Cases/20261208-cyber-17.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261208-cyber-18",
+   "title": "แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-18",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Upstar (นักวิจัยอิสระ) / GitHub",
+   "area": "ทั่วโลก",
+   "status": "นักวิจัยเผยแพร่รายงาน · GitHub ลบคลังโค้ด 213 รายการ · แคมเปญยังดำเนินต่อ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Upstar (นักวิจัยอิสระ) / GitHub BleepingComputer รายงานเมื่อวันที่ 8 ธันวาคม 2569 ถึงแคมเปญที่ผู้ไม่หวังดีสร้างคลังโค้ดปลอมบน GitHub จำนวนมากแอบอ้างเป็นแอปพลิเคชันยอดนิยมบน Windows เพื่อกระจายมัลแวร์ขโมยข้อมูล (infostealer) ด้วยเทคนิค ClickFix แคมเปญใช้คลังโค้ดที่ปั่นจำนวนดาวให้สูงเกินจริงเพื่อโปรโมตเว็บไซต์ดาวน์โหล…",
+   "path": "20_Cases/20261208-cyber-18.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261208-cyber-19",
+   "title": "CrowdStrike เผยผู้โจมตีใช้เอเจนต์ AI ช่วยเจาะเซิร์ฟเวอร์ Apereo CAS ของ 3 องค์กรในสหรัฐฯ ภายใน 6 วัน ขโมยความลับ MFA ราว 9,000 รายการ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-19",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "CrowdStrike",
+   "area": "ทั่วโลก",
+   "status": "CrowdStrike เผยแพร่รายงาน 7 ธ.ค. 2569 · ช่องโหว่ถูกแก้แล้วเมื่อ ก.ย. 2569 แต่ไม่มีรหัส CVE",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CrowdStrike The Hacker News รายงานเมื่อวันที่ 8 ธันวาคม 2569 ตามรายงานเทคนิคของ CrowdStrike Counter Adversary Operations ที่เผยแพร่เมื่อวันที่ 7 ธันวาคม ถึงกลุ่มผู้โจมตีที่ยังไม่ทราบตัวตน ซึ่งใช้ขั้นตอนการทำงานที่ให้โมเดลภาษาขนาดใหญ่ช่วย (LLM) โจมตี 3 องค์กรระหว่างวันที่ 4–9 ตุลาคม 2569 โดยแต่ละครั้ง \"เร็วและซับซ้อน…",
+   "path": "20_Cases/20261208-cyber-19.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261208-cyber-20",
+   "title": "NRG Energy ผู้ผลิตและขายไฟฟ้ารายใหญ่ในสหรัฐฯ แจ้ง ก.ล.ต. ว่าข้อมูลลูกค้ารั่ว ชื่อ ที่อยู่ วันเกิด ยังไม่ทราบจำนวนผู้ได้รับผลกระทบ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-cyber-20",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "NRG Energy / SEC",
+   "area": "สหรัฐอเมริกา",
+   "status": "NRG ยื่นรายงานต่อ ก.ล.ต. สหรัฐฯ · ยังสอบสวนขอบเขต · ไม่มีกลุ่มอ้างความรับผิดชอบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: NRG Energy / SEC BleepingComputer รายงานเมื่อวันที่ 7 ธันวาคม 2569 ว่า NRG Energy บริษัทพลังงานในกลุ่ม Fortune 500 เปิดเผยเหตุข้อมูลรั่วไหลหลังมีผู้โจมตีขโมยข้อมูลส่วนบุคคลของลูกค้าจำนวนที่ยังไม่ทราบ NRG ผลิตไฟฟ้าขายส่งและจำหน่ายไฟฟ้าและก๊าซธรรมชาติให้ลูกค้าราว 8 ล้านรายในสหรัฐฯ และแคนาดา บริษัทแจ้งผ่านเอกสารยื่นต่อ…",
+   "path": "20_Cases/20261208-cyber-20.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261208-cyber-21",
+   "title": "TeamViewer ออกอัปเดตแก้ช่องโหว่ CVSS 10.0 ที่อาจให้ผู้โจมตีสั่งรันโค้ดผ่านเครือข่าย ยังไม่พบการโจมตีจริง เปิดมาตรการฝั่งเซิร์ฟเวอร์จำกัดการเชื่อมต่อใหม่",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-07",
+   "case_id": "20261208-cyber-21",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "TeamViewer",
+   "area": "ทั่วโลก",
+   "status": "TeamViewer ออกอัปเดตทุกแพลตฟอร์ม · ไม่พบหลักฐานโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: TeamViewer The Hacker News รายงานเมื่อวันที่ 7 ธันวาคม 2569 ว่า TeamViewer ผู้ให้บริการซอฟต์แวร์ควบคุมเครื่องระยะไกล ปล่อยอัปเดตความปลอดภัยสำหรับทุกแพลตฟอร์มที่รองรับ เพื่อแก้ไขช่องโหว่ชนิดต่อเนื่อง (vulnerability chain) ที่อาจให้ผู้โจมตีสั่งรันโค้ดบนอุปกรณ์ที่ได้รับผลกระทบผ่านเครือข่ายได้ ช่องโหว่หมายเลข CVE 2026 1…",
+   "path": "20_Cases/20261208-cyber-21.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261208-cyber-22",
+   "title": "NBC รายงานระบบจ่ายเงินต่างประเทศ SHIFTS ของกระทรวงการต่างประเทศสหรัฐฯ ถูกเจาะเมื่อสองสัปดาห์ก่อนและถูกปิดระบบ ยังไม่ทราบผู้ก่อเหตุ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-08",
+   "case_id": "20261208-cyber-22",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "กระทรวงการต่างประเทศสหรัฐฯ",
+   "area": "สหรัฐอเมริกา",
+   "status": "ปิดระบบ SHIFTS ระหว่างปะแก้ช่องโหว่ · ยังไม่ทราบผู้ก่อเหตุ · กระทรวงใช้วิธีทางเลือกจ่ายเงินชั่วคราว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: กระทรวงการต่างประเทศสหรัฐฯ CNBC รายงานเมื่อวันที่ 8 ธันวาคม 2569 อ้างรายงานของ NBC News ว่าระบบจ่ายเงินของกระทรวงการต่างประเทศสหรัฐฯ ที่ใช้จ่ายเงินให้ผู้ให้บริการในต่างประเทศแก่นักการทูตอเมริกันถูกปิดการใช้งานหลังมีการบุกรุกเมื่อประมาณสองสัปดาห์ก่อน ระบบดังกล่าวคือ Secure HTTP Internet File Transfer System หรือ SHIF…",
+   "path": "20_Cases/20261208-cyber-22.md",
+   "degree": 3
+  },
+  {
    "id": "20_Cases/20261208-econ-01",
    "title": "คณะพนักงานสืบสวน DSI นัดประชุมเช้า 8 ธ.ค. 2569 สรุปผลสอบพยาน 3 กลุ่มและพยานเอกสารจาก 2 จุดตรวจค้น เรื่องสืบสวนที่ 127/2569 มูลนิธิกันจอมพลังช่วยสู้ เพื่อพิจารณาเสนออธิบดีรับเป็นคดีพิเศษ",
    "kind": "case",
@@ -24094,6 +24298,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/People/Meta",
+   "title": "Meta",
+   "kind": "entity",
+   "folder": "30_Entities/People",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โน้ตสำหรับค้นหาใน Obsidian ไม่ใส่รายชื่อคดีทั้งก้อน — ใช้ Bases หรือ backlink",
+   "path": "30_Entities/People/Meta.md",
+   "degree": 2
+  },
+  {
    "id": "30_Entities/People/MR WENJUN FENG (ไทเกอร์)",
    "title": "MR WENJUN FENG (ไทเกอร์)",
    "kind": "entity",
@@ -24160,23 +24381,6 @@
    "excerpt": "20261101 drug 02 สตม.ร่วม ป.ป.ส. จับชาวจีน 3 ราย ผู้ต้องหาตามหมายจับจีนคดีส่งออกไอซ์ซุกในขนมไทยไป",
    "path": "30_Entities/People/MS. FANG.md",
    "degree": 1
-  },
-  {
-   "id": "30_Entities/People/Meta",
-   "title": "Meta",
-   "kind": "entity",
-   "folder": "30_Entities/People",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "โน้ตสำหรับค้นหาใน Obsidian ไม่ใส่รายชื่อคดีทั้งก้อน — ใช้ Bases หรือ backlink",
-   "path": "30_Entities/People/Meta.md",
-   "degree": 2
   },
   {
    "id": "30_Entities/People/Roman Khlynovskiy",
@@ -39782,7 +39986,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข้อง 20261118 cyber 14 — หอการค้าไทยห่วงภัยไซเบอร์กระทบธุรกิจ เสนอรัฐร่วมเอกชนเฝ้าระวัง แจ้งเตือนเร็ว และช่วย SMEs เข้าถึงเครื่องมือป้องกัน 20261115 cyber 05 — ดีอีและ สกมช. ชี้แจงหลังหารือ Apple การได้รับแจ้งเตือนภัยคุกคามไม่ได…",
    "path": "30_Entities/Places/ประเทศไทย.md",
-   "degree": 12
+   "degree": 16
   },
   {
    "id": "30_Entities/Places/ปราจีนบุรี",
@@ -42451,7 +42655,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261118 cyber 16 — ศาลสหรัฐฯ จำคุก 6 ปี แกนนำ Scattered Spider ชาวอังกฤษ คดีส่ง SMS ฟิชชิงและสลับซิมขโมยคริปโตกว่า 11.6 ล้านดอลลาร์ 20261117 cyber 05 — แคมเปญ Trigram แอบอ้างแบรนด์ AI และบล็อกเชนราว 50 ราย…",
    "path": "30_Entities/Places/สหรัฐอเมริกา.md",
-   "degree": 28
+   "degree": 31
   },
   {
    "id": "30_Entities/Places/สหราชอาณาจักร",
@@ -46276,7 +46480,7 @@
    "tags": [],
    "excerpt": "20261116 transnat 01 — ตำรวจเกาหลีใต้แถลงจับเครือข่าย 16 คนที่มีชาวไทยเป็นแกนนำ ตั้งจุดอัดยาบ้าในเกาหลี 20261118 cyber 10 — ThaiCERT สรุปคำเตือน FBI เรื่องเฟรมเวิร์ก AI \"ARTEX\" ช่วยผู้โจมตีเจาะระบบถึงสิทธิ์ขั้นสูงภายในไม่ถึง 3 ชั่วโมง 20261124 cyber 06 — การไฟฟ้าเกาหลีใต้ KEPCO ยืนยันถูกเจาะเครือข่ายภายใน ข้อมูลลูกค้า พนักงาน และผู้รับเหมากว่า 1.5 ล้านรายรั…",
    "path": "30_Entities/Places/เกาหลีใต้.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Places/เกาะพะงัน",
@@ -47685,9 +47889,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261201 cyber 10 — รัฐบาลแคนาดาเผยถูกโจมตีไซเบอร์ต่อเนื่องหลายสัปดาห์ ผู้โจมตีใช้เครื่องมือ AI ค้นหาช่องโหว่อย่างรวดเร็ว จึงปรับแนวทางโดยปิดเว็บไซต์เสี่ยงชั่วคราวเพื่อแพตช์ 20261205 cyber 14 — แคนาดาเตือนช่องโหว่วิกฤต Veeam Service Provider Console สองรายการที่แพตช์ตั้งแต่สิงหาคม ถูกโจมตีใช้งานจริงแล้ว",
+   "excerpt": "20261201 cyber 10 — รัฐบาลแคนาดาเผยถูกโจมตีไซเบอร์ต่อเนื่องหลายสัปดาห์ ผู้โจมตีใช้เครื่องมือ AI ค้นหาช่องโหว่อย่างรวดเร็ว จึงปรับแนวทางโดยปิดเว็บไซต์เสี่ยงชั่วคราวเพื่อแพตช์ 20261205 cyber 14 — แคนาดาเตือนช่องโหว่วิกฤต Veeam Service Provider Console สองรายการที่แพตช์ตั้งแต่สิงหาคม ถูกโจมตีใช้งานจริงแล้ว 20261208 cyber 20 — NRG Energy ผู้ผลิตและขายไฟฟ้ารายให…",
    "path": "30_Entities/Places/แคนาดา.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Places/แคมป์คนงานก่อสร้าง ต.หนองบัว อ.บ้านค่าย จ.ระยอง",
@@ -48897,57 +49101,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/ACSC (ศตฉอ.ตร.)",
-   "title": "ACSC (ศตฉอ.ตร.)",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261205 econ 01 — ACSC ปฏิบัติการ \"ล่าสุดสายเส้นเงิน\" จับเครือข่ายไทย–จีน 6 ราย ถูกกล่าวหานำเงินจากบัญชีม้าซ",
-   "path": "30_Entities/Units/ACSC (ศตฉอ.ตร.).md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/AIR Research Lab",
-   "title": "AIR Research Lab",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261203 cyber 01 — ThaiCERT เตือนแคมเปญ TrojanPony ปล่อยส่วนเสริม AI ปลอมผ่าน GitHub แฝงมัลแวร์ MopsStealer ขโมยรหัสผ่านบนเครื่อง Windows",
-   "path": "30_Entities/Units/AIR Research Lab.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/ANSSI",
-   "title": "ANSSI",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261204 cyber 15 — พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
-   "path": "30_Entities/Units/ANSSI.md",
-   "degree": 1
-  },
-  {
    "id": "30_Entities/Units/Accenture",
    "title": "Accenture",
    "kind": "entity",
@@ -48999,6 +49152,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/ACSC (ศตฉอ.ตร.)",
+   "title": "ACSC (ศตฉอ.ตร.)",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261205 econ 01 — ACSC ปฏิบัติการ \"ล่าสุดสายเส้นเงิน\" จับเครือข่ายไทย–จีน 6 ราย ถูกกล่าวหานำเงินจากบัญชีม้าซ",
+   "path": "30_Entities/Units/ACSC (ศตฉอ.ตร.).md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/AhnLab",
    "title": "AhnLab",
    "kind": "entity",
@@ -49013,6 +49183,40 @@
    "tags": [],
    "excerpt": "20261128 cyber 12 — AhnLab พบไฟล์ติดตั้งโปรแกรมฟรี Q Dir และ DesktopOK บนเว็บไซต์ทางการ SoftwareOK ถูกฝังมัลแวร์ควบคุมเครื่องที่เขียนด้วย Python ทั้งตอนดาวน์โหลดและตอนอัปเดต",
    "path": "30_Entities/Units/AhnLab.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Aikido Security",
+   "title": "Aikido Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 15 — Aikido พบบัญชีบอตของ HashiCorp 2 บัญชีถูกยึดใช้รันเวิร์กโฟลว์ขโมยความลับใน 12 คลังโค้ด เสี่ยงรั่วคีย์ลงนามและโทเคนเผยแพร่ซอฟต์แวร์",
+   "path": "30_Entities/Units/Aikido Security.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/AIR Research Lab",
+   "title": "AIR Research Lab",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261203 cyber 01 — ThaiCERT เตือนแคมเปญ TrojanPony ปล่อยส่วนเสริม AI ปลอมผ่าน GitHub แฝงมัลแวร์ MopsStealer ขโมยรหัสผ่านบนเครื่อง Windows",
+   "path": "30_Entities/Units/AIR Research Lab.md",
    "degree": 1
   },
   {
@@ -49031,6 +49235,23 @@
    "excerpt": "20261116 cyber 08 — Amazon พบเอเจนต์ AI ของผู้โจมตีไล่ล่าคีย์ผู้ให้บริการ AI จากแอปที่เปิดสู่อินเทอร์เน็ต เช่น LiteLLM และ Dify 20261121 cyber 15 — Amazon พบผู้โจมตีที่เชื่อมโยงจีนใช้แพลตฟอร์ม AI agent \"Cairn\" ค้นช่องโหว่ zero day ในแอปภาพทางการแพทย์ MONAI Label แล้วยึดเซิร์ฟเวอร์มหาวิทยาลัยในเอเชียตะวันออก 20261128 cyber 05 — ThaiCERT เตือนช่องโหว่ Path Tr…",
    "path": "30_Entities/Units/Amazon Threat Intelligence.md",
    "degree": 3
+  },
+  {
+   "id": "30_Entities/Units/ANSSI",
+   "title": "ANSSI",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261204 cyber 15 — พบช่องโหว่ร้ายแรงอายุเกือบ 21 ปีใน Linux Kernel (CVSS 9.1) ทำให้แพ็กเก็ต IPv6 ที่ถูกสร้างพิเศษข้ามกฎไฟร์วอลล์ได้",
+   "path": "30_Entities/Units/ANSSI.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/Apache Software Foundation",
@@ -49101,6 +49322,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Baldur Security",
+   "title": "Baldur Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
+   "path": "30_Entities/Units/Baldur Security.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/BBC News ไทย",
    "title": "BBC News ไทย",
    "kind": "entity",
@@ -49132,40 +49370,6 @@
    "tags": [],
    "excerpt": "20261029 transnat 02 ป.ป.ส. ร่วมประชุมคณะทำงานย่อย BIMSTEC ครั้งที่ 10 ที่ธากา ประเมินยาบ้าและไอซ์จากสามเหลี่ยมทองคำยังกระทบไทย เมียนมา บังกลาเทศ",
    "path": "30_Entities/Units/BIMSTEC.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/BSI เยอรมนี",
-   "title": "BSI เยอรมนี",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261202 cyber 03 — ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA 2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
-   "path": "30_Entities/Units/BSI เยอรมนี.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/Baldur Security",
-   "title": "Baldur Security",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ",
-   "path": "30_Entities/Units/Baldur Security.md",
    "degree": 1
   },
   {
@@ -49254,8 +49458,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/CERT-EU",
-   "title": "CERT-EU",
+   "id": "30_Entities/Units/BSI เยอรมนี",
+   "title": "BSI เยอรมนี",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -49266,93 +49470,8 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261121 cyber 08 — ThaiCERT รายงานคณะกรรมาธิการยุโรปถูกโจมตีทางไซเบอร์ ระบบบุคคล เงินเดือน เบิกค่ารักษาขัดข้องกว่า 10 วัน CERT EU สงสัยใช้เครื่องมือ AI ชื่อ ARTEX ยังไม่ยืนยันข้อมูลรั่ว",
-   "path": "30_Entities/Units/CERT-EU.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/CERT-In",
-   "title": "CERT-In",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261124 cyber 05 — CERT In เตือนการโจมตีไซเบอร์ที่ใช้ AI ช่วยเจาะระบบธนาคาร ฟินเทค และผู้ให้บริการระบบจ่ายเงินในอินเดีย ทำให้เกิดธุรกรรมโอนเงินโดยไม่ได้รับอนุญาตผ่านระบบที่ถูกต้อง แล้วโอนต่อเข้าบัญชีม้าหลายธนาคาร",
-   "path": "30_Entities/Units/CERT-In.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/CIA",
-   "title": "CIA",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261126 cyber 06 — รายงานข่าวระบุผู้โจมตีเจาะระบบวิเคราะห์ข่าวกรองจากแหล่งเปิด (OSINT) ของ CIA โดยใช้เครื่องมือเจาะระบบอัตโนมัติด้วย AI ชื่อ ARTEX กระทบ ODNI และ NGA ด้วย แหล่งข่าวยืนยันเครือข่ายลับไม่ถูกเข้าถึง",
-   "path": "30_Entities/Units/CIA.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/CISA",
-   "title": "CISA",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
-   "path": "30_Entities/Units/CISA.md",
-   "degree": 14
-  },
-  {
-   "id": "30_Entities/Units/CSIRT Italia",
-   "title": "CSIRT Italia",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261128 cyber 10 — ศูนย์ความมั่นคงไซเบอร์สวิตเซอร์แลนด์ยืนยันผู้โจมตีใช้ AI agent เจาะองค์กรสำเร็จ 4 ใน 5 กรณี รวมผู้ให้บริการโครงสร้างพื้นฐานสำคัญ 2 ราย ขณะอิตาลีและสหราชอาณาจักรเตือนการโจมตีด้วย AI เพิ่มขึ้น",
-   "path": "30_Entities/Units/CSIRT Italia.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/CTM360",
-   "title": "CTM360",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261206 cyber 17 — CTM360 พบแคมเปญ FameBait ใช้โฆษณาแอบอ้างคนดังและหน้าร้านแอปปลอมกว่า 36,000 หน้า ล่อติดตั้งเว็บแอปคาสิโนออนไลน์",
-   "path": "30_Entities/Units/CTM360.md",
+   "excerpt": "20261202 cyber 03 — ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA 2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
+   "path": "30_Entities/Units/BSI เยอรมนี.md",
    "degree": 1
   },
   {
@@ -49390,6 +49509,40 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/CERT-EU",
+   "title": "CERT-EU",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261121 cyber 08 — ThaiCERT รายงานคณะกรรมาธิการยุโรปถูกโจมตีทางไซเบอร์ ระบบบุคคล เงินเดือน เบิกค่ารักษาขัดข้องกว่า 10 วัน CERT EU สงสัยใช้เครื่องมือ AI ชื่อ ARTEX ยังไม่ยืนยันข้อมูลรั่ว",
+   "path": "30_Entities/Units/CERT-EU.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/CERT-In",
+   "title": "CERT-In",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261124 cyber 05 — CERT In เตือนการโจมตีไซเบอร์ที่ใช้ AI ช่วยเจาะระบบธนาคาร ฟินเทค และผู้ให้บริการระบบจ่ายเงินในอินเดีย ทำให้เกิดธุรกรรมโอนเงินโดยไม่ได้รับอนุญาตผ่านระบบที่ถูกต้อง แล้วโอนต่อเข้าบัญชีม้าหลายธนาคาร",
+   "path": "30_Entities/Units/CERT-In.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Check Point Research",
    "title": "Check Point Research",
    "kind": "entity",
@@ -49422,6 +49575,40 @@
    "excerpt": "20261125 cyber 06 — GreyNoise พบกลุ่มผู้โจมตี GT13 ยึดเซิร์ฟเวอร์จัดการ Check Point 24 เครื่องใน 22 องค์กร 17 ประเทศ ทั้งหน่วยงานรัฐ การเงิน พลังงาน คาดเป็นปฏิบัติการจารกรรมที่อาจยังดำเนินอยู่",
    "path": "30_Entities/Units/Check Point.md",
    "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/CIA",
+   "title": "CIA",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261126 cyber 06 — รายงานข่าวระบุผู้โจมตีเจาะระบบวิเคราะห์ข่าวกรองจากแหล่งเปิด (OSINT) ของ CIA โดยใช้เครื่องมือเจาะระบบอัตโนมัติด้วย AI ชื่อ ARTEX กระทบ ODNI และ NGA ด้วย แหล่งข่าวยืนยันเครือข่ายลับไม่ถูกเข้าถึง",
+   "path": "30_Entities/Units/CIA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/CISA",
+   "title": "CISA",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
+   "path": "30_Entities/Units/CISA.md",
+   "degree": 14
   },
   {
    "id": "30_Entities/Units/Cisco Talos",
@@ -49543,8 +49730,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/DOPA SWAT",
-   "title": "DOPA SWAT",
+   "id": "30_Entities/Units/CrowdStrike",
+   "title": "CrowdStrike",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -49555,8 +49742,42 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "โน้ตสำหรับค้นหาใน Obsidian ไม่ใส่รายชื่อคดีทั้งก้อน — ใช้ Bases หรือ backlink",
-   "path": "30_Entities/Units/DOPA SWAT.md",
+   "excerpt": "20261208 cyber 19 — CrowdStrike เผยผู้โจมตีใช้เอเจนต์ AI ช่วยเจาะเซิร์ฟเวอร์ Apereo CAS ของ 3 องค์กรในสหรัฐฯ ภายใน 6 วัน ขโมยความลับ MFA ราว 9,000 รายการ",
+   "path": "30_Entities/Units/CrowdStrike.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/CSIRT Italia",
+   "title": "CSIRT Italia",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261128 cyber 10 — ศูนย์ความมั่นคงไซเบอร์สวิตเซอร์แลนด์ยืนยันผู้โจมตีใช้ AI agent เจาะองค์กรสำเร็จ 4 ใน 5 กรณี รวมผู้ให้บริการโครงสร้างพื้นฐานสำคัญ 2 ราย ขณะอิตาลีและสหราชอาณาจักรเตือนการโจมตีด้วย AI เพิ่มขึ้น",
+   "path": "30_Entities/Units/CSIRT Italia.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/CTM360",
+   "title": "CTM360",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261206 cyber 17 — CTM360 พบแคมเปญ FameBait ใช้โฆษณาแอบอ้างคนดังและหน้าร้านแอปปลอมกว่า 36,000 หน้า ล่อติดตั้งเว็บแอปคาสิโนออนไลน์",
+   "path": "30_Entities/Units/CTM360.md",
    "degree": 1
   },
   {
@@ -49594,6 +49815,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/dm-drogerie markt",
+   "title": "dm-drogerie markt",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.ค. 2569 ผลกระทบข้ามหลายประเทศ",
+   "path": "30_Entities/Units/dm-drogerie markt.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/DomainTools",
    "title": "DomainTools",
    "kind": "entity",
@@ -49625,6 +49863,23 @@
    "tags": [],
    "excerpt": "20261204 cyber 17 — DoorDash แจ้งข้อมูลผู้ใช้รั่ว หลังผู้โจมตีใช้เครื่องมือ AI อัตโนมัติเจาะช่องโหว่ ข้อมูลที่เปิดเผยเป็นข้อมูลติดต่อและที่อยู่จัดส่ง",
    "path": "30_Entities/Units/DoorDash.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/DOPA SWAT",
+   "title": "DOPA SWAT",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "โน้ตสำหรับค้นหาใน Obsidian ไม่ใส่รายชื่อคดีทั้งก้อน — ใช้ Bases หรือ backlink",
+   "path": "30_Entities/Units/DOPA SWAT.md",
    "degree": 1
   },
   {
@@ -49696,23 +49951,6 @@
    "degree": 3
   },
   {
-   "id": "30_Entities/Units/ESET",
-   "title": "ESET",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261203 cyber 02 — ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี",
-   "path": "30_Entities/Units/ESET.md",
-   "degree": 1
-  },
-  {
    "id": "30_Entities/Units/Equinor",
    "title": "Equinor",
    "kind": "entity",
@@ -49727,6 +49965,40 @@
    "tags": [],
    "excerpt": "20261124 cyber 11 — Microsoft เตือนช่องโหว่ใน Azure API Management รุ่น Classic ถูกใช้ขโมยรหัสลับและโทเคน API ของลูกค้า หน่วยงานความมั่นคงนอร์เวย์เชื่อมโยงกับการโจมตีบริษัทพลังงาน Equinor และ Skagerak Energi",
    "path": "30_Entities/Units/Equinor.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/eSentire",
+   "title": "eSentire",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261128 cyber 11 — eSentire พบแอป Setup Assistant บน Microsoft Store ถูกใช้ส่งมัลแวร์ควบคุมเครื่องระยะไกล Vinci RAT ผ่านหน้าดาวน์โหลดเครื่องมือจับภาพหน้าจอปลอม แจ้ง Microsoft ตั้งแต่ 10 พ.ย. แต่ถูกตอบว่าไม่ผิดเงื่อนไข",
+   "path": "30_Entities/Units/eSentire.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/ESET",
+   "title": "ESET",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261203 cyber 02 — ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี",
+   "path": "30_Entities/Units/ESET.md",
    "degree": 1
   },
   {
@@ -49866,23 +50138,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/GL.iNet",
-   "title": "GL.iNet",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261123 cyber 06 — GL.iNet ยืนยันแฮกเกอร์ใช้ช่องโหว่ระบบจัดการระยะไกลบนคลาวด์ GoodCloud ฝังมัลแวร์ในเราเตอร์และอุปกรณ์ KVM ของลูกค้า บางเครื่องพบประตูหลังให้ควบคุมจากระยะไกล 20261206 cyber 16 — GL.iNet ยอมรับใช้ reverse shell เข้าเราเตอร์ลูกค้าระหว่างรับมือเหตุเจาะระบบ GoodCloud นักวิจัยตั้งคำถามเรื่องการอนุญาตและความเสี่ยง",
-   "path": "30_Entities/Units/GL.iNet.md",
-   "degree": 2
-  },
-  {
    "id": "30_Entities/Units/GenDigital",
    "title": "GenDigital",
    "kind": "entity",
@@ -49912,9 +50167,26 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์",
+   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์ 20261208 cyber 18 — แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
    "path": "30_Entities/Units/GitHub.md",
-   "degree": 1
+   "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/GL.iNet",
+   "title": "GL.iNet",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261123 cyber 06 — GL.iNet ยืนยันแฮกเกอร์ใช้ช่องโหว่ระบบจัดการระยะไกลบนคลาวด์ GoodCloud ฝังมัลแวร์ในเราเตอร์และอุปกรณ์ KVM ของลูกค้า บางเครื่องพบประตูหลังให้ควบคุมจากระยะไกล 20261206 cyber 16 — GL.iNet ยอมรับใช้ reverse shell เข้าเราเตอร์ลูกค้าระหว่างรับมือเหตุเจาะระบบ GoodCloud นักวิจัยตั้งคำถามเรื่องการอนุญาตและความเสี่ยง",
+   "path": "30_Entities/Units/GL.iNet.md",
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/GnuPG Project",
@@ -50121,6 +50393,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Jagex",
+   "title": "Jagex",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261201 cyber 06 — Jagex ผู้พัฒนา RuneScape แจ้งผู้เล่นให้เปลี่ยนรหัสผ่านหลังระบบถูกเจาะ อีเมล ข้อมูลโทเค็นยืนยันตัวตน และรหัสผ่านแบบแฮชอาจรั่ว เตือนระวังฟิชชิง",
+   "path": "30_Entities/Units/Jagex.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/JERA",
    "title": "JERA",
    "kind": "entity",
@@ -50155,8 +50444,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/Jagex",
-   "title": "Jagex",
+   "id": "30_Entities/Units/Kaspersky",
+   "title": "Kaspersky",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -50167,8 +50456,8 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261201 cyber 06 — Jagex ผู้พัฒนา RuneScape แจ้งผู้เล่นให้เปลี่ยนรหัสผ่านหลังระบบถูกเจาะ อีเมล ข้อมูลโทเค็นยืนยันตัวตน และรหัสผ่านแบบแฮชอาจรั่ว เตือนระวังฟิชชิง",
-   "path": "30_Entities/Units/Jagex.md",
+   "excerpt": "20261117 cyber 03 — ThaiCERT เตือนมัลแวร์ Retadup กลับมาแพร่ผ่าน USB หลังถูกทลายเมื่อปี 2562 ใช้โดเมนเดิมสั่งติดตั้ง CoffeeLoader",
+   "path": "30_Entities/Units/Kaspersky.md",
    "degree": 1
   },
   {
@@ -50189,8 +50478,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/Kaspersky",
-   "title": "Kaspersky",
+   "id": "30_Entities/Units/KISA",
+   "title": "KISA",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -50201,8 +50490,8 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261117 cyber 03 — ThaiCERT เตือนมัลแวร์ Retadup กลับมาแพร่ผ่าน USB หลังถูกทลายเมื่อปี 2562 ใช้โดเมนเดิมสั่งติดตั้ง CoffeeLoader",
-   "path": "30_Entities/Units/Kaspersky.md",
+   "excerpt": "20261208 cyber 17 — NHN Cloud ผู้ให้บริการคลาวด์รายใหญ่ของเกาหลีใต้ยืนยันถูกเจาะผ่านช่องโหว่ไดรเวอร์ NVIDIA ติดตั้งมัลแวร์ในไฮเปอร์ไวเซอร์ แจ้ง KISA แล้ว",
+   "path": "30_Entities/Units/KISA.md",
    "degree": 1
   },
   {
@@ -50288,7 +50577,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 10 — ThaiCERT สรุปคำเตือน FBI เรื่องเฟรมเวิร์ก AI \"ARTEX\" ช่วยผู้โจมตีเจาะระบบถึงสิทธิ์ขั้นสูงภายในไม่ถึง 3 ชั่วโมง 20261120 cyber 11 — พบวิธีโจมตี Windows \"FastUnlock\" ยังไม่มีแพตช์ ผู้ที่ถือเครื่องที่ล็อกหน้าจออยู่สั่งรันโปรแกรมได้โดยไม่ต้องล็อกอิน แม้เปิด BitLocker แบบปลดล็อกด้วย TPM 20261124 cyber 11 — Microsoft เตือนช่องโหว่ใน Azure API…",
    "path": "30_Entities/Units/Microsoft.md",
-   "degree": 6
+   "degree": 7
   },
   {
    "id": "30_Entities/Units/Mixpanel",
@@ -50342,6 +50631,23 @@
    "degree": 2
   },
   {
+   "id": "30_Entities/Units/National Crime Agency สหราชอาณาจักร",
+   "title": "National Crime Agency สหราชอาณาจักร",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261114 tourist 02 — ตำรวจสอบสวนกลางตามคำขอ NCA สหราชอาณาจักร จับชายอังกฤษอายุ 30 ปีและแฟนสาวไทยอายุ 25 ปีที่คอนโดฯ ในพัทยา หลังชายโยนกระเป๋าลงจากระเบียง พบโคเคนรวม 675.2 กรัม",
+   "path": "30_Entities/Units/National Crime Agency สหราชอาณาจักร.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/NCA สหราชอาณาจักร",
    "title": "NCA สหราชอาณาจักร",
    "kind": "entity",
@@ -50393,6 +50699,23 @@
    "degree": 2
   },
   {
+   "id": "30_Entities/Units/NebuSec",
+   "title": "NebuSec",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261122 cyber 07 — นักวิจัยสาธิตหน้าเว็บอันตรายหน้าเดียวดึงบทสนทนาส่วนตัวและความจำของผู้ช่วย AI Meta Muse ออกไปได้โดยไม่ขึ้นคำขออนุญาต ก่อนต่อยอดยึดเครื่องคลาวด์ของผู้ใช้ บริษัทวิจัยระบุแก้ไขแล้ว 20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ 20261207 cyber 12 — NebuSec เปิดต…",
+   "path": "30_Entities/Units/NebuSec.md",
+   "degree": 3
+  },
+  {
    "id": "30_Entities/Units/NGA",
    "title": "NGA",
    "kind": "entity",
@@ -50407,6 +50730,57 @@
    "tags": [],
    "excerpt": "20261126 cyber 06 — รายงานข่าวระบุผู้โจมตีเจาะระบบวิเคราะห์ข่าวกรองจากแหล่งเปิด (OSINT) ของ CIA โดยใช้เครื่องมือเจาะระบบอัตโนมัติด้วย AI ชื่อ ARTEX กระทบ ODNI และ NGA ด้วย แหล่งข่าวยืนยันเครือข่ายลับไม่ถูกเข้าถึง",
    "path": "30_Entities/Units/NGA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/NHN Cloud",
+   "title": "NHN Cloud",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 17 — NHN Cloud ผู้ให้บริการคลาวด์รายใหญ่ของเกาหลีใต้ยืนยันถูกเจาะผ่านช่องโหว่ไดรเวอร์ NVIDIA ติดตั้งมัลแวร์ในไฮเปอร์ไวเซอร์ แจ้ง KISA แล้ว",
+   "path": "30_Entities/Units/NHN Cloud.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Noel Leeming",
+   "title": "Noel Leeming",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.ค. 2569 ผลกระทบข้ามหลายประเทศ",
+   "path": "30_Entities/Units/Noel Leeming.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/NRG Energy",
+   "title": "NRG Energy",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 20 — NRG Energy ผู้ผลิตและขายไฟฟ้ารายใหญ่ในสหรัฐฯ แจ้ง ก.ล.ต. ว่าข้อมูลลูกค้ารั่ว ชื่อ ที่อยู่ วันเกิด ยังไม่ทราบจำนวนผู้ได้รับผลกระทบ",
+   "path": "30_Entities/Units/NRG Energy.md",
    "degree": 1
   },
   {
@@ -50458,57 +50832,6 @@
    "tags": [],
    "excerpt": "20261115 cyber 08 — ผู้บริหาร บช.สอท. ศึกษาดูงาน ThaiCERT และศูนย์ NSOC แลกเปลี่ยนแนวทางเฝ้าระวังภัยไซเบอร์กับ สกมช.",
    "path": "30_Entities/Units/NSOC.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/National Crime Agency สหราชอาณาจักร",
-   "title": "National Crime Agency สหราชอาณาจักร",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261114 tourist 02 — ตำรวจสอบสวนกลางตามคำขอ NCA สหราชอาณาจักร จับชายอังกฤษอายุ 30 ปีและแฟนสาวไทยอายุ 25 ปีที่คอนโดฯ ในพัทยา หลังชายโยนกระเป๋าลงจากระเบียง พบโคเคนรวม 675.2 กรัม",
-   "path": "30_Entities/Units/National Crime Agency สหราชอาณาจักร.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/NebuSec",
-   "title": "NebuSec",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261122 cyber 07 — นักวิจัยสาธิตหน้าเว็บอันตรายหน้าเดียวดึงบทสนทนาส่วนตัวและความจำของผู้ช่วย AI Meta Muse ออกไปได้โดยไม่ขึ้นคำขออนุญาต ก่อนต่อยอดยึดเครื่องคลาวด์ของผู้ใช้ บริษัทวิจัยระบุแก้ไขแล้ว 20261202 cyber 05 — ผู้วิจัยพบเครื่องมือเจาะระบบ AI ชื่อ ARTEX ที่อาชญากรใช้ ถูกเป้าหมายแทรกโค้ดสั่งรันกลับได้ในการทดสอบห้องแล็บ 20261207 cyber 12 — NebuSec เปิดต…",
-   "path": "30_Entities/Units/NebuSec.md",
-   "degree": 3
-  },
-  {
-   "id": "30_Entities/Units/Noel Leeming",
-   "title": "Noel Leeming",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.ค. 2569 ผลกระทบข้ามหลายประเทศ",
-   "path": "30_Entities/Units/Noel Leeming.md",
    "degree": 1
   },
   {
@@ -50614,40 +50937,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/PHP Development Team",
-   "title": "PHP Development Team",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261120 cyber 04 — ThaiCERT เตือน PHP ออกอัปเดตแก้ช่องโหว่ระดับ Critical 7 รายการ รวม HTTP Request Smuggling ใน PHP FPM ที่อาจเปิดทางรันโค้ดโดยไม่ต้องยืนยันตัวตน",
-   "path": "30_Entities/Units/PHP Development Team.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/PIPC เกาหลีใต้",
-   "title": "PIPC เกาหลีใต้",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261124 cyber 06 — การไฟฟ้าเกาหลีใต้ KEPCO ยืนยันถูกเจาะเครือข่ายภายใน ข้อมูลลูกค้า พนักงาน และผู้รับเหมากว่า 1.5 ล้านรายรั่วจากแพลตฟอร์มชำระค่าไฟและระบบจัดซื้อ เตือนระวังฟิชชิงและการแอบอ้าง",
-   "path": "30_Entities/Units/PIPC เกาหลีใต้.md",
-   "degree": 1
-  },
-  {
    "id": "30_Entities/Units/Palo Alto Networks Unit 42",
    "title": "Palo Alto Networks Unit 42",
    "kind": "entity",
@@ -50699,6 +50988,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/pCloud",
+   "title": "pCloud",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261128 cyber 08 — pCloud ยืนยันโปรแกรมจัดการรหัสผ่าน pCloud Pass ถูกโจมตีไซเบอร์ อีเมลผู้ใช้บางส่วนรั่วและมีความพยายามล็อกอิน หลังผู้ใช้ทั่วโลกได้แจ้งเตือนอุปกรณ์แปลกปลอมแม้เปิด 2FA",
+   "path": "30_Entities/Units/pCloud.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Perplexity",
    "title": "Perplexity",
    "kind": "entity",
@@ -50716,6 +51022,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/PHP Development Team",
+   "title": "PHP Development Team",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261120 cyber 04 — ThaiCERT เตือน PHP ออกอัปเดตแก้ช่องโหว่ระดับ Critical 7 รายการ รวม HTTP Request Smuggling ใน PHP FPM ที่อาจเปิดทางรันโค้ดโดยไม่ต้องยืนยันตัวตน",
+   "path": "30_Entities/Units/PHP Development Team.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Ping Identity",
    "title": "Ping Identity",
    "kind": "entity",
@@ -50730,6 +51053,23 @@
    "tags": [],
    "excerpt": "20261205 cyber 18 — CISA เพิ่มช่องโหว่ Ping Identity PingIDM และ Azure API Management 3 รายการในบัญชีที่ถูกโจมตีจริง หนึ่งรายการถูกใช้โจมตีบริษัทพลังงานในนอร์เวย์",
    "path": "30_Entities/Units/Ping Identity.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/PIPC เกาหลีใต้",
+   "title": "PIPC เกาหลีใต้",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261124 cyber 06 — การไฟฟ้าเกาหลีใต้ KEPCO ยืนยันถูกเจาะเครือข่ายภายใน ข้อมูลลูกค้า พนักงาน และผู้รับเหมากว่า 1.5 ล้านรายรั่วจากแพลตฟอร์มชำระค่าไฟและระบบจัดซื้อ เตือนระวังฟิชชิงและการแอบอ้าง",
+   "path": "30_Entities/Units/PIPC เกาหลีใต้.md",
    "degree": 1
   },
   {
@@ -50781,6 +51121,23 @@
    "tags": [],
    "excerpt": "20261127 cyber 08 — Push Security พบแคมเปญฟิชชิง GoodGuys แอบอ้าง 8 แบรนด์ดังรวม Google, Nvidia, Accenture และ SpaceX เชิญสัมภาษณ์ผู้เชี่ยวชาญแบบมีค่าตอบแทนสูงสุด 600 ดอลลาร์ หลอกให้ล็อกอินด้วยบัญชี Google/Okta ของที่ทำงานเพื่อขโมยรหัสและรหัส MFA",
    "path": "30_Entities/Units/Push Security.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/pwn.ai",
+   "title": "pwn.ai",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261123 cyber 08 — นักวิจัยสาธิตไฟล์อัปโหลดที่ประดิษฐ์ขึ้นเจาะช่องโหว่ Ghostscript หลุดแซนด์บ็อกซ์และสั่งรันคำสั่งบนเซิร์ฟเวอร์ผ่านแอปยอดนิยมราว 10 ตัว รวมถึงปลั๊กอิน WordPress และเว็บเมล Roundcube",
+   "path": "30_Entities/Units/pwn.ai.md",
    "degree": 1
   },
   {
@@ -50883,7 +51240,7 @@
    "tags": [],
    "excerpt": "20261119 cyber 10 — NGINX ออกแพตช์ช่องโหว่ HTTP/2 อายุ 10 ปี \"nginx2root\" (CVE 2026 123007) เปิดทางรันโค้ดบนเซิร์ฟเวอร์โดยไม่ต้องล็อกอิน มีโค้ดสาธิตเผยแพร่แล้ว 20261124 cyber 07 — Rapid7 พบกลุ่ม Webworm ที่ฝักใฝ่จีนต้องสงสัยดัดแปลง SoftEther VPN Bridge ปลอมเป็นซอฟต์แวร์เฝ้าระวังเครือข่าย \"NtMonitor VPN\" เพื่อซ่อนช่องทางเข้าถึงระยะไกลในเครือข่ายที่ถูกเจาะ 20…",
    "path": "30_Entities/Units/Rapid7.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "30_Entities/Units/Red Hat",
@@ -50937,40 +51294,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/SBC Medical Group",
-   "title": "SBC Medical Group",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261120 cyber 13 — SBC Medical Group กลุ่มคลินิกญี่ปุ่นแจ้ง ก.ล.ต. สหรัฐฯ ถูกเจาะฐานข้อมูล ข้อมูลส่วนบุคคลลูกค้า 1.6 ล้านคนและบัญชีพนักงานราว 2 หมื่นรายการรั่วไหล",
-   "path": "30_Entities/Units/SBC Medical Group.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/SOCRadar",
-   "title": "SOCRadar",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261128 cyber 04 — SOCRadar เผยกลุ่ม WeaveLotus ที่สงสัยว่าเชื่อมโยงเวียดนาม เจาะระบบหน่วยงานรัฐ ทหาร และฝ่ายนิติบัญญัติในไทยและฟิลิปปินส์ 5 ครั้งช่วง ส.ค.–ก.ย. 2569 เพื่อล้วงข้อมูลข้อตกลงทางทหารเรื่องทะเลจีนใต้",
-   "path": "30_Entities/Units/SOCRadar.md",
-   "degree": 1
-  },
-  {
    "id": "30_Entities/Units/SafeDep",
    "title": "SafeDep",
    "kind": "entity",
@@ -50986,6 +51309,23 @@
    "excerpt": "20261119 cyber 15 — แพ็กเกจ agent framework ของ Microsoft บน PyPI ถูกฝังโค้ดขโมยข้อมูลรับรองคลาวด์ในรุ่น 1.26.1 และ 1.26.2 ทำงานทุกครั้งที่เปิด Python 20261127 cyber 06 — แคมเปญ PolinRider ที่เชื่อมโยงเกาหลีเหนือฝังตัวโหลดมัลแวร์ในคลังโค้ด GitHub กว่า 7,600 แห่งของบัญชีนักพัฒนา 2,330 บัญชี ใช้ธุรกรรมบนบล็อกเชน Ethereum ชี้ทางเซิร์ฟเวอร์สั่งการ",
    "path": "30_Entities/Units/SafeDep.md",
    "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/SBC Medical Group",
+   "title": "SBC Medical Group",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261120 cyber 13 — SBC Medical Group กลุ่มคลินิกญี่ปุ่นแจ้ง ก.ล.ต. สหรัฐฯ ถูกเจาะฐานข้อมูล ข้อมูลส่วนบุคคลลูกค้า 1.6 ล้านคนและบัญชีพนักงานราว 2 หมื่นรายการรั่วไหล",
+   "path": "30_Entities/Units/SBC Medical Group.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/Searchlight Cyber",
@@ -51020,6 +51360,23 @@
    "excerpt": "20261119 cyber 15 — แพ็กเกจ agent framework ของ Microsoft บน PyPI ถูกฝังโค้ดขโมยข้อมูลรับรองคลาวด์ในรุ่น 1.26.1 และ 1.26.2 ทำงานทุกครั้งที่เปิด Python 20261126 cyber 12 — Socket พบแพ็กเกจ NuGet อันตราย 13 รายการปลอมเป็นปุ่มควบคุม WinUI/WPF ใช้หลอกนักพัฒนา .NET ผ่าน \"แบบทดสอบงานทำที่บ้าน\" ปลอม เมื่อคอมไพล์โปรเจกต์จะดาวน์โหลดและรันไฟล์อันตราย",
    "path": "30_Entities/Units/Socket.md",
    "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/SOCRadar",
+   "title": "SOCRadar",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261128 cyber 04 — SOCRadar เผยกลุ่ม WeaveLotus ที่สงสัยว่าเชื่อมโยงเวียดนาม เจาะระบบหน่วยงานรัฐ ทหาร และฝ่ายนิติบัญญัติในไทยและฟิลิปปินส์ 5 ครั้งช่วง ส.ค.–ก.ย. 2569 เพื่อล้วงข้อมูลข้อตกลงทางทหารเรื่องทะเลจีนใต้",
+   "path": "30_Entities/Units/SOCRadar.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/SoftwareOK",
@@ -51124,40 +51481,6 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/TICAC",
-   "title": "TICAC",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261025 cyber 02 บช.สอท. จับบัญชีม้าเครือข่ายกลุ่มลับแพร่คลิปลามก ชักชวนพนันออนไลน์ ตามหมายจับ ยังตามล่าแอดมิน",
-   "path": "30_Entities/Units/TICAC.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/TSMC",
-   "title": "TSMC",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261115 cyber 09 — TSMC ยืนยันข้อมูลพนักงานรั่วจากผู้ให้บริการคลาวด์ หลังผู้ขายในฟอรัมแฮกเกอร์อ้างมีข้อมูล 46,000 รายการ",
-   "path": "30_Entities/Units/TSMC.md",
-   "degree": 1
-  },
-  {
    "id": "30_Entities/Units/Taiwan Cooperative Bank",
    "title": "Taiwan Cooperative Bank",
    "kind": "entity",
@@ -51172,6 +51495,23 @@
    "tags": [],
    "excerpt": "20261125 cyber 14 — ธนาคารไต้หวันเผชิญการโจมตีไซเบอร์ถี่ขึ้นเกือบเท่าตัว Bank SinoPac ถูกโอนเงินออกโดยไม่ได้รับอนุญาตราว 44 ล้านบาท ผู้เชี่ยวชาญชี้ AI ช่วยแฮกเกอร์หาช่องโหว่ง่ายขึ้น ทางการสั่งเร่งอุดช่องโหว่",
    "path": "30_Entities/Units/Taiwan Cooperative Bank.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/TeamViewer",
+   "title": "TeamViewer",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 21 — TeamViewer ออกอัปเดตแก้ช่องโหว่ CVSS 10.0 ที่อาจให้ผู้โจมตีสั่งรันโค้ดผ่านเครือข่าย ยังไม่พบการโจมตีจริง เปิดมาตรการฝั่งเซิร์ฟเวอร์จำกัดการเชื่อมต่อใหม่",
+   "path": "30_Entities/Units/TeamViewer.md",
    "degree": 1
   },
   {
@@ -51206,7 +51546,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 69
+   "degree": 72
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -51243,6 +51583,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/TICAC",
+   "title": "TICAC",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261025 cyber 02 บช.สอท. จับบัญชีม้าเครือข่ายกลุ่มลับแพร่คลิปลามก ชักชวนพนันออนไลน์ ตามหมายจับ ยังตามล่าแอดมิน",
+   "path": "30_Entities/Units/TICAC.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Todoist",
    "title": "Todoist",
    "kind": "entity",
@@ -51257,6 +51614,23 @@
    "tags": [],
    "excerpt": "20261126 cyber 14 — Todoist ยืนยันแฮกเกอร์ใช้รหัสที่ถูกขโมยเข้าระบบซอร์สโค้ดและคลาวด์ 22–23 พ.ย. 2569 ได้อีเมลและค่าแฮชรหัสผ่านลูกค้าราว 6% รวมโทเคน API และ Slack ขอให้ผู้ได้รับผลกระทบเปลี่ยนรหัส",
    "path": "30_Entities/Units/Todoist.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/TSMC",
+   "title": "TSMC",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261115 cyber 09 — TSMC ยืนยันข้อมูลพนักงานรั่วจากผู้ให้บริการคลาวด์ หลังผู้ขายในฟอรัมแฮกเกอร์อ้างมีข้อมูล 46,000 รายการ",
+   "path": "30_Entities/Units/TSMC.md",
    "degree": 1
   },
   {
@@ -51328,6 +51702,23 @@
    "degree": 2
   },
   {
+   "id": "30_Entities/Units/Upstar",
+   "title": "Upstar",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 18 — แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
+   "path": "30_Entities/Units/Upstar.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Validin",
    "title": "Validin",
    "kind": "entity",
@@ -51362,8 +51753,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/WHMCS",
-   "title": "WHMCS",
+   "id": "30_Entities/Units/VulnCheck",
+   "title": "VulnCheck",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -51374,13 +51765,13 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261127 cyber 03 — ThaiCERT เตือนช่องโหว่ SQL Injection CVE 2026 82981 (CVSS v4.0 8.7) ในระบบ WHMCS ของผู้ให้บริการเว็บโฮสติง ผู้โจมตีไม่ต้องล็อกอินก็อาจดึงข้อมูลลูกค้าและค่าแฮชรหัสผ่านผู้ดูแลได้ แนะอัปเดต 9.0.10 / 9.1.2",
-   "path": "30_Entities/Units/WHMCS.md",
+   "excerpt": "20261208 cyber 11 — ThaiCERT เตือนพบการโจมตีผ่านช่องโหว่ 10 รายการใน Veeam Service Provider Console และ OpenEMR เสี่ยงถูกขโมยข้อมูลรับรองและเข้าควบคุมระบบ",
+   "path": "30_Entities/Units/VulnCheck.md",
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/WP Media",
-   "title": "WP Media",
+   "id": "30_Entities/Units/watchTowr",
+   "title": "watchTowr",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -51391,9 +51782,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261201 cyber 05 — แฮกเกอร์ใช้ช่องโหว่ร้ายแรงในปลั๊กอิน WP Rocket ของ WordPress สั่งรันโค้ด PHP จากภายนอก กระทบเว็บราว 5.6 ล้านแห่ง ให้อัปเดตเป็นเวอร์ชัน 3.24.2 ขึ้นไป",
-   "path": "30_Entities/Units/WP Media.md",
-   "degree": 1
+   "excerpt": "20261126 cyber 08 — watchTowr พบผู้โจมตีหลาย IP ใช้ช่องโหว่ GeoServer ที่เพิ่งออกแพตช์ 24 พ.ย. 2569 สำรวจเซิร์ฟเวอร์จริงตั้งแต่เช้า 25 พ.ย. นักวิจัยเตือนต่อช่องโหว่เป็นลำดับขั้นยึดเครื่องได้โดยไม่ต้องล็อกอิน 20261128 cyber 07 — นักวิจัยเผย zero day ใน Cacti 1.2.31 ระบบเฝ้าระวังเครือข่าย ยังไม่มีแพตช์ เปิดทางสั่งรันคำสั่งบนเซิร์ฟเวอร์ด้วยคำขอ HTTP เพียง 4 คร…",
+   "path": "30_Entities/Units/watchTowr.md",
+   "degree": 3
   },
   {
    "id": "30_Entities/Units/WhatsApp (Meta)",
@@ -51427,6 +51818,23 @@
    "tags": [],
    "excerpt": "20261202 cyber 07 — WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
    "path": "30_Entities/Units/WhatsApp.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/WHMCS",
+   "title": "WHMCS",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261127 cyber 03 — ThaiCERT เตือนช่องโหว่ SQL Injection CVE 2026 82981 (CVSS v4.0 8.7) ในระบบ WHMCS ของผู้ให้บริการเว็บโฮสติง ผู้โจมตีไม่ต้องล็อกอินก็อาจดึงข้อมูลลูกค้าและค่าแฮชรหัสผ่านผู้ดูแลได้ แนะอัปเดต 9.0.10 / 9.1.2",
+   "path": "30_Entities/Units/WHMCS.md",
    "degree": 1
   },
   {
@@ -51464,6 +51872,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Wordfence",
+   "title": "Wordfence",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261126 cyber 11 — WordPress.org ปิดถาวรปลั๊กอิน 6 ตัวของ WP Connect ที่ถูกฝังประตูหลังเมื่อ 22 พ.ย. 2569 หลังบัญชีนักพัฒนาถูกสงสัยว่าถูกยึด ระบบหน่วงเวลาสกัดรุ่นอันตรายไว้ก่อนเผยแพร่ ติดตั้งรวมกว่า 3,600 เว็บไซต์",
+   "path": "30_Entities/Units/Wordfence.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/WordPress.org Plugins Team",
    "title": "WordPress.org Plugins Team",
    "kind": "entity",
@@ -51481,8 +51906,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/Wordfence",
-   "title": "Wordfence",
+   "id": "30_Entities/Units/WP Media",
+   "title": "WP Media",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -51493,8 +51918,8 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261126 cyber 11 — WordPress.org ปิดถาวรปลั๊กอิน 6 ตัวของ WP Connect ที่ถูกฝังประตูหลังเมื่อ 22 พ.ย. 2569 หลังบัญชีนักพัฒนาถูกสงสัยว่าถูกยึด ระบบหน่วงเวลาสกัดรุ่นอันตรายไว้ก่อนเผยแพร่ ติดตั้งรวมกว่า 3,600 เว็บไซต์",
-   "path": "30_Entities/Units/Wordfence.md",
+   "excerpt": "20261201 cyber 05 — แฮกเกอร์ใช้ช่องโหว่ร้ายแรงในปลั๊กอิน WP Rocket ของ WordPress สั่งรันโค้ด PHP จากภายนอก กระทบเว็บราว 5.6 ล้านแห่ง ให้อัปเดตเป็นเวอร์ชัน 3.24.2 ขึ้นไป",
+   "path": "30_Entities/Units/WP Media.md",
    "degree": 1
   },
   {
@@ -51532,8 +51957,8 @@
    "degree": 1
   },
   {
-   "id": "30_Entities/Units/dm-drogerie markt",
-   "title": "dm-drogerie markt",
+   "id": "30_Entities/Units/ก.ล.ต. สหรัฐฯ",
+   "title": "ก.ล.ต. สหรัฐฯ",
    "kind": "entity",
    "folder": "30_Entities/Units",
    "entity_group": "หน่วย",
@@ -51544,77 +51969,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.ค. 2569 ผลกระทบข้ามหลายประเทศ",
-   "path": "30_Entities/Units/dm-drogerie markt.md",
+   "excerpt": "20261208 cyber 20 — NRG Energy ผู้ผลิตและขายไฟฟ้ารายใหญ่ในสหรัฐฯ แจ้ง ก.ล.ต. ว่าข้อมูลลูกค้ารั่ว ชื่อ ที่อยู่ วันเกิด ยังไม่ทราบจำนวนผู้ได้รับผลกระทบ",
+   "path": "30_Entities/Units/ก.ล.ต. สหรัฐฯ.md",
    "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/eSentire",
-   "title": "eSentire",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261128 cyber 11 — eSentire พบแอป Setup Assistant บน Microsoft Store ถูกใช้ส่งมัลแวร์ควบคุมเครื่องระยะไกล Vinci RAT ผ่านหน้าดาวน์โหลดเครื่องมือจับภาพหน้าจอปลอม แจ้ง Microsoft ตั้งแต่ 10 พ.ย. แต่ถูกตอบว่าไม่ผิดเงื่อนไข",
-   "path": "30_Entities/Units/eSentire.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/pCloud",
-   "title": "pCloud",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261128 cyber 08 — pCloud ยืนยันโปรแกรมจัดการรหัสผ่าน pCloud Pass ถูกโจมตีไซเบอร์ อีเมลผู้ใช้บางส่วนรั่วและมีความพยายามล็อกอิน หลังผู้ใช้ทั่วโลกได้แจ้งเตือนอุปกรณ์แปลกปลอมแม้เปิด 2FA",
-   "path": "30_Entities/Units/pCloud.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/pwn.ai",
-   "title": "pwn.ai",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261123 cyber 08 — นักวิจัยสาธิตไฟล์อัปโหลดที่ประดิษฐ์ขึ้นเจาะช่องโหว่ Ghostscript หลุดแซนด์บ็อกซ์และสั่งรันคำสั่งบนเซิร์ฟเวอร์ผ่านแอปยอดนิยมราว 10 ตัว รวมถึงปลั๊กอิน WordPress และเว็บเมล Roundcube",
-   "path": "30_Entities/Units/pwn.ai.md",
-   "degree": 1
-  },
-  {
-   "id": "30_Entities/Units/watchTowr",
-   "title": "watchTowr",
-   "kind": "entity",
-   "folder": "30_Entities/Units",
-   "entity_group": "หน่วย",
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "20261126 cyber 08 — watchTowr พบผู้โจมตีหลาย IP ใช้ช่องโหว่ GeoServer ที่เพิ่งออกแพตช์ 24 พ.ย. 2569 สำรวจเซิร์ฟเวอร์จริงตั้งแต่เช้า 25 พ.ย. นักวิจัยเตือนต่อช่องโหว่เป็นลำดับขั้นยึดเครื่องได้โดยไม่ต้องล็อกอิน 20261128 cyber 07 — นักวิจัยเผย zero day ใน Cacti 1.2.31 ระบบเฝ้าระวังเครือข่าย ยังไม่มีแพตช์ เปิดทางสั่งรันคำสั่งบนเซิร์ฟเวอร์ด้วยคำขอ HTTP เพียง 4 คร…",
-   "path": "30_Entities/Units/watchTowr.md",
-   "degree": 2
   },
   {
    "id": "30_Entities/Units/ก.ล.ต.",
@@ -53315,6 +53672,23 @@
    "excerpt": "20261031 econ 02 ปปง.แถลงคืนเงินผู้เสียหายคดีฉ้อโกง 3 รายคดี 9.58 ล้านบาท เยียวยาผู้เสียหายค้ามนุษย์ 197,023 บาท และส่งทรัพย์คดียาเสพติดเข้าคลัง 524,211 บาท รวมกว่า 10.3 ล้านบาท 20261115 cyber 04 — ผู้ให้บริการแอปสินเชื่อมีตังชี้แจงหลังถูกพาดพิงในโพสต์ของอินฟลูเอนเซอร์ที่เล่าว่าถูกแอปเงินกู้คิดดอกเบี้ยเกิน ยืนยันได้รับใบอนุญาตพิโกไฟแนนซ์ คิดดอกเบี้ยไม่เกินร…",
    "path": "30_Entities/Units/กระทรวงการคลัง.md",
    "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/กระทรวงการต่างประเทศสหรัฐฯ",
+   "title": "กระทรวงการต่างประเทศสหรัฐฯ",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 22 — NBC รายงานระบบจ่ายเงินต่างประเทศ SHIFTS ของกระทรวงการต่างประเทศสหรัฐฯ ถูกเจาะเมื่อสองสัปดาห์ก่อนและถูกปิดระบบ ยังไม่ทราบผู้ก่อเหตุ",
+   "path": "30_Entities/Units/กระทรวงการต่างประเทศสหรัฐฯ.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/กระทรวงคมนาคม",
@@ -62698,7 +63072,7 @@
    "tags": [],
    "excerpt": "20261111 cyber 04 — รัฐบาลยกระดับมาตรการป้องกันภัยไซเบอร์หลังเหตุโจมตีหลายประเทศ คมนาคมสั่งหน่วยการบินเข้มงวดหลังการบินไทยแจ้งข้อมูลสำรองที่นั่งราว 60,529 รายการถูกเข้าถึงผ่านระบบผู้ให้บริการ ธปท. เรียกประชุม CIO สถาบันการเงิน 20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข…",
    "path": "30_Entities/Units/สกมช..md",
-   "degree": 14
+   "degree": 15
   },
   {
    "id": "30_Entities/Units/สคส.",
@@ -68124,6 +68498,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/สมช.",
+   "title": "สมช.",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 14 — ข้อมูลสำนักเลขาธิการนายกรัฐมนตรีรั่วไหลบนเว็บบอร์ดใต้ดิน รัฐยอมรับพบการเข้าถึงโดยไม่ได้รับอนุญาตบางส่วน สกมช. เข้าตรวจ ขณะที่ข้อกล่าวอ้างเรื่องข้อมูลหน่วยราชการในพระองค์ยังไม่ได้รับการยืนยัน",
+   "path": "30_Entities/Units/สมช..md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/สมาคมตำรวจ",
    "title": "สมาคมตำรวจ",
    "kind": "entity",
@@ -69110,6 +69501,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/สำนักเลขาธิการนายกรัฐมนตรี",
+   "title": "สำนักเลขาธิการนายกรัฐมนตรี",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261208 cyber 14 — ข้อมูลสำนักเลขาธิการนายกรัฐมนตรีรั่วไหลบนเว็บบอร์ดใต้ดิน รัฐยอมรับพบการเข้าถึงโดยไม่ได้รับอนุญาตบางส่วน สกมช. เข้าตรวจ ขณะที่ข้อกล่าวอ้างเรื่องข้อมูลหน่วยราชการในพระองค์ยังไม่ได้รับการยืนยัน",
+   "path": "30_Entities/Units/สำนักเลขาธิการนายกรัฐมนตรี.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/สืบนครบาล 2",
    "title": "สืบนครบาล 2",
    "kind": "entity",
@@ -69940,7 +70348,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 358
+   "degree": 370
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -69960,23 +70368,6 @@
    "degree": 5
   },
   {
-   "id": "_system/README",
-   "title": "news-intel vault — คู่มือสั้น",
-   "kind": "other",
-   "folder": "_system",
-   "entity_group": null,
-   "date": null,
-   "case_id": null,
-   "crime_type": null,
-   "bureau": null,
-   "area": null,
-   "status": null,
-   "tags": [],
-   "excerpt": "vault นี้มี สองส่วน แยกกันชัดเจน เพื่อไม่ให้ server กับมนุษย์เขียนทับกัน | ส่วน | โฟลเดอร์ | ใครเขียน | หมายเหตุ | | | | | | | สร้างอัตโนมัติ | 10 Daily , 20 Cases , 30 Entities , 40 CrimeTypes , 50 Trends | server ( vault build ) เท่านั้น | มี generated: true ; แก้ด้วยมือแล้วจะถูกเขียนทับ | | มนุษย์เขียน | 00 Inbox , 60 Notes , 70 Canvas | คุณ | ลิงก์ไปยัง…",
-   "path": "_system/README.md",
-   "degree": 0
-  },
-  {
    "id": "_system/canonical-entities",
    "title": "ชื่อมาตรฐาน (canonical entities)",
    "kind": "other",
@@ -69991,6 +70382,23 @@
    "tags": [],
    "excerpt": "server อ่านไฟล์นี้ตอน vault build และตอน brain search / brain upsert เพื่อรวมชื่อให้ตรงกัน รูปแบบแต่ละบรรทัด: ชื่อไฟล์ที่ใช้ | ชนิด | aliases (คั่นด้วย ;) ชื่อไฟล์ต้องไม่มีอักขระ / \\ : ? \" < | อาชญากรรมไซเบอร์และออนไลน์ | crime type | CYBER คดีเศรษฐกิจ การเงิน และฟอกเงิน | crime type | ECON ยาเสพติด | crime type | DRUG ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเ…",
    "path": "_system/canonical-entities.md",
+   "degree": 0
+  },
+  {
+   "id": "_system/README",
+   "title": "news-intel vault — คู่มือสั้น",
+   "kind": "other",
+   "folder": "_system",
+   "entity_group": null,
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "vault นี้มี สองส่วน แยกกันชัดเจน เพื่อไม่ให้ server กับมนุษย์เขียนทับกัน | ส่วน | โฟลเดอร์ | ใครเขียน | หมายเหตุ | | | | | | | สร้างอัตโนมัติ | 10 Daily , 20 Cases , 30 Entities , 40 CrimeTypes , 50 Trends | server ( vault build ) เท่านั้น | มี generated: true ; แก้ด้วยมือแล้วจะถูกเขียนทับ | | มนุษย์เขียน | 00 Inbox , 60 Notes , 70 Canvas | คุณ | ลิงก์ไปยัง…",
+   "path": "_system/README.md",
    "degree": 0
   },
   {
@@ -103012,6 +103420,151 @@
    "label": "เกี่ยวข้องกับบุคคล"
   },
   {
+   "source": "20_Cases/20261208-cyber-11",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-11",
+   "target": "30_Entities/Units/VulnCheck",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-11",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-12",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-12",
+   "target": "30_Entities/Units/Rapid7",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-12",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-13",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-13",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-14",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "สืบสวนโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-14",
+   "target": "30_Entities/Units/สมช.",
+   "label": "สั่งการโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-14",
+   "target": "30_Entities/Units/สำนักเลขาธิการนายกรัฐมนตรี",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-14",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-15",
+   "target": "30_Entities/Units/Aikido Security",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-16",
+   "target": "30_Entities/Units/Microsoft",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-17",
+   "target": "30_Entities/Units/NHN Cloud",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-17",
+   "target": "30_Entities/Units/KISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-17",
+   "target": "30_Entities/Places/เกาหลีใต้",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-18",
+   "target": "30_Entities/Units/GitHub",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-18",
+   "target": "30_Entities/Units/Upstar",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-19",
+   "target": "30_Entities/Units/CrowdStrike",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-19",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-20",
+   "target": "30_Entities/Units/NRG Energy",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-20",
+   "target": "30_Entities/Units/ก.ล.ต. สหรัฐฯ",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-20",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-20",
+   "target": "30_Entities/Places/แคนาดา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-21",
+   "target": "30_Entities/Units/TeamViewer",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-21",
+   "target": "30_Entities/Units/watchTowr",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-22",
+   "target": "30_Entities/Units/กระทรวงการต่างประเทศสหรัฐฯ",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-22",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
    "source": "20_Cases/20261208-econ-01",
    "target": "30_Entities/Units/ดีเอสไอ",
    "label": "สืบสวนโดย"
@@ -107985,6 +108538,31 @@
    "source": "20_Cases/20261208-econ-01",
    "target": "20_Cases/20261207-econ-01",
    "label": "ติดตามจาก"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-11",
+   "target": "20_Cases/20261205-cyber-14",
+   "label": "ติดตามจาก"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-12",
+   "target": "20_Cases/20261205-cyber-19",
+   "label": "ติดตามจาก"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-15",
+   "target": "20_Cases/20261126-cyber-04",
+   "label": "เกี่ยวข้องกับ"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-19",
+   "target": "20_Cases/20261207-cyber-11",
+   "label": "เกี่ยวข้องกับ"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-18",
+   "target": "20_Cases/20261204-cyber-18",
+   "label": "เกี่ยวข้องกับ"
   },
   {
    "source": "20_Cases/20261022-consumer-chiangmai-matcha-customs",
@@ -114694,6 +115272,66 @@
   {
    "source": "20_Cases/20261208-corrupt-01",
    "target": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-11",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-12",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-13",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-14",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-15",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-16",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-17",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-18",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-19",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-20",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-21",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261208-cyber-22",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },
   {

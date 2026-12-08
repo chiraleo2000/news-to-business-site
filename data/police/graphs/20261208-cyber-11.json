@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-cyber-11",
+ "title": "ThaiCERT เตือนพบการโจมตีผ่านช่องโหว่ 10 รายการใน Veeam Service Provider Console และ OpenEMR เสี่ยงถูกขโมยข้อมูลรับรองและเข้าควบคุมระบบ",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/VulnCheck",
+   "target_title": "VulnCheck",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261205-cyber-14",
+   "target_title": "แคนาดาเตือนช่องโหว่วิกฤต Veeam Service Provider Console สองรายการที่แพตช์ตั้งแต่สิงหาคม ถูกโจมตีใช้งานจริงแล้ว",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-11.svg"
+}

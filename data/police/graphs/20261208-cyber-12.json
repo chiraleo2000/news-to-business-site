@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-cyber-12",
+ "title": "ThaiCERT เตือนช่องโหว่ใน Zimbra Collaboration Suite เสี่ยงถูกเข้าถึงอีเมลต่อเนื่องแม้เจ้าของบัญชีเปลี่ยนรหัสผ่านแล้ว โดย 5 รายการยังไม่มีแพตช์",
+ "generated_at": "2026-12-08T06:10:11.664Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Rapid7",
+   "target_title": "Rapid7",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261205-cyber-19",
+   "target_title": "Rapid7 เปิดเผยช่องโหว่ Zimbra 9 รายการ ห้ารายการยังไม่มีแพตช์ หนึ่งในนั้นให้ผู้โจมตีคงสิทธิ์เข้าถึงกล่องจดหมายแม้เหยื่อเปลี่ยนรหัสผ่านแล้ว",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-12.svg"
+}
