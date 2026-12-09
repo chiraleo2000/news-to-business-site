@@ -1,0 +1,40 @@
+{
+ "case_id": "20261209-cyber-22",
+ "title": "WhatsApp เริ่มทยอยเปิดฟีเจอร์ Scam Alert ตรวจข้อความหลอกลวงบนเครื่องโดยคงการเข้ารหัสแบบ end-to-end ร่วมมือ SEBI อินเดียรับมือหลอกลงทุน",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/WhatsApp",
+   "target_title": "WhatsApp",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SEBI",
+   "target_title": "SEBI",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261202-cyber-07",
+   "target_title": "WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-22.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261209-cyber-15",
+ "title": "Nestlé ตรวจสอบเหตุโจมตีไซเบอร์ หลังสองกลุ่มรีดไถข้อมูลอ้างว่าเจาะระบบ โพสต์ข้อมูลตัวอย่าง ทั้งสองกลุ่มอ้างตัวเลขระเบียนพนักงานเกือบเท่ากัน",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Nestlé",
+   "target_title": "Nestlé",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สวิตเซอร์แลนด์",
+   "target_title": "สวิตเซอร์แลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-15.svg"
+}

@@ -1,15 +1,21 @@
 {
  "case_id": "20261202-cyber-07",
  "title": "WhatsApp บังคับผู้ใช้ iPhone รุ่น iOS เก่าให้อัปเดต หลังพบมัลแวร์ติดผ่านการเข้าเว็บไซต์อันตราย โดยไม่ต้องกดหรือดาวน์โหลดอะไร",
- "generated_at": "2026-12-02T06:08:23.080Z",
- "node_count": 3,
- "edge_count": 2,
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 4,
+ "edge_count": 3,
  "relations": [
   {
    "label": "แจ้งโดย",
    "target_id": "30_Entities/Units/WhatsApp",
    "target_title": "WhatsApp",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261209-cyber-22",
+   "target_title": "WhatsApp เริ่มทยอยเปิดฟีเจอร์ Scam Alert ตรวจข้อความหลอกลวงบนเครื่องโดยคงการเข้ารหัสแบบ end-to-end ร่วมมือ SEBI อินเดียรับมือหลอกลงทุน",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

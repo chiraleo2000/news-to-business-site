@@ -1,0 +1,28 @@
+{
+ "case_id": "20261209-cyber-20",
+ "title": "Jamf พบมัลแวร์ขโมยข้อมูล macOS \"LawfulRAT\" ปลอมเป็นเครื่องมือ TradingView ซ่อนการควบคุมระยะไกลไว้หลังจอเสมือน ขโมยรหัสผ่านและกระเป๋าคริปโต",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Jamf Threat Labs",
+   "target_title": "Jamf Threat Labs",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-20.svg"
+}

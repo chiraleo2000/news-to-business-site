@@ -1,0 +1,34 @@
+{
+ "case_id": "20261209-cyber-12",
+ "title": "ThaiCERT เตือนแคมเปญอีเมลฟิชชิงมุ่งเป้าผู้ใช้ 1Password ส่งออกไปก่อนบริษัทประกาศเหตุข้อมูลรั่ว หลอกให้กรอกรหัสผ่านหลักและ Secret Key",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/KnowBe4",
+   "target_title": "KnowBe4",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-12.svg"
+}

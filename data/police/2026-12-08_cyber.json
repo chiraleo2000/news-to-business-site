@@ -329,7 +329,12 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 8 ธันวาคม 2569 ตามรายงานของบริษัทความปลอดภัยแอปพลิเคชัน Aikido ว่าผู้โจมตียึดบัญชีบอตของ HashiCorp 2 บัญชี แล้วใช้รันเวิร์กโฟลว์ GitHub Actions และชุดทดสอบภาษา Go ที่ออกแบบมาขโมยความลับของระบบ CI/CD และโทเคนยืนยันตัวตนบนคลาวด์ใน 12 คลังโค้ดของบริษัท เมื่อวันที่ 5 ธันวาคม HashiCorp เป็นบริษัทโครงสร้างพื้นฐานคลาวด์ที่ IBM ซื้อไปในปี 2568 ผลิตภัณฑ์เด่น เช่น Terraform, Vault, Consul และ Packer มีลูกค้าเกิน 4,800 ราย รวมถึงสัดส่วนใหญ่ของบริษัทใน Fortune 500\n\nAikido ระบุว่าผู้โจมตีดึงข้อมูลรับรองสำเร็จอย่างน้อย 6 คลังโค้ด ได้แก่ Vault, Packer, ผู้ให้บริการ Terraform สำหรับ AWS, Google และ Azure และพอร์ทัลนักพัฒนาของบริษัท ข้อมูลที่ถูกขโมยตามรายงานรวมถึงคีย์เผยแพร่ซอฟต์แวร์ทั้งสภาพแวดล้อมจริงและทดสอบ ข้อมูลรับรองของบริการลงนาม โทเคน Artifactory โทเคนซิงก์ Terraform Registry และโทเคน GitHub หลายรายการ รวมถึงโทเคน API ของ Vercel ที่อาจใช้แก้ไขลิงก์ดาวน์โหลดและคำแนะนำติดตั้งบนเว็บไซต์นักพัฒนา ในทางทฤษฎีข้อมูลรับรองชุดนี้สามารถนำไปสร้าง ลงนาม และแจกจ่ายซอฟต์แวร์อันตรายผ่านช่องทางเผยแพร่ทางการของ HashiCorp ได้\n\nวิธีการคือสร้างสาขาชั่วคราวพร้อมเวิร์กโฟลว์อันตราย เปิด Pull Request เพื่อให้โค้ดขโมยความลับทำงานในงานทดสอบของคลังโค้ด จากนั้นลบสาขาส่วนใหญ่และปิด Pull Request ไม่นานหลังจากนั้น ข้อมูลที่ขโมยถูกส่งไปยังเซิร์ฟเวอร์ภายนอกและ Webhook รวมทั้งใช้บันทึกงานสาธารณะเป็นช่องทางลำเลียง โดยเข้ารหัส Base64 หรือเลขฐานสิบหกเพื่อเลี่ยงกลไกปกปิดความลับของ GitHub อย่างไรก็ตาม Aikido ไม่พบโค้ดอันตรายที่ถูกผลักไปยังสาขาหลัก สาขาออกรุ่น ซอฟต์แวร์ที่เผยแพร่ หรือเว็บไซต์นักพัฒนาจริง และ ณ เวลาที่เผยแพร่ HashiCorp และ IBM ยังไม่มีแถลงการณ์สาธารณะ BleepingComputer ได้ติดต่อขอความเห็นแล้ว\n\nเนื่องจากคีย์ลงนามอาจรั่ว Aikido เตือนว่าอย่าไว้วางใจรุ่นใหม่ที่มีลายเซ็นดิจิทัลถูกต้องโดยอัตโนมัติ และแนะนำให้ผู้ใช้ตรึงเวอร์ชันซอฟต์แวร์ที่ใช้อยู่ ระงับการอัปเกรดอัตโนมัติ เก็บไฟล์ล็อกเวอร์ชันของ Terraform และเลี่ยงการติดตั้งรุ่นใหม่จนกว่า HashiCorp จะยืนยันว่าหมุนเวียนข้อมูลรับรองที่เปิดเผยและแก้ไขเหตุแล้ว หน่วยงานและองค์กรไทยที่ใช้ Terraform หรือ Vault ในระบบอัตโนมัติควรตรวจสอบนโยบายอัปเดตและระงับการดึงรุ่นใหม่ชั่วคราว เหตุการณ์นี้เป็นรูปแบบเดียวกับการโจมตีห่วงโซ่อุปทานซอฟต์แวร์ที่เกิดกับบริษัทอื่นในช่วงที่ผ่านมา คือยึดบัญชีอัตโนมัติเพื่อเข้าถึงความลับที่ใช้เผยแพร่ซอฟต์แวร์",
    "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News — HashiCorp pause upgrades",
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะเรื่องนี้"
    ],
@@ -376,6 +381,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+     "name": "The Hacker News — HashiCorp pause upgrades",
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
     }
    ],
    "tags_struct": {
@@ -427,6 +436,14 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "ThaiCERT 8 ธ.ค. 2569 (Exchange Zero-Day)",
+     "url": "https://www.thaicert.or.th/2026/12/08/microsoft-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88/"
+    },
+    {
+     "name": "The Hacker News — CISA Warns Critical Exchange Flaw",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
     }
    ],
    "actions_public": [
@@ -473,6 +490,14 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "name": "ThaiCERT 8 ธ.ค. 2569 (Exchange Zero-Day)",
+     "url": "https://www.thaicert.or.th/2026/12/08/microsoft-%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88/"
+    },
+    {
+     "name": "The Hacker News — CISA Warns Critical Exchange Flaw",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
     }
    ],
    "tags_struct": {
@@ -609,7 +634,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 8 ธันวาคม 2569 ตามรายงานเทคนิคของ CrowdStrike Counter Adversary Operations ที่เผยแพร่เมื่อวันที่ 7 ธันวาคม ถึงกลุ่มผู้โจมตีที่ยังไม่ทราบตัวตน ซึ่งใช้ขั้นตอนการทำงานที่ให้โมเดลภาษาขนาดใหญ่ช่วย (LLM) โจมตี 3 องค์กรระหว่างวันที่ 4–9 ตุลาคม 2569 โดยแต่ละครั้ง \"เร็วและซับซ้อนกว่าครั้งก่อน\" เป้าหมายคือบริษัทโลจิสติกส์ในสหรัฐฯ บริษัทประกันข้ามชาติ และบริษัทประกันในสหรัฐฯ อีกแห่ง ผู้โจมตีเจาะระบบ Apereo Central Authentication Service (CAS) ซึ่งเป็นโซลูชันล็อกอินครั้งเดียว (SSO) แบบโอเพนซอร์สที่องค์กรใช้กันแพร่หลาย\n\nCrowdStrike อธิบายว่าเป็นการโจมตีแบบ \"มนุษย์กำกับ เอเจนต์ลงมือ\" ผู้โจมตีปรับตัวตามสภาพแวดล้อมแบบเรียลไทม์และลงมือด้วยความเร็วของเครื่อง ถึงการบุกรุกครั้งที่สาม ซึ่งเป็นคลัสเตอร์ 3 โหนดที่มีตัวกระจายโหลด ผู้โจมตีสามารถวิเคราะห์ย้อนกลับคลาสเข้ารหัสแบบเฉพาะขององค์กรได้ในเวลาไม่ถึง 6 นาที โดยใช้เครื่องมือที่มีอยู่แล้วบนเครื่องเท่านั้น ช่องทางเข้าระบบเบื้องต้นยังไม่ได้สังเกตโดยตรง แต่หลักฐานชี้ไปที่ช่องโหว่ฉีดนิพจน์ SpEL ใน Apereo CAS ที่ถูกแก้ไขเมื่อเดือนกันยายน 2569 ซึ่งอนุญาตให้สั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน เพียงส่งส่วนหัวธีมที่จัดทำขึ้นเป็นพิเศษไปยังหน้าล็อกอินสาธารณะ และเนื่องจากช่องโหว่นี้ไม่มีรหัส CVE อาจทำให้การจัดการแพตช์ขององค์กรสับสนหรือล่าช้า ผู้ดูแลโครงการระบุว่าได้รับผลกระทบแม้ไม่ได้ปรับแต่งธีมเอง เพียงใช้ CAS ก็เสี่ยง\n\nหลังเจาะสำเร็จ ผู้โจมตีรวบรวมข้อมูลรับรองและพยายามเคลื่อนที่ในแนวขวางภายในเครือข่าย ซึ่งสอดคล้องกับพฤติกรรมของนายหน้าเข้าถึงระบบเริ่มต้น (initial access broker) ที่มักเป็นก้าวแรกก่อนการโจมตีด้วยแรนซัมแวร์ ตามหัวข้อรายงาน ผู้โจมตีขโมยความลับสำหรับการยืนยันตัวตนหลายขั้นตอน (MFA) ราว 9,000 รายการ จังหวะการทำงานมีช่วงพัก 8–21 นาทีระหว่างการทำงานเป็นช่วง ๆ แสดงว่ามีมนุษย์เข้ามาควบคุมในขั้นตอนสำคัญ และในการบุกรุกครั้งแรกยังพบคำสั่ง clear ก่อนเปลี่ยนขั้นตอน ซึ่งบ่งชี้ว่าผู้ปฏิบัติการกำลังดูเทอร์มินัลสด\n\nองค์กรที่ใช้ Apereo CAS ควรอัปเดตเป็นรุ่นที่แก้ไขเมื่อเดือนกันยายน 2569 ทันที ตรวจสอบบันทึกการเข้าถึงหน้าล็อกอินที่มีส่วนหัวผิดปกติ หมุนเวียนความลับ MFA และข้อมูลรับรองที่อาจรั่ว และตรวจหาการเคลื่อนที่ในแนวขวาง รายงานนี้ตอกย้ำแนวโน้มที่ FBI เตือนเรื่องผู้โจมตีใช้ AI ช่วยโจมตีให้เร็วขึ้น ทำให้ช่วงเวลาระหว่างการเปิดเผยช่องโหว่กับการโจมตีจริงสั้นลง",
    "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer — AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะเรื่องนี้"
    ],
@@ -656,6 +686,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
+    },
+    {
+     "name": "BleepingComputer — AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
     }
    ],
    "tags_struct": {
@@ -1063,7 +1097,24 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 7 ธันวาคม 2569 ว่า TeamViewer ผู้ให้บริการซอฟต์แวร์ควบคุมเครื่องระยะไกล ปล่อยอัปเดตความปลอดภัยสำหรับทุกแพลตฟอร์มที่รองรับ เพื่อแก้ไขช่องโหว่ชนิดต่อเนื่อง (vulnerability chain) ที่อาจให้ผู้โจมตีสั่งรันโค้ดบนอุปกรณ์ที่ได้รับผลกระทบผ่านเครือข่ายได้ ช่องโหว่หมายเลข CVE-2026-125690 ได้คะแนน CVSS 10.0 ซึ่งเป็นระดับความรุนแรงสูงสุด บริษัทเรียกร้องให้ผู้ใช้ทุกรายอัปเดตทันที\n\nTeamViewer ระบุว่าช่องโหว่ถูกรายงานผ่านโปรแกรมรางวัลค้นหาช่องโหว่โดยนักวิจัยอิสระเมื่อวันที่ 4 ธันวาคม 2569 และโฆษกกล่าวว่าทีมทำงานตลอดสุดสัปดาห์เพื่อออกอัปเดตหลังได้รับรายงานในเย็นวันศุกร์ รายละเอียดทางเทคนิคยังไม่เปิดเผย และบริษัทจะเผยแพร่ในประกาศความปลอดภัยเมื่อผู้ใช้มีเวลาอัปเดตแล้ว บริษัทย้ำว่าไม่มีหลักฐานว่าถูกโจมตีจริง และไม่มีการบ่งชี้ว่าห่วงโซ่ช่องโหว่นี้ถูกนำไปใช้ ผลิตภัณฑ์ TeamViewer DEX, Frontline และ Engage ไม่ได้รับผลกระทบ\n\nในฐานะมาตรการชั่วคราว TeamViewer เปิดการป้องกันฝั่งเซิร์ฟเวอร์ที่ทำให้ไคลเอนต์ที่ใช้รุ่นที่มีช่องโหว่รับการเชื่อมต่อเฉพาะจากคู่เชื่อมต่อที่เคยเชื่อมต่อมาก่อนเท่านั้น การเชื่อมต่อใหม่จะทำได้หลังอัปเดตแล้ว บริษัทเน้นว่ามาตรการนี้ไม่ใช่สิ่งทดแทนการอัปเดต หากอัปเดตไม่ได้ทันที ให้หยุดแอปและบริการ TeamViewer บนอุปกรณ์ที่ได้รับผลกระทบจนกว่าจะอัปเดต\n\nผู้เชี่ยวชาญจาก watchTowr ซึ่งให้ความเห็นกับ The Hacker News แนะนำให้องค์กรตรวจสอบสินค้าคงคลังว่ามีไคลเอนต์ TeamViewer ติดตั้งในระบบใดบ้าง อัปเดตเฉพาะที่มีเหตุผลใช้งานจริง และสำหรับระบบที่ไม่จำเป็นให้พิจารณาปิดกั้นเครือข่าย เช่น บล็อกการแปลงชื่อโดเมนย่อยของ TeamViewer และปิดพอร์ต 5938 ทั้งขาเข้าและขาออก เนื่องจากเครื่องมือบริหารจัดการระยะไกล (RMM) เป็นเป้าหมายมีค่าของผู้โจมตี เพราะให้สิทธิ์เข้าถึงส่วนที่มักถูกละเลยของระบบและเครือข่าย ผู้เชี่ยวชาญยังเตือนว่าเมื่อช่องโหว่วิกฤตกระทบแทบทุกเวอร์ชันบนทุกระบบปฏิบัติการ การโจมตีจริงมักเกิดขึ้นเร็ว และ watchTowr ก็ทำซ้ำช่องโหว่ได้สำเร็จแล้ว องค์กรไทยที่ใช้ TeamViewer ในการดูแลระบบระยะไกลควรอัปเดตเป็นลำดับแรก",
    "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 9 ธ.ค. 2569 (TeamViewer แจ้งเตือน)",
+     "url": "https://www.thaicert.or.th/2026/12/09/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-15/"
+    },
+    {
+     "name": "ThaiCERT 8 ธ.ค. 2569 (TeamViewer แก้ไขช่องโหว่)",
+     "url": "https://www.thaicert.or.th/2026/12/08/teamviewer-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87/"
+    },
+    {
+     "name": "TechTalkThai TeamViewer",
+     "url": "https://www.techtalkthai.com/teamviewer-critical-vulnerability-remote-code-execution-urgent-update/"
+    },
+    {
+     "name": "TechCrunch TeamViewer",
+     "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+    }
+   ],
    "actions_public": [
     "ผู้ใช้ TeamViewer ทั่วไปควรอัปเดตเป็นเวอร์ชันล่าสุดทันที และถอนการติดตั้งหากไม่ได้ใช้"
    ],
@@ -1104,6 +1155,22 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+    },
+    {
+     "name": "ThaiCERT 9 ธ.ค. 2569 (TeamViewer แจ้งเตือน)",
+     "url": "https://www.thaicert.or.th/2026/12/09/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b8%b0%e0%b8%94%e0%b8%b1-15/"
+    },
+    {
+     "name": "ThaiCERT 8 ธ.ค. 2569 (TeamViewer แก้ไขช่องโหว่)",
+     "url": "https://www.thaicert.or.th/2026/12/08/teamviewer-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88%e0%b8%a3%e0%b9%89%e0%b8%b2%e0%b8%a2%e0%b9%81%e0%b8%a3%e0%b8%87/"
+    },
+    {
+     "name": "TechTalkThai TeamViewer",
+     "url": "https://www.techtalkthai.com/teamviewer-critical-vulnerability-remote-code-execution-urgent-update/"
+    },
+    {
+     "name": "TechCrunch TeamViewer",
+     "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
     }
    ],
    "tags_struct": {

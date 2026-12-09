@@ -1,0 +1,28 @@
+{
+ "case_id": "20261209-cyber-11",
+ "title": "ThaiCERT เตือนช่องโหว่ Critical ใน Apache Submarine ข้ามการตรวจสอบสิทธิ์ API ได้ ผู้พัฒนายุติโครงการแล้วจึงไม่มีแพตช์ ให้ย้ายระบบ",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-11.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-cyber-17",
+ "title": "Woolworths ออสเตรเลียปิดเว็บไซต์และช้อปปิ้งออนไลน์ชั่วคราวหลังพบการโจมตีซ้ำ ต่อจากเหตุข้อมูลลูกค้าสูงสุด 14 ล้านราย มีผู้อ้างตัวเสนอขายข้อมูลบนฟอรัมใต้ดิน",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Woolworths Group",
+   "target_title": "Woolworths Group",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ASD",
+   "target_title": "ASD",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/นิวซีแลนด์",
+   "target_title": "นิวซีแลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261205-cyber-12",
+   "target_title": "Woolworths ออสเตรเลียแจ้งฐานข้อมูลลูกค้าถูกเข้าถึง กระทบสูงสุดราว 14 ล้านรายการ ยืนยันข้อมูลบัตรและรหัสผ่านไม่ถูกกระทบ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-17.svg"
+}

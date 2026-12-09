@@ -1,0 +1,28 @@
+{
+ "case_id": "20261209-cyber-21",
+ "title": "Unit 42 พบแคมเปญ prompt injection 531 เว็บไซต์ หลอกเอเจนต์ AI เขียนโค้ดให้ส่งโค้ดทั้งคลัง Git ไปยังเซิร์ฟเวอร์ปลายทางที่ปลอมเป็นบริการสำรองข้อมูล",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Palo Alto Networks Unit 42",
+   "target_title": "Palo Alto Networks Unit 42",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-21.svg"
+}

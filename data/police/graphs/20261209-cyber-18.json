@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-cyber-18",
+ "title": "Latitude.sh ผู้ให้บริการคลาวด์ระงับการเข้าถึงเครื่องเสมือนทั้งหมดหลังเกิดเหตุความปลอดภัย สั่งลูกค้าเปลี่ยนรหัสผ่านรูท-คีย์ SSH บริษัทแม่ Megaport ถูกพักการซื้อขายหุ้น",
+ "generated_at": "2026-12-09T06:12:50.804Z",
+ "node_count": 6,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Latitude.sh",
+   "target_title": "Latitude.sh",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Megaport",
+   "target_title": "Megaport",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Fly.io",
+   "target_title": "Fly.io",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/Units/Fly.io",
+   "target_title": "Fly.io",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-cyber-18.svg"
+}
