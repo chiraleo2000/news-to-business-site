@@ -1,0 +1,40 @@
+{
+ "case_id": "20261208-cyber-line-01",
+ "title": "ศูนย์ ACSC ภ.5 และ สภ.ช้างเผือก ช่วยหญิงสาวที่ถูกแก๊งคอลเซนเตอร์แอบอ้างตำรวจหลอกให้พักโรงแรมย่าน ต.วัดเกต เชียงใหม่ ก่อนโอนเงิน",
+ "generated_at": "2026-12-09T01:48:30.402Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.5",
+   "target_title": "ภ.5",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ศูนย์ AOC 1441",
+   "target_title": "ศูนย์ AOC 1441",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ช้างเผือก",
+   "target_title": "สภ.ช้างเผือก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ตำบลวัดเกต",
+   "target_title": "ตำบลวัดเกต",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-line-01.svg"
+}

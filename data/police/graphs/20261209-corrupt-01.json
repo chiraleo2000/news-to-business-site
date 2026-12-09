@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-corrupt-01",
+ "title": "คณะกรรมการ ป.ป.ช. มีมติเอกฉันท์แจ้งข้อกล่าวหากลุ่มแรก 33 คนในคดีทุจริตสอบแข่งขันข้าราชการและพนักงานส่วนท้องถิ่นปี 2568 รวมนายธีรุตม์ ศุภวิบูลย์ผล อดีตอธิบดีกรมส่งเสริมการปกครองท้องถิ่น ข้อหาเรียกรับสินบน",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ป.ป.ช.",
+   "target_title": "ป.ป.ช.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ปปง.",
+   "target_title": "ปปง.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการพิเศษฝ่ายคดีพิเศษ 3",
+   "target_title": "สำนักงานอัยการพิเศษฝ่ายคดีพิเศษ 3",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลแพ่ง",
+   "target_title": "ศาลแพ่ง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายธีรุตม์ ศุภวิบูลย์ผล อดีตอธิบดี สถ.",
+   "target_title": "นายธีรุตม์ ศุภวิบูลย์ผล อดีตอธิบดี สถ.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-corrupt-01.svg"
+}

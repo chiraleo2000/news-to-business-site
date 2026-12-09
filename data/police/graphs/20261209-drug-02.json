@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-drug-02",
+ "title": "ชุดสืบสวน สภ.เมืองนครพนม ซุ่มริมถนนสวรรค์ชายโขง ต.ท่าค้อ จับผู้ต้องหา 4 รายขณะขนกระสอบจากเรือที่ข้ามมาจากฝั่งเพื่อนบ้าน พบยาไอซ์ 18 กระสอบ 360 กิโลกรัม และคนขับรถดูต้นทางแต่งกายคล้ายทหารอ้างยศพันเอก",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองนครพนม",
+   "target_title": "สภ.เมืองนครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นครพนม",
+   "target_title": "ภ.จว.นครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนสวรรค์ชายโขง ต.ท่าค้อ อ.เมือง จ.นครพนม",
+   "target_title": "ถนนสวรรค์ชายโขง ต.ท่าค้อ อ.เมือง จ.นครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ภ.จว.นครพนม",
+   "target_title": "ผบก.ภ.จว.นครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้ว่าราชการจังหวัดนครพนม",
+   "target_title": "ผู้ว่าราชการจังหวัดนครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-drug-02.svg"
+}

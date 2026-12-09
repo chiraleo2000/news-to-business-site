@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-tourist-01",
+ "title": "กก.สืบสวน บก.ตม.1 จับชายสัญชาติเกาหลีใต้อายุ 47 ปีตามหมายจับของเกาหลีใต้ที่โรงแรมย่านสีลม พบยาอี เคตามีน และเอโทมิเดตในห้องพัก แจ้งข้อหาครอบครองยาเสพติดและเพิกถอนการอยู่ในราชอาณาจักร",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ตม.1",
+   "target_title": "บก.ตม.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.บางรัก",
+   "target_title": "สน.บางรัก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ย่านสีลม เขตบางรัก กรุงเทพมหานคร",
+   "target_title": "ย่านสีลม เขตบางรัก กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-tourist-01.svg"
+}

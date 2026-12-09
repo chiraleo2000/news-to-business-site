@@ -1,0 +1,40 @@
+{
+ "case_id": "20261209-drug-03",
+ "title": "กองกำลังผาเมือง ปะทะกลุ่มขนยาเสพติด 10–15 คนราว 5 นาทีที่ช่องทางธรรมชาติบ้านปางต้นฆ้อง ต.มะลิกา อ.แม่อาย จ.เชียงใหม่ พบเป้ 13 กระสอบบรรจุยาบ้า 1.9 ล้านเม็ด ส่งของกลางให้ สภ.แม่อาย",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กองกำลังผาเมือง",
+   "target_title": "กองกำลังผาเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.แม่อาย",
+   "target_title": "สภ.แม่อาย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บ้านปางต้นฆ้อง ต.มะลิกา อ.แม่อาย จ.เชียงใหม่",
+   "target_title": "บ้านปางต้นฆ้อง ต.มะลิกา อ.แม่อาย จ.เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้บัญชาการกองกำลังผาเมือง",
+   "target_title": "ผู้บัญชาการกองกำลังผาเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-drug-03.svg"
+}

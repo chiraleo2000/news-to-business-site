@@ -1,0 +1,46 @@
+{
+ "case_id": "20261209-property-02",
+ "title": "ฝ่ายสืบสวน สน.ห้วยขวาง แกะรอยจากสลิปโอนเงินในถุงแก้วน้ำ จับหญิงอายุ 22 ปีที่ห้องเช่าใน อ.บางพลี จ.สมุทรปราการ ข้อหาลักสร้อยข้อมือทองคำ 5 บาท มูลค่า 320,000 บาท จากร้านทองย่านตลาดห้วยขวาง",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.ห้วยขวาง",
+   "target_title": "สน.ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.น.1",
+   "target_title": "บก.น.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ตลาดห้วยขวาง ถ.ประชาสงเคราะห์ เขตดินแดง กรุงเทพมหานคร",
+   "target_title": "ตลาดห้วยขวาง ถ.ประชาสงเคราะห์ เขตดินแดง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ราชาเทวะ อ.บางพลี จ.สมุทรปราการ",
+   "target_title": "ต.ราชาเทวะ อ.บางพลี จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-property-02.svg"
+}

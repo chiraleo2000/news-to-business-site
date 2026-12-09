@@ -1,0 +1,40 @@
+{
+ "case_id": "20261209-drug-04",
+ "title": "ชุดปฏิบัติการข่าว ร้อย ตชด.115 ร่วมชุดสืบสวน สภ.โป่งน้ำร้อน จับชายขี่รถจักรยานยนต์ใน อ.โป่งน้ำร้อน จ.จันทบุรี พบไอซ์ 1.020 กิโลกรัมในถุงชาจีน และยาบ้า 1,011 เม็ดในกระเป๋าคาดเอว",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ร้อย ตชด.115",
+   "target_title": "ร้อย ตชด.115",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.โป่งน้ำร้อน",
+   "target_title": "สภ.โป่งน้ำร้อน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.โป่งน้ำร้อน จ.จันทบุรี",
+   "target_title": "อ.โป่งน้ำร้อน จ.จันทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.ตชด.ที่ 11",
+   "target_title": "ผกก.ตชด.ที่ 11",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-drug-04.svg"
+}

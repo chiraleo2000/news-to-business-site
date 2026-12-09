@@ -1,0 +1,40 @@
+{
+ "case_id": "20261209-drug-01",
+ "title": "ชุดสืบสวน สภ.แม่สาย จับพ่ออายุ 60 ปีและลูกชายอายุ 17 ปีขณะยกกล่องพัสดุ 4 กล่องเข้าจุดรับส่งของบริษัทขนส่งเอกชนใน ต.แม่สาย จ.เชียงราย พบยาบ้ากว่า 400,000 เม็ดซุกในกล่องแบตเตอรี่เปล่า",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.แม่สาย",
+   "target_title": "สภ.แม่สาย",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.เชียงราย",
+   "target_title": "ภ.จว.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.แม่สาย อ.แม่สาย จ.เชียงราย",
+   "target_title": "ต.แม่สาย อ.แม่สาย จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ภ.จว.เชียงราย",
+   "target_title": "ผบก.ภ.จว.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-drug-01.svg"
+}

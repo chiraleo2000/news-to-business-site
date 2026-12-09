@@ -1,0 +1,46 @@
+{
+ "case_id": "20261208-cyber-line-03",
+ "title": "ตม.จว.หนองคายจับหญิงอายุ 53 ปีตามหมายจับศาลจังหวัดพัทลุง ก่อนออกไป สปป.ลาว คดีบัญชีบริษัทรับโอนเงินผู้เสียหายที่หลงเชื่อโปรโมชันเครื่องปรับอากาศ",
+ "generated_at": "2026-12-09T01:52:11.599Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.4",
+   "target_title": "บก.ตม.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.หนองคาย",
+   "target_title": "ตม.จว.หนองคาย",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทลุง",
+   "target_title": "สภ.เมืองพัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดพัทลุง",
+   "target_title": "ศาลจังหวัดพัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.มีชัย อ.เมืองหนองคาย จ.หนองคาย",
+   "target_title": "ต.มีชัย อ.เมืองหนองคาย จ.หนองคาย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-cyber-line-03.svg"
+}

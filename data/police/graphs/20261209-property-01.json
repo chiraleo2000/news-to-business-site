@@ -1,0 +1,40 @@
+{
+ "case_id": "20261209-property-01",
+ "title": "ฝ่ายสืบสวน สน.บางเขน ไล่กล้องวงจรปิดตามจับชายอายุ 34 ปีพร้อมรถกระบะสีขาวที่ถอดป้ายทะเบียนริมถนนธัญบุรี อ.คลองหลวง จ.ปทุมธานี ข้อหาตระเวนลักป้ายไฟร้านขนมปังและต้นไม้หน้าร้านในย่านเทพรักษ์–หทัยราษฎร์",
+ "generated_at": "2026-12-09T01:19:31.337Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.บางเขน",
+   "target_title": "สน.บางเขน",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.น.2",
+   "target_title": "บก.น.2",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนเทพรักษ์ แขวงคลองถนน เขตสายไหม กรุงเทพมหานคร",
+   "target_title": "ถนนเทพรักษ์ แขวงคลองถนน เขตสายไหม กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.คลองเจ็ด อ.คลองหลวง จ.ปทุมธานี",
+   "target_title": "ต.คลองเจ็ด อ.คลองหลวง จ.ปทุมธานี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261209-property-01.svg"
+}

@@ -1,0 +1,52 @@
+{
+ "case_id": "20261208-transnat-line-01",
+ "title": "ตม.จว.นราธิวาสสนธิกำลัง 4 หน่วย จับชาวเมียนมา 9 รายและชาวจีน 2 รายที่บ้านพัก ต.โละจูด อ.แว้ง รอขบวนการนำพาข้ามแดนไปมาเลเซีย",
+ "generated_at": "2026-12-09T01:52:11.599Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.6",
+   "target_title": "บก.ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.นราธิวาส",
+   "target_title": "ตม.จว.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.บูเก๊ะตา",
+   "target_title": "สภ.บูเก๊ะตา",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตชด.446",
+   "target_title": "ตชด.446",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปคม.",
+   "target_title": "บก.ปคม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.แว้ง จ.นราธิวาส",
+   "target_title": "อ.แว้ง จ.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261208-transnat-line-01.svg"
+}

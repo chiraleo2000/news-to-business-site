@@ -1,12 +1,30 @@
 {
- "generated_at": "2026-12-08T06:11:20.453Z",
+ "generated_at": "2026-12-09T01:51:27.404Z",
  "schema_version": 1,
  "default_range": "all",
  "days": [
   {
+   "date": "2026-12-09",
+   "status": "published",
+   "total": 19,
+   "crime_file": "2026-12-09_crime.json",
+   "downloads": [
+    {
+     "label": "PDF สรุปข่าว 2026-12-09",
+     "path": "downloads/2026-12-09_crime.pdf",
+     "kind": "pdf"
+    },
+    {
+     "label": "Infographic 2026-12-09",
+     "path": "downloads/2026-12-09_infographic.png",
+     "kind": "image"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "status": "published",
-   "total": 29,
+   "total": 33,
    "crime_file": "2026-12-08_crime.json",
    "downloads": [
     {
@@ -15,8 +33,18 @@
      "kind": "pdf"
     },
     {
+     "label": "PDF จาก LINE 2026-12-08",
+     "path": "downloads/2026-12-08_crime_line.pdf",
+     "kind": "pdf"
+    },
+    {
      "label": "Infographic 2026-12-08",
      "path": "downloads/2026-12-08_infographic.png",
+     "kind": "image"
+    },
+    {
+     "label": "Infographic LINE 2026-12-08",
+     "path": "downloads/2026-12-08_infographic_line.png",
      "kind": "image"
     },
     {
