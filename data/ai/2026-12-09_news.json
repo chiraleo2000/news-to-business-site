@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T09:50:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 8,
+    "by_topic": {
+      "ai_trends": 1,
+      "tech_trends": 3,
+      "thailand": 2,
+      "global": 2
+    },
+    "by_source_category": {
+      "thai": 4,
+      "international": 3,
+      "research": 1,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 2,
+      "medium": 4,
+      "low": 2
+    },
+    "breakthrough_count": 2
+  },
+  "top_insights": [
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "impact_summary": "AI ช่วยค้นหาและประสานแก้ช่องโหว่ระดับ RCE ได้เร็วขึ้น ผู้ดูแลระบบ Exchange และ SharePoint ต้องรีบตรวจสอบแพตช์",
+      "urgency": "high",
+      "article_id": "20261209-b2-01"
+    },
+    {
+      "title": "Congress alleges Nvidia secret China deal kept chip-linking technology outside the US, possibly aiding DeepSeek",
+      "impact_summary": "ประเด็นควบคุมการส่งออกชิปและเงื่อนไขการควบรวมกิจการอาจกระทบห่วงโซ่อุปทาน GPU และนโยบายสหรัฐ–จีนด้าน AI",
+      "urgency": "high",
+      "article_id": "20261209-b1-04"
+    },
+    {
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "impact_summary": "วิดีโอแบบเรียลไทม์ 1080p บน GPU ผู้บริโภคอาจเปิดทางให้สตรีมมิ่งเชิงโต้ตอบ เครื่องมือตัดต่อสด และเกม generative",
+      "urgency": "medium",
+      "article_id": "20261209-b3-01"
+    },
+    {
+      "title": "AiPASS 3.0 partners with NVIDIA to give away 50,000 free API keys, 10 million tokens daily for 3 months",
+      "impact_summary": "โครงการลดอุปสรรคด้านต้นทุนโทเคนสำหรับนักพัฒนาและนักศึกษาไทย พร้อมคงการประมวลผลบน GPU ในประเทศ",
+      "urgency": "medium",
+      "article_id": "20261209-b1-01"
+    },
+    {
+      "title": "Satya Nadella: how smart AI is matters less than what level of AI is worth using for the job",
+      "impact_summary": "ทิศทางจากผู้บริหารระดับสูงบ่งชี้ว่าการ route งานตามความยากและวัดต้นทุนต่อผลลัพธ์กำลังเป็นมาตรฐานการใช้ AI ในองค์กร",
+      "urgency": "medium",
+      "article_id": "20261209-b1-03"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261209-b1-01",
+      "slug": "beartai-aipass-3-nvidia-50000-free-api-keys",
+      "title": "AiPASS 3.0 partners with NVIDIA to give away 50,000 free API keys, 10 million tokens daily for 3 months",
+      "title_th": "AiPASS 3.0 จับมือ NVIDIA แจก API key ฟรี 50,000 ชุด ใช้ได้ 10 ล้านโทเคนต่อวันนาน 3 เดือน",
+      "topic_group": "thailand",
+      "source_name": "Beartai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "AiPASS 3.0 ของไทยจับมือ NVIDIA เปิดเส้นทาง Developer Route แจก API key ฟรี 50,000 ชุด แต่ละชุดใช้ได้สูงสุด 10 ล้านโทเคนต่อวันนาน 3 เดือน เพื่อผลักดันคนไทยจากผู้ใช้ AI ไปสู่ผู้สร้าง AI ผู้รับสิทธิ์ต้องเรียนคอร์สออนไลน์ที่กำหนดให้จบก่อน โมเดลโอเพนเวตชั้นนำให้บริการบน GPU ของ NVIDIA ที่ตั้งอยู่ในประเทศไทย ผู้สมัครต้องเป็นคนสัญชาติไทยอายุ 15 ปีขึ้นไป เปิดลงทะเบียน 4 ม.ค. 2027 ปิดรับ 31 ม.ค. และเริ่มใช้งาน 1 ก.พ. คีย์ที่ไม่ใช้งานเกิน 14 วันจะถูกเพิกถอน โครงการยังมีแผนจัดแฮกกาธอนเดือน พ.ค. 2027 เป้าหมาย 5,000 คน เงินรางวัลรวม 180,000 บาท ช่วยลดต้นทุนการทดลองสร้างแอปบนโมเดลชั้นนำให้นักพัฒนาไทย พร้อมคงการประมวลผลข้อมูลไว้ในประเทศ",
+      "source_url": "https://www.beartai.com/read/1513759/",
+      "tech_impact": "โครงการลดอุปสรรคด้านต้นทุนโทเคนสำหรับนักพัฒนาและนักศึกษาไทย พร้อมคงการประมวลผลบน GPU ในประเทศ",
+      "tags": [
+        "aipass",
+        "nvidia",
+        "thailand",
+        "free-api",
+        "developer-program"
+      ],
+      "published_at": "2026-12-08T12:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "developer-ecosystem",
+        "education",
+        "infrastructure"
+      ],
+      "actions_developer": [
+        "เตรียมตัวสมัครช่วง 4–31 ม.ค. และเรียนคอร์สบังคับให้จบก่อนรับคีย์",
+        "ออกแบบแอปทดลองให้ใช้โทเคนสม่ำเสมอ เพราะคีย์ที่ไม่ใช้เกิน 14 วันถูกเพิกถอน"
+      ],
+      "actions_business": [
+        "ส่งทีมนักพัฒนาอายุ 15 ปีขึ้นไปเข้าร่วมเพื่อทดลอง PoC โดยไม่มีต้นทุนโทเคน",
+        "พิจารณาจัดทีมแข่งแฮกกาธอน พ.ค. 2027 เพื่อสรรหาบุคลากร"
+      ],
+      "entities": {
+        "organizations": [
+          "AiPASS",
+          "NVIDIA"
+        ],
+        "people": [],
+        "products": [
+          "AiPASS 3.0",
+          "Developer Route"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b1-02",
+      "slug": "techsauce-openai-thailand-chatgpt-usage-2026",
+      "title": "OpenAI reveals what Thais did with ChatGPT in 2026",
+      "title_th": "OpenAI เผยรายงาน 2026 in ChatGPT ผู้ใช้รายสัปดาห์ในไทยโต 40% ติดท็อป 20 ของโลก",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "OpenAI เปิดรายงาน 2026 in ChatGPT ฉบับแรกของภูมิภาคเอเชียแปซิฟิก วิเคราะห์ข้อมูลการใช้งานแบบไม่ระบุตัวตนจาก 7 ประเทศ ได้แก่ ไทย สิงคโปร์ อินโดนีเซีย ออสเตรเลีย เกาหลีใต้ ญี่ปุ่น และอินเดีย พบว่าผู้ใช้รายสัปดาห์ในไทยเพิ่มขึ้นกว่า 40% เมื่อเทียบรายปี และอยู่ในกลุ่มท็อป 20 ของโลก Sandhya Devanathan ผู้จัดการทั่วไปประจำเอเชียตะวันออกเฉียงใต้และออสเตรเลียของ OpenAI เป็นผู้ให้ความเห็น ข้อมูลน่าสนใจคือคำถามดูดวงและไพ่ทาโรต์กว่าสามในสี่ขอคำทำนายส่วนบุคคล คำถามเรื่อง HYROX ราว 1 ใน 5 ขอคำแนะนำการฝึก ฟุตบอลเป็นกีฬาที่พูดถึงมากสุด สูตรไข่ต้มถูกขอมากที่สุด การแปลอังกฤษ–ไทยใช้บ่อย การใช้เสียงเพิ่ม 2.5 เท่า และเกือบครึ่งของคำถามเกี่ยวกับสงกรานต์เป็นการเขียนคำอวยพรหรือสร้างภาพเทศกาล สะท้อนการใช้ AI ในชีวิตประจำวันของคนไทย",
+      "source_url": "https://techsauce.co/news/openai-thailand-chatgpt-usage-insights-2026",
+      "tech_impact": "ข้อมูลพฤติกรรมผู้ใช้ไทยเป็นสัญญาณตลาด AI ผู้บริโภคที่โตเร็ว โดยเฉพาะการใช้งานด้วยเสียงและภาษาไทย",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "thailand",
+        "usage-report",
+        "apac"
+      ],
+      "published_at": "2026-12-08T09:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "consumer-ai",
+        "market-data"
+      ],
+      "actions_developer": [
+        "พิจารณาเพิ่มอินเทอร์เฟซเสียงและการแปลอังกฤษ–ไทยในผลิตภัณฑ์",
+        "ทดสอบฟีเจอร์ตามเทศกาลไทยเพื่อดึงการใช้งานตามฤดูกาล"
+      ],
+      "actions_business": [
+        "ใช้ข้อมูลหัวข้อยอดนิยมออกแบบแคมเปญและคอนเทนต์ที่ตรงพฤติกรรมผู้ใช้ไทย",
+        "ประเมินโอกาสบริการด้านไลฟ์สไตล์ที่ผู้ใช้ถามมาก เช่น การฝึกกีฬาและสูตรอาหาร"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI"
+        ],
+        "people": [
+          "Sandhya Devanathan"
+        ],
+        "products": [
+          "ChatGPT"
+        ],
+        "places": [
+          "Thailand",
+          "Singapore",
+          "Indonesia",
+          "Australia",
+          "South Korea",
+          "Japan",
+          "India"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b1-03",
+      "slug": "techsauce-nadella-two-frontiers-of-intelligence-cost-to-outcome",
+      "title": "Satya Nadella: how smart AI is matters less than what level of AI is worth using for the job",
+      "title_th": "Satya Nadella ชี้ศึก AI ถัดไปคือต้นทุนต่อผลลัพธ์ ไม่ใช่แค่ความฉลาดของโมเดล",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Satya Nadella ซีอีโอ Microsoft โพสต์บน X ในหัวข้อ The Two Frontiers of Intelligence ว่าการแข่งขัน AI ช่วงถัดไปคือต้นทุนต่อผลลัพธ์ หรือการเลือกระดับความฉลาดให้เหมาะกับมูลค่าของงานแต่ละชิ้น พรมแดนแรกคือการสร้างโมเดลที่ฉลาดขึ้น พรมแดนที่สองคือทำให้ความฉลาดนั้นคุ้มค่าทางเศรษฐกิจ เขาอ้างเศรษฐศาสตร์สารสนเทศของ George Stigler ปี 1961 และ Jevons Paradox พร้อมตัวอย่าง GitHub Copilot Fusion ที่ได้อันดับหนึ่งบน Coding Agent Index ของ Artificial Analysis ด้วยต้นทุนราวหนึ่งในสามของ Claude Code ที่ใช้ Claude Opus 5.5 และระบบ trade-claims ของ Unilever ที่ใช้โมเดลโอเพนเวตปรับแต่งแล้วได้ผลใกล้โมเดลชั้นนำในต้นทุนเศษเสี้ยว ห้าขั้นตอนคือเริ่มจากผลลัพธ์และเก็บ trace เขียน eval ผูกกับผลธุรกิจ จับคู่ความฉลาดกับงาน แบ่งงานตามความยาก และปรับปรุงวนต่อเนื่อง",
+      "source_url": "https://techsauce.co/news/satya-nadella-ai-cost-to-outcome-frontier-economics-of-intelligence",
+      "tech_impact": "ทิศทางจากผู้บริหารระดับสูงบ่งชี้ว่าการ route งานตามความยากและวัดต้นทุนต่อผลลัพธ์กำลังเป็นมาตรฐานการใช้ AI ในองค์กร",
+      "tags": [
+        "nadella",
+        "microsoft",
+        "ai-economics",
+        "cost-to-outcome",
+        "github-copilot"
+      ],
+      "published_at": "2026-12-08T10:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "enterprise-ai",
+        "economics",
+        "agents"
+      ],
+      "actions_developer": [
+        "สร้าง eval ที่ผูกกับผลลัพธ์ทางธุรกิจและเก็บ trace ของงานจริง",
+        "ทำระบบ routing ส่งงานง่ายไปโมเดลเล็ก และงานยากไปโมเดลใหญ่"
+      ],
+      "actions_business": [
+        "วัดต้นทุนต่อผลลัพธ์แทนการเลือกโมเดลที่ฉลาดที่สุดเสมอ",
+        "ทดลองโมเดลโอเพนเวตปรับแต่งสำหรับงานที่ทำซ้ำปริมาณมาก"
+      ],
+      "entities": {
+        "organizations": [
+          "Microsoft",
+          "GitHub",
+          "Unilever",
+          "Artificial Analysis",
+          "Anthropic"
+        ],
+        "people": [
+          "Satya Nadella",
+          "George Stigler"
+        ],
+        "products": [
+          "GitHub Copilot Fusion",
+          "Claude Code",
+          "Claude Opus 5.5",
+          "Coding Agent Index"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b1-04",
+      "slug": "techsauce-nvidia-mellanox-china-deal-deepseek",
+      "title": "Congress alleges Nvidia secret China deal kept chip-linking technology outside the US, possibly aiding DeepSeek",
+      "title_th": "สภาคองเกรสตั้งข้อสงสัยดีลลับ Nvidia–จีน เก็บเทคโนโลยีเชื่อมชิปไว้นอกสหรัฐ อาจหนุน DeepSeek",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "high",
+      "content": "Tim Teter ที่ปรึกษากฎหมายสูงสุดของ Nvidia แจ้งคณะกรรมาธิการสภาสหรัฐว่า Nvidia ตกลงเก็บเทคโนโลยีหลักของ Mellanox ไว้นอกสหรัฐ เป็นเงื่อนไขที่จีนอนุมัติดีลซื้อ Mellanox มูลค่าราว 6.9 พันล้านดอลลาร์ เมื่อเดือน เม.ย. 2020 โดยหน่วยงานกำกับตลาด SAMR กำหนด 7 เงื่อนไข และ 2 ข้อไม่เคยเปิดเผย ในการไต่สวนของคณะกรรมาธิการธนาคารวุฒิสภา Jim Banks ซักถาม Jensen Huang ซึ่งตอบว่าเป็นข้อตกลงที่ไม่เปิดเผย ไม่ใช่ข้อตกลงลับ บทความระบุว่า DeepSeek ใช้ชิป H800 ที่ถูกลดสเปกคู่กับการ์ด Mellanox InfiniBand ฝึก DeepSeek V3 ด้วยงบราว 5.6 ล้านดอลลาร์ ไม่รวมงานวิจัยก่อนหน้า ยังไม่มีหลักฐานการได้ชิปมาอย่างผิดกฎหมาย SAMR เปิดสอบสวนเดือน ธ.ค. 2024 และสรุปเบื้องต้นเดือน ก.ย. 2025 ว่า Nvidia ละเมิดกฎหมายแข่งขันและเงื่อนไขปี 2020 แต่ยังไม่ประกาศบทลงโทษ",
+      "source_url": "https://techsauce.co/news/nvidia-mellanox-secret-china-deal-deepseek-infiniband-h800",
+      "tech_impact": "ประเด็นควบคุมการส่งออกชิปและเงื่อนไขการควบรวมกิจการอาจกระทบห่วงโซ่อุปทาน GPU และนโยบายสหรัฐ–จีนด้าน AI",
+      "tags": [
+        "nvidia",
+        "china",
+        "deepseek",
+        "export-controls",
+        "mellanox"
+      ],
+      "published_at": "2026-12-08T11:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "policy",
+        "semiconductors",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "ตรวจสอบความเสี่ยงการพึ่งพาฮาร์ดแวร์ Nvidia และ InfiniBand ในแผนโครงสร้างพื้นฐาน",
+        "ติดตามประกาศกฎการส่งออกชิปที่อาจกระทบการจัดหา GPU"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงด้านกฎระเบียบสหรัฐ–จีนต่อซัพพลายเออร์ชิปและคลาวด์",
+        "เตรียมแผนสำรองด้านการจัดหาอุปกรณ์เครือข่ายและ GPU"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "Mellanox",
+          "SAMR",
+          "DeepSeek",
+          "US House committees",
+          "US Senate Banking Committee"
+        ],
+        "people": [
+          "Tim Teter",
+          "Jensen Huang",
+          "Jim Banks"
+        ],
+        "products": [
+          "H800",
+          "InfiniBand",
+          "DeepSeek V3"
+        ],
+        "places": [
+          "United States",
+          "China"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b2-01",
+      "slug": "openai-scaling-coordinated-response-critical-vulnerabilities",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "title_th": "OpenAI ใช้ Codex และโมเดล Daybreak ช่วยหาและประสานแก้ช่องโหว่ NemesIIS ใน Exchange และ SharePoint",
+      "topic_group": "tech-trends",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "OpenAI อธิบายการใช้ Codex และโมเดล Daybreak ช่วยค้นหาและประสานการแก้ช่องโหว่ในซอฟต์แวร์ที่ใช้กันแพร่หลาย Adam Kues จากทีมวิจัยของ Searchlight Cyber พบช่องโหว่ร้ายแรงชื่อ NemesIIS ซึ่งเป็นห่วงโซ่ข้อบกพร่องเชิงตรรกะใน .NET บน Windows ที่กระทบซอฟต์แวร์ร่วมของ Microsoft Exchange Server และ SharePoint Server OpenAI วิเคราะห์ไบนารีของทั้งสองผลิตภัณฑ์และยืนยันผลในห้องทดลอง บน Exchange ผู้โจมตีรันโค้ดได้โดยไม่ต้องล็อกอิน (unauthenticated RCE) ส่วน SharePoint ต้องมีบัญชีที่เพิ่มหรือแก้ไขเนื้อหาไซต์ได้ Searchlight Cyber และ OpenAI รายงาน Microsoft และแจ้ง CISA ร่วมกัน Microsoft ออกแพตช์ ขณะที่ OpenAI ออกแบบมาตรการป้องกันชั่วคราว อีกกรณีคือนักวิจัยจาก Calif ใช้โมเดลของ OpenAI พบช่องโหว่ PHP ระดับวิกฤต OpenAI ขยายการเข้าถึง Daybreak ให้นักวิจัยที่ผ่านการตรวจสอบ บริษัทความปลอดภัย และผู้ดูแลโอเพนซอร์ส ผ่านโครงการ Patch the Planet",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai/",
+      "tech_impact": "AI ช่วยค้นหาและประสานแก้ช่องโหว่ระดับ RCE ได้เร็วขึ้น ผู้ดูแลระบบ Exchange และ SharePoint ต้องรีบตรวจสอบแพตช์",
+      "tags": [
+        "openai",
+        "codex",
+        "daybreak",
+        "vulnerability",
+        "exchange"
+      ],
+      "published_at": "2026-12-08T10:00:00+07:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "security",
+        "agents",
+        "devtools"
+      ],
+      "actions_developer": [
+        "ติดตั้งแพตช์ Microsoft สำหรับ Exchange และ SharePoint ที่เกี่ยวข้องกับ NemesIIS ทันที",
+        "นำเครื่องมือสแกนช่องโหว่ด้วย AI เข้ากระบวนการรีวิวความปลอดภัยของโอเพนซอร์สที่ใช้"
+      ],
+      "actions_business": [
+        "ตรวจสอบสินทรัพย์ Exchange/SharePoint แบบ on-premises และความเสี่ยงต่อการถูกโจมตี",
+        "ประเมินการเข้าร่วมโครงการ Patch the Planet หรือบริการสแกนช่องโหว่ด้วย AI"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Searchlight Cyber",
+          "Microsoft",
+          "CISA",
+          "Calif",
+          "Wiz",
+          "Cloudflare"
+        ],
+        "people": [
+          "Adam Kues"
+        ],
+        "products": [
+          "Codex",
+          "Daybreak",
+          "NemesIIS",
+          "Exchange Server",
+          "SharePoint Server",
+          "PHP",
+          ".NET"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b2-02",
+      "slug": "openai-millennium-expands-access",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "title_th": "Millennium ขยายการเข้าถึงโมเดลและความเชี่ยวชาญของ OpenAI ด้วยข้อตกลงหลายปี",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "OpenAI ประกาศข้อตกลงหลายปีที่ลึกซึ้งขึ้นกับ Millennium บริษัทลงทุนทางเลือกระดับโลก โดยขยายสิทธิ์เข้าถึง ChatGPT, Codex และความเชี่ยวชาญของ OpenAI ประกาศระบุว่าสถาบันการเงิน ธนาคาร และเฮดจ์ฟันด์ใช้โมเดลของ OpenAI เพิ่มขึ้น รวมถึง GPT-6 Astra และ GPT-6.2 Sol Millennium เป็นผู้ใช้กลุ่มแรก ๆ โดยทีมลงทุน เทคโนโลยี และปฏิบัติการใช้โมเดลเพื่อวิจัย วิเคราะห์ และงานซับซ้อนอื่น ๆ บริษัทมีแผนให้พนักงานเข้าถึงเครื่องมือ AI เชิงพาณิชย์ชั้นนำต่อไป ภายใต้ข้อตกลงใหม่วิศวกร Applied AI ของ OpenAI จะทำงานร่วมกับผู้นำด้านเทคโนโลยีและธุรกิจของ Millennium เพื่อหาจุดที่ผลิตภัณฑ์และโมเดลสร้างผลกระทบได้มากขึ้น หน้าประกาศยังระบุพันธมิตรภาคการเงินอื่นของ OpenAI เช่น JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore และ Customers Bank โดยไม่เปิดเผยมูลค่าข้อตกลง",
+      "source_url": "https://openai.com/index/millennium-expands-openai-access/",
+      "tech_impact": "สะท้อนการขยายตัวของ OpenAI ในภาคการเงินระดับสถาบัน แต่ไม่เปิดเผยมูลค่าดีล",
+      "tags": [
+        "openai",
+        "millennium",
+        "finance",
+        "enterprise",
+        "partnership"
+      ],
+      "published_at": "2026-12-08T08:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "finance",
+        "enterprise-ai"
+      ],
+      "actions_developer": [
+        "ศึกษาแนวทาง Codex และ ChatGPT ในงานวิเคราะห์การเงินเพื่อเทียบกับเครื่องมือภายใน",
+        "ออกแบบการควบคุมข้อมูลและการตรวจสอบสำหรับ workflow การเงินที่ใช้ LLM"
+      ],
+      "actions_business": [
+        "เปรียบเทียบข้อเสนอพันธมิตรองค์กรของผู้ให้บริการโมเดลสำหรับภาคการเงิน",
+        "ประเมินโมเดลหลายราย เพื่อลดการผูกขาดกับผู้ให้บริการเดียว"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Millennium",
+          "JPMorgan Chase",
+          "Synchrony Bank",
+          "Morgan Stanley",
+          "Evercore",
+          "Customers Bank"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Codex",
+          "GPT-6 Astra",
+          "GPT-6.2 Sol"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b2-03",
+      "slug": "huggingface-post-quantum-ssh-on-the-hub",
+      "title": "Post-quantum SSH on the Hub",
+      "title_th": "Hugging Face เตรียมหมุนเวียน SSH host key พร้อมคีย์ post-quantum วันที่ 9 ธ.ค.",
+      "topic_group": "tech-trends",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Adrien (XciD) จาก Hugging Face ประกาศว่าวันที่ 9 ธ.ค. 2026 เวลา 09:00 UTC จะหมุนเวียน SSH host key ของ hf.co (Git over SSH), ssh.hf.space (Spaces) และ ssh.hf.jobs (Jobs) โดยชุดใหม่มีคีย์ post-quantum รวมอยู่ด้วย การแลกเปลี่ยนคีย์แบบไฮบริด mlkem768x25519-sha256 เปิดใช้ตั้งแต่ 3 ธ.ค. และผู้ใช้เพิ่มคีย์ ssh-mldsa44-ed25519 เข้าบัญชีได้ตั้งแต่ 7 ธ.ค. เซิร์ฟเวอร์จะปฏิเสธลายเซ็น RSA แบบ SHA-1 และเลิกรับคีย์ DSA ส่วนคีย์ Ed25519, ECDSA และ RSA ยังใช้ได้ ผู้ใช้ต้องแทนที่รายการใน known_hosts ตามลายนิ้วมือใหม่ที่ประกาศ โพสต์อ้างถึงแถลงการณ์ร่วม Anthropic–OpenAI วันที่ 5 ธ.ค. เรื่องจุดอ่อนของการเข้ารหัสอินเทอร์เน็ตปัจจุบัน และระบุว่าทั้งสองบริษัทตั้งเป้าย้ายระบบภายในครึ่งแรกของปี 2027 โทเคนและ HTTPS ไม่ได้รับผลกระทบ คีย์ผู้ใช้แบบ post-quantum เป็นตัวเลือก",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "tech_impact": "ผู้ใช้ Git/SSH ของ Hugging Face ต้องอัปเดต known_hosts ทันทีหลังการหมุนเวียนคีย์ ไม่เช่นนั้นเชื่อมต่อไม่ได้",
+      "tags": [
+        "huggingface",
+        "post-quantum",
+        "ssh",
+        "security",
+        "mlkem"
+      ],
+      "published_at": "2026-12-08T14:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "security",
+        "post-quantum",
+        "devtools"
+      ],
+      "actions_developer": [
+        "อัปเดต known_hosts ด้วยลายนิ้วมือใหม่ของ hf.co ก่อนหรือทันทีหลัง 09:00 UTC วันที่ 9 ธ.ค.",
+        "ย้ายจากคีย์ DSA และลายเซ็น SHA-1 RSA ไปใช้ Ed25519 หรือเพิ่มคีย์ ssh-mldsa44-ed25519"
+      ],
+      "actions_business": [
+        "ตรวจ CI/CD ที่ดึงโมเดลหรือ Spaces ผ่าน SSH ว่าจะไม่หยุดทำงานหลังเปลี่ยนคีย์",
+        "จัดทำแผนย้ายสู่ post-quantum cryptography ตามไทม์ไลน์ครึ่งแรกปี 2027"
+      ],
+      "entities": {
+        "organizations": [
+          "Hugging Face",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "people": [
+          "Adrien (XciD)"
+        ],
+        "products": [
+          "hf.co",
+          "Spaces",
+          "Jobs",
+          "mlkem768x25519-sha256",
+          "ssh-mldsa44-ed25519"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261209-b3-01",
+      "slug": "hf-papers-vidu-s3-real-time-video-models",
+      "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+      "title_th": "Vidu S3 ชุดโมเดลวิดีโอเรียลไทม์ 1080p สำหรับโต้ตอบ ตัดต่อ และสร้างเกมจากโค้ด",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Papers",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "งานวิจัย Vidu S3 จากทีมที่ระบุสังกัด Tsinghua University นำเสนอชุดโมเดลสามตัวบนสถาปัตยกรรม mixture-of-experts สำหรับการโต้ตอบกับตัวละคร การตัดต่อวิดีโอ และเกมที่ขับเคลื่อนด้วยโค้ด ทั้งหมดสร้างวิดีโอ 1080p แบบเรียลไทม์บน GPU ระดับผู้บริโภค Vidu S3-Avatar สร้างวิดีโอตัวละครจากเสียง ข้อความ และภาพอ้างอิง และผู้ใช้สั่งการตัวละครระหว่างสตรีมได้ Vidu S3-Editing ปรับวิดีโอขาเข้า เช่น เปลี่ยนเสื้อผ้า ถ่ายทอดสไตล์ แทนที่พื้นหลังหรือวัตถุ และใส่เอฟเฟกต์ ส่วน Vidu S3-Game แปลงคำอธิบายเกมเป็นโลกที่เล่นได้ โดยเอเจนต์เขียนโค้ดเกมและโมเดลวิดีโอสตรีมภาพเล่นตามสไตล์ที่เลือก ทั้งสามรองรับภาพซ้ายขวาซิงก์สำหรับการโต้ตอบเชิงพื้นที่ ผู้เขียนระบุว่าจะปล่อยน้ำหนักบน Hugging Face และโค้ดบน GitHub ตั้งแต่ 7 ธ.ค. 2026 บทความขึ้นเป็นเปเปอร์ของ Hugging Face วันที่ 8 ธ.ค. ด้วยคะแนนโหวต 286",
+      "source_url": "https://huggingface.co/papers/2612.05429",
+      "tech_impact": "วิดีโอแบบเรียลไทม์ 1080p บน GPU ผู้บริโภคอาจเปิดทางให้สตรีมมิ่งเชิงโต้ตอบ เครื่องมือตัดต่อสด และเกม generative",
+      "tags": [
+        "vidu",
+        "video-generation",
+        "real-time",
+        "moe",
+        "tsinghua"
+      ],
+      "published_at": "2026-12-08T09:00:00+07:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "video-generation",
+        "real-time",
+        "gaming",
+        "mixture-of-experts"
+      ],
+      "actions_developer": [
+        "ตรวจสอบการปล่อยน้ำหนักบน Hugging Face และโค้ดบน GitHub แล้วทดสอบบน GPU ผู้บริโภค",
+        "ทดลองแยกบทบาทเอเจนต์เขียนโค้ดเกมกับโมเดลเรนเดอร์วิดีโอในสถาปัตยกรรมของตนเอง"
+      ],
+      "actions_business": [
+        "ประเมินโอกาสด้านสตรีมมิ่งเชิงโต้ตอบและอวตารสดสำหรับแบรนด์",
+        "ติดตามใบอนุญาตของน้ำหนักโมเดลก่อนนำไปใช้เชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "Tsinghua University",
+          "Hugging Face"
+        ],
+        "people": [
+          "Jintao Zhang"
+        ],
+        "products": [
+          "Vidu S3",
+          "Vidu S3-Avatar",
+          "Vidu S3-Editing",
+          "Vidu S3-Game"
+        ],
+        "places": [
+          "China"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
