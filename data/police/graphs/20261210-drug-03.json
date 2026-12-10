@@ -1,0 +1,58 @@
+{
+ "case_id": "20261210-drug-03",
+ "title": "สำนักงาน ป.ป.ส. ประสาน บก.สส.สตม. ติดตามชายสัญชาติจีนอายุ 47 ปีตามหมายจับของจีนที่บ้านพักใน ต.นาจอมเทียน อ.สัตหีบ จ.ชลบุรี ถูกกล่าวหาเป็นหัวหน้าเครือข่ายค้ายาเสพติดในจีนที่มีรายได้เกือบ 10 ล้านหยวน สตม. เพิกถอนการอนุญาตให้อยู่",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.สตม.",
+   "target_title": "บก.สส.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ป.ป.ส.",
+   "target_title": "ป.ป.ส.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.นาจอมเทียน อ.สัตหีบ จ.ชลบุรี",
+   "target_title": "ต.นาจอมเทียน อ.สัตหีบ จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/เลขาธิการ ป.ป.ส.",
+   "target_title": "เลขาธิการ ป.ป.ส.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/สัตหีบ",
+   "target_title": "สัตหีบ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-drug-03.svg"
+}

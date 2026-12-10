@@ -1,0 +1,46 @@
+{
+ "case_id": "20261210-gamble-01",
+ "title": "ศูนย์ไซเบอร์สืบภาค 2 กก.สืบสวน 3 บก.สส.ภ.2 สนธิกำลัง ตชด. ค้น 3 จุดใน อ.อรัญประเทศ จ.สระแก้ว จับผู้ต้องหา 4 รายเครือข่ายบัญชีม้าที่ใช้ระบบ Payment Gateway รับ-ส่งเงินให้สแกมเมอร์และเว็บพนันออนไลน์ตามแนวชายแดน",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.2",
+   "target_title": "บก.สส.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตชด.",
+   "target_title": "ตชด.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.อรัญประเทศ",
+   "target_title": "สภ.อรัญประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.อรัญประเทศ จ.สระแก้ว",
+   "target_title": "อ.อรัญประเทศ จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.สส.ภ.2",
+   "target_title": "ผบก.สส.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-gamble-01.svg"
+}

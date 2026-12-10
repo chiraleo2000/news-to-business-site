@@ -1,0 +1,46 @@
+{
+ "case_id": "20261210-econ-04",
+ "title": "ศาลอุทธรณ์ภาค 4 ลดโทษอดีตผู้จัดการสหกรณ์ออมทรัพย์ครูขอนแก่นและอดีต สส.ขอนแก่น คดียักยอกและปลอมเอกสาร เหลือจำคุก 5 ปี 57 เดือนไม่รอลงอาญา ศาลฎีกาไม่ให้ประกันตัวเพราะเกรงหลบหนี กรมราชทัณฑ์รับตัวเข้าควบคุม",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอุทธรณ์ภาค 4",
+   "target_title": "ศาลอุทธรณ์ภาค 4",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลฎีกา",
+   "target_title": "ศาลฎีกา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการจังหวัดขอนแก่น",
+   "target_title": "สำนักงานอัยการจังหวัดขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/กรมราชทัณฑ์",
+   "target_title": "กรมราชทัณฑ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ศาลจังหวัดขอนแก่น จ.ขอนแก่น",
+   "target_title": "ศาลจังหวัดขอนแก่น จ.ขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-econ-04.svg"
+}

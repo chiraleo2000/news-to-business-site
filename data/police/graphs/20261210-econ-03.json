@@ -1,0 +1,82 @@
+{
+ "case_id": "20261210-econ-03",
+ "title": "กก.สส.1 บก.สส.ภ.1 จับผู้ต้องหา 3 รายตามหมายจับศาลจังหวัดนนทบุรี คดีแก๊ง \"ลอตเตอรี่ทิพย์\" หลอกหญิงอายุ 78 ปีที่ไทรน้อยให้ถอนเงิน 497,000 บาทแลกสลากที่อ้างว่าถูกรางวัลที่ 1 และตามหาผู้ร่วมขบวนการอีก 1 ราย",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 13,
+ "edge_count": 12,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.1",
+   "target_title": "บก.สส.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.1",
+   "target_title": "ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ไทรน้อย",
+   "target_title": "สภ.ไทรน้อย",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนนทบุรี",
+   "target_title": "ศาลจังหวัดนนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.คลองขวาง อ.ไทรน้อย จ.นนทบุรี",
+   "target_title": "ต.คลองขวาง อ.ไทรน้อย จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนกาญจนาภิเษก อ.บางบัวทอง จ.นนทบุรี",
+   "target_title": "ถนนกาญจนาภิเษก อ.บางบัวทอง จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.พันท้ายนรสิงห์ อ.เมือง จ.สมุทรสาคร",
+   "target_title": "ต.พันท้ายนรสิงห์ อ.เมือง จ.สมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ภ.1",
+   "target_title": "ผบช.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายพรหมนรินทร์ มาลาศรี",
+   "target_title": "นายพรหมนรินทร์ มาลาศรี",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายประสาร บุญษร",
+   "target_title": "นายประสาร บุญษร",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/น.ส.ประไพพรรณ สมบูรณ์",
+   "target_title": "น.ส.ประไพพรรณ สมบูรณ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-econ-03.svg"
+}

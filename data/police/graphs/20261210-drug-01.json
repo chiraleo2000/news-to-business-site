@@ -1,0 +1,58 @@
+{
+ "case_id": "20261210-drug-01",
+ "title": "ปปส.กทม. บช.น. บช.ปส. และ กทม. รวมกำลังกว่า 90–120 นาย ปิดล้อม 11 เป้าหมายในชุมชนกระทุ่มเดี่ยว เขตสะพานสูง ตามปฏิบัติการ \"ล้างบางกระทุ่มเดี่ยว เช็คเกลียวยกซอย\" จับผู้ครอบครองและเสพ 2 ราย ตรวจปัสสาวะพบสารเสพติด 4 ราย ส่งบำบัด",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ปปส.กทม.",
+   "target_title": "ปปส.กทม.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปส.1",
+   "target_title": "บก.ปส.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ชุมชนกระทุ่มเดี่ยว เขตสะพานสูง กรุงเทพมหานคร",
+   "target_title": "ชุมชนกระทุ่มเดี่ยว เขตสะพานสูง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้ว่าราชการกรุงเทพมหานคร",
+   "target_title": "ผู้ว่าราชการกรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผอ.สำนักงาน ปปส.กทม.",
+   "target_title": "ผอ.สำนักงาน ปปส.กทม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ขณะที่มติชน ข่าวสด",
+   "target_title": "ขณะที่มติชน ข่าวสด",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-drug-01.svg"
+}

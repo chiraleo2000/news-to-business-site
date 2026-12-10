@@ -1,0 +1,46 @@
+{
+ "case_id": "20261210-violent-01",
+ "title": "ศาลอาญาพิพากษาประหารชีวิต \"แอม ไซยาไนด์\" ในคดีที่ 11 ฐานฆ่าผู้อื่นโดยไตร่ตรองไว้ก่อนเพื่อปกปิดความผิด กรณีวางยาไซยาไนด์ชายอายุ 35 ปีที่กาญจนบุรีเมื่อปี 2564 หลังรับโอนเงิน 60,000 บาท ลดโทษ 1 ใน 3 เหลือจำคุกตลอดชีวิต",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการฝ่ายคดีอาญา 9",
+   "target_title": "สำนักงานอัยการฝ่ายคดีอาญา 9",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ลูกแก",
+   "target_title": "สภ.ลูกแก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ศาลอาญา ถนนรัชดาภิเษก กรุงเทพมหานคร",
+   "target_title": "ศาลอาญา ถนนรัชดาภิเษก กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พื้นที่ สภ.ลูกแก จ.กาญจนบุรี",
+   "target_title": "พื้นที่ สภ.ลูกแก จ.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-violent-01.svg"
+}

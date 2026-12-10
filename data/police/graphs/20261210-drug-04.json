@@ -1,0 +1,34 @@
+{
+ "case_id": "20261210-drug-04",
+ "title": "ฝ่ายสืบสวน สน.ทุ่งครุ ค้นบ้าน 2 หลังในแขวงทุ่งครุ จับผู้ต้องหา 2 รายแก๊ง \"น้ำแข็งซิ่ง\" ยึดไอซ์รวมกว่า 20 กิโลกรัมและทรัพย์สินกว่า 2 ล้านบาท ผู้ต้องหารายหนึ่งรับว่ารับจ้างเก็บยาครั้งละ 10,000 บาท",
+ "generated_at": "2026-12-10T01:19:45.290Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.ทุ่งครุ",
+   "target_title": "สน.ทุ่งครุ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.น.8",
+   "target_title": "บก.น.8",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงทุ่งครุ เขตทุ่งครุ กรุงเทพมหานคร",
+   "target_title": "แขวงทุ่งครุ เขตทุ่งครุ กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-drug-04.svg"
+}
