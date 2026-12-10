@@ -1,0 +1,40 @@
+{
+ "case_id": "20261210-cyber-03",
+ "title": "HashiCorp ยืนยัน HCP Terraform ถูกบุกรุก ระงับบริการคลาวด์ หลังพบบัญชีบอต GitHub ถูกยึดและขโมยข้อมูลรับรองจาก 12 รีโพซิทอรี",
+ "generated_at": "2026-12-10T06:08:35.329Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/HashiCorp",
+   "target_title": "HashiCorp",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Aikido",
+   "target_title": "Aikido",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261208-cyber-15",
+   "target_title": "Aikido พบบัญชีบอตของ HashiCorp 2 บัญชีถูกยึดใช้รันเวิร์กโฟลว์ขโมยความลับใน 12 คลังโค้ด เสี่ยงรั่วคีย์ลงนามและโทเคนเผยแพร่ซอฟต์แวร์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-cyber-03.svg"
+}

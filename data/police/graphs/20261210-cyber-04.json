@@ -1,0 +1,28 @@
+{
+ "case_id": "20261210-cyber-04",
+ "title": "Check Point เปิดแคมเปญสอดแนม \"Caspian Raven\" ที่สอดคล้องกับรัสเซีย มุ่งเป้า 36 หน่วยงานด้านพลังงาน กลาโหม รัฐบาล และการบินในเอเชียกลางและคอเคซัส",
+ "generated_at": "2026-12-10T06:08:35.329Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Check Point Research",
+   "target_title": "Check Point Research",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-cyber-04.svg"
+}

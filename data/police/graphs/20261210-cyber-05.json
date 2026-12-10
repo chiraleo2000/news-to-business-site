@@ -1,0 +1,28 @@
+{
+ "case_id": "20261210-cyber-05",
+ "title": "Dragos พบมัลแวร์ ICS ตัวที่ 10 \"TURNTAG\" ที่ปรับค่าสัญญาณเตือนและความปลอดภัยของ PLC Rockwell ที่เปิดสู่อินเทอร์เน็ตกว่า 300 เครื่อง",
+ "generated_at": "2026-12-10T06:08:35.329Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Dragos",
+   "target_title": "Dragos",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-cyber-05.svg"
+}

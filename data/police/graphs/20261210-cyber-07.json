@@ -1,0 +1,40 @@
+{
+ "case_id": "20261210-cyber-07",
+ "title": "Ivanti, SAP และ WatchGuard ออกแพตช์ช่องโหว่ร้ายแรง รวมสามรายการ CVSS 10.0 ที่ไม่ต้องล็อกอิน ยังไม่พบการโจมตีจริง",
+ "generated_at": "2026-12-10T06:08:35.329Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Ivanti",
+   "target_title": "Ivanti",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SAP",
+   "target_title": "SAP",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/WatchGuard",
+   "target_title": "WatchGuard",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261210-cyber-07.svg"
+}
