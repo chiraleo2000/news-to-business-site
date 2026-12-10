@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:42:40+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 12,
+    "by_topic": {
+      "ai_trends": 3,
+      "tech_trends": 5,
+      "thailand": 1,
+      "global": 3
+    },
+    "by_source_category": {
+      "thai": 8,
+      "international": 4,
+      "research": 0,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 1,
+      "medium": 9,
+      "low": 2
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "สหรัฐฟ้องคดีลักลอบส่งชิป Nvidia ฉบับใหม่ ระบุชื่อ Shuwei Shao เกี่ยวข้อง Megaspeed",
+      "impact_summary": "กรณีนี้ตอกย้ำการบังคับใช้กฎควบคุมส่งออกชิป AI และอาจทำให้ผู้ผลิตเซิร์ฟเวอร์และ distributor เข้มงวดการตรวจสอบผู้ซื้อปลายทาง",
+      "urgency": "high",
+      "article_id": "20261210-b1-05"
+    },
+    {
+      "title": "นักวิจัยใช้ Claude ค้นพบดาวเคราะห์แคระดวงใหม่ TNO-2 จากคลังภาพของกล้องโทรทรรศน์",
+      "impact_summary": "AI เขียนโค้ดวิเคราะห์ข้อมูลดาราศาสตร์เองได้ภายในไม่กี่ชั่วโมง และผลถูกยืนยันโดยทีมอิสระ จึงเพิ่มความน่าเชื่อถือของการใช้ LLM ในงานวิจัย",
+      "urgency": "medium",
+      "article_id": "20261210-b1-01"
+    },
+    {
+      "title": "Meta อัปเดต Muse Ember 1.1 ฉลาดกว่า Claude Haiku 5.5, GPT-6 Luna ลดราคาแคชลงครึ่งหนึ่ง",
+      "impact_summary": "โมเดลเล็กราคาต่ำคะแนนสูงขึ้นกดดันราคาตลาด API และเปิดทางให้ย้ายงานปริมาณมากมาใช้โมเดลที่ถูกกว่า",
+      "urgency": "medium",
+      "article_id": "20261210-b1-02"
+    },
+    {
+      "title": "Nano Banana 3 มาแล้ว เน้นการแก้ไขรูปภาพที่แม่นยำ แยกแยะวัตถุ สั่งแก้ไขเฉพาะเลเยอร์ได้",
+      "impact_summary": "เพิ่มความสามารถ editing ระดับเลเยอร์และ SVG export ทำให้โมเดลภาพใช้ในงานออกแบบจริงได้มากขึ้น",
+      "urgency": "medium",
+      "article_id": "20261210-b1-03"
+    },
+    {
+      "title": "สรุป 10 เทรนด์เทคโนโลยีปี 2027 จาก Gartner",
+      "impact_summary": "เป็นแผนที่ลงทุนไอทีองค์กรปี 2027 โดยเน้นการกำกับ AI Agent ตัวตนของ agent และอธิปไตยข้อมูล ซึ่งเกี่ยวกับองค์กรไทยโดยตรง",
+      "urgency": "medium",
+      "article_id": "20261210-b1-04"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261210-b1-01",
+      "slug": "blognone-claude-finds-dwarf-planet-tno-2",
+      "title": "Researcher uses Claude to find new dwarf planet TNO-2 in telescope archives",
+      "title_th": "นักวิจัยใช้ Claude ค้นพบดาวเคราะห์แคระดวงใหม่ TNO-2 จากคลังภาพของกล้องโทรทรรศน์",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Nolan Koblischke นักศึกษาปริญญาเอกจากมหาวิทยาลัยโทรอนโต ใช้ Claude ค้นข้อมูลภาพกล้องโทรทรรศน์สาธารณะช่วงปี 2010–2014 จนพบดาวเคราะห์แคระดวงใหม่ชื่อ TNO-2 ขนาดราว 700 กม. เทียบกับพลูโตที่ราว 2,377 กม. Claude ใช้เวลาประมาณ 5 ชั่วโมงเขียนซอฟต์แวร์ค้นหาดาวเอง แล้วสแกนแถบทางช้างเผือกที่มีดาวพื้นหลังหนาแน่นจากภาพกล้อง Subaru ของญี่ปุ่น ขณะเดียวกันทีม MIT นำโดย Te Han พบวัตถุเดียวกันอย่างอิสระในภาพ NASA TESS โดยไม่ใช้ Claude และพบวัตถุรวม 11 ดวง ทั้งสองทีมแลกเปลี่ยนผลและตีพิมพ์งานวิจัยร่วมกัน เรื่องนี้แสดงว่า AI ช่วยขุดข้อมูลสาธารณะเก่าที่ถูกมองข้ามได้โดยไม่ต้องสังเกตการณ์ใหม่ ตามรายงานของ Blognone",
+      "source_url": "https://www.blognone.com/node/152359",
+      "tech_impact": "AI เขียนโค้ดวิเคราะห์ข้อมูลดาราศาสตร์เองได้ภายในไม่กี่ชั่วโมง และผลถูกยืนยันโดยทีมอิสระ จึงเพิ่มความน่าเชื่อถือของการใช้ LLM ในงานวิจัย",
+      "tags": [
+        "claude",
+        "dwarf-planet",
+        "tno-2",
+        "scientific-discovery",
+        "anthropic"
+      ],
+      "published_at": "2026-12-09T21:44:00+07:00",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "scientific-discovery",
+        "astronomy",
+        "coding-agents"
+      ],
+      "actions_developer": [
+        "ลองให้ LLM เขียนและรันโค้ดค้นหาในชุดข้อมูลเก่าของโครงการ พร้อมตรวจผลซ้ำด้วยวิธีอิสระ",
+        "เก็บ log ของโค้ดที่ AI สร้างเพื่อให้ทีมอื่นทำซ้ำผลได้"
+      ],
+      "actions_business": [
+        "ประเมินคลังข้อมูลที่ไม่เคยถูกวิเคราะห์เต็มที่ว่ามี insight ซ่อนอยู่หรือไม่",
+        "วางขั้นตอนตรวจสอบโดยผู้เชี่ยวชาญก่อนประกาศผลที่ AI ช่วยค้นพบ"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "University of Toronto",
+          "MIT",
+          "NASA",
+          "Subaru Telescope"
+        ],
+        "people": [
+          "Nolan Koblischke",
+          "Te Han"
+        ],
+        "products": [
+          "Claude",
+          "TESS"
+        ],
+        "places": [
+          "Japan"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-02",
+      "slug": "blognone-meta-muse-ember-1-1",
+      "title": "Meta updates Muse Ember 1.1, smarter than Claude Haiku 5.5 and GPT-6 Luna, halves cache price",
+      "title_th": "Meta อัปเดต Muse Ember 1.1 ฉลาดกว่า Claude Haiku 5.5, GPT-6 Luna ลดราคาแคชลงครึ่งหนึ่ง",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Meta ปล่อย Muse Ember 1.1 โมเดลภาษาขนาดเล็กราคาประหยัดรุ่นอัปเดต ซึ่งเดิมเหนือกว่า GPT-6 Luna และ Claude Haiku 5.5 อยู่แล้ว และรุ่นใหม่ขยายช่องว่างด้วยคะแนนดัชนี Artificial Analysis ที่เพิ่มจาก 36 เป็น 41 Meta ปรับสถาปัตยกรรมภายในจนลดราคาโทเคนลง 30% และราคาแคชลง 50% โดยราคาอยู่ที่ 0.07 และ 0.35 ดอลลาร์ต่อล้านโทเคน และแคช 0.002 ดอลลาร์ต่อล้านโทเคน ใช้งานได้ตรงจาก Meta หรือผ่าน Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel และ Box ความเห็นผู้ใช้บางรายบอกว่าเร็วขึ้นมาก แต่บางรายพบคำตอบหยุดกลางคัน การที่โมเดลคะแนนสูงกว่าแต่ราคาถูกกว่าสร้างแรงกดดันให้คู่แข่งในกลุ่มโมเดลเล็ก",
+      "source_url": "https://www.blognone.com/node/152353",
+      "tech_impact": "โมเดลเล็กราคาต่ำคะแนนสูงขึ้นกดดันราคาตลาด API และเปิดทางให้ย้ายงานปริมาณมากมาใช้โมเดลที่ถูกกว่า",
+      "tags": [
+        "meta",
+        "muse-ember",
+        "small-llm",
+        "api-pricing",
+        "benchmarks"
+      ],
+      "published_at": "2026-12-09T10:15:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "llm-pricing",
+        "small-models",
+        "inference"
+      ],
+      "actions_developer": [
+        "ทดสอบ Muse Ember 1.1 กับ workload จริงเทียบ Haiku 5.5 ทั้งคุณภาพและต้นทุน",
+        "ตรวจปัญหาคำตอบถูกตัดกลางคันก่อนย้าย production"
+      ],
+      "actions_business": [
+        "ทบทวนงบ inference โดยเฉพาะงานที่ใช้แคชหนัก",
+        "ใช้ข้อมูลราคาใหม่ต่อรองกับผู้ให้บริการโมเดลปัจจุบัน"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Google Cloud",
+          "Cloudflare",
+          "Oracle",
+          "OpenRouter",
+          "Vercel",
+          "Box",
+          "Artificial Analysis"
+        ],
+        "people": [],
+        "products": [
+          "Muse Ember 1.1",
+          "Claude Haiku 5.5",
+          "GPT-6 Luna"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-03",
+      "slug": "blognone-google-nano-banana-3",
+      "title": "Google releases Nano Banana 3 with precise layer-level image editing",
+      "title_th": "Nano Banana 3 มาแล้ว เน้นการแก้ไขรูปภาพที่แม่นยำ แยกแยะวัตถุ สั่งแก้ไขเฉพาะเลเยอร์ได้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Google เปิดตัว Nano Banana 3 โมเดลสร้างและแก้ไขภาพรุ่นใหม่ที่เน้นการแก้ไขแม่นยำ แยกแยะวัตถุและเลเยอร์ในภาพได้ จึงสั่งแก้เฉพาะส่วนที่ต้องการโดยไม่กระทบส่วนอื่น มีแกลเลอรีและเทมเพลตเป็นจุดเริ่มต้น สร้างได้สูงสุด 4 ภาพต่อพรอมต์ ส่วนสมาชิก Google AI Pro และ Ultra สร้างได้ถึง 10 ภาพพร้อมกัน รองรับอัปโหลดภาพอ้างอิงเพื่อกำหนดสีและตัวอักษรแล้วบันทึกชื่อไว้ใช้ซ้ำ สร้างภาพพื้นหลังโปร่งใสได้ และส่งออกเป็น SVG เพื่อแก้ข้อความต่อได้ง่าย ใช้งานได้ทันทีในแอป Gemini รวมถึง Google Search, Antigravity, Flow, Gemini API และ Gemini Notebook การเปลี่ยนจากการสร้างภาพอย่างเดียวไปสู่การควบคุมการแก้ไขละเอียดตอบโจทย์งานออกแบบและงานแบรนด์โดยตรง",
+      "source_url": "https://www.blognone.com/node/152351",
+      "tech_impact": "เพิ่มความสามารถ editing ระดับเลเยอร์และ SVG export ทำให้โมเดลภาพใช้ในงานออกแบบจริงได้มากขึ้น",
+      "tags": [
+        "nano-banana-3",
+        "google",
+        "gemini",
+        "image-editing",
+        "svg"
+      ],
+      "published_at": "2026-12-09T07:28:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "image-generation",
+        "design-tools",
+        "gemini"
+      ],
+      "actions_developer": [
+        "ทดลองเรียก Nano Banana 3 ผ่าน Gemini API สำหรับ pipeline แก้ภาพอัตโนมัติ",
+        "ใช้ SVG export และพื้นหลังโปร่งใสในเวิร์กโฟลว์สร้างโลโก้หรือสติกเกอร์"
+      ],
+      "actions_business": [
+        "ให้ทีมการตลาดทดลองสร้างชุดภาพแบรนด์จากภาพอ้างอิงที่บันทึกไว้",
+        "ประเมินต้นทุนเทียบการจ้างออกแบบสำหรับงานภาพปริมาณมาก"
+      ],
+      "entities": {
+        "organizations": [
+          "Google"
+        ],
+        "people": [],
+        "products": [
+          "Nano Banana 3",
+          "Gemini",
+          "Google Antigravity",
+          "Gemini API",
+          "Gemini Notebook"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-04",
+      "slug": "techsauce-gartner-top-10-tech-trends-2027",
+      "title": "Gartner names top 10 strategic technology trends for 2027",
+      "title_th": "สรุป 10 เทรนด์เทคโนโลยีปี 2027 จาก Gartner",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Gartner ประกาศ 10 เทรนด์เทคโนโลยีเชิงกลยุทธ์ปี 2027 ภายใต้แนวคิด Autonomous Era ที่โจทย์องค์กรเปลี่ยนจากการใช้ AI ไปสู่การกำกับระบบอัตโนมัติอย่างปลอดภัย แบ่งเป็น 3 กลุ่ม ได้แก่ AI เกินกว่าภาษา เช่น Large Quantitative Models, Speech Reasoning Models และ World Models กลุ่มควบคุมพนักงานดิจิทัล เช่น AI Context Platforms, AI Agent Identity และ Autonomous Exposure Remediation และกลุ่ม Durable Agility เช่น SovereignTech, Disposable Applications และ Wetware as a Service Gartner คาดว่าปี 2028 ราว 25% ของเหตุละเมิดความปลอดภัยองค์กรจะมาจากการใช้ AI Agent ผิดวิธี และปี 2030 องค์กรนอกสหรัฐกว่า 75% ต้องมีกลยุทธ์อธิปไตยทางดิจิทัล ทิศทางนี้ชี้ว่าการยืนยันตัวตนและกำกับ AI Agent จะเป็นหัวใจการลงทุน",
+      "source_url": "https://techsauce.co/tech-and-biz/gartner-top-10-tech-trends-2027",
+      "tech_impact": "เป็นแผนที่ลงทุนไอทีองค์กรปี 2027 โดยเน้นการกำกับ AI Agent ตัวตนของ agent และอธิปไตยข้อมูล ซึ่งเกี่ยวกับองค์กรไทยโดยตรง",
+      "tags": [
+        "gartner",
+        "tech-trends-2027",
+        "ai-agents",
+        "sovereign-tech",
+        "agent-identity"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "enterprise-ai",
+        "agent-governance",
+        "digital-sovereignty"
+      ],
+      "actions_developer": [
+        "ออกแบบระบบ identity และ audit trail ให้ AI Agent แต่ละตัวตั้งแต่ต้น",
+        "จัดทำ context platform หรือฐานความรู้องค์กรสำหรับ agent"
+      ],
+      "actions_business": [
+        "ทบทวนแผนดิจิทัลปี 2027 ให้ครอบคลุมธรรมาภิบาล AI Agent",
+        "ประเมินข้อกำหนดอธิปไตยข้อมูลและที่เก็บข้อมูลในประเทศ"
+      ],
+      "entities": {
+        "organizations": [
+          "Gartner"
+        ],
+        "people": [
+          "Gene Alvarez"
+        ],
+        "products": [
+          "Large Quantitative Models",
+          "World Models",
+          "Speech Reasoning Models"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-05",
+      "slug": "techsauce-megaspeed-nvidia-chip-smuggling-indictment",
+      "title": "US files new indictment in Nvidia chip smuggling case naming Shuwei Shao over Megaspeed shipments to China",
+      "title_th": "สหรัฐฟ้องคดีลักลอบส่งชิป Nvidia ฉบับใหม่ ระบุชื่อ Shuwei Shao เกี่ยวข้อง Megaspeed",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "high",
+      "content": "อัยการสหรัฐยื่นฟ้องฉบับแก้ไขเพิ่มเติมที่ศาลนิวยอร์กใต้ ในคดีลักลอบส่งเซิร์ฟเวอร์ติด GPU ของ Nvidia ไปจีนโดยไม่มีใบอนุญาต มูลค่าคดีรวมราว 2.5 พันล้านดอลลาร์ ผู้ต้องหาเพิ่มคือ Shuwei Shao ชาวจีนวัย 52 ปี ซึ่งถูกระบุว่าทำงานแทน Megaspeed บริษัทคลาวด์ในสิงคโปร์ ร่วมกับ Yih-Shyan Liaw ผู้ร่วมก่อตั้ง Supermicro ที่ให้การปฏิเสธและมีกำหนดพิจารณาคดีเดือนพฤษภาคม และ Ruei-Tsang Chang ชาวไต้หวัน เอกสารกล่าวหาว่าใช้บริษัทตัวกลางพรางผู้ซื้อ วางเซิร์ฟเวอร์ปลอมในคลังสินค้า และลบซีเรียลนัมเบอร์ก่อนตรวจสอบ Nvidia และ Megaspeed ไม่ถูกตั้งข้อหา และ Nvidia ระบุว่าร่วมมือกับเจ้าหน้าที่ คดีสะท้อนแรงกดดันด้านการปฏิบัติตามกฎควบคุมการส่งออกชิป AI",
+      "source_url": "https://techsauce.co/news/megaspeed-nvidia-chip-smuggling-indictment-shuwei-shao-alice-huang",
+      "tech_impact": "กรณีนี้ตอกย้ำการบังคับใช้กฎควบคุมส่งออกชิป AI และอาจทำให้ผู้ผลิตเซิร์ฟเวอร์และ distributor เข้มงวดการตรวจสอบผู้ซื้อปลายทาง",
+      "tags": [
+        "nvidia",
+        "megaspeed",
+        "chip-smuggling",
+        "export-controls",
+        "supermicro"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "export-controls",
+        "ai-hardware",
+        "geopolitics"
+      ],
+      "actions_developer": [
+        "ตรวจสอบห่วงโซ่จัดซื้อฮาร์ดแวร์ GPU ให้มีเอกสารผู้ใช้ปลายทางชัดเจน",
+        "ติดตามข้อกำหนดการส่งออกที่อาจกระทบการจัดหา GPU"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบาย compliance ด้านการส่งออกและคู่ค้าตัวกลางในธุรกิจฮาร์ดแวร์ AI",
+        "เตรียมแผนสำรองกรณีการจัดส่ง GPU ล่าช้าจากการตรวจสอบเข้มขึ้น"
+      ],
+      "entities": {
+        "organizations": [
+          "Nvidia",
+          "Megaspeed",
+          "Supermicro",
+          "Bureau of Industry and Security",
+          "US Department of Justice"
+        ],
+        "people": [
+          "Shuwei Shao",
+          "Yih-Shyan Liaw",
+          "Ruei-Tsang Chang",
+          "Alice Huang",
+          "Jensen Huang",
+          "Todd Blanche"
+        ],
+        "products": [
+          "Nvidia GPU servers"
+        ],
+        "places": [
+          "United States",
+          "China",
+          "Singapore",
+          "Taiwan",
+          "Japan"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-06",
+      "slug": "techsauce-gemini-notebook-comic-nano-banana-3",
+      "title": "Gemini Notebook adds Comic feature using Nano Banana 3 to turn notes into multi-panel comics",
+      "title_th": "Gemini Notebook เปิดฟีเจอร์ Comic ใช้ Nano Banana 3 เปลี่ยนโน้ตและไอเดียเป็นการ์ตูนหลายช่อง สั่งแก้ทีละหน้าได้",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Google เพิ่มฟีเจอร์ Comic ใน Gemini Notebook เครื่องมือที่เปลี่ยนชื่อมาจาก NotebookLM เพื่อแปลงโน้ต เอกสาร หรือไอเดียดิบเป็นการ์ตูนหลายช่องที่แก้ไขได้ โดยใช้โมเดลภาพ Nano Banana 3 ผู้ใช้เลือกสไตล์ ภาษา รูปแบบ และความยาว ได้ทั้งโหมดเล่าเรื่องและโหมดอธิบายแนวคิดหลัก แล้วใช้ Revise สั่งแก้เฉพาะบางหน้าโดยไม่ต้องสร้างใหม่ทั้งหมด ดาวน์โหลดหรือแชร์เป็นลิงก์ได้ ปล่อยให้สมาชิก Google AI Pro และ Ultra บนเว็บ Android และ iOS ก่อน ส่วนผู้ใช้ฟรีรอประกาศ จุดเด่นคือความสม่ำเสมอของตัวละครข้ามช่องและข้อความในบอลลูนที่อ่านง่ายขึ้น แม้สื่อบางแห่งวิจารณ์ว่าตัวอย่างยังจืดและมีประเด็นลิขสิทธิ์ของงานที่ AI สร้าง",
+      "source_url": "https://techsauce.co/ai/gemini-notebook-comic-nano-banana-3-notes-to-comics",
+      "tech_impact": "ช่วยให้สื่อการสอนและการอธิบายเนื้อหาซับซ้อนทำเป็นการ์ตูนได้เร็ว แต่ยังมีข้อจำกัดด้านโควตา ความผิดพลาด และลิขสิทธิ์",
+      "tags": [
+        "gemini-notebook",
+        "nano-banana-3",
+        "comic",
+        "notebooklm",
+        "google"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "education",
+        "generative-media",
+        "gemini"
+      ],
+      "actions_developer": [
+        "ใช้ Nano Banana 3 ผ่าน API สร้างเวิร์กโฟลว์แปลงเอกสารเป็นสื่อภาพ",
+        "ตรวจสอบความถูกต้องของเนื้อหาก่อนเผยแพร่เพราะ Google เตือนว่าอาจมีข้อผิดพลาด"
+      ],
+      "actions_business": [
+        "ทดลองทำสื่ออบรมภายในเป็นการ์ตูนจากเอกสารนโยบาย",
+        "ตรวจนโยบายลิขสิทธิ์ก่อนใช้ผลงาน AI ในเชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Android Authority",
+          "Bleeding Cool"
+        ],
+        "people": [],
+        "products": [
+          "Gemini Notebook",
+          "Nano Banana 3",
+          "NotebookLM"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-07",
+      "slug": "beartai-ai-for-all-hackathon-2026-winners",
+      "title": "CP Group, Ariize and True with AWS announce winners of AI FOR ALL Hackathon 2026",
+      "title_th": "เครือซีพี อไรซ์ ทรู ร่วมกับ AWS ประกาศผล AI FOR ALL Hackathon 2026 ผลักดันนวัตกรรม AI ไทยสู่การใช้งานจริง",
+      "topic_group": "thailand",
+      "source_name": "Beartai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "เครือเจริญโภคภัณฑ์ อไรซ์ เวนเจอร์ กรุ๊ป และทรู ร่วมกับ AWS ประกาศผล AI FOR ALL Hackathon 2026 เงินรางวัลรวม 500,000 บาท เปิดรับคนไทยอายุ 18 ปีขึ้นไปโดยไม่ต้องมีพื้นฐาน AI มีผู้สมัครราว 8,300 คน ผ่านการอบรมกับ AWS ราว 3 เดือน คัดจาก 423 ไอเดียเหลือ 5 ทีมสร้าง MVP รางวัลชนะเลิศ 250,000 บาทคือ Vcare ระบบ AI เตือนกินยาผู้ป่วยโรคเรื้อรังพร้อมโทรเตือนภาษาไทยและแจ้งญาติ อันดับสอง KasetHub แพลตฟอร์มเกษตรที่จับกลุ่มแปลงพร้อมเก็บเกี่ยวและให้ผู้ให้บริการเสนอราคา อันดับสาม ไปมาช่วยมา ระบบรวมคำขอช่วยเหลือภัยพิบัติ ลดเวลารอผู้สูงอายุติดเตียงจาก 4 ชั่วโมงเหลือ 25 นาทีในการจำลอง ทรูตั้งเป้าสร้างทักษะ AI ให้คนไทย 12 ล้านคนภายในปี 2030",
+      "source_url": "https://www.beartai.com/read/1513832/",
+      "tech_impact": "แสดงการต่อยอด AI จากปัญหาจริงด้านสุขภาพ เกษตร และภัยพิบัติของไทย พร้อมแผนนำร่องในพื้นที่จริง",
+      "tags": [
+        "hackathon",
+        "thailand",
+        "aws",
+        "cp-group",
+        "true"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "thai-ai-ecosystem",
+        "healthcare",
+        "agriculture",
+        "disaster-response"
+      ],
+      "actions_developer": [
+        "ศึกษาโมเดลปัญหาและข้อมูลของทีมชนะเลิศเพื่อหาโอกาสร่วมพัฒนา",
+        "ใช้ Thai voice และ messaging เป็นช่องทางแจ้งเตือนในแอปสุขภาพหรือเกษตร"
+      ],
+      "actions_business": [
+        "พิจารณาเป็นพันธมิตรนำร่องกับทีมที่ชนะในจังหวัดเป้าหมาย",
+        "เปิดโครงการ hackathon ภายในองค์กรโดยใช้โมเดลอบรมแบบ Learn Create Impact"
+      ],
+      "entities": {
+        "organizations": [
+          "CP Group",
+          "Ariize Venture Group",
+          "True Corporation",
+          "AWS",
+          "Vcare",
+          "KasetHub"
+        ],
+        "people": [
+          "Supachai Chearavanont",
+          "Sigve Brekke",
+          "Jeff Johnson"
+        ],
+        "products": [],
+        "places": [
+          "Thailand",
+          "Chiang Rai",
+          "Ubon Ratchathani",
+          "Chiang Mai"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b1-08",
+      "slug": "beartai-canva-cora-ai-design-agent",
+      "title": "Canva launches Cora AI design agent, cutting compute cost by over 90%",
+      "title_th": "Canva เปิดตัว Cora เอเจนต์ AI คู่หูงานดีไซน์รุ่นใหม่ เร็วขึ้น ลดต้นทุนกว่า 90%",
+      "topic_group": "tech-trends",
+      "source_name": "Beartai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Canva เปิดตัว Cora เอเจนต์ AI ที่เข้าใจ สร้าง และแก้ไขงานออกแบบครอบคลุมพรีเซนเทชัน เอกสาร สเปรดชีต ไวท์บอร์ด เว็บไซต์ โซเชียล และวิดีโอ ให้กลุ่มผู้ใช้ราว 250 ล้านคนต่อเดือน Canva ระงับการขยาย Canva AI 2.0 ตั้งแต่เมษายนเพราะต้นทุนสูงจากการใช้งานเพิ่ม 3 เท่า จึงใช้เวลา 8 เดือนปรับสถาปัตยกรรม พัฒนาโมเดลภาษาด้านดีไซน์ Brush LLM ที่เร็วขึ้น 69 เท่า และรวมเอเจนต์กว่า 10 ตัวเหลือตัวเดียว ลดต้นทุนประมวลผลมากกว่า 90% งานที่สร้างยังแก้ไขได้ทุกองค์ประกอบ เชื่อม Slack, Salesforce, Gmail และ Notion ทำงานเบื้องหลังบนคลาวด์ และเลือกระดับ Standard, Premium, Ultra ทยอยเปิดในสหรัฐ สหราชอาณาจักร แคนาดา ออสเตรเลีย และนิวซีแลนด์ก่อน",
+      "source_url": "https://www.beartai.com/read/1513785/",
+      "tech_impact": "ต้นทุน inference ที่ลดลงมากทำให้ฟีเจอร์ AI ระดับสูงเปิดให้ผู้ใช้ฟรีได้ และตอกย้ำเทรนด์เอเจนต์รวมศูนย์ในซอฟต์แวร์ออกแบบ",
+      "tags": [
+        "canva",
+        "cora",
+        "ai-agent",
+        "design",
+        "inference-cost"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "design-agents",
+        "inference-cost",
+        "productivity"
+      ],
+      "actions_developer": [
+        "ศึกษาแนวทางรวมหลายเอเจนต์เป็นเอเจนต์เดียวเพื่อลดต้นทุนและความซับซ้อน",
+        "ออกแบบรูปแบบไฟล์ที่ AI แก้ไขได้ทุกองค์ประกอบ ไม่ใช่ผลลัพธ์เป็นภาพนิ่ง"
+      ],
+      "actions_business": [
+        "ให้ทีมคอนเทนต์ทดลอง Cora กับ Brand Kit เมื่อเปิดใช้ในประเทศ",
+        "ประเมินผลกระทบต่อต้นทุนจ้างออกแบบและเครื่องมือสร้างสื่อ"
+      ],
+      "entities": {
+        "organizations": [
+          "Canva",
+          "Slack",
+          "Salesforce",
+          "Notion"
+        ],
+        "people": [],
+        "products": [
+          "Cora",
+          "Canva AI 2.0",
+          "Brush LLM",
+          "Gmail"
+        ],
+        "places": [
+          "United States",
+          "United Kingdom",
+          "Canada",
+          "Australia",
+          "New Zealand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b2-01",
+      "slug": "openai-how-much-water-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?",
+      "title_th": "AI ใช้น้ำและไฟฟ้าเท่าไร OpenAI เผยตัวเลขต่อคำขอจากข้อมูลจริง",
+      "topic_group": "global",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "OpenAI เผยงานวิจัยประเมินไฟฟ้า น้ำ และการปล่อยคาร์บอนต่อคำขอ ChatGPT และ Codex ของเดือนกรกฎาคม 2026 จากข้อมูลจริงและบันทึกศูนย์ข้อมูล ค่ามัธยฐานต่อคำขอใช้ไฟฟ้า 0.33 วัตต์ชั่วโมง น้ำที่ศูนย์ข้อมูล 0.002 มล. น้ำเพื่อผลิตไฟฟ้า 0.91 มล. และปล่อย 0.15 กรัม CO2e ส่วนค่าเฉลี่ยสูงกว่ามากที่ 2.9 Wh จากงานหนักอย่าง Codex ตั้งแต่มีนาคมถึงกรกฎาคม ไฟฟ้าเฉลี่ยต่อคำขอลด 27% และน้ำที่ศูนย์ข้อมูลลด 49% ข้อมูลครอบคลุมราวหนึ่งในสี่ของกำลัง inference และไม่รวมการเทรนหรือ API OpenAI ยังสัญญาแผนน้ำเฉพาะและรายงานการใช้น้ำจริงสำหรับศูนย์ข้อมูลใหม่ที่ตนดำเนินการ",
+      "source_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "tech_impact": "ให้ baseline ตัวเลขที่เปรียบเทียบได้สำหรับการกำกับดูแลและการรายงาน ESG ด้าน AI แม้ข้อมูลยังเป็นตัวอย่างหนึ่งเดือน",
+      "tags": [
+        "openai",
+        "energy",
+        "water-usage",
+        "data-centers",
+        "sustainability"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "sustainability",
+        "data-centers",
+        "ai-policy"
+      ],
+      "actions_developer": [
+        "วัดและรายงานพลังงานต่อคำขอของแอป AI ของตนด้วยวิธีเดียวกับมัธยฐานและเปอร์เซ็นไทล์",
+        "ปรับ software ให้ลดงานหนักที่ดึงค่าเฉลี่ยขึ้น"
+      ],
+      "actions_business": [
+        "ใช้ตัวเลขนี้เป็นฐานในรายงาน sustainability ของการใช้ AI",
+        "ถามผู้ให้บริการคลาวด์ถึงแผนน้ำและการรายงานของศูนย์ข้อมูล"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "SB Energy",
+          "Oracle",
+          "Vantage"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT",
+          "Codex"
+        ],
+        "places": [
+          "Milam County Texas",
+          "Port Washington Wisconsin",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b2-02",
+      "slug": "openai-violence-interventions-chatgpt-moonshot",
+      "title": "OpenAI and Moonshot introduce earlier interventions to help prevent violence-related harm in ChatGPT",
+      "title_th": "OpenAI จับมือ Moonshot ใช้มาตรการแทรกแซงเร็วขึ้นเพื่อป้องกันอันตรายจากความรุนแรงใน ChatGPT",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "OpenAI ร่วมกับองค์กร Moonshot เปิดมาตรการใหม่ใน ChatGPT เพื่อแทรกแซงบทสนทนาที่อาจนำไปสู่ความรุนแรงต่อผู้อื่นให้เร็วขึ้น ได้แก่ คำเตือนในแชตเมื่อผู้ใช้ดูหมกมุ่นกับความรุนแรง การปิดบทสนทนาพร้อมชี้ช่องทางช่วยเหลือ การพักบัญชี 24 ชั่วโมงหากยังมีพฤติกรรมน่ากังวล และการแจ้งผู้ปกครองของบัญชีวัยรุ่นที่ผูกกัน ข้อมูลเบื้องต้นพบว่าราว 60% ของบัญชีที่ผู้เชี่ยวชาญต้องตรวจสอบจะถูกเตือน ปิดบทสนทนา หรือพักบัญชีก่อนแล้ว และบัญชีที่เปิดมาตรการส่งข้อความเสี่ยงอันตรายต่อผู้อื่นน้อยลง 43% การพูดถึงความรุนแรงเพื่อข่าวหรือเพื่อหลีกเลี่ยงจะไม่ถูกแทรกแซง OpenAI วางแผนเผยแพร่ Community Safety Report ฉบับแรกต้นปี 2027",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "tech_impact": "เป็นตัวอย่างการออกแบบ guardrail แบบหลายชั้นที่เน้นแทรกแซงก่อนเกิดเหตุ ซึ่งผู้ให้บริการแชตบอตรายอื่นอาจต้องทำตาม",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "safety",
+        "violence-prevention",
+        "moonshot"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "trust-and-safety",
+        "teen-protection"
+      ],
+      "actions_developer": [
+        "ออกแบบ safety layer ที่มีทั้งคำเตือน การจบบทสนทนา และการเพิ่มระดับมาตรการ",
+        "วัดผลมาตรการด้วยตัวชี้วัดเชิงปริมาณเช่นอัตราข้อความเสี่ยงที่ลดลง"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบายการใช้งานและการแจ้งผู้ปกครองสำหรับผลิตภัณฑ์ AI ที่มีผู้ใช้วัยรุ่น",
+        "ประเมินความเสี่ยงด้านความรับผิดของแชตบอตในองค์กร"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Moonshot"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b2-03",
+      "slug": "openai-mazda-astra-automotive-design",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title_th": "Mazda และ OpenAI ใช้ Astra ทบทวนการออกแบบยานยนต์ด้วยเอเจนต์ AI",
+      "topic_group": "tech-trends",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "OpenAI ร่วมกับทีมอากาศพลศาสตร์และความปลอดภัยการชนของ Mazda ทดสอบ Astra เอเจนต์ AI ที่รันงานออกแบบ ทำ mesh และจำลองภายในเครื่องมือวิศวกรรมเดิม ชิ้นส่วน crash can ที่ Astra ออกแบบดูดซับพลังงานได้เกือบสองเท่าของแบบตั้งต้นโดยเบากว่า ส่วนแผงจมูกรถให้ความดันต่ำลง 12.8% แต่การจำลองทั้งคันพบว่าแรงต้านรวมสูงขึ้น เมื่อให้ 4 ทีม ทีมละ 4 เอเจนต์ ทำงานกับ Mazda CX-5 ปี 2017 ได้แบบที่ลดแรงต้านประมาณ 9.3% และโมเดล surrogate ลดความคลาดเคลื่อนการทำนายแรงต้านเหลือ 0.95% เมื่อฝึกด้วยรถ 400 คัน ทำการทดลองกว่า 1,200 ครั้งใน 4 ชั่วโมง คอขวดจึงย้ายจากการสร้างแบบไปสู่การประเมินแบบด้วยการจำลองความละเอียดสูง",
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "tech_impact": "แสดงให้เห็นเอเจนต์ AI ทำงานวิศวกรรมจริงได้ แต่ต้องรู้ว่าเมื่อใดควรเชื่อ surrogate และใช้การจำลองความละเอียดสูงตรวจสอบ",
+      "tags": [
+        "openai",
+        "mazda",
+        "astra",
+        "cfd",
+        "ai-agents"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "automotive",
+        "engineering-simulation",
+        "ai-agents"
+      ],
+      "actions_developer": [
+        "ใช้ surrogate model เร่งการสำรวจแบบ แล้วยืนยันด้วย CFD ความละเอียดสูง",
+        "ออกแบบเอเจนต์หลายตัวที่แชร์ผลผ่าน message board"
+      ],
+      "actions_business": [
+        "ประเมินการใช้เอเจนต์ AI ในงานวิศวกรรมและ R&D เพื่อลดรอบการออกแบบ",
+        "วางกระบวนการตรวจสอบผลจากโมเดลประมาณค่าก่อนตัดสินใจผลิต"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Mazda",
+          "NVIDIA"
+        ],
+        "people": [],
+        "products": [
+          "Astra",
+          "Codex",
+          "Mazda CX-5",
+          "NVIDIA Domino",
+          "DrivAerML"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261210-b2-04",
+      "slug": "huggingface-recall-eval-agent-memory-benchmark",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "title_th": "หน่วยความจำของเอเจนต์หาคำตอบเจอไหม Hugging Face เปิดตัวชุดทดสอบ recall-eval",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "Hugging Face เปิดตัว recall-eval ชุดทดสอบหน่วยความจำสำหรับเอเจนต์เขียนโค้ด โดย David Corvoysier เนื่องจากเบนช์มาร์กเดิมอย่าง LongMemEval อิงประวัติแชต ขณะที่เซสชันของ coding agent ส่วนใหญ่เป็นการเรียกเครื่องมือ ชุดข้อมูลมี 676 คำถาม 6 ชุด ภาษาอังกฤษ จีน และโปรตุเกส วัดด้วย hit@1, hit@5, found@8, MRR และขนาดคำตอบเพื่อกันการยัดทรานสคริปต์ทั้งหมด ผลพบว่า BM25 top 30 พลาดคำตอบ 19–33% ในทรานสคริปต์โค้ด ซึ่ง reranker แก้ไม่ได้ เครื่องมือ funes 1.14.0 ที่ผสมค้นหาความหมายกับคีย์เวิร์ด exchange framing และ reranker ได้ found@8 ที่ 82–92% ผู้เขียนยอมรับว่า funes ถูกจูนกับชุดนี้ ผลจึงอาจเอนเอียง",
+      "source_url": "https://huggingface.co/blog/recall-eval",
+      "tech_impact": "ให้มาตรวัดกลางสำหรับระบบ memory ของ coding agent ซึ่งเป็นจุดอ่อนที่กระทบความต่อเนื่องของงานข้ามเซสชัน",
+      "tags": [
+        "huggingface",
+        "recall-eval",
+        "agent-memory",
+        "benchmark",
+        "coding-agents"
+      ],
+      "published_at": "2026-12-09T00:00:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "agent-memory",
+        "benchmarks",
+        "retrieval"
+      ],
+      "actions_developer": [
+        "ทดสอบเครื่องมือ memory ของทีมด้วย recall-eval และรายงานทั้งความแม่นและขนาดคำตอบ",
+        "ลงทุนที่การออกแบบ retrieval เช่น exchange framing ก่อนเพิ่ม reranker"
+      ],
+      "actions_business": [
+        "เลือกเครื่องมือ memory สำหรับ coding agent โดยเทียบด้วยเบนช์มาร์กเปิด",
+        "ติดตามคุณภาพ context ของ agent เพราะกระทบผลิตภาพของทีมวิศวกร"
+      ],
+      "entities": {
+        "organizations": [
+          "Hugging Face"
+        ],
+        "people": [
+          "David Corvoysier"
+        ],
+        "products": [
+          "recall-eval",
+          "funes",
+          "LongMemEval",
+          "Claude Code",
+          "Codex"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
