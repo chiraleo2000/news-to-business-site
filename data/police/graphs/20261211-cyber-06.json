@@ -1,0 +1,28 @@
+{
+ "case_id": "20261211-cyber-06",
+ "title": "SOCRadar พบเซิร์ฟเวอร์แรนซัมแวร์เปิดเผยตัวเอง เผยการเจาะ FortiGate 238 เครื่องใน 27 ประเทศเพื่อขโมยข้อมูลยืนยันตัวตนและบุกเครือข่ายองค์กร",
+ "generated_at": "2026-12-11T06:08:41.019Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SOCRadar",
+   "target_title": "SOCRadar",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-cyber-06.svg"
+}

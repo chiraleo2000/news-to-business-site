@@ -1,0 +1,40 @@
+{
+ "case_id": "20261211-cyber-05",
+ "title": "Microsoft ออกแพตช์ฉุกเฉินช่องโหว่ IIS รายการใหม่ CVE-2026-105519 (CVSS 8.1) ที่ถูกใช้โจมตีจริง ผู้โจมตีไม่ต้องล็อกอินแต่ต้องมีเงื่อนไขการตั้งค่า Forms authentication",
+ "generated_at": "2026-12-11T06:08:41.019Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft",
+   "target_title": "Microsoft",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261210-cyber-01",
+   "target_title": "Microsoft อุดช่องโหว่ ASP.NET \"NemesIIS\" CVSS 9.8 และ IIS2Bleed บน http.sys พบความพยายามโจมตีภายในไม่กี่ชั่วโมงหลังเปิดเผย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-cyber-05.svg"
+}
