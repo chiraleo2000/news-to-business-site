@@ -1,0 +1,58 @@
+{
+ "case_id": "20261211-transnat-01",
+ "title": "กก.สส.บก.ตม.3 ซุ่มเฝ้าราว 6 ชั่วโมงแล้วจับชาวเวียดนาม 3 รายที่ปากซอยสุขุมวิท 101/1 เขตพระโขนง ตามคำขอของตำรวจสากลเวียดนาม ซึ่งศาลเวียดนามออกหมายจับข้อหาจัดให้มีการเล่นการพนัน เพิกถอนการอนุญาตอยู่ในราชอาณาจักรและเตรียมผลักดันกลับ",
+ "generated_at": "2026-12-11T01:17:51.681Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ตม.3",
+   "target_title": "บก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/อินเตอร์โพลฮานอย",
+   "target_title": "อินเตอร์โพลฮานอย",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลเวียดนาม",
+   "target_title": "ศาลเวียดนาม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ซอยสุขุมวิท 101-1 เขตพระโขนง กรุงเทพมหานคร",
+   "target_title": "ซอยสุขุมวิท 101/1 เขตพระโขนง กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ทรงโปรด สิริสุขะ ผบก.ตม.3",
+   "target_title": "พล.ต.ต.ทรงโปรด สิริสุขะ ผบก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/พระโขนง",
+   "target_title": "พระโขนง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-transnat-01.svg"
+}

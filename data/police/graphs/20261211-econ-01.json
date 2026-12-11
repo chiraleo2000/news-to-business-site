@@ -1,0 +1,64 @@
+{
+ "case_id": "20261211-econ-01",
+ "title": "กก.4 บก.สอท.2 ค้นบ้านพักประธานชมรมช่วยเหลือเหยื่ออาชญากรรมที่พระประแดง จับภรรยาตามหมายจับศาลอาญา ข้อหาร่วมกันสมคบและร่วมกันฟอกเงิน ตำรวจระบุพบเงินหมุนเวียน 3 บัญชี 287 ครั้ง ราว 103.5 ล้านบาท ศาลอาญาไม่ให้ประกันในชั้นฝากขัง",
+ "generated_at": "2026-12-11T01:17:51.681Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สอท.2",
+   "target_title": "บก.สอท.2",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สอท.1",
+   "target_title": "บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดพระประแดง",
+   "target_title": "ศาลจังหวัดพระประแดง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางพึ่ง อ.พระประแดง จ.สมุทรปราการ",
+   "target_title": "ต.บางพึ่ง อ.พระประแดง จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท.",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์ ผบช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/น.ส.ภัคกัญญภา หาญวิวัช",
+   "target_title": "น.ส.ภัคกัญญภา หาญวิวัช",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-econ-01.svg"
+}

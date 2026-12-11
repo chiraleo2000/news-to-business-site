@@ -1,0 +1,64 @@
+{
+ "case_id": "20261211-police-01",
+ "title": "โฆษก ตร. ชี้แจงประเด็นอภิปรายในสภาเรื่องสินบนเดือนละ 40 ล้านบาท เว็บพนัน Shuffle และ BK8 และคดีกากอุตสาหกรรมกบินทร์บุรี ระบุส่งสำนวน Shuffle ถึงอัยการสูงสุดตั้งแต่ 17 พ.ย. คดีกากอุตสาหกรรม 26 คดีส่งสำนวนแล้ว 16 คดี",
+ "generated_at": "2026-12-11T01:17:51.681Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
+   "target_title": "สำนักงานอัยการสูงสุด",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.กบินทร์บุรี จ.ปราจีนบุรี",
+   "target_title": "อ.กบินทร์บุรี จ.ปราจีนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ศิริวัฒน์ ดีพอ โฆษก ตร.",
+   "target_title": "พล.ต.ต.ศิริวัฒน์ ดีพอ โฆษก ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ศิริวัฒน์ ดีพอ",
+   "target_title": "ศิริวัฒน์ ดีพอ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-police-01.svg"
+}

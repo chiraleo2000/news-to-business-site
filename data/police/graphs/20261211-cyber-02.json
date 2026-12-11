@@ -1,0 +1,46 @@
+{
+ "case_id": "20261211-cyber-02",
+ "title": "ชุดปฏิบัติการพิเศษ \"เสือดำ\" ตำรวจภูธรจังหวัดยโสธร จับชายฉายา \"โกหลอด\" ตามหมายจับศาลอาญาที่บ้านพักใน ต.ตาดทอง อ.เมืองยโสธร ถูกกล่าวหาเป็นเอเย่นต์กว้านซื้อบัญชีธนาคารบัญชีละ 3,000 บาทตามคำสั่งผู้ต้องขังคดียาเสพติดในเรือนจำ ส่งต่อแก๊งคอลเซ็นเตอร์",
+ "generated_at": "2026-12-11T01:17:51.681Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ยโสธร",
+   "target_title": "ภ.จว.ยโสธร",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ตาดทอง อ.เมืองยโสธร จ.ยโสธร",
+   "target_title": "ต.ตาดทอง อ.เมืองยโสธร จ.ยโสธร",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/โกหลอด",
+   "target_title": "โกหลอด",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/ข่ายเครือข่าย/เสือดำ",
+   "target_title": "เสือดำ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-cyber-02.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261211-consumer-01",
+ "title": "กก.2 บก.ปคบ. ค้นบ้านพักใน อ.ลำลูกกา จ.ปทุมธานี ตามหมายค้นศาลจังหวัดธัญบุรี พบแหล่งผสมยาฆ่าหญ้าปลอมฉลากไกลโฟเซตและกลูโฟซิเนตที่สวมเลขทะเบียนวัตถุอันตรายของผู้อื่น ขายผ่าน TikTok Lazada Shopee นานราว 5 ปี ยึดของกลาง 26 รายการ มูลค่ากว่า 80,000 บาท",
+ "generated_at": "2026-12-11T01:17:51.681Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปคบ.",
+   "target_title": "บก.ปคบ.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดธัญบุรี",
+   "target_title": "ศาลจังหวัดธัญบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ลำลูกกา จ.ปทุมธานี",
+   "target_title": "อ.ลำลูกกา จ.ปทุมธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261211-consumer-01.svg"
+}
