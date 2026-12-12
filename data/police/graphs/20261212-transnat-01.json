@@ -1,0 +1,52 @@
+{
+ "case_id": "20261212-transnat-01",
+ "title": "กก.สส.บก.ตม.3 จับชายสัญชาติสวีเดนอายุ 21 ปีที่คอนโดมิเนียมใน อ.หัวหิน ซึ่งตำรวจระบุว่ามีหมายจับศาลสวีเดนและหมายแดงตำรวจสากลข้อหาค้ามนุษย์และทำร้ายร่างกายสาหัส แจ้งข้อหาอยู่เกินกำหนด เตรียมประสานส่งตัวกลับ",
+ "generated_at": "2026-12-12T01:22:42.373Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.ตม.3",
+   "target_title": "กก.สส.บก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บก.ตม.3",
+   "target_title": "บก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลสวีเดน",
+   "target_title": "ศาลสวีเดน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.หัวหิน จ.ประจวบคีรีขันธ์",
+   "target_title": "อ.หัวหิน จ.ประจวบคีรีขันธ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ทรงโปรด สิริสุขะ ผบก.ตม.3",
+   "target_title": "พล.ต.ต.ทรงโปรด สิริสุขะ ผบก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-transnat-01.svg"
+}

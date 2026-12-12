@@ -1,0 +1,64 @@
+{
+ "case_id": "20261212-drug-06",
+ "title": "ตชด.43 ชุด \"ช้างศึก สองเล\" จับชายอายุ 39 ปีพร้อมไอซ์ที่อพาร์ทเม้นท์ย่านด่านนอก อ.สะเดา แล้วขยายผลค้นบ้านพักใน อ.คลองหอยโข่ง พบอุปกรณ์และแกลลอนสารเคมีที่เจ้าหน้าที่คาดว่าเป็นสารตั้งต้นผลิตน้ำยา \"หัวพอตเค\"",
+ "generated_at": "2026-12-12T01:22:42.373Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ร้อย ตชด.437",
+   "target_title": "ร้อย ตชด.437",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตชด.43",
+   "target_title": "ตชด.43",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ปปส.ภาค 9",
+   "target_title": "ปปส.ภาค 9",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.สำนักขาม อ.สะเดา จ.สงขลา",
+   "target_title": "ต.สำนักขาม อ.สะเดา จ.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.คลองหอยโข่ง จ.สงขลา",
+   "target_title": "อ.คลองหอยโข่ง จ.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.นคร รุ่งคณาวุฒิ ผกก.ตชด.43",
+   "target_title": "พ.ต.อ.นคร รุ่งคณาวุฒิ ผกก.ตชด.43",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/ช้างศึก สองเล",
+   "target_title": "ช้างศึก สองเล",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สะเดา",
+   "target_title": "สะเดา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-drug-06.svg"
+}

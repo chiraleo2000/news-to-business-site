@@ -1,0 +1,58 @@
+{
+ "case_id": "20261212-drug-04",
+ "title": "ชุดปราบปรามยาเสพติด ภ.จว.ภูเก็ต ซุ่มที่บริษัทขนส่งพัสดุในตัวเมืองภูเก็ต หลังบริษัทแจ้งพัสดุต้องสงสัยจากกรุงเทพฯ พบยาบ้า 200,000 เม็ดซ่อนในตะกั่วถ่วงล้อ จับชาย 2 รายที่มารับ แล้วขยายผลจับอีก 3 รายในราไวย์-ฉลอง",
+ "generated_at": "2026-12-12T01:22:42.373Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ภูเก็ต",
+   "target_title": "ภ.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองภูเก็ต",
+   "target_title": "สภ.เมืองภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ฉลอง",
+   "target_title": "สภ.ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ตัวเมืองภูเก็ต จ.ภูเก็ต",
+   "target_title": "ตัวเมืองภูเก็ต จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ฉลอง อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "target_title": "ต.ฉลอง อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.สุรชัย สุขใส ผบก.ภ.จว.ภูเก็ต",
+   "target_title": "พล.ต.ต.สุรชัย สุขใส ผบก.ภ.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ฉลอง",
+   "target_title": "ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-drug-04.svg"
+}

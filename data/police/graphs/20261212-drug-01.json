@@ -1,0 +1,76 @@
+{
+ "case_id": "20261212-drug-01",
+ "title": "ศอ.ปส.บช.น. ค้นบ้านเช่าย่านดอนเมืองที่ตำรวจระบุว่าเป็นฐานแบ่งบรรจุและส่ง \"ไอซ์ย้อมสี\" แดง-น้ำเงิน ที่ขายผ่านแพลตฟอร์ม X จับคู่รักผู้ต้องหาและลูกค้า 1 ราย ตำรวจพบภาพวงจรปิดว่ามีเยาวชนอายุ 15 ปีร่วมแพ็คยา",
+ "generated_at": "2026-12-12T01:22:42.373Z",
+ "node_count": 12,
+ "edge_count": 11,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ศอ.ปส.บช.น.",
+   "target_title": "ศอ.ปส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สส.บช.น.",
+   "target_title": "บก.สส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.5",
+   "target_title": "กก.สส.บก.น.5",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ดอนเมือง",
+   "target_title": "สน.ดอนเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงสีกัน เขตดอนเมือง กรุงเทพฯ",
+   "target_title": "แขวงสีกัน เขตดอนเมือง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงทับยาว เขตลาดกระบัง กรุงเทพฯ",
+   "target_title": "แขวงทับยาว เขตลาดกระบัง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "target_title": "พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "target_title": "พล.ต.ต.ธีรเดช ธรรมสุธีร์ รอง ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/ไอซ์ย้อมสี",
+   "target_title": "ไอซ์ย้อมสี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-drug-01.svg"
+}

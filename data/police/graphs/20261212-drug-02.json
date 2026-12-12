@@ -1,0 +1,82 @@
+{
+ "case_id": "20261212-drug-02",
+ "title": "ตำรวจภูธรภาค 5 ร่วม ป.ป.ส. ทหาร และฝ่ายปกครองแถลงผลปราบยาเสพติด 1 ต.ค.–30 พ.ย. 2569: คดีรายสำคัญ 81 คดี ยาบ้า 97 ล้านเม็ด ไอซ์ 3,500 กก. พร้อมคดีน่าน-พะเยายึดทรัพย์ราว 35 ล้านบาท และเครือข่าย \"นายเท\" ที่เชื่อมโยงยาบ้ากว่า 50 ล้านเม็ด",
+ "generated_at": "2026-12-12T01:22:42.373Z",
+ "node_count": 13,
+ "edge_count": 12,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.5",
+   "target_title": "ภ.5",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ศอ.ปส.ตร.",
+   "target_title": "ศอ.ปส.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.น่าน",
+   "target_title": "กก.สส.ภ.จว.น่าน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.นาน้อย",
+   "target_title": "สภ.นาน้อย",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ปปส.ภาค 5",
+   "target_title": "ปปส.ภาค 5",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.นาน้อย จ.น่าน",
+   "target_title": "อ.นาน้อย จ.น่าน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ภูซาง จ.พะเยา",
+   "target_title": "อ.ภูซาง จ.พะเยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "target_title": "พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์ รอง ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ปรัชญา ประสานสุข ผบช.ภ.5",
+   "target_title": "พล.ต.ท.ปรัชญา ประสานสุข ผบช.ภ.5",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายนายเท",
+   "target_title": "เครือข่ายนายเท",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/ข่ายเครือข่าย/นายเท",
+   "target_title": "นายเท",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-drug-02.svg"
+}
