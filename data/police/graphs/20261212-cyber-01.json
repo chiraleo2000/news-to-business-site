@@ -1,0 +1,34 @@
+{
+ "case_id": "20261212-cyber-01",
+ "title": "Ryanair ยืนยันข้อมูลผู้โดยสารราว 500,000 คนรั่วจากเหตุบุกรุกฐานข้อมูลของผู้ให้บริการชำระเงิน APEXX ระงับการประมวลผลชำระเงินและเตือนระวังฟิชชิงแอบอ้างสายการบิน",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Ryanair",
+   "target_title": "Ryanair",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/APEXX",
+   "target_title": "APEXX",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-01.svg"
+}

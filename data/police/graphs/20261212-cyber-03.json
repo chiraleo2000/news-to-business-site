@@ -1,0 +1,28 @@
+{
+ "case_id": "20261212-cyber-03",
+ "title": "GitHub ปรับยอดเหตุบุกรุกเดือน พ.ค. เป็นราว 4,300 ที่เก็บโค้ดภายใน พบข้อมูลที่ลูกค้าองค์กรให้ไว้ปนอยู่ และเคยมีกุญแจเซ็นอัปเดต GHES ถูกคัดลอก",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/GitHub",
+   "target_title": "GitHub",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-03.svg"
+}

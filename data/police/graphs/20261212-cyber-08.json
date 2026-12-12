@@ -1,0 +1,40 @@
+{
+ "case_id": "20261212-cyber-08",
+ "title": "Google/Mandiant เผยกลุ่มจารกรรมที่เชื่อมจีน Plume Castle ใช้ช่องโหว่ซีโร่เดย์ SharePoint ก่อนแพตช์ 2 เดือน และบูตคิตฝังอุปกรณ์ NetScaler ที่อัปเดตเฟิร์มแวร์ก็ไม่หาย",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Google Threat Intelligence Group",
+   "target_title": "Google Threat Intelligence Group",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft",
+   "target_title": "Microsoft",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Citrix",
+   "target_title": "Citrix",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-08.svg"
+}

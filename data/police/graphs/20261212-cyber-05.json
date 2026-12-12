@@ -1,0 +1,40 @@
+{
+ "case_id": "20261212-cyber-05",
+ "title": "Citizen Lab เผยไอโฟนของผู้นำฝ่ายค้านไทยถูกเจาะอย่างน้อย 5 ครั้งด้วยสปายแวร์ Paragon ไม่ระบุผู้ใช้งานเบื้องหลัง รัฐบาลเคยปฏิเสธข้อกล่าวหาว่ารัฐเกี่ยวข้อง",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Citizen Lab",
+   "target_title": "Citizen Lab",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/iLaw",
+   "target_title": "iLaw",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Digital Reach",
+   "target_title": "Digital Reach",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-05.svg"
+}

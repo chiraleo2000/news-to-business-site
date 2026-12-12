@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-12T02:30:04.361Z",
+ "generated_at": "2026-12-12T07:00:06.485Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 4844,
-  "edges": 8230,
+  "nodes": 4863,
+  "edges": 8262,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1483,
-   "entity": 3226,
+   "case": 1491,
+   "entity": 3237,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1705,
+   "หน่วย": 1716,
    "บุคคล": 461,
    "สถานที่": 963,
    "ข่ายเครือข่าย": 55,
@@ -24,12 +24,12 @@
    "ผู้ต้องหา": 20
   },
   "by_label": {
-   "สืบสวนโดย": 761,
+   "สืบสวนโดย": 764,
    "จับโดย": 918,
    "สั่งการโดย": 701,
-   "แจ้งโดย": 976,
+   "แจ้งโดย": 989,
    "บัญชี": 36,
-   "เกิดที่": 1649,
+   "เกิดที่": 1657,
    "เป้าหมายเครือข่าย": 54,
    "เกี่ยวข้องกับบุคคล": 1093,
    "ผู้ต้องหา": 91,
@@ -37,7 +37,7 @@
    "ภายใต้โครงการ": 1,
    "เกี่ยวข้องกับ": 37,
    "ติดตามจาก": 155,
-   "ประเภท": 1480
+   "ประเภท": 1488
   }
  },
  "unresolved_samples": [
@@ -25769,6 +25769,142 @@
    "degree": 5
   },
   {
+   "id": "20_Cases/20261212-cyber-01",
+   "title": "Ryanair ยืนยันข้อมูลผู้โดยสารราว 500,000 คนรั่วจากเหตุบุกรุกฐานข้อมูลของผู้ให้บริการชำระเงิน APEXX ระงับการประมวลผลชำระเงินและเตือนระวังฟิชชิงแอบอ้างสายการบิน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-12",
+   "case_id": "20261212-cyber-01",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Ryanair / APEXX (ผู้ให้บริการชำระเงิน)",
+   "area": "ทั่วโลก",
+   "status": "ยืนยันเหตุ · APEXX ใช้มาตรการควบคุมเพิ่มเติม · Ryanair ระงับการชำระเงินผ่าน APEXX จนกว่าจะแก้ไขแล้วเสร็จ · อยู่ระหว่างตรวจสอบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Ryanair / APEXX (ผู้ให้บริการชำระเงิน) สื่อไซเบอร์รายงานเมื่อวันที่ 12 ธันวาคม 2569 ว่าสายการบินต้นทุนต่ำสัญชาติไอร์แลนด์ Ryanair แจ้งลูกค้าว่าเกิดเหตุข้อมูลรั่วที่ระบบของ APEXX ซึ่งเป็นผู้ให้บริการชำระเงินภายนอก ทำให้ข้อมูลส่วนบุคคลของผู้โดยสารประมาณ 500,000 คนถูกเปิดเผย ตามหนังสือแจ้งลูกค้า ผู้ไม่หวังดีเข้าถึงฐานข…",
+   "path": "20_Cases/20261212-cyber-01.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261212-cyber-02",
+   "title": "ตำรวจเยอรมนียึดเว็บรั่วไหลข้อมูลของแรนซัมแวร์ Chaos ยืนยันเป็นกลุ่มเดียวกับ BlackSuit และ Royal ในปฏิบัติการ Checkmate ร่วมหลายประเทศ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-12",
+   "case_id": "20261212-cyber-02",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "สำนักงานอัยการโอลเดนบวร์ก / LKA นีเดอร์ซัคเซิน / Europol",
+   "area": "ทั่วโลก",
+   "status": "ยึดเว็บ dark web ได้ในเดือน พ.ย. 2569 · ก่อนหน้านี้ยูเครนจับผู้ต้องสงสัย 4 คน · อยู่ระหว่างสอบสวน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: สำนักงานอัยการโอลเดนบวร์ก / LKA นีเดอร์ซัคเซิน / Europol สื่อไซเบอร์รายงานเมื่อวันที่ 12 ธันวาคม 2569 ว่าตำรวจเยอรมนียึดเว็บไซต์รั่วไหลข้อมูลและรีดไถบนดาร์กเว็บของปฏิบัติการแรนซัมแวร์ Chaos และยืนยันว่าเป็นกลุ่มเดียวกับที่เคยใช้ชื่อ BlackSuit และ Royal การยึดเกิดขึ้นเมื่อเดือนพฤศจิกายน 2569 ภายใต้ปฏิบัติการระหว่างปร…",
+   "path": "20_Cases/20261212-cyber-02.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261212-cyber-03",
+   "title": "GitHub ปรับยอดเหตุบุกรุกเดือน พ.ค. เป็นราว 4,300 ที่เก็บโค้ดภายใน พบข้อมูลที่ลูกค้าองค์กรให้ไว้ปนอยู่ และเคยมีกุญแจเซ็นอัปเดต GHES ถูกคัดลอก",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-03",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "GitHub",
+   "area": "ทั่วโลก",
+   "status": "GitHub สรุปผลสอบสวนและแจ้งลูกค้าที่ได้รับผลกระทบ · เปลี่ยนกุญแจแล้วตั้งแต่ พ.ค. · ไม่พบการใช้กุญแจในทางที่ผิด",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: GitHub สื่อไซเบอร์รายงานเมื่อวันที่ 11 ธันวาคม 2569 ว่า GitHub เผยแพร่รายงานความคืบหน้าเหตุบุกรุกเมื่อเดือนพฤษภาคม 2569 ระบุว่าผู้โจมตีคัดลอกที่เก็บโค้ดภายในประมาณ 4,300 รายการ เพิ่มจากตัวเลข 3,800 รายการที่แจ้งไว้ตอนแรก และรันเวิร์กโฟลว์ GitHub Actions ที่ไม่ได้รับอนุญาตใน 11 ที่เก็บเพื่อดึงความลับ ตามคำอธิบายของ G…",
+   "path": "20_Cases/20261212-cyber-03.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261212-cyber-04",
+   "title": "สื่อรายงานผู้โจมตีไม่ทราบฝ่ายเจาะเครือข่ายภายใน 2 ระบบของกองบัญชาการไซเบอร์สหรัฐฯ กระทรวงกลาโหมชี้แจงเป็นการอัปเกรดระบบตามแผน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "USCYBERCOM / กระทรวงกลาโหมสหรัฐฯ",
+   "area": "ทั่วโลก",
+   "status": "รายงานโดยสื่อจากแหล่งข่าวนิรนาม · ยังไม่มีการยืนยันความเสียหาย · หน่วยงานไม่ตอบคำถามของสื่อทันที",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: USCYBERCOM / กระทรวงกลาโหมสหรัฐฯ BleepingComputer รายงานเมื่อวันที่ 11 ธันวาคม 2569 โดยอ้างรายงานของ NBC News ว่าผู้โจมตีที่ยังไม่ทราบฝ่ายเจาะเข้าสู่กองบัญชาการไซเบอร์ของสหรัฐฯ (USCYBERCOM) ซึ่งประสานปฏิบัติการทางไซเบอร์ทางทหารและป้องกันเครือข่ายของกระทรวงกลาโหม แหล่งข่าวที่คุ้นเคยกับเหตุระบุว่าผู้โจมตีเข้าถึงเครือข…",
+   "path": "20_Cases/20261212-cyber-04.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261212-cyber-05",
+   "title": "Citizen Lab เผยไอโฟนของผู้นำฝ่ายค้านไทยถูกเจาะอย่างน้อย 5 ครั้งด้วยสปายแวร์ Paragon ไม่ระบุผู้ใช้งานเบื้องหลัง รัฐบาลเคยปฏิเสธข้อกล่าวหาว่ารัฐเกี่ยวข้อง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Citizen Lab (University of Toronto) / iLaw / Digital Reach",
+   "area": "ประเทศไทย",
+   "status": "Citizen Lab เผยรายงานนิติวิทยาศาสตร์ · ไม่ระบุผู้ใช้สปายแวร์ · การสืบสวนยังดำเนินอยู่",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Citizen Lab (University of Toronto) / iLaw / Digital Reach The Hacker News รายงานเมื่อวันที่ 11 ธันวาคม 2569 ว่าห้องปฏิบัติการ Citizen Lab ของมหาวิทยาลัยโทรอนโตเผยแพร่รายงานระบุว่าไอโฟนของผู้นำฝ่ายค้านไทย ซึ่งนำพรรคประชาชนและลงสมัครชิงนายกรัฐมนตรีในการเลือกตั้ง 8 กุมภาพันธ์ ถูกเจาะอย่างน้อย 5 ครั้งระหว่างเดือนกุมภาพ…",
+   "path": "20_Cases/20261212-cyber-05.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261212-cyber-06",
+   "title": "Cleafy พบชุดเครื่องมือ WalletLink ใช้ส่วนเสริม Chrome อันตรายเปลี่ยนผู้รับเงินระหว่างโอนในแอปธนาคาร 14 แห่งในอิตาลีและเยอรมนี และซ่อนหลักฐานการโอน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Cleafy (บริษัทป้องกันฉ้อโกง)",
+   "area": "ทั่วโลก",
+   "status": "บริษัทวิจัยเผยรายงาน · ยังไม่ระบุผู้โจมตีหรือจำนวนผู้เสียหาย · ติดตามแคมเปญต่อ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Cleafy (บริษัทป้องกันฉ้อโกง) The Hacker News รายงานเมื่อวันที่ 11 ธันวาคม 2569 อ้างบริษัทป้องกันการฉ้อโกง Cleafy ในเมืองมิลานว่าผู้โจมตีใช้ส่วนเสริมเบราว์เซอร์อันตรายยึดเซสชันธนาคารออนไลน์และเปลี่ยนเส้นทางเงินของเหยื่อ ชุดเครื่องมือที่ Cleafy เรียกว่า WalletLink ทำงานในเบราว์เซอร์ของเครื่องวินโดวส์ และเปลี่ยนผู้รับเ…",
+   "path": "20_Cases/20261212-cyber-06.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261212-cyber-07",
+   "title": "นักวิจัยอิสระเผยจุดอ่อนในระบบควบคุมชายแดนและวีซ่าของ 6 ประเทศ รวมศรีลังกา ทำให้เข้าถึงข้อมูลหนังสือเดินทางและวีซ่าของบุคคลสำคัญ แก้ไขแล้วหลังแจ้ง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "นักวิจัยอิสระ / หน่วยงานตรวจคนเข้าเมืองของ 6 ประเทศ",
+   "area": "ทั่วโลก",
+   "status": "นักวิจัยแจ้งหน่วยงานแล้ว · ระบุว่าช่องโหว่ถูกแก้ไข · CNBC ยังไม่ยืนยันความถูกต้องของเอกสาร",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: นักวิจัยอิสระ / หน่วยงานตรวจคนเข้าเมืองของ 6 ประเทศ CNBC รายงานเมื่อวันที่ 11 ธันวาคม 2569 ว่านักวิจัยด้านความปลอดภัยอิสระชาวสหรัฐฯ ชื่อ Eaton Zveare เปิดเผยในบล็อกว่าพบจุดอ่อนในระบบควบคุมชายแดนระหว่างประเทศของไนจีเรีย เอธิโอเปีย ฟิจิ ศรีลังกา แซมเบีย และกานา ซึ่งทำให้เข้าถึงพอร์ทัลบริหารหลังบ้านของรัฐบาลและบันทึกที…",
+   "path": "20_Cases/20261212-cyber-07.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261212-cyber-08",
+   "title": "Google/Mandiant เผยกลุ่มจารกรรมที่เชื่อมจีน Plume Castle ใช้ช่องโหว่ซีโร่เดย์ SharePoint ก่อนแพตช์ 2 เดือน และบูตคิตฝังอุปกรณ์ NetScaler ที่อัปเดตเฟิร์มแวร์ก็ไม่หาย",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-11",
+   "case_id": "20261212-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Google Threat Intelligence Group / Mandiant / Microsoft / Citrix",
+   "area": "ทั่วโลก",
+   "status": "Google และ Microsoft เผยรายงาน · Microsoft แพตช์ CVE-2026-56164 แล้วเมื่อกรกฎาคม · Citrix ปรับตัวสแกน IoC แล้ว · ยังไม่ทราบช่องทางเจาะ NetScaler",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Google Threat Intelligence Group / Mandiant / Microsoft / Citrix The Hacker News รายงานเมื่อวันที่ 11 ธันวาคม 2569 อ้างผลวิจัยของ Google Threat Intelligence Group และ Mandiant ว่ากลุ่มสงสัยว่าเป็นกลุ่มจารกรรมที่เชื่อมโยงกับจีน เรียกว่า Plume Castle (เดิมคือ UNC6851) ใช้ช่องโหว่ซีโร่เดย์ของ Microsoft SharePoint Serve…",
+   "path": "20_Cases/20261212-cyber-08.md",
+   "degree": 5
+  },
+  {
    "id": "20_Cases/20261212-drug-01",
    "title": "ศอ.ปส.บช.น. ค้นบ้านเช่าย่านดอนเมืองที่ตำรวจระบุว่าเป็นฐานแบ่งบรรจุและส่ง \"ไอซ์ย้อมสี\" แดง-น้ำเงิน ที่ขายผ่านแพลตฟอร์ม X จับคู่รักผู้ต้องหาและลูกค้า 1 ราย ตำรวจพบภาพวงจรปิดว่ามีเยาวชนอายุ 15 ปีร่วมแพ็คยา",
    "kind": "case",
@@ -40556,7 +40692,7 @@
    "tags": [],
    "excerpt": "20261116 cyber 05 — ThaiCERT เตือนกรณี Expedia ถูกโจมตีผ่านผู้ให้บริการแพลตฟอร์มข้อมูลภายนอก กลุ่ม n 20261121 drug 05 — กรมศุลกากรร่วมหน่วย AITF ยึดไอซ์ 7.8 กิโลกรัมซุกในลำไยอบแห้งปลายทางนิวซีแลนด์ แล 20261129 cyber 03 — ThaiCERT แจ้งเตือนนักวิจัยพบฐานข้อมูลเปิดโล่งบนอินเทอร์เน็ตที่มีข้อมูลรับรองราว 20261209 cyber 20 — Jamf พบมัลแวร์ขโมยข้อมูล macOS \"Lawful…",
    "path": "30_Entities/Places/ต่างประเทศ.md",
-   "degree": 21
+   "degree": 28
   },
   {
    "id": "30_Entities/Places/ถ.ลาดพร้าววังหิน เขตลาดพร้าว",
@@ -43293,7 +43429,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข้อง 20261118 cyber 14 — หอการค้าไทยห่วงภัยไซเบอร์กระทบธุรกิจ เสนอรัฐร่วมเอกชนเฝ้าระวัง แจ้งเตือนเร็ว และช่วย SMEs เข้าถึงเครื่องมือป้องกัน 20261115 cyber 05 — ดีอีและ สกมช. ชี้แจงหลังหารือ Apple การได้รับแจ้งเตือนภัยคุกคามไม่ได…",
    "path": "30_Entities/Places/ประเทศไทย.md",
-   "degree": 21
+   "degree": 22
   },
   {
    "id": "30_Entities/Places/ปราจีนบุรี",
@@ -53088,6 +53224,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/APEXX",
+   "title": "APEXX",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 01 — Ryanair ยืนยันข้อมูลผู้โดยสารราว 500,000 คนรั่วจากเหตุบุกรุกฐานข้อมูลของผู้ให้บริการชำระเงิน APEXX ระงับการประมวลผลชำระเงินและเตือนระวังฟิชชิงแอบอ้างสายการบิน",
+   "path": "30_Entities/Units/APEXX.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Apiiro",
    "title": "Apiiro",
    "kind": "entity",
@@ -53525,8 +53678,42 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน",
+   "excerpt": "20261202 cyber 09 — นักวิจัยพบสปายแวร์ Windows ตัวใหม่ Protopterus ส่งผ่านสเปียร์ฟิชชิงถึงครอบครัวและเจ้าหน้าที่องค์กรภาคประชาสังคมของอาเซอร์ไบจาน 20261212 cyber 05 — Citizen Lab เผยไอโฟนของผู้นำฝ่ายค้านไทยถูกเจาะอย่างน้อย 5 ครั้งด้วยสปายแวร์ Paragon ไม่ระบุผู้ใช้งานเบื้องหลัง รัฐบาลเคยปฏิเสธข้อกล่าวหาว่ารัฐเกี่ยวข้อง",
    "path": "30_Entities/Units/Citizen Lab.md",
+   "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/Citrix",
+   "title": "Citrix",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 08 — Google/Mandiant เผยกลุ่มจารกรรมที่เชื่อมจีน Plume Castle ใช้ช่องโหว่ซีโร่เดย์ SharePoint ก่อนแพตช์ 2 เดือน และบูตคิตฝังอุปกรณ์ NetScaler ที่อัปเดตเฟิร์มแวร์ก็ไม่หาย",
+   "path": "30_Entities/Units/Citrix.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Cleafy",
+   "title": "Cleafy",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 06 — Cleafy พบชุดเครื่องมือ WalletLink ใช้ส่วนเสริม Chrome อันตรายเปลี่ยนผู้รับเงินระหว่างโอนในแอปธนาคาร 14 แห่งในอิตาลีและเยอรมนี และซ่อนหลักฐานการโอน",
+   "path": "30_Entities/Units/Cleafy.md",
    "degree": 1
   },
   {
@@ -53697,6 +53884,23 @@
    "tags": [],
    "excerpt": "20261025 human 01 ตำรวจ ปคม. จับหญิงผู้ต้องหาตามหมายจับ ข้อหาค้ามนุษย์ จัดหาเด็กหญิง 16 ปี สองราย ผ่านบัญชี X ช่วยเหลือผู้เสียหายแล้ว",
    "path": "30_Entities/Units/Destiny Rescue.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Digital Reach",
+   "title": "Digital Reach",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 05 — Citizen Lab เผยไอโฟนของผู้นำฝ่ายค้านไทยถูกเจาะอย่างน้อย 5 ครั้งด้วยสปายแวร์ Paragon ไม่ระบุผู้ใช้งานเบื้องหลัง รัฐบาลเคยปฏิเสธข้อกล่าวหาว่ารัฐเกี่ยวข้อง",
+   "path": "30_Entities/Units/Digital Reach.md",
    "degree": 1
   },
   {
@@ -53901,6 +54105,23 @@
    "tags": [],
    "excerpt": "20261203 cyber 02 — ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี",
    "path": "30_Entities/Units/ESET.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Europol",
+   "title": "Europol",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 02 — ตำรวจเยอรมนียึดเว็บรั่วไหลข้อมูลของแรนซัมแวร์ Chaos ยืนยันเป็นกลุ่มเดียวกับ BlackSuit และ Royal ในปฏิบัติการ Checkmate ร่วมหลายประเทศ",
+   "path": "30_Entities/Units/Europol.md",
    "degree": 1
   },
   {
@@ -54120,9 +54341,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์ 20261208 cyber 18 — แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
+   "excerpt": "20261202 cyber 08 — JFrog พบเครือข่ายหน้าหลอกขายโปรแกรมโกงเกม 3,501 หน้าบน Hugging Face และ 1,559 รีโพบน GitHub ล่อให้ติดมัลแวร์ขโมยรหัสผ่านเบราว์เซอร์ 20261208 cyber 18 — แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล 20261212 cyber 03 — GitHub ปรับยอดเหตุบุกรุกเดือน พ.ค. เป็…",
    "path": "30_Entities/Units/GitHub.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Units/GL.iNet",
@@ -54190,7 +54411,7 @@
    "tags": [],
    "excerpt": "20261120 cyber 02 — กสทช. ยกกล่อง Android TV ฝังมัลแวร์จากโรงงานเป็นภัยคุกคามไซเบอร์ สั่งสำนักงานเร่งศึกษาแนวทางกำกับดูแล หลัง Google พบอุปกรณ์ติดมัลแวร์กว่า 1.3 ล้านเครื่องทั่วโลก 20261120 cyber 10 — Broadcom แก้ช่องโหว่ VMware vCenter ข้ามการยืนยันตัวตน (CVE 2026 123890) Google ระบุกลุ่มจารกรรมที่สงสัยเชื่อมโยงจีนใช้โจมตีก่อนมีแพตช์กว่า 2 เดือน 20261125 c…",
    "path": "30_Entities/Units/Google Threat Intelligence Group.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "30_Entities/Units/Google",
@@ -54326,6 +54547,23 @@
    "tags": [],
    "excerpt": "20261124 cyber 05 — CERT In เตือนการโจมตีไซเบอร์ที่ใช้ AI ช่วยเจาะระบบธนาคาร ฟินเทค และผู้ให้บริการระบบจ่ายเงินในอินเดีย ทำให้เกิดธุรกรรมโอนเงินโดยไม่ได้รับอนุญาตผ่านระบบที่ถูกต้อง แล้วโอนต่อเข้าบัญชีม้าหลายธนาคาร",
    "path": "30_Entities/Units/I4C.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/iLaw",
+   "title": "iLaw",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 05 — Citizen Lab เผยไอโฟนของผู้นำฝ่ายค้านไทยถูกเจาะอย่างน้อย 5 ครั้งด้วยสปายแวร์ Paragon ไม่ระบุผู้ใช้งานเบื้องหลัง รัฐบาลเคยปฏิเสธข้อกล่าวหาว่ารัฐเกี่ยวข้อง",
+   "path": "30_Entities/Units/iLaw.md",
    "degree": 1
   },
   {
@@ -54584,6 +54822,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/LKA นีเดอร์ซัคเซิน",
+   "title": "LKA นีเดอร์ซัคเซิน",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 02 — ตำรวจเยอรมนียึดเว็บรั่วไหลข้อมูลของแรนซัมแวร์ Chaos ยืนยันเป็นกลุ่มเดียวกับ BlackSuit และ Royal ในปฏิบัติการ Checkmate ร่วมหลายประเทศ",
+   "path": "30_Entities/Units/LKA นีเดอร์ซัคเซิน.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Mandiant",
    "title": "Mandiant",
    "kind": "entity",
@@ -54649,7 +54904,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 10 — ThaiCERT สรุปคำเตือน FBI เรื่องเฟรมเวิร์ก AI \"ARTEX\" ช่วยผู้โจมตีเจาะระบบถึงสิทธิ์ขั้นสูงภายในไม่ถึง 3 ชั่วโมง 20261120 cyber 11 — พบวิธีโจมตี Windows \"FastUnlock\" ยังไม่มีแพตช์ ผู้ที่ถือเครื่องที่ล็อกหน้าจออยู่สั่งรันโปรแกรมได้โดยไม่ต้องล็อกอิน แม้เปิด BitLocker แบบปลดล็อกด้วย TPM 20261124 cyber 11 — Microsoft เตือนช่องโหว่ใน Azure API…",
    "path": "30_Entities/Units/Microsoft.md",
-   "degree": 10
+   "degree": 11
   },
   {
    "id": "30_Entities/Units/Mixpanel",
@@ -55346,7 +55601,7 @@
    "tags": [],
    "excerpt": "20261119 cyber 10 — NGINX ออกแพตช์ช่องโหว่ HTTP/2 อายุ 10 ปี \"nginx2root\" (CVE 2026 123007) เปิดทางรันโค้ดบนเซิร์ฟเวอร์โดยไม่ต้องล็อกอิน มีโค้ดสาธิตเผยแพร่แล้ว 20261124 cyber 07 — Rapid7 พบกลุ่ม Webworm ที่ฝักใฝ่จีนต้องสงสัยดัดแปลง SoftEther VPN Bridge ปลอมเป็นซอฟต์แวร์เฝ้าระวังเครือข่าย \"NtMonitor VPN\" เพื่อซ่อนช่องทางเข้าถึงระยะไกลในเครือข่ายที่ถูกเจาะ 20…",
    "path": "30_Entities/Units/Rapid7.md",
-   "degree": 5
+   "degree": 6
   },
   {
    "id": "30_Entities/Units/Red Hat",
@@ -55397,6 +55652,23 @@
    "tags": [],
    "excerpt": "20261205 cyber 17 — รายงานพบคอนโซลเฟรมเวิร์กเจาะระบบด้วย AI ชื่อ ARTEX เปิดสู่อินเทอร์เน็ต 7,596 เครื่องหลังผู้พัฒนาถอนโค้ดออกจาก GitHub ชี้การป้องกันยึดตัวชี้วัดเฉพาะชื่อล้าสมัยเร็ว",
    "path": "30_Entities/Units/ReversingLabs.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Ryanair",
+   "title": "Ryanair",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 01 — Ryanair ยืนยันข้อมูลผู้โดยสารราว 500,000 คนรั่วจากเหตุบุกรุกฐานข้อมูลของผู้ให้บริการชำระเงิน APEXX ระงับการประมวลผลชำระเงินและเตือนระวังฟิชชิงแอบอ้างสายการบิน",
+   "path": "30_Entities/Units/Ryanair.md",
    "degree": 1
   },
   {
@@ -55890,6 +56162,23 @@
    "tags": [],
    "excerpt": "20261208 cyber 18 — แฮกเกอร์สร้างคลังโค้ด GitHub ปลอมแอบอ้างแอป Windows กว่า 480 รายการ ล่อให้รันคำสั่ง PowerShell แบบ ClickFix ติดมัลแวร์ขโมยข้อมูล",
    "path": "30_Entities/Units/Upstar.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/USCYBERCOM",
+   "title": "USCYBERCOM",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 04 — สื่อรายงานผู้โจมตีไม่ทราบฝ่ายเจาะเครือข่ายภายใน 2 ระบบของกองบัญชาการไซเบอร์สหรัฐฯ กระทรวงกลาโหมชี้แจงเป็นการอัปเกรดระบบตามแผน",
+   "path": "30_Entities/Units/USCYBERCOM.md",
    "degree": 1
   },
   {
@@ -57930,6 +58219,23 @@
    "tags": [],
    "excerpt": "20261029 env 01 กระทรวงอุตสาหกรรมจับมือ ปปง. ผลักดันความผิดสิ่งแวดล้อมเป็นความผิดมูลฐานฟอกเงิน หวังยึดทรัพย์ผู้บงการกากอุตสาหกรรมถึงนอมินี คาดมีผลกลางปี 2570 ระดม 50 ชุดตรวจโรงงานเสี่ยง",
    "path": "30_Entities/Units/กรมโรงงานอุตสาหกรรม.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/กระทรวงกลาโหมสหรัฐฯ",
+   "title": "กระทรวงกลาโหมสหรัฐฯ",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 04 — สื่อรายงานผู้โจมตีไม่ทราบฝ่ายเจาะเครือข่ายภายใน 2 ระบบของกองบัญชาการไซเบอร์สหรัฐฯ กระทรวงกลาโหมชี้แจงเป็นการอัปเกรดระบบตามแผน",
+   "path": "30_Entities/Units/กระทรวงกลาโหมสหรัฐฯ.md",
    "degree": 1
   },
   {
@@ -74525,6 +74831,23 @@
    "degree": 31
   },
   {
+   "id": "30_Entities/Units/สำนักงานอัยการโอลเดนบวร์ก",
+   "title": "สำนักงานอัยการโอลเดนบวร์ก",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261212 cyber 02 — ตำรวจเยอรมนียึดเว็บรั่วไหลข้อมูลของแรนซัมแวร์ Chaos ยืนยันเป็นกลุ่มเดียวกับ BlackSuit และ Royal ในปฏิบัติการ Checkmate ร่วมหลายประเทศ",
+   "path": "30_Entities/Units/สำนักงานอัยการโอลเดนบวร์ก.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/สำนักงานอุตสาหกรรมจังหวัดชลบุรี",
    "title": "สำนักงานอุตสาหกรรมจังหวัดชลบุรี",
    "kind": "entity",
@@ -75508,7 +75831,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 404
+   "degree": 412
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -110865,6 +111188,126 @@
    "label": "เกี่ยวข้องกับบุคคล"
   },
   {
+   "source": "20_Cases/20261212-cyber-01",
+   "target": "30_Entities/Units/Ryanair",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-01",
+   "target": "30_Entities/Units/APEXX",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-01",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-02",
+   "target": "30_Entities/Units/สำนักงานอัยการโอลเดนบวร์ก",
+   "label": "สืบสวนโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-02",
+   "target": "30_Entities/Units/LKA นีเดอร์ซัคเซิน",
+   "label": "สืบสวนโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-02",
+   "target": "30_Entities/Units/Europol",
+   "label": "สืบสวนโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-02",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-03",
+   "target": "30_Entities/Units/GitHub",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-03",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-04",
+   "target": "30_Entities/Units/USCYBERCOM",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-04",
+   "target": "30_Entities/Units/กระทรวงกลาโหมสหรัฐฯ",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-04",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-05",
+   "target": "30_Entities/Units/Citizen Lab",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-05",
+   "target": "30_Entities/Units/iLaw",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-05",
+   "target": "30_Entities/Units/Digital Reach",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-05",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-06",
+   "target": "30_Entities/Units/Cleafy",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-06",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-07",
+   "target": "30_Entities/Units/Rapid7",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-07",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-08",
+   "target": "30_Entities/Units/Google Threat Intelligence Group",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-08",
+   "target": "30_Entities/Units/Microsoft",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-08",
+   "target": "30_Entities/Units/Citrix",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-08",
+   "target": "30_Entities/Places/ต่างประเทศ",
+   "label": "เกิดที่"
+  },
+  {
    "source": "20_Cases/20261212-drug-01",
    "target": "30_Entities/Units/ศอ.ปส.บช.น.",
    "label": "จับโดย"
@@ -123702,6 +124145,46 @@
   {
    "source": "20_Cases/20261212-consumer-01",
    "target": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-01",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-02",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261212-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },
   {

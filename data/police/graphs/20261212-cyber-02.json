@@ -1,0 +1,40 @@
+{
+ "case_id": "20261212-cyber-02",
+ "title": "ตำรวจเยอรมนียึดเว็บรั่วไหลข้อมูลของแรนซัมแวร์ Chaos ยืนยันเป็นกลุ่มเดียวกับ BlackSuit และ Royal ในปฏิบัติการ Checkmate ร่วมหลายประเทศ",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สำนักงานอัยการโอลเดนบวร์ก",
+   "target_title": "สำนักงานอัยการโอลเดนบวร์ก",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/LKA นีเดอร์ซัคเซิน",
+   "target_title": "LKA นีเดอร์ซัคเซิน",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/Europol",
+   "target_title": "Europol",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-02.svg"
+}

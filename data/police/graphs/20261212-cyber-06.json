@@ -1,0 +1,28 @@
+{
+ "case_id": "20261212-cyber-06",
+ "title": "Cleafy พบชุดเครื่องมือ WalletLink ใช้ส่วนเสริม Chrome อันตรายเปลี่ยนผู้รับเงินระหว่างโอนในแอปธนาคาร 14 แห่งในอิตาลีและเยอรมนี และซ่อนหลักฐานการโอน",
+ "generated_at": "2026-12-12T06:07:19.835Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Cleafy",
+   "target_title": "Cleafy",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261212-cyber-06.svg"
+}

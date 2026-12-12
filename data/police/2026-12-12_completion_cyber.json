@@ -1,0 +1,549 @@
+{
+ "run_date": "2026-12-12",
+ "target_date": "2026-12-12",
+ "task": "4-cybercrime",
+ "pipeline": "task-4-cybercrime-news-pipeline-1.0",
+ "registry_file": "server/config/registry/cyber.json",
+ "registry_attempt_targets": 38,
+ "batches": {
+  "A": {
+   "attempted": 4,
+   "registry_rows": 4,
+   "created": 0,
+   "unattempted": []
+  },
+  "B": {
+   "attempted": 10,
+   "registry_rows": 10,
+   "created": 0,
+   "unattempted": []
+  },
+  "C": {
+   "attempted": 16,
+   "registry_rows": 16,
+   "created": 8,
+   "unattempted": [],
+   "skipped_out_of_scope": 0
+  },
+  "D": {
+   "attempted": 4,
+   "registry_rows": 4,
+   "created": 0,
+   "unattempted": []
+  },
+  "E": {
+   "attempted": 4,
+   "registry_rows": 4,
+   "created": 0,
+   "unattempted": []
+  }
+ },
+ "articles_scraped_pass": 35,
+ "chrome_unavailable": true,
+ "chrome_note": "Claude in Chrome เชื่อมต่อไม่ได้ในรอบนี้ (chrome_unavailable) · ใช้ HTTP/ฟีดจาก cyber.json ครบทุกแถว · NCSA/Thai Police Online ยังไม่ยืนยันด้วย Chrome · Reuters/AP/Bloomberg/CISA ถูกบล็อกและไม่หลบ",
+ "official_cyber_articles": 0,
+ "official_note": "official_cyber_articles = 0 · ThaiCERT listing/ฟีดไม่ให้รายการใหม่ในช่วง · ETDA APT ไม่มีข่าวลงวันที่ · NCSA และ Thai Police Online เป็นหน้า JS ที่ต้องใช้ Claude in Chrome ซึ่งเชื่อมต่อไม่ได้ในรอบนี้ จึงไม่ถึงเป้า ≥4 และรอบเป็น partial",
+ "official_target_met": false,
+ "posts_published_after_merge": 8,
+ "posts_new": 8,
+ "posts_dup_event": 1,
+ "dup_events": [
+  {
+   "event": "NemesIIS / IIS2Bleed (TechTalkThai 12 ธ.ค., THN 11 ธ.ค.)",
+   "urls": [
+    "TechTalkThai 12 ธ.ค.",
+    "THN 11 ธ.ค."
+   ],
+   "merged_into": [
+    "20261210-cyber-01"
+   ]
+  }
+ ],
+ "dup_exact_note": "ไม่เป็นโพสต์: โฆษณา/PR ทั่วไปของ TechTalkThai (Post-Quantum VMware, Agentic AI AWS, Grafana, IBM quantum, e-book, Bay Computing) · The Standard ร้านค้า · ประชาชาติ Post Quantum (ไม่ใช่เหตุการณ์) · THN: Pentera, GitLab hidden agent instructions, Python library flaws, Vite/Havoc, Citrix patch 6 flaws (ไม่มีการโจมตีจริงตามบริษัท), ThreatsDay roundup · HeroDevs โอเพนซอร์ส · ซ้ำกับคลังเดิมแล้ว (รวมเป็น DUP): Fortinet/Cisco/PAN-OS/IIS/F5/FortiGate/FBI ของวันก่อน",
+ "sources_unattempted": 0,
+ "source_health": {
+  "A:thaicert-cybernews": {
+   "url": "https://www.thaicert.or.th/category/cybernews/",
+   "tool": "http",
+   "result": "HTTP 200 + ฟีด 10 รายการ ไม่พบรายการใหม่ในช่วงเวลา (ลิงก์ listing 0 รายการ ฟีดว่าง)",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200,
+    200
+   ]
+  },
+  "A:apt-etda": {
+   "url": "https://apt.etda.or.th/",
+   "tool": "http",
+   "result": "HTTP 200 พอร์ทัลสารานุกรมกลุ่มภัยคุกคาม ไม่มีรายการข่าวลงวันที่",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "A:ncsa": {
+   "url": "https://www.ncsa.or.th/news?category=news",
+   "tool": "http",
+   "result": "HTTP 200 แต่หน้าข่าวโหลดด้วย JS ได้ลิงก์ 0 รายการ · Claude in Chrome เชื่อมต่อไม่ได้ในรอบนี้ จึงยังไม่ยืนยันว่ามีข่าวใหม่หรือไม่",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "A:thaipoliceonline": {
+   "url": "https://www.thaipoliceonline.go.th/",
+   "tool": "http",
+   "result": "HTTP 200 แต่เป็นหน้า JS ได้ลิงก์ 0 รายการ · Claude in Chrome เชื่อมต่อไม่ได้ในรอบนี้ จึงยังไม่ยืนยันข่าว/เตือนภัย · ไม่กรอกฟอร์ม",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "B:bbc-thai-cyber": {
+   "url": "https://www.bbc.com/thai/topics/cvjp20jv7ngt",
+   "tool": "http",
+   "result": "HTTP 200 แต่ลิงก์ที่ได้เป็นหน้านโยบาย/สถาบัน ไม่มีข่าวลงวันที่ (หน้า hub โหลดด้วย JS)",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "B:techtalkthai": {
+   "url": "https://www.techtalkthai.com/category/security/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 147 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 10 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 10,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "B:blognone-security": {
+   "url": "https://www.blognone.com/topics/security",
+   "tool": "http",
+   "result": "HTTP 403 / 404",
+   "status": "blocked",
+   "in_window_link_count": 0,
+   "http": [
+    403,
+    403
+   ]
+  },
+  "B:thaipbs-cybercrime": {
+   "url": "https://www.thaipbs.or.th/news/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "URL แท็กตอบ 404 (ตรวจ URL ใน cyber.json)",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    404,
+    404
+   ]
+  },
+  "B:thestandard-cyber": {
+   "url": "https://thestandard.co/tag/cybersecurity/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 43 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 1 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 1,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "B:thairath-cyber": {
+   "url": "https://www.thairath.co.th/tags/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 14 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "B:prachachat-cyber": {
+   "url": "https://www.prachachat.net/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 24 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 1 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 1,
+   "http": [
+    200
+   ]
+  },
+  "B:matichon-cyber": {
+   "url": "https://www.matichon.co.th/tag/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 41 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "B:bangkokbiz-cyber": {
+   "url": "https://www.bangkokbiznews.com/tags/ภัยไซเบอร์",
+   "tool": "http",
+   "result": "HTTP 404 · ลิงก์ 0 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    404
+   ]
+  },
+  "B:pptv-cyber": {
+   "url": "https://www.pptvhd36.com/tags/อาชญากรรมไซเบอร์",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 112 รายการ",
+   "status": "ok_with_news",
+   "in_window_link_count": 31,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "C:therecord": {
+   "url": "https://therecord.media/news/cybercrime",
+   "tool": "http",
+   "result": "308 ต่อเนื่อง ได้ลิงก์เพียง 4 รายการ",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    308,
+    308
+   ]
+  },
+  "C:bleepingcomputer": {
+   "url": "https://www.bleepingcomputer.com/news/security/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 79 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 6 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 15,
+   "http": [
+    200,
+    200,
+    200
+   ]
+  },
+  "C:thehackernews": {
+   "url": "https://thehackernews.com/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 85 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 14 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 14,
+   "http": [
+    200,
+    404,
+    200
+   ]
+  },
+  "C:krebs": {
+   "url": "https://krebsonsecurity.com/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 38 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "C:darkreading": {
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches",
+   "tool": "http",
+   "result": "HTTP 403 · ลิงก์ 0 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    403,
+    403
+   ]
+  },
+  "C:securityweek": {
+   "url": "https://www.securityweek.com/category/cybercrime/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 94 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "C:reuters-cyber": {
+   "url": "https://www.reuters.com/technology/cybersecurity/",
+   "tool": "http",
+   "result": "HTTP 401 paywall · ไม่หลบ",
+   "status": "blocked",
+   "in_window_link_count": 0,
+   "http": [
+    401,
+    401
+   ]
+  },
+  "C:guardian-cyber": {
+   "url": "https://www.theguardian.com/technology/cybercrime",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 27 รายการ",
+   "status": "ok_with_news",
+   "in_window_link_count": 1,
+   "http": [
+    200,
+    404
+   ]
+  },
+  "C:ap-cyber": {
+   "url": "https://apnews.com/hub/cybersecurity",
+   "tool": "http",
+   "result": "HTTP 403",
+   "status": "blocked",
+   "in_window_link_count": 0,
+   "http": [
+    403,
+    403
+   ]
+  },
+  "C:cnbc-cyber": {
+   "url": "https://www.cnbc.com/cybersecurity/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 97 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 1 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 14,
+   "http": [
+    200
+   ]
+  },
+  "C:bloomberg-cyber": {
+   "url": "https://www.bloomberg.com/cybersecurity",
+   "tool": "http",
+   "result": "HTTP 403 paywall · ไม่หลบ",
+   "status": "blocked",
+   "in_window_link_count": 0,
+   "http": [
+    403
+   ]
+  },
+  "C:aljazeera-cyber": {
+   "url": "https://www.aljazeera.com/tag/cybersecurity/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 36 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 1 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 7,
+   "http": [
+    200
+   ]
+  },
+  "C:wired-security": {
+   "url": "https://www.wired.com/category/security/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 63 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "C:techcrunch-security": {
+   "url": "https://techcrunch.com/category/security/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 89 รายการ · บทความผ่านเกณฑ์ในช่วงเวลา 1 ชิ้น",
+   "status": "ok_with_news",
+   "in_window_link_count": 2,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "C:verge-cyber": {
+   "url": "https://www.theverge.com/cybersecurity",
+   "tool": "http",
+   "result": "404/308 ต่อเนื่อง ควรอัปเดต URL",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    404,
+    308
+   ]
+  },
+  "C:zdnet-security": {
+   "url": "https://www.zdnet.com/topic/security/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 104 รายการ",
+   "status": "ok_with_news",
+   "in_window_link_count": 3,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "D:cisa": {
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "tool": "http",
+   "result": "HTTP 403",
+   "status": "blocked",
+   "in_window_link_count": 0,
+   "http": [
+    403
+   ]
+  },
+  "D:google-ti": {
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 46 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "D:talos": {
+   "url": "https://blog.talosintelligence.com/",
+   "tool": "http",
+   "result": "HTTP 200 · ลิงก์ 37 รายการ",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "D:unit42": {
+   "url": "https://unit42.paloaltonetworks.com/category/threat-research/",
+   "tool": "http",
+   "result": "HTTP 200 แต่ได้ลิงก์เพียง 1 รายการ (โหลดด้วย JS)",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    200
+   ]
+  },
+  "E:feed-bleeping": {
+   "url": "https://www.bleepingcomputer.com/feed/",
+   "tool": "feed",
+   "result": "HTTP 200 · ลิงก์ 15 รายการ",
+   "status": "ok_with_news",
+   "in_window_link_count": 15,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "E:feed-therecord": {
+   "url": "https://therecord.media/feed/",
+   "tool": "feed",
+   "result": "308 ต่อเนื่อง ควรอัปเดต URL ปลายทาง",
+   "status": "parser_failed",
+   "in_window_link_count": 0,
+   "http": [
+    308,
+    308
+   ]
+  },
+  "E:feed-thn": {
+   "url": "https://feeds.feedburner.com/TheHackersNews",
+   "tool": "feed",
+   "result": "HTTP 200 · ลิงก์ 50 รายการ",
+   "status": "ok_with_news",
+   "in_window_link_count": 14,
+   "http": [
+    200,
+    200
+   ]
+  },
+  "E:feed-thaicert": {
+   "url": "https://www.thaicert.or.th/feed/",
+   "tool": "feed",
+   "result": "ฟีด 10 รายการ ไม่พบรายการใหม่ในช่วงเวลา (ลิงก์ listing 0 รายการ ฟีดว่าง)",
+   "status": "ok_no_news",
+   "in_window_link_count": 0,
+   "http": [
+    200,
+    200
+   ]
+  }
+ },
+ "registry_issues": [
+  {
+   "source_id": "B:thaipbs-cybercrime",
+   "issue": "URL แท็ก Thai PBS ตอบ 404 ควรตรวจ URL ใน cyber.json"
+  },
+  {
+   "source_id": "B:blognone-security",
+   "issue": "Blognone ตอบ 403/404"
+  },
+  {
+   "source_id": "B:bbc-thai-cyber",
+   "issue": "หน้า hub BBC Thai ให้เฉพาะลิงก์สถาบัน (JS) ควรหา URL listing ใหม่"
+  },
+  {
+   "source_id": "C:verge-cyber",
+   "issue": "The Verge 404/308 ควรอัปเดต URL"
+  },
+  {
+   "source_id": "E:feed-therecord",
+   "issue": "The Record RSS ตอบ 308 ต่อเนื่อง"
+  },
+  {
+   "source_id": "C:reuters-cyber",
+   "issue": "Reuters 401 paywall ไม่หลบ"
+  },
+  {
+   "source_id": "C:ap-cyber",
+   "issue": "AP 403"
+  },
+  {
+   "source_id": "C:bloomberg-cyber",
+   "issue": "Bloomberg 403 paywall ไม่หลบ"
+  },
+  {
+   "source_id": "D:cisa",
+   "issue": "CISA 403"
+  }
+ ],
+ "discovered_paths": [],
+ "bd_leads_count": 7,
+ "brain_entities_touched": 23,
+ "limitations": [
+  "เรียก brain_search / brain_timeline / run_status ผ่าน MCP ไม่ได้ในรอบนี้ จึงค้นคลังด้วย feed.json และไฟล์เก่า · related_cases = [] ทั้งหมด",
+  "Claude in Chrome ไม่เชื่อมต่อ จึงไม่ได้เปิด NCSA/Thai Police Online ด้วยเบราว์เซอร์ · ไม่มีข่าวไทยเชิงเหตุจับกุม/เตือนภัยจากสื่อไทยหรือแหล่งทางการในช่วงเวลา · โพสต์ไทยมี 1 เรื่อง (Citizen Lab/Paragon)"
+ ],
+ "graph_check": {
+  "working_set_count": 8,
+  "thai_labels_only": true,
+  "rebuild_pages_feed": true,
+  "ego_graphs_for_working_set": true,
+  "unrelated_days_untouched": true
+ },
+ "outputs": {
+  "json_web": true,
+  "obsidian_md": true,
+  "pdf": true,
+  "infographic": true
+ },
+ "github_pages": {
+  "base_url": "https://chiraleo2000.github.io/Police-news-intel-kit",
+  "cyber_tab": "https://chiraleo2000.github.io/Police-news-intel-kit/#/cyber/r/all",
+  "news_list": "https://chiraleo2000.github.io/Police-news-intel-kit/#/r/all",
+  "brain": "https://chiraleo2000.github.io/Police-news-intel-kit/#/brain",
+  "sample_post": "https://chiraleo2000.github.io/Police-news-intel-kit/#/cyber/2026-12-12/20261212-cyber-01",
+  "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+  "files": [
+   "2026-12-12_cyber.json"
+  ]
+ },
+ "pages_repo_synced": true,
+ "kit_root": "…/police-news-intel-private",
+ "pages_repo": "…/police-news-intel-kit",
+ "git_push": "NOT PERFORMED — no git task run",
+ "status": "partial"
+}
