@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:50:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 2,
+    "by_topic": {
+      "ai_trends": 1,
+      "tech_trends": 1,
+      "thailand": 0,
+      "global": 0
+    },
+    "by_source_category": {
+      "thai": 2,
+      "international": 0,
+      "research": 0,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 0,
+      "medium": 2,
+      "low": 0
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "HP ชี้ AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น พร้อมเปิดตัว HP Wolf for AI แยกเอเจนต์ใน micro-VM",
+      "impact_summary": "การแยกเอเจนต์ AI ใน micro-VM ที่จำกัดสิทธิ์ เป็นแนวทางลดความเสียหายจาก prompt injection ในระดับสถาปัตยกรรม แทนการพึ่งการตรวจจับอย่างเดียว แต่ขณะนี้ยังจำกัดเฉพาะฮาร์ดแวร์ HP และรุ่นเต็มยังไม่ออกจนปี 2027",
+      "urgency": "medium",
+      "article_id": "20261213-b1-01"
+    },
+    {
+      "title": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+      "impact_summary": "รอบการอัปเดตโมเดลของ OpenAI สั้นลงเหลือไม่ถึงเดือน โหมด Persistent ทำให้เอเจนต์เขียนโค้ดทำงานข้ามวันได้ และราคา API ที่คงเดิมพร้อมความเร็ว +25% กดดันคู่แข่งด้านต้นทุนต่อประสิทธิภาพ (ข่าวเดียวกับรายการ OpenAI ของวันก่อน แต่เป็นรายงานภาษาไทยที่มีรายละเอียดราคาและโควตา)",
+      "urgency": "medium",
+      "article_id": "20261213-b1-02"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261213-b1-01",
+      "slug": "techsauce-hp-wolf-security-for-ai-agents",
+      "title": "HP: AI makes once-unprofitable targets attractive to attackers, and organizations must protect AI agents",
+      "title_th": "HP ชี้ AI ทำให้เป้าหมายที่เคยไม่คุ้มโจมตีน่าสนใจขึ้น พร้อมเปิดตัว HP Wolf for AI แยกเอเจนต์ใน micro-VM",
+      "topic_group": "tech-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Techsauce สัมภาษณ์ James Wright รองประธานฝ่ายโซลูชันความปลอดภัยระบบส่วนบุคคลของ HP ที่งาน HP Amplify 2026 ในเมืองซีแอตเทิล โดยชี้ว่า AI ลดต้นทุนการโจมตีจนอุปกรณ์ที่เคยถูกมองข้าม เช่น เครื่องพิมพ์เก่าและเฟิร์มแวร์ กลายเป็นเป้าหมายที่คุ้มค่าสำหรับผู้โจมตี ขณะที่ AI Agent ที่อ่านอีเมลและไฟล์เสี่ยงถูกหลอกด้วย prompt injection จนส่งอีเมล ลบไฟล์ อัปโหลดซอร์สโค้ด หรือรันมัลแวร์ได้ HP จึงเสนอ HP Wolf for AI ที่แยกแต่ละเอเจนต์ไว้ใน micro-VM พร้อมจำกัดสิทธิ์ไฟล์ เครือข่าย และระบบ ต่อยอดเทคโนโลยีของ Bromium รุ่น Community Edition แบบ sandbox ฟรีมีกำหนดเปิดตัวธันวาคม 2026 ส่วนรุ่นเต็มวางแผนปี 2027 เป็นส่วนเสริมสำหรับ HP Commercial PC แบบ Windows x64 ยังไม่ประกาศราคา และรองรับเฉพาะฮาร์ดแวร์ HP ก่อน เป็นสัญญาณว่าความปลอดภัยของเอเจนต์กำลังย้ายลงไปที่ระดับฮาร์ดแวร์และเฟิร์มแวร์",
+      "source_url": "https://techsauce.co/ai/hp-wolf-security-for-ai-and-insight-from-james-wright",
+      "tech_impact": "การแยกเอเจนต์ AI ใน micro-VM ที่จำกัดสิทธิ์ เป็นแนวทางลดความเสียหายจาก prompt injection ในระดับสถาปัตยกรรม แทนการพึ่งการตรวจจับอย่างเดียว แต่ขณะนี้ยังจำกัดเฉพาะฮาร์ดแวร์ HP และรุ่นเต็มยังไม่ออกจนปี 2027",
+      "tags": [
+        "ai-agent-security",
+        "hp-wolf",
+        "prompt-injection",
+        "micro-vm",
+        "firmware-security"
+      ],
+      "published_at": "2026-12-12",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "ai-agents",
+        "endpoint-security",
+        "hardware"
+      ],
+      "actions_developer": [
+        "ออกแบบสิทธิ์ของ AI agent แบบ least-privilege (ไฟล์ เครือข่าย อีเมล) และทดสอบ prompt injection จากเนื้อหาที่เอเจนต์อ่าน",
+        "ทดลอง sandbox/micro-VM แยกเอเจนต์แต่ละตัว เมื่อ HP Wolf for AI Community Edition เปิดให้ใช้ในเดือนธันวาคม 2026"
+      ],
+      "actions_business": [
+        "สำรวจว่าพนักงานใช้เครื่องมือ AI/เอเจนต์ตัวใดบ้าง และกำหนดนโยบายอนุมัติเครื่องมือ",
+        "รวมอุปกรณ์เก่า เช่น เครื่องพิมพ์และเฟิร์มแวร์ ไว้ในแผนบริหารช่องโหว่ เพราะ AI ทำให้การโจมตีถูกลง"
+      ],
+      "entities": {
+        "organizations": [
+          "HP",
+          "Techsauce",
+          "Microsoft",
+          "Krebs on Security",
+          "Bromium"
+        ],
+        "people": [
+          "James Wright"
+        ],
+        "products": [
+          "HP Wolf Security",
+          "HP Wolf for AI",
+          "Wolf Controller",
+          "Sure Click",
+          "Windows x64"
+        ],
+        "places": [
+          "Seattle"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261213-b1-02",
+      "slug": "blognone-openai-gpt-6-3-astra-update",
+      "title": "OpenAI updates GPT-6.3 Astra: longer continuous coding, better video understanding and generation",
+      "title_th": "OpenAI อัปเดต GPT-6.3 Astra ทำงานเขียนโค้ดต่อเนื่องนานขึ้น จัดการและสร้างวิดีโอได้ดีกว่าเดิม",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "OpenAI ปล่อย GPT-6.3 Astra ห่างจาก GPT-6.2 Astra ไม่ถึงหนึ่งเดือน โดยระบุว่าฉลาดขึ้น เร็วขึ้น และทำงานร่วมกับทีมได้ดีขึ้น พร้อมคะแนนเบนช์มาร์กด้านโค้ดดิ้งสูงสุดเกือบทุกหมวด จุดเด่นคือโหมด Persistent ใน Codex และ Responses API ที่รองรับงานยาวต่อเนื่องได้หลายวัน ความสามารถด้านวิดีโอที่แยกเฟรมและเสียงเพื่อวิเคราะห์การเคลื่อนไหวทีละฉาก และการสร้างวิดีโอที่เป็นธรรมชาติขึ้น ผู้ใช้ ChatGPT Plus, Pro และ Business ได้โควตาเพิ่มเป็น 3 เท่าของ GPT-6.2 Astra ความเร็วเพิ่มขึ้น 25% ทั้งโหมดปกติและ Fast ราคา API คงเดิมที่ 8 ดอลลาร์ต่อล้านโทเคนอินพุต และ 40 ดอลลาร์ต่อล้านโทเคนเอาต์พุต ตัวเลขทั้งหมดเป็นคำกล่าวอ้างของ OpenAI ตามรายงานของ Blognone",
+      "source_url": "https://www.blognone.com/node/152387",
+      "tech_impact": "รอบการอัปเดตโมเดลของ OpenAI สั้นลงเหลือไม่ถึงเดือน โหมด Persistent ทำให้เอเจนต์เขียนโค้ดทำงานข้ามวันได้ และราคา API ที่คงเดิมพร้อมความเร็ว +25% กดดันคู่แข่งด้านต้นทุนต่อประสิทธิภาพ (ข่าวเดียวกับรายการ OpenAI ของวันก่อน แต่เป็นรายงานภาษาไทยที่มีรายละเอียดราคาและโควตา)",
+      "tags": [
+        "gpt-6-3-astra",
+        "openai",
+        "codex",
+        "persistent-mode",
+        "video-ai",
+        "pricing"
+      ],
+      "published_at": "2026-12-12T09:41:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "llm",
+        "coding-agents",
+        "video-ai",
+        "api-pricing"
+      ],
+      "actions_developer": [
+        "ทดสอบโหมด Persistent ใน Codex/Responses API กับงานรีแฟกเตอร์หรือทดสอบที่ใช้เวลานาน และวัดต้นทุนจริง",
+        "เปรียบเทียบ GPT-6.3 Astra กับ GPT-6.2 Astra บนชุดทดสอบภายในก่อนย้าย เพราะตัวเลขเบนช์มาร์กเป็นคำกล่าวอ้างของ OpenAI"
+      ],
+      "actions_business": [
+        "ประเมินงบ API ใหม่จากราคา $8/$40 ต่อล้านโทเคน และโควตา 3 เท่าสำหรับแผน Plus/Pro/Business",
+        "พิจารณางานวิเคราะห์วิดีโอ (เช่น กีฬา ความปลอดภัย การตรวจสอบคุณภาพ) ที่โมเดลรุ่นใหม่อาจทำได้จากกล้องตัวเดียว"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "GPT-6.3 Astra",
+          "GPT-6.2 Astra",
+          "ChatGPT",
+          "Codex",
+          "Responses API"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
