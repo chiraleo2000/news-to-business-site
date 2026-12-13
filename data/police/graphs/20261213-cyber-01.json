@@ -1,56 +1,20 @@
 {
  "case_id": "20261213-cyber-01",
- "title": "ตำรวจท่องเที่ยว กก.2 บก.ทท.1 ปล่อยแถวตรวจชายหาดพัทยารับงาน Tomorrowland พบชายอายุ 19 ปีที่มีหมายจับศาลจังหวัดสุราษฎร์ธานีคดีเปิดบัญชีให้เพจหลอกขายเสื้อผ้าใช้รับเงิน ความเสียหายเกือบ 1 ล้านบาท",
- "generated_at": "2026-12-13T01:18:18.058Z",
- "node_count": 11,
- "edge_count": 10,
+ "title": "สนามบินชางงี สิงคโปร์ ยืนยันถูกเจาะระบบคลาวด์ ข้อมูลการจองและหนังสือเดินทางของผู้โดยสารราว 1.7 ล้านคนรั่ว เตือนระวังฟิชชิงเจาะจงเป้าหมาย",
+ "generated_at": "2026-12-13T06:07:28.942Z",
+ "node_count": 5,
+ "edge_count": 4,
  "relations": [
   {
-   "label": "จับโดย",
-   "target_id": "30_Entities/Units/กก.2 บก.ทท.1",
-   "target_title": "กก.2 บก.ทท.1",
-   "direction": "out"
-  },
-  {
-   "label": "สั่งการโดย",
-   "target_id": "30_Entities/Units/บก.ทท.1",
-   "target_title": "บก.ทท.1",
-   "direction": "out"
-  },
-  {
-   "label": "สั่งการโดย",
-   "target_id": "30_Entities/Units/บช.ทท.",
-   "target_title": "บช.ทท.",
-   "direction": "out"
-  },
-  {
-   "label": "สืบสวนโดย",
-   "target_id": "30_Entities/Units/สภ.เมืองสุราษฎร์ธานี",
-   "target_title": "สภ.เมืองสุราษฎร์ธานี",
-   "direction": "out"
-  },
-  {
-   "label": "หมายจากศาล",
-   "target_id": "30_Entities/Units/ศาลจังหวัดสุราษฎร์ธานี",
-   "target_title": "ศาลจังหวัดสุราษฎร์ธานี",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Changi Airport Group",
+   "target_title": "Changi Airport Group",
    "direction": "out"
   },
   {
    "label": "เกิดที่",
-   "target_id": "30_Entities/Places/ถนนเลียบชายหาดพัทยา ต.หนองปรือ อ.บางละมุง จ.ชลบุรี",
-   "target_title": "ถนนเลียบชายหาดพัทยา ต.หนองปรือ อ.บางละมุง จ.ชลบุรี",
-   "direction": "out"
-  },
-  {
-   "label": "เกี่ยวข้องกับบุคคล",
-   "target_id": "30_Entities/People/พล.ต.ท.พงษ์สยาม มีขันทอง ผบช.ทท.",
-   "target_title": "พล.ต.ท.พงษ์สยาม มีขันทอง ผบช.ทท.",
-   "direction": "out"
-  },
-  {
-   "label": "เกี่ยวข้องกับบุคคล",
-   "target_id": "30_Entities/People/พล.ต.ต.สุรพงษ์ ไทยประเสริฐ ผบก.ทท.1",
-   "target_title": "พล.ต.ต.สุรพงษ์ ไทยประเสริฐ ผบก.ทท.1",
+   "target_id": "30_Entities/Places/สิงคโปร์",
+   "target_title": "สิงคโปร์",
    "direction": "out"
   },
   {

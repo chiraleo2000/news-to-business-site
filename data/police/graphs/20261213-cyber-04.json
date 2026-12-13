@@ -1,0 +1,28 @@
+{
+ "case_id": "20261213-cyber-04",
+ "title": "Microsoft เผยแบ็กดอร์ ShadowWraith ของกลุ่มที่สงสัยว่าเป็น Turla คอมไพล์และรันโค้ดในหน่วยความจำ เล็งเครือข่ายในเอเชียและตะวันออกกลาง ไม่มีช่องโหว่ให้แพตช์",
+ "generated_at": "2026-12-13T06:07:28.942Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft Threat Intelligence",
+   "target_title": "Microsoft Threat Intelligence",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต่างประเทศ",
+   "target_title": "ต่างประเทศ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261213-cyber-04.svg"
+}

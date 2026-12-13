@@ -66,6 +66,10 @@
     {
      "name": "The Hacker News 11 ธ.ค. 2569 (Hackers Begin Probing IIS2Bleed)",
      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    },
+    {
+     "name": "The Hacker News 12 ธ.ค. 2569 (NemesIIS ใช้ ARTEX AI)",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
     }
    ],
    "actions_public": [
@@ -133,6 +137,10 @@
     {
      "name": "The Hacker News 11 ธ.ค. 2569 (Hackers Begin Probing IIS2Bleed)",
      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+    },
+    {
+     "name": "The Hacker News 12 ธ.ค. 2569 (NemesIIS ใช้ ARTEX AI)",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
     }
    ],
    "tags_struct": {
@@ -180,7 +188,16 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 10 ธันวาคม 2569 ว่า HashiCorp บริษัทในเครือ IBM ผู้พัฒนาเครื่องมือ Terraform สำหรับจัดสร้างโครงสร้างพื้นฐานคลาวด์ด้วยโค้ด ได้ระงับบริการ HCP Terraform ซึ่งเป็นเวอร์ชันคลาวด์ หลังพบว่าผู้โจมตีเข้าถึงสภาพแวดล้อมคลาวด์โดยไม่ได้รับอนุญาต บริษัทอัปเดตประกาศความปลอดภัยของตนเองว่าระงับบริการเพื่อควบคุมเหตุ แต่ยังไม่เปิดเผยว่าผู้โจมตีเข้าถึงเมื่อใด มีการเข้าถึงข้อมูลลูกค้าหรือไม่ และมีลูกค้าได้รับผลกระทบกี่ราย โดยจะแจ้งลูกค้าเมื่อการสอบสวนยืนยันว่าได้รับผลกระทบ บริษัทระบุว่าผลิตภัณฑ์ที่ติดตั้งและดูแลเองในองค์กรไม่ได้รับผลกระทบ\n\nเหตุนี้เป็นความคืบหน้าของเหตุที่เริ่มเปิดเผยก่อนหน้านั้นสองวัน เมื่อมีรายงานว่าผู้โจมตีเข้ายึดบัญชีบอต GitHub สองบัญชีของ HashiCorp แล้วสั่งรันเวิร์กโฟลว์ที่ขโมยข้อมูลรับรองจาก 12 รีโพซิทอรี บริษัทรักษาความปลอดภัยแอปพลิเคชัน Aikido ซึ่งเป็นผู้พบ ระบุว่าผู้โจมตีขโมยข้อมูลรับรองจากอย่างน้อยหกรีโพซิทอรี รวมถึงของ Vault, Packer และโปรไวเดอร์ Terraform สำหรับ AWS, Google Cloud และ Microsoft Azure ข้อมูลที่ถูกกล่าวถึงว่าถูกขโมยรวมกุญแจสำหรับปล่อยซอฟต์แวร์ทั้งสภาพแวดล้อมจริงและทดสอบ ข้อมูลรับรองบริการลงนาม และโทเค็น GitHub และเวิร์กโฟลว์ที่เป็นอันตรายยังถูกออกแบบให้ขโมยโทเค็นตัวตนบนคลาวด์ด้วย\n\nเหตุการณ์ลักษณะนี้เป็นการโจมตีห่วงโซ่อุปทานซอฟต์แวร์ เพราะผู้ใช้ Terraform จำนวนมากฝากสถานะโครงสร้างพื้นฐานและตัวแปรลับไว้ในบริการคลาวด์ หากข้อมูลรับรองหรือกุญแจลงนามรั่วก็อาจถูกนำไปใช้ปลอมแพ็กเกจ หรือเข้าถึงสภาพแวดล้อมของลูกค้าต่อได้ ก่อนหน้านี้ HashiCorp เคยแนะนำให้ลูกค้าหยุดการอัปเกรดอัตโนมัติของ Terraform และ Vault ชั่วคราว ซึ่งตรงกับสถานการณ์ที่ลุกลามขึ้นนี้\n\nสำหรับองค์กรไทยที่ใช้ HCP Terraform หรือดึงโปรไวเดอร์และเครื่องมือของ HashiCorp ผ่านระบบอัตโนมัติ ควรถือว่าตนมีความเสี่ยงจนกว่าบริษัทจะแจ้งผลชัดเจน โดยหมุนเปลี่ยนตัวแปรลับและโทเค็นที่เก็บไว้ในบริการ ตรวจบันทึกการเข้าถึงคลาวด์ย้อนหลัง ตรึงเวอร์ชันและตรวจลายเซ็นของไบนารีที่ดึงมา และเตรียมแผนสำรองเมื่อบริการหยุด ข้อมูลทั้งหมดมาจากสื่อและประกาศของบริษัท ยังไม่มีผู้ต้องหาหรือกลุ่มผู้โจมตีที่ระบุชื่อ",
    "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News 12 ธ.ค. 2569 (HashiCorp ยืนยันลูกค้าได้รับผลกระทบ)",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+     "name": "Blognone 12 ธ.ค. 2569 (HCP Terraform ปิดระบบวันที่ 3)",
+     "url": "https://www.blognone.com/node/152391"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะเรื่องนี้"
    ],
@@ -228,6 +245,14 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
+    {
+     "name": "The Hacker News 12 ธ.ค. 2569 (HashiCorp ยืนยันลูกค้าได้รับผลกระทบ)",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
+    {
+     "name": "Blognone 12 ธ.ค. 2569 (HCP Terraform ปิดระบบวันที่ 3)",
+     "url": "https://www.blognone.com/node/152391"
     }
    ],
    "tags_struct": {
