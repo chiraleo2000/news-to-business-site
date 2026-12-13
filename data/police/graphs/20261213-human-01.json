@@ -1,0 +1,64 @@
+{
+ "case_id": "20261213-human-01",
+ "title": "กก.สืบสวน บก.ตม.1 ใช้สายลับชาวต่างชาติล่อซื้อที่พูลวิลล่าย่านลาดพร้าว จับหญิงไทยที่ตำรวจกล่าวหาว่าจัดหาเด็กหญิงอายุ 17 ปีให้ลูกค้าต่างชาติพร้อมยาเสพติด ผู้เสียหายถูกส่ง พม. คุ้มครอง",
+ "generated_at": "2026-12-13T01:18:18.058Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สืบสวน บก.ตม.1",
+   "target_title": "กก.สืบสวน บก.ตม.1",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.ตม.1",
+   "target_title": "บก.ตม.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ลาดพร้าว",
+   "target_title": "สน.ลาดพร้าว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ย่านลาดพร้าว กรุงเทพฯ",
+   "target_title": "ย่านลาดพร้าว กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ก้องชาติ เลี้ยงสมทรัพย์ ผบก.ตม.1",
+   "target_title": "พล.ต.ต.ก้องชาติ เลี้ยงสมทรัพย์ ผบก.ตม.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ลาดพร้าว",
+   "target_title": "ลาดพร้าว",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "target_title": "ค้ามนุษย์ แรงงานผิดกฎหมาย และคุ้มครองเด็ก",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261213-human-01.svg"
+}

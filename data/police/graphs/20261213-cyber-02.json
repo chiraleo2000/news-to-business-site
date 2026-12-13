@@ -1,0 +1,46 @@
+{
+ "case_id": "20261213-cyber-02",
+ "title": "กก.4 บก.ปพ. จับชายอายุ 40 ปีที่บวชเป็นพระภิกษุริมถนนกำแพงเพชร 6 เขตจตุจักร ตามหมายจับศาลจังหวัดนครศรีธรรมราช และหมายจับอีก 2 คดีจากสมุทรปราการและสุรินทร์ รวมความเสียหาย 694,021 บาท",
+ "generated_at": "2026-12-13T01:18:18.058Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.ปพ.",
+   "target_title": "กก.4 บก.ปพ.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ปพ.",
+   "target_title": "บก.ปพ.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ขนอม",
+   "target_title": "สภ.ขนอม",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนครศรีธรรมราช",
+   "target_title": "ศาลจังหวัดนครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนกำแพงเพชร 6 แขวงจตุจักร เขตจตุจักร กรุงเทพฯ",
+   "target_title": "ถนนกำแพงเพชร 6 แขวงจตุจักร เขตจตุจักร กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261213-cyber-02.svg"
+}

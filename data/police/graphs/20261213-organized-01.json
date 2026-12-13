@@ -1,0 +1,40 @@
+{
+ "case_id": "20261213-organized-01",
+ "title": "กก.สส.บก.น.3 ค้นบ้านถนนบึงขวาง แขวงแสนแสบ เขตมีนบุรี จับชายอายุ 25 ปี ยึดปืน Sig Sauer P320 ปืนไทยประดิษฐ์ 2 กระบอก และยาเสพติดราว 72 กรัม ผู้ต้องหารับว่าซื้อปืนผ่านเพจเฟซบุ๊ก",
+ "generated_at": "2026-12-13T01:18:18.058Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.3",
+   "target_title": "กก.สส.บก.น.3",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ร่มเกล้า",
+   "target_title": "สน.ร่มเกล้า",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงแสนแสบ เขตมีนบุรี กรุงเทพฯ",
+   "target_title": "แขวงแสนแสบ เขตมีนบุรี กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.สมคิด ประเชิญสุข ผกก.กก.สส.บก.น.3",
+   "target_title": "พ.ต.อ.สมคิด ประเชิญสุข ผกก.กก.สส.บก.น.3",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261213-organized-01.svg"
+}
