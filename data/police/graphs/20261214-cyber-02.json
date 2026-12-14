@@ -1,0 +1,34 @@
+{
+ "case_id": "20261214-cyber-02",
+ "title": "ThaiCERT เตือนหลายช่องโหว่ในไลบรารี Python orjson ที่ยังไม่มีรุ่นแก้ไข เสี่ยงอ่านสิทธิ์ผิด รั่วข้อมูลในหน่วยความจำ หรือถูกสั่งรันคำสั่ง แนะนำย้ายไปไลบรารีอื่น",
+ "generated_at": "2026-12-14T06:08:38.028Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Trail of Bits",
+   "target_title": "Trail of Bits",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-cyber-02.svg"
+}
