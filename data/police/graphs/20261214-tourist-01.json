@@ -1,0 +1,40 @@
+{
+ "case_id": "20261214-tourist-01",
+ "title": "ตำรวจ ตม. ตำรวจท่องเที่ยว และฝ่ายปกครองแม่ฮ่องสอนจับชายชาวสวิสอายุ 38 ปีที่โรงแรมใน ต.จองคำ หลังพนักงานร้านสะดวกซื้อแจ้งพฤติกรรมผิดปกติ ตรวจพบอยู่เกินกำหนดอนุญาต 1 วัน",
+ "generated_at": "2026-12-14T01:21:10.889Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองแม่ฮ่องสอน",
+   "target_title": "สภ.เมืองแม่ฮ่องสอน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.แม่ฮ่องสอน",
+   "target_title": "ตม.จว.แม่ฮ่องสอน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ทท.",
+   "target_title": "บช.ทท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมือง จ.แม่ฮ่องสอน",
+   "target_title": "อ.เมือง จ.แม่ฮ่องสอน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-tourist-01.svg"
+}

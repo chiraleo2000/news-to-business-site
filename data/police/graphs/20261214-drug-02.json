@@ -1,0 +1,70 @@
+{
+ "case_id": "20261214-drug-02",
+ "title": "บก.ปส.3 ชุดสยบไพรีร่วมตำรวจทางหลวงและ ตชด.31 สกัดรถจักรยานยนต์บิ๊กไบค์บนทางหลวง 11 อ.วัดโบสถ์ จ.พิษณุโลก พบยาบ้าราว 200,000 เม็ดในกระเป๋าเป้ 2 ใบ ผู้ต้องหารับว่ารับจ้างขนจากภาคเหนือตอนบน",
+ "generated_at": "2026-12-14T01:21:10.889Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปส.3",
+   "target_title": "บก.ปส.3",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.ทล.3 กก.5 บก.ทล.",
+   "target_title": "ส.ทล.3 กก.5 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.ตชด.31",
+   "target_title": "กก.ตชด.31",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ปส.",
+   "target_title": "บช.ปส.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.วัดโบสถ์",
+   "target_title": "สภ.วัดโบสถ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.วัดโบสถ์ จ.พิษณุโลก",
+   "target_title": "อ.วัดโบสถ์ จ.พิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ภูมินทร์ พุ่มพันธุ์ม่วง ผบช.ปส.",
+   "target_title": "พล.ต.ท.ภูมินทร์ พุ่มพันธุ์ม่วง ผบช.ปส.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-drug-02.svg"
+}

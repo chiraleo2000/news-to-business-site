@@ -1,0 +1,64 @@
+{
+ "case_id": "20261214-cyber-01",
+ "title": "สภ.เกาะสีชังใช้กล้องวงจรปิดตรวจจับใบหน้าตามโครงการเกาะสีชังโมเดลของ ภ.2 จับชายอายุ 52 ปีตามหมายจับศาลจังหวัดร้อยเอ็ดปี 2566 คดีเปิดบัญชีให้ผู้อื่นใช้ ส่งตัว สภ.เสลภูมิ",
+ "generated_at": "2026-12-14T01:25:13.425Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เกาะสีชัง",
+   "target_title": "สภ.เกาะสีชัง",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.ชลบุรี",
+   "target_title": "กก.สส.ภ.จว.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ภ.2",
+   "target_title": "บช.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เสลภูมิ",
+   "target_title": "สภ.เสลภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดร้อยเอ็ด",
+   "target_title": "ศาลจังหวัดร้อยเอ็ด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เกาะสีชัง จ.ชลบุรี",
+   "target_title": "อ.เกาะสีชัง จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.วสันต์ เตชะอัครเกษม ผบช.ภ.2",
+   "target_title": "พล.ต.ท.วสันต์ เตชะอัครเกษม ผบช.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ชาตรี สุขศิริ ผบก.ภ.จว.ชลบุรี",
+   "target_title": "พล.ต.ต.ชาตรี สุขศิริ ผบก.ภ.จว.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-cyber-01.svg"
+}

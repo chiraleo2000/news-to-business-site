@@ -1,0 +1,70 @@
+{
+ "case_id": "20261214-econ-03",
+ "title": "กก.สส.1 บก.สส.ภ.1 และ สภ.ไทรน้อยแถลงจับผู้ต้องหา 4 รายตามหมายจับศาลจังหวัดนนทบุรี กรณีหลอกหญิงอายุ 78 ปีว่ามีชาวต่างด้าวถูกสลากรางวัลที่ 1 จนถอนเงินให้ 497,000 บาท ตำรวจระบุผู้ต้องหามีหมายจับรวมกว่า 40 หมาย",
+ "generated_at": "2026-12-14T01:21:10.889Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.1 บก.สส.ภ.1",
+   "target_title": "กก.สส.1 บก.สส.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ไทรน้อย",
+   "target_title": "สภ.ไทรน้อย",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.1",
+   "target_title": "บก.สส.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ภ.1",
+   "target_title": "บช.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนนทบุรี",
+   "target_title": "ศาลจังหวัดนนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ไทรน้อย จ.นนทบุรี",
+   "target_title": "อ.ไทรน้อย จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ลำลูกกา จ.ปทุมธานี",
+   "target_title": "อ.ลำลูกกา จ.ปทุมธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นราเดช ทิพย์รักษ์ ผบช.ภ.1",
+   "target_title": "พล.ต.ท.นราเดช ทิพย์รักษ์ ผบช.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ภาณุภาคยณ์ จิตต์ประยูรตี ผบก.สส.ภ.1",
+   "target_title": "พล.ต.ต.ภาณุภาคยณ์ จิตต์ประยูรตี ผบก.สส.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-econ-03.svg"
+}

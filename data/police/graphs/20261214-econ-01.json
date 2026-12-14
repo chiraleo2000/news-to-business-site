@@ -1,0 +1,76 @@
+{
+ "case_id": "20261214-econ-01",
+ "title": "ผบ.ตร. แถลงปฏิบัติการพ่อทิพย์ เฟส 4 ร่วมกรมการปกครอง จับผู้ต้องหาตามหมายจับศาลอาญา 3 ราย กรณีชายไทยจดทะเบียนรับรองบุตรแทนบิดาชาวจีนที่ผลตรวจ DNA ยืนยัน พร้อมขยายผลนิติบุคคล 5 บริษัทที่ต้องสงสัยใช้คนไทยถือหุ้นแทน",
+ "generated_at": "2026-12-14T01:25:13.425Z",
+ "node_count": 12,
+ "edge_count": 11,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ศปชก.ตร.",
+   "target_title": "ศปชก.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.บช.น.",
+   "target_title": "บก.สส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงทับช้าง เขตสะพานสูง กรุงเทพฯ",
+   "target_title": "แขวงทับช้าง เขตสะพานสูง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตประเวศ กรุงเทพฯ",
+   "target_title": "เขตประเวศ กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "target_title": "พล.ต.อ.สำราญ นวลมา ผบ.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "target_title": "พล.ต.ท.สยาม บุญสม ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261214-econ-01.svg"
+}
