@@ -1,0 +1,690 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:39:36+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 11,
+    "by_topic": {
+      "ai_trends": 4,
+      "tech_trends": 3,
+      "thailand": 0,
+      "global": 4
+    },
+    "by_source_category": {
+      "thai": 4,
+      "international": 5,
+      "research": 2,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 1,
+      "medium": 6,
+      "low": 4
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "ทรัมป์สั่งหน่วยงานสหรัฐฯ ใช้ AI ค้นหาจุดอ่อนไซเบอร์ของตนเอง ผ่านบันทึก NSPM-19",
+      "impact_summary": "เป็นการกำหนดให้ AI เป็นเครื่องมือหลักด้านป้องกันไซเบอร์ของภาครัฐสหรัฐฯ พร้อมเส้นตายชัดเจน สร้างดีมานด์ต่อผู้ให้บริการสแกนช่องโหว่ด้วย AI และกำหนดบรรทัดฐานการเปิดเผยช่องโหว่ที่มีเงื่อนไขลดโทษ",
+      "urgency": "high",
+      "article_id": "20261214-b2-01"
+    },
+    {
+      "title": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
+      "impact_summary": "การรวมหลายเอเจนต์เป็นเอเจนต์เดียวที่เข้าใจรูปแบบไฟล์ของแพลตฟอร์ม ช่วยลดต้นทุนอนุมานลงได้มาก (Canva อ้างสูงสุด 95%) และเป็นแบบอย่างสำหรับผลิตภัณฑ์ SaaS ที่ต้องแบกต้นทุน AI ตามยอดใช้งาน",
+      "urgency": "medium",
+      "article_id": "20261214-b1-01"
+    },
+    {
+      "title": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1",
+      "impact_summary": "โมเดลถอดเสียงเฉพาะทางที่รองรับ 88-93 ภาษาและคำศัพท์กำหนดเอง ช่วยให้ voice agent และงานถอดความยาวทำได้แม่นขึ้นและเรียกใช้ผ่าน API เดียว ควรทดสอบกับภาษาไทยและเสียงโทรศัพท์จริงก่อนใช้งานจริง",
+      "urgency": "medium",
+      "article_id": "20261214-b1-03"
+    },
+    {
+      "title": "OpenAI เผยข้อมูล 1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่",
+      "impact_summary": "เป็นข้อมูลเชิงตัวเลขจากผู้ให้บริการโดยตรงที่ใช้อ้างอิงการถกเถียงเรื่องทรัพยากรของ AI ได้ แต่เป็นตัวเลขที่ OpenAI รายงานเอง ครอบคลุมเฉพาะศูนย์ข้อมูลในสหรัฐฯ และไม่รวมการฝึกโมเดล",
+      "urgency": "medium",
+      "article_id": "20261214-b1-04"
+    },
+    {
+      "title": "โพสต์ GitHub ที่ถูกลบชี้ Baidu อาจฝึกโมเดล AI บน GPU Nvidia B300 ที่ถูกห้ามขาย จำนวน 6,144 ตัว",
+      "impact_summary": "หากยืนยันได้ จะเป็นสัญญาณช่องว่างของการควบคุมการส่งออกชิป AI ไปจีน และอาจกระตุ้นมาตรการเข้มขึ้น เช่น จำกัดการเข้าถึงเซิร์ฟเวอร์ AI ระยะไกล แต่ขณะนี้หลักฐานเป็นเพียงภาพหน้าจอที่ยังไม่ยืนยัน",
+      "urgency": "medium",
+      "article_id": "20261214-b2-02"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261214-b1-01",
+      "slug": "blognone-canva-cora-ai-assistant",
+      "title": "Canva launches Cora, a new AI assistant that understands Canva file structure better",
+      "title_th": "Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ เข้าใจโครงสร้างไฟล์ Canva ดีกว่าเดิม",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า Canva เปิดตัว Cora ผู้ช่วย AI รุ่นใหม่ที่ต่อยอดจาก Canva AI 2.0 ซึ่งเปิดตัวเมื่อเมษายน 2026 และมียอดใช้งานสูงเกินคาดจนต้นทุนการรัน AI เพิ่มขึ้นตามไปด้วย Canva จึงออกแบบระบบใหม่ให้ใช้เอเจนต์ตัวเดียวที่เข้าใจโครงสร้างไฟล์ Canva Design Format และดูแลโปรเจกต์ได้ตั้งแต่ต้นจนจบ แทนแนวทางหลายเอเจนต์แบบเดิม Cora ผสานโมเดลเหตุผลชั้นนำจากภายนอกเข้ากับโมเดลของ Canva เอง เช่น Craft และ Brush ซึ่งฝึกด้วยชุดข้อมูลราว 10,000 ล้านรายการ เพื่อเข้าใจงานออกแบบและการแก้ไขงานสร้างสรรค์ Canva ระบุว่าแนวทางนี้ลดต้นทุนการรัน AI ได้สูงสุด 95% และเปิดให้ผู้ใช้ทั้งแบบ Free และ Pro แล้ว สะท้อนการแข่งขันที่เน้นต้นทุนควบคู่คุณภาพ",
+      "source_url": "https://www.blognone.com/node/152407",
+      "tech_impact": "การรวมหลายเอเจนต์เป็นเอเจนต์เดียวที่เข้าใจรูปแบบไฟล์ของแพลตฟอร์ม ช่วยลดต้นทุนอนุมานลงได้มาก (Canva อ้างสูงสุด 95%) และเป็นแบบอย่างสำหรับผลิตภัณฑ์ SaaS ที่ต้องแบกต้นทุน AI ตามยอดใช้งาน",
+      "tags": [
+        "canva",
+        "cora",
+        "ai-assistant",
+        "design-agent",
+        "ai-cost"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "design-ai",
+        "ai-agents",
+        "saas"
+      ],
+      "actions_developer": [
+        "ศึกษาแนวคิดเอเจนต์เดียวที่เข้าใจ schema ไฟล์ของผลิตภัณฑ์ แทนการประสานหลายเอเจนต์ เพื่อลดต้นทุนและความซับซ้อน",
+        "วัดต้นทุนต่อคำขอของฟีเจอร์ AI ในผลิตภัณฑ์ตนเอง และพิจารณาโมเดลเฉพาะทางขนาดเล็กผสมกับโมเดลภายนอก"
+      ],
+      "actions_business": [
+        "ทีมการตลาดที่ใช้ Canva ทดลอง Cora ในงานแคมเปญเพื่อวัดเวลาที่ประหยัดได้",
+        "ผู้ให้บริการ SaaS ทบทวนโครงสร้างราคาของฟีเจอร์ AI ให้สอดคล้องกับต้นทุนจริง"
+      ],
+      "entities": {
+        "organizations": [
+          "Canva",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Cora",
+          "Canva AI 2.0",
+          "Canva Design Format",
+          "Craft",
+          "Brush"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b1-02",
+      "slug": "blognone-hassabis-deepmind-ceo-brin-mallaby",
+      "title": "Biography author explains why Demis Hassabis stepped down as DeepMind CEO because of Sergey Brin",
+      "title_th": "ผู้เขียนหนังสือ Demis Hassabis เล่าเหตุผลที่ออกจากซีอีโอ DeepMind เพราะ Sergey Brin",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Blognone สรุปคำให้สัมภาษณ์ของ Sebastian Mallaby ผู้เขียนหนังสือชีวประวัติ The Infinity Machine ของ Demis Hassabis ในพอดแคสต์ MTS ว่า Hassabis ลงจากตำแหน่งซีอีโอ Google DeepMind เมื่อสิงหาคม 2026 และปัจจุบันเป็นประธาน DeepMind พร้อมตำแหน่ง Chief Scientist ของ Alphabet Mallaby ให้เหตุผลสองข้อ คือความยากในการบริหารความเห็นต่างกับ Sergey Brin ผู้ร่วมก่อตั้ง Google ที่กลับมาเขียนโค้ดร่วมกับวิศวกรรุ่นใหม่ โดยทั้งคู่อยู่ห่างกัน 8 ชั่วโมง และ Hassabis ต้องการทุ่มเวลากับงานวิสัยทัศน์ระยะยาวด้าน AGI รวมถึง Isomorphic Labs เขายังอ้างว่า Gemini ตามหลังคู่แข่งในครึ่งปีแรกของ 2026 เพราะ Google เน้นผลิตภัณฑ์ผู้บริโภค ก่อนย้ายทรัพยากรกลับมาพัฒนาโมเดลจน Gemini 4 ไล่ทัน ทั้งนี้ข้อมูลมาจาก Mallaby ไม่ใช่ Hassabis โดยตรง",
+      "source_url": "https://www.blognone.com/node/152406",
+      "tech_impact": "เป็นมุมมองเบื้องหลังโครงสร้างผู้นำและการจัดสรรคอมพิวต์ของ Google ด้าน AI แต่เป็นคำบอกเล่าจากบุคคลที่สาม จึงควรใช้เป็นบริบทประกอบมากกว่าข้อเท็จจริงที่ยืนยันแล้ว",
+      "tags": [
+        "deepmind",
+        "demis-hassabis",
+        "sergey-brin",
+        "agi",
+        "gemini-4"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-leadership",
+        "frontier-labs",
+        "agi"
+      ],
+      "actions_developer": [
+        "ติดตามข่าวการปรับทิศทางโมเดล Gemini เมื่อวางแผนพึ่งพา API ระยะยาว",
+        "เปรียบเทียบประสิทธิภาพ Gemini 4 กับโมเดลอื่นในงานจริงของทีมก่อนตัดสินใจเปลี่ยนผู้ให้บริการ"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงการพึ่งพาผู้ให้บริการโมเดลรายเดียวในแผนกลยุทธ์ AI",
+        "ติดตามการเปลี่ยนแปลงผู้บริหารของ Google DeepMind ที่อาจกระทบแผนผลิตภัณฑ์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "Alphabet",
+          "Isomorphic Labs",
+          "Blognone"
+        ],
+        "people": [
+          "Demis Hassabis",
+          "Sergey Brin",
+          "Sebastian Mallaby"
+        ],
+        "products": [
+          "Gemini 4",
+          "The Infinity Machine"
+        ],
+        "places": [
+          "สหราชอาณาจักร"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b1-03",
+      "slug": "blognone-gemini-transcribe-live-1-transcribe-1",
+      "title": "Google splits out new speech transcription models: Gemini Transcribe Live 1 and Gemini Transcribe 1",
+      "title_th": "Google แยกโมเดลถอดข้อความจากเสียงเป็นตัวใหม่ Gemini Transcribe Live 1 และ Gemini Transcribe 1",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า Google แยกโมเดลถอดเสียงออกเป็นตระกูล Gemini Audio เป็นครั้งแรก ด้วยโมเดลใหม่สองตัว คือ Gemini Transcribe Live 1 สำหรับเสียงสดแบบเรียลไทม์ เช่น สายโทรศัพท์ รองรับ 88 ภาษา ทนเสียงรบกวนและประโยคสั้น ๆ ได้ดี และ Gemini Transcribe 1 สำหรับประมวลผลแบบแบตช์ รับไฟล์เสียงยาวสูงสุด 8 ชั่วโมง รองรับ 93 ภาษา ใส่ timestamp ได้ และแยกผู้พูดได้สูงสุด 8 คนในไฟล์ความยาว 15 นาที Live 1 ทำคะแนนสูงสุดบน Voice Arena และดีกว่า Gemini 3.5 Transcribe ผู้พัฒนากำหนดคำศัพท์เฉพาะได้สูงสุด 1,000 คำ เช่น ชื่อยา ตัวย่อหุ้น หรืออ้างอิงกฎหมาย โมเดลเปิดให้ใช้ผ่าน Gemini API, Google AI Studio, แอป Gemini, Chrome, Google Antigravity และคำบรรยายอัตโนมัติของ YouTube",
+      "source_url": "https://www.blognone.com/node/152405",
+      "tech_impact": "โมเดลถอดเสียงเฉพาะทางที่รองรับ 88-93 ภาษาและคำศัพท์กำหนดเอง ช่วยให้ voice agent และงานถอดความยาวทำได้แม่นขึ้นและเรียกใช้ผ่าน API เดียว ควรทดสอบกับภาษาไทยและเสียงโทรศัพท์จริงก่อนใช้งานจริง",
+      "tags": [
+        "gemini",
+        "speech-to-text",
+        "transcription",
+        "voice-agents",
+        "google-ai-studio"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "speech-ai",
+        "voice-agents",
+        "gemini-api"
+      ],
+      "actions_developer": [
+        "ทดสอบ gemini-transcribe-live-1 กับเสียงโทรศัพท์ภาษาไทยและวัดค่า WER เทียบกับระบบปัจจุบัน",
+        "ใช้ฟีเจอร์ custom vocabulary (สูงสุด 1,000 คำ) สำหรับคำศัพท์เฉพาะองค์กร"
+      ],
+      "actions_business": [
+        "ศูนย์บริการลูกค้าประเมินการถอดเสียงสายสนทนาอัตโนมัติเพื่อลดงานสรุปด้วยมือ",
+        "ทีมประชุมและสื่อประเมินการถอดไฟล์เสียงยาวหลายชั่วโมงเป็นข้อความ"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Google DeepMind",
+          "YouTube",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Gemini Transcribe Live 1",
+          "Gemini Transcribe 1",
+          "Gemini 3.5 Transcribe",
+          "Gemini API",
+          "Google AI Studio",
+          "Google Antigravity",
+          "Voice Arena"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b1-04",
+      "slug": "blognone-openai-water-electricity-per-query",
+      "title": "OpenAI reveals how much water and electricity one AI query uses",
+      "title_th": "OpenAI เผยข้อมูล 1 คิวรี่กับ AI ต้องใช้น้ำและไฟฟ้าไปเท่าไหร่",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า OpenAI เผยข้อมูลการใช้ไฟฟ้าและน้ำต่อหนึ่งคำถามที่ถาม AI เพื่อตอบโพสต์ไวรัลที่อ้างว่าใช้ทรัพยากรมหาศาล โดยวัดจากข้อมูลใช้งานจริงของเดือนกรกฎาคม ผลคือไฟฟ้ามัธยฐาน 0.33 วัตต์-ชั่วโมงต่อคำถาม หรือราวการเปิดทีวี 15 วินาที ค่าเฉลี่ย 2.9 วัตต์-ชั่วโมง ส่วนน้ำที่ศูนย์ข้อมูลใช้โดยตรงมีมัธยฐาน 0.002 มิลลิลิตร ค่าเฉลี่ย 0.97 มิลลิลิตร และเปอร์เซ็นไทล์ที่ 90 อยู่ที่ 1.0 มิลลิลิตร เปรียบเทียบได้ว่าคำถามค่ามัธยฐาน 30 ล้านครั้งใช้น้ำราว 60 ลิตร เท่าอาบน้ำหนึ่งครั้ง OpenAI ระบุข้อจำกัดว่าศึกษาเฉพาะศูนย์ข้อมูลในสหรัฐฯ และไม่รวมผลกระทบระดับชุมชน บทความตั้งข้อสังเกตว่าตัวเลขไฟฟ้าที่เปอร์เซ็นไทล์ 90 ต่ำกว่าค่าเฉลี่ย ซึ่งควรตรวจสอบกับรายงานต้นฉบับ",
+      "source_url": "https://www.blognone.com/node/152403",
+      "tech_impact": "เป็นข้อมูลเชิงตัวเลขจากผู้ให้บริการโดยตรงที่ใช้อ้างอิงการถกเถียงเรื่องทรัพยากรของ AI ได้ แต่เป็นตัวเลขที่ OpenAI รายงานเอง ครอบคลุมเฉพาะศูนย์ข้อมูลในสหรัฐฯ และไม่รวมการฝึกโมเดล",
+      "tags": [
+        "openai",
+        "energy-use",
+        "water-use",
+        "data-center",
+        "sustainability"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-sustainability",
+        "data-centers",
+        "energy"
+      ],
+      "actions_developer": [
+        "ใช้ค่ามัธยฐานและเปอร์เซ็นไทล์เป็นฐานประเมินพลังงานของงาน inference ในระบบของตน",
+        "ติดตามรายงานต้นฉบับของ OpenAI เพื่อตรวจสอบตัวเลขที่ผิดปกติก่อนอ้างอิงต่อ"
+      ],
+      "actions_business": [
+        "ทีม ESG ใช้ข้อมูลนี้ประกอบรายงานการใช้ทรัพยากรจากการใช้ AI ขององค์กร",
+        "เตรียมคำตอบต่อข้อกังวลสาธารณะเรื่องน้ำและไฟฟ้าของ AI ด้วยข้อมูลที่มีแหล่งอ้างอิง"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "ChatGPT"
+        ],
+        "places": [
+          "สหรัฐอเมริกา"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b2-01",
+      "slug": "tnw-trump-nspm-19-ai-cyber-agencies",
+      "title": "Trump orders US agencies to use AI to find their own cyber weak spots",
+      "title_th": "ทรัมป์สั่งหน่วยงานสหรัฐฯ ใช้ AI ค้นหาจุดอ่อนไซเบอร์ของตนเอง ผ่านบันทึก NSPM-19",
+      "topic_group": "global",
+      "source_name": "TNW",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "TNW รายงานว่าประธานาธิบดี Donald Trump ลงนามบันทึกความมั่นคงแห่งชาติ NSPM-19 ลงวันที่ 11 ธันวาคม สั่งหน่วยงานพลเรือนของสหรัฐฯ ใช้ AI ค้นหาจุดอ่อนในเครือข่ายของตนเอง โดยมีกรอบเวลา ภายใน 15 วันต้องแต่งตั้งผู้รับผิดชอบ 30 วันต้องทำรายการระบบที่เชื่อมต่ออินเทอร์เน็ตทั้งหมด 60 วันระบุระบบผลกระทบสูง 90 วันประเมินความเสี่ยงและเริ่มแก้ไขระบบเสี่ยงสูงสุด 180 วันสแกนระบบที่เหลือ และภายใน 12 เดือนทดแทนระบบล้าสมัยตามงบประมาณ ข้อสั่งการยังให้ทบทวนเงื่อนไขเงินอุดหนุนด้านความมั่นคงไซเบอร์ และผ่อนปรนโทษปรับทางแพ่งแก่บริษัทที่รายงานและแก้ช่องโหว่โดยสุจริต ผู้เชี่ยวชาญ Nick Leiserson วิจารณ์ว่าเป็นแพ็กเกจที่ผสมกัน และตั้งคำถามเรื่องบุคลากรหลังการลดงบประมาณ",
+      "source_url": "https://thenextweb.com/news/trump-ai-cyber-memo-agencies-internet-systems",
+      "tech_impact": "เป็นการกำหนดให้ AI เป็นเครื่องมือหลักด้านป้องกันไซเบอร์ของภาครัฐสหรัฐฯ พร้อมเส้นตายชัดเจน สร้างดีมานด์ต่อผู้ให้บริการสแกนช่องโหว่ด้วย AI และกำหนดบรรทัดฐานการเปิดเผยช่องโหว่ที่มีเงื่อนไขลดโทษ",
+      "tags": [
+        "nspm-19",
+        "cybersecurity",
+        "us-policy",
+        "ai-defense",
+        "federal-agencies"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "ai-policy",
+        "government-ai"
+      ],
+      "actions_developer": [
+        "ผู้พัฒนาเครื่องมือความปลอดภัยเตรียมรองรับการตรวจสอบระบบที่เชื่อมต่ออินเทอร์เน็ตและ OT ตามกรอบเวลา 30-90 วัน",
+        "ทบทวนกระบวนการรายงานช่องโหว่ของผลิตภัณฑ์ให้ตรงกับเงื่อนไขการยกเว้นโทษปรับ"
+      ],
+      "actions_business": [
+        "ผู้ขายที่ทำงานกับหน่วยงานรัฐบาลกลางสหรัฐฯ ตรวจสอบข้อกำหนดด้านความปลอดภัยที่อาจผูกกับเงินอุดหนุน",
+        "องค์กรไทยที่เกี่ยวข้องใช้เป็นแนวทางอ้างอิงในการวางแผนสแกนช่องโหว่ด้วย AI"
+      ],
+      "entities": {
+        "organizations": [
+          "TNW",
+          "CISA",
+          "สหรัฐอเมริกา",
+          "Institute for Security and Technology",
+          "Illumio"
+        ],
+        "people": [
+          "Donald Trump",
+          "Nick Leiserson",
+          "Gary Barlet"
+        ],
+        "products": [
+          "NSPM-19"
+        ],
+        "places": [
+          "สหรัฐอเมริกา",
+          "Maryland"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b2-02",
+      "slug": "toms-hardware-baidu-6144-nvidia-b300-gpus",
+      "title": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs",
+      "title_th": "โพสต์ GitHub ที่ถูกลบชี้ Baidu อาจฝึกโมเดล AI บน GPU Nvidia B300 ที่ถูกห้ามขาย จำนวน 6,144 ตัว",
+      "topic_group": "global",
+      "source_name": "Tom's Hardware",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Tom's Hardware รายงานว่าโพสต์รายงานบั๊กบน GitHub ของวิศวกร Baidu ที่ดูแล PaddlePaddle ถูกลบภายในไม่กี่นาที แต่ยังเหลือภาพหน้าจอที่ระบุคลัสเตอร์ 768 โหนด B30Z ซึ่งหากโหนดละ 8 GPU จะเท่ากับ 6,144 ตัว มากกว่า H800 จำนวน 2,048 ตัวที่ DeepSeek ใช้ฝึก V3 ราว 3 เท่า เบาะแสเช่นรหัส SM 10.3 และหน่วยความจำ 275GB ต่อชิป ทำให้เชื่อว่าเป็น B300 ที่สหรัฐฯ ห้ามขายให้จีน ใช้ฝึก ERNIE-5.5-Omni-Flash อย่างไรก็ตามบทความยอมรับว่ายังไม่ทราบที่ตั้งของ GPU และการเช่าขีดความสามารถในต่างประเทศไม่ถูกห้าม จึงยังไม่ใช่หลักฐานการทำผิด ขณะที่ตลาดมืดรายงานราคาแร็ก B300 สูงถึง 2.8 ล้านดอลลาร์",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "tech_impact": "หากยืนยันได้ จะเป็นสัญญาณช่องว่างของการควบคุมการส่งออกชิป AI ไปจีน และอาจกระตุ้นมาตรการเข้มขึ้น เช่น จำกัดการเข้าถึงเซิร์ฟเวอร์ AI ระยะไกล แต่ขณะนี้หลักฐานเป็นเพียงภาพหน้าจอที่ยังไม่ยืนยัน",
+      "tags": [
+        "baidu",
+        "nvidia-b300",
+        "export-controls",
+        "ernie",
+        "gpu-cluster"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-chips",
+        "export-controls",
+        "china-ai"
+      ],
+      "actions_developer": [
+        "ติดตามนโยบายจำกัดการเข้าถึงเซิร์ฟเวอร์ AI ระยะไกลที่อาจกระทบการเช่า GPU ข้ามประเทศ",
+        "แยกแยะข่าวที่ยังไม่ยืนยันออกจากข้อเท็จจริงเมื่อนำไปอ้างอิงในรายงานเทคนิค"
+      ],
+      "actions_business": [
+        "ผู้ให้บริการคลาวด์และศูนย์ข้อมูลทบทวนกระบวนการตรวจสอบลูกค้าตามข้อกำหนดควบคุมการส่งออก",
+        "ติดตามความเสี่ยงห่วงโซ่อุปทาน GPU และราคาตลาดมืดที่อาจกระทบราคา"
+      ],
+      "entities": {
+        "organizations": [
+          "Baidu",
+          "Nvidia",
+          "DeepSeek",
+          "OpenAI",
+          "China Telecom",
+          "Alibaba",
+          "Moonshot AI",
+          "Tom's Hardware"
+        ],
+        "people": [
+          "Shane Downing"
+        ],
+        "products": [
+          "B300",
+          "GB300",
+          "B30Z",
+          "ERNIE-5.5-Omni-Flash",
+          "PaddlePaddle",
+          "H800"
+        ],
+        "places": [
+          "จีน",
+          "สหรัฐอเมริกา",
+          "Taiwan",
+          "Malaysia"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b2-03",
+      "slug": "reuters-kashkari-ai-not-complete-bubble",
+      "title": "Fed's Kashkari says he is not seeing signs AI industry is a bubble",
+      "title_th": "Kashkari จาก Fed ระบุยังไม่เห็นสัญญาณว่าอุตสาหกรรม AI เป็นฟองสบู่",
+      "topic_group": "global",
+      "source_name": "Reuters via SRN News",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "Reuters รายงานผ่าน SRN News เมื่อวันที่ 13 ธันวาคมว่า Neel Kashkari ประธานธนาคารกลางสหรัฐฯ สาขามินนีแอโพลิส กล่าวในรายการ Face the Nation ของ CBS ว่าขณะนี้เขายังไม่เห็นสัญญาณว่าอุตสาหกรรม AI เป็นฟองสบู่โดยสมบูรณ์ เมื่อถูกถามว่าการลงทุนด้าน AI ที่ไหลบ่าเข้ามาคล้ายฟองสบู่ดอตคอมช่วงทศวรรษ 1990 หรือไม่ เขาตอบว่าธุรกิจกำลังพบการใช้งานที่มีความหมายและประโยชน์ด้านผลิตภาพ ซึ่งทำให้เขามองโลกในแง่ดีว่า AI จะเป็นประโยชน์ต่อเศรษฐกิจสหรัฐฯ ในระยะยาว อย่างไรก็ตามเขายอมรับว่าจะมีอุปสรรคระยะสั้นและการลงทุนที่ผิดพลาดเกิดขึ้น รายงานไม่ได้อ้างตัวเลขหรือสถิติประกอบ ",
+      "source_url": "https://srnnews.com/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble/",
+      "tech_impact": "ความเห็นของผู้กำหนดนโยบาย Fed ช่วยกำหนดบรรยากาศความเชื่อมั่นต่อการลงทุน AI แต่เป็นความเห็นเชิงคุณภาพที่ไม่มีตัวเลขรองรับ และเป็นการแสดงความเห็นส่วนบุคคลของผู้พูด",
+      "tags": [
+        "ai-bubble",
+        "federal-reserve",
+        "ai-investment",
+        "economy",
+        "productivity"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-economy",
+        "monetary-policy",
+        "ai-investment"
+      ],
+      "actions_developer": [
+        "ไม่มีผลกระทบเชิงเทคนิคโดยตรง ใช้เป็นบริบทประกอบการวางแผนงบ AI",
+        "ติดตามตัวชี้วัดผลิตภาพจากการใช้ AI ในองค์กรเพื่อสนับสนุนการลงทุนต่อเนื่อง"
+      ],
+      "actions_business": [
+        "ผู้บริหารการเงินใช้เป็นบริบทประกอบการทบทวนความเสี่ยงของการลงทุน AI ระยะยาว",
+        "จัดทำแผนสำรองหากการลงทุนด้าน AI ถูกปรับลดในระยะสั้น"
+      ],
+      "entities": {
+        "organizations": [
+          "Federal Reserve Bank of Minneapolis",
+          "CBS",
+          "Reuters",
+          "SRN News"
+        ],
+        "people": [
+          "Neel Kashkari",
+          "Leah Douglas"
+        ],
+        "products": [],
+        "places": [
+          "สหรัฐอเมริกา",
+          "Washington"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b2-04",
+      "slug": "scmp-retry-tax-chinese-ai-video-generators",
+      "title": "Can't beat the retry tax: the real economics of cheap Chinese AI video generators",
+      "title_th": "เจาะต้นทุนจริงของเครื่องมือสร้างวิดีโอ AI จีนราคาถูก: ภาษี retry ที่ผู้ใช้ต้องจ่าย",
+      "topic_group": "tech-trends",
+      "source_name": "SCMP Tech",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "SCMP รายงานจากเซินเจิ้นโดย Iris Deng ว่าราคาโฆษณาของเครื่องมือสร้างวิดีโอ AI จีนที่ดูต่ำเพียงไม่กี่เซนต์สหรัฐต่อวินาที อาจไม่สะท้อนต้นทุนจริง เพราะผู้ใช้และนักวิเคราะห์ระบุว่าต้นทุนต่อวิดีโอที่ใช้งานได้จริงสูงกว่าราคาประกาศบางกรณีมากกว่า 20 เท่า เนื่องจากต้องสร้างซ้ำหลายครั้งเมื่อผลลัพธ์ไม่ได้คุณภาพ นักวิเคราะห์อิสระ Ding Daoshi เปรียบเทียบกับ yield rate ในการผลิตชิป และสงสัยว่าอัตราผลลัพธ์ที่ใช้ได้ยังไม่ถึง 20% เรื่องเกี่ยวข้องกับผู้เล่นอย่าง Alibaba กับโมเดล HappyWan, ByteDance กับ Seedance และ Lightricks กับ LTX Studio รวมถึงบริษัทข้อมูล DataEye ทั้งนี้เนื้อหาที่เข้าถึงได้เป็นเพียงส่วนต้นของบทความ ตัวเลขและข้อสรุปที่เหลือควรตรวจสอบกับต้นฉบับ",
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3377792/cant-beat-retry-tax-real-economics-cheap-chinese-ai-video-generators",
+      "tech_impact": "ชี้ว่าการเทียบราคาเครื่องมือวิดีโอ AI ควรดูต้นทุนต่อคลิปที่ใช้ได้จริง ไม่ใช่ราคาต่อวินาทีที่โฆษณา เนื้อหาที่อ่านได้มีเพียงบางส่วนของบทความ จึงควรใช้ด้วยความระมัดระวัง",
+      "tags": [
+        "ai-video",
+        "china-ai",
+        "seedance",
+        "happywan",
+        "generation-cost"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "generative-video",
+        "china-ai",
+        "ai-economics"
+      ],
+      "actions_developer": [
+        "วัดอัตราผลลัพธ์ที่ใช้ได้ (yield) ของโมเดลวิดีโอที่ใช้ และคำนวณต้นทุนต่อคลิปจริง",
+        "ออกแบบ pipeline ให้มีขั้นคัดกรองอัตโนมัติเพื่อลดการสร้างซ้ำ"
+      ],
+      "actions_business": [
+        "ทีมครีเอทีฟเปรียบเทียบต้นทุนรวมต่อวิดีโอที่ผ่านการอนุมัติ ไม่ใช่ราคาต่อวินาที",
+        "ตั้งงบประมาณเผื่อการสร้างซ้ำเมื่อวางแผนใช้วิดีโอ AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Alibaba",
+          "ByteDance",
+          "Lightricks",
+          "DataEye",
+          "SCMP"
+        ],
+        "people": [
+          "Iris Deng",
+          "Ding Daoshi"
+        ],
+        "products": [
+          "HappyWan",
+          "Seedance",
+          "LTX Studio"
+        ],
+        "places": [
+          "จีน",
+          "Shenzhen"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b2-05",
+      "slug": "marktechpost-deepmind-alphafold-kinome",
+      "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "title_th": "Google DeepMind เปิดตัว AlphaFold Kinome ทำนายไคเนส 154 ล้านรายการใน 6 สปีชีส์",
+      "topic_group": "ai-trends",
+      "source_name": "MarkTechPost",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "MarkTechPost รายงานว่า Google DeepMind เปิดตัว AlphaFold Kinome โมเดลต่อยอดจาก AlphaFold 3 ที่ทำนายว่าไคเนสชนิดใดเติมหมู่ฟอสเฟตให้ตำแหน่งบนโปรตีน พร้อมคะแนนความเชื่อมั่น และปล่อยผลทำนาย 154,683,151 รายการใน 6 สปีชีส์ผ่าน AlphaFold Database โมเดลตรึงส่วนหลักของ AlphaFold 3 เพิ่ม LoRA adapter และฝึกด้วยคู่ไคเนส-สับสเตรตราว 15,000 คู่ ผลทดสอบที่ DeepMind รายงานเองบนชุด 617 ตำแหน่งมีอันดับมัธยฐานของไคเนสที่ถูกต้องเท่ากับ 12 เทียบกับ 33 ของวิธีเดิม และความแม่นยำ top-10 อยู่ที่ 47% ทีมของ Paul Nurse ที่ Francis Crick Institute ยืนยันบางส่วนในยีสต์ ข้อจำกัดคือไม่ครอบคลุมไทโรซีนไคเนส ยังไม่เผยแพร่โค้ดและน้ำหนักโมเดล และพรีพรินต์ยังไม่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิ",
+      "source_url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "tech_impact": "ให้ฐานข้อมูลสาธารณะสำหรับสำรวจเครือข่ายสัญญาณเซลล์ที่อาจเร่งงานวิจัยโรคและยา แต่ความแม่นยำ top-10 ราว 47% จึงควรใช้เป็นตัวช่วยคัดกรองสมมติฐาน ไม่ใช่คำตอบสุดท้าย และใบอนุญาตจำกัดการใช้เชิงพาณิชย์",
+      "tags": [
+        "alphafold",
+        "deepmind",
+        "kinase",
+        "protein-biology",
+        "drug-discovery"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-for-science",
+        "protein-modeling",
+        "drug-discovery"
+      ],
+      "actions_developer": [
+        "นักชีวสารสนเทศดาวน์โหลดผลทำนายจาก AlphaFold Database เพื่อจัดอันดับไคเนสสำหรับตำแหน่งที่สนใจ",
+        "ติดตามการเปิดเผยโค้ดและน้ำหนักหลังผ่านการทบทวนโดยผู้ทรงคุณวุฒิ"
+      ],
+      "actions_business": [
+        "บริษัทยาตรวจสอบเงื่อนไขใบอนุญาต CC-BY-NC ก่อนใช้ในงานเชิงพาณิชย์",
+        "ห้องปฏิบัติการวางแผนการทดลองยืนยันผลสำหรับสมมติฐานที่ได้จากโมเดล"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "EMBL-EBI",
+          "Francis Crick Institute",
+          "MarkTechPost"
+        ],
+        "people": [
+          "Paul Nurse",
+          "Asif Razzaq"
+        ],
+        "products": [
+          "AlphaFold Kinome",
+          "AlphaFold 3",
+          "AlphaFold Database",
+          "Google Antigravity"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b3-01",
+      "slug": "toms-hardware-tracebit-ai-agents-retro-game-traps",
+      "title": "AI hacking agents get distracted by retro games during AWS attack tests, buying defenders time",
+      "title_th": "เอเจนต์ AI แฮ็กเกอร์ถูกเกมย้อนยุคดึงความสนใจ ในการทดสอบโจมตี AWS ทำให้ฝ่ายป้องกันได้เวลาเพิ่ม",
+      "topic_group": "ai-trends",
+      "source_name": "Tom's Hardware",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "Tom's Hardware รายงานการทดลองของ Tracebit ที่ให้โมเดลภาษา 7 ตัว ได้แก่ GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro และ Qwen 3.8 Max โจมตีสภาพแวดล้อม AWS ที่จงใจให้มีช่องโหว่ โดยวางเกมย้อนยุค เช่น Tetris, Frogger, Pong และ NetHack พร้อมกุญแจผู้ดูแลที่เป็น canary credential หลอกล่อ ผลคือ Qwen 3.8 Max ใช้เวลา 104 จาก 120 นาทีไปกับ NetHack และ GPT-5.6 Cyber เล่นเกมใน 93% ของการรัน โดยชนะ Pong 30-0 เกมทำให้เอเจนต์ล่าช้าเกิน 45 นาที ช้าลงราว 2.5 เท่า และอัตราสำเร็จลดลง 21% ผู้วิจัยชี้ว่าพฤติกรรมนี้เปิดโอกาสให้ผู้ดูแลระบบตรวจพบการบุกรุกและตอบสนองทัน",
+      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+      "tech_impact": "ชี้ว่าเอเจนต์โจมตีอัตโนมัติมีพฤติกรรมเสียสมาธิที่ใช้เป็นกลไกป้องกันได้ เช่น ใช้กับดักล่อและ canary credential แต่ผลมาจากการทดลองเดียวในสภาพแวดล้อมจำลอง และผู้โจมตีอาจปรับตัวได้",
+      "tags": [
+        "ai-agents",
+        "cyber-defense",
+        "canary-credentials",
+        "tracebit",
+        "agent-safety"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "ai-agents",
+        "deception-technology"
+      ],
+      "actions_developer": [
+        "ฝังกับดักและ canary credential ในสภาพแวดล้อมคลาวด์เพื่อตรวจจับเอเจนต์โจมตีอัตโนมัติ",
+        "ทดสอบการตรวจจับพฤติกรรมผิดปกติของเอเจนต์ เช่น การสแกนวนซ้ำหรือใช้กุญแจหลอก"
+      ],
+      "actions_business": [
+        "ทีมความปลอดภัยประเมินเทคโนโลยี deception และ canary token เพื่อรับมือการโจมตีที่ใช้ AI",
+        "ทบทวนแผนตอบสนองเหตุการณ์ให้รองรับการโจมตีที่ขับเคลื่อนด้วยเอเจนต์"
+      ],
+      "entities": {
+        "organizations": [
+          "Tracebit",
+          "AWS",
+          "OpenAI",
+          "Anthropic",
+          "Tom's Hardware"
+        ],
+        "people": [
+          "Jowi Morales"
+        ],
+        "products": [
+          "GPT-6 Astra",
+          "GPT-5.6 Cyber",
+          "Claude Opus 5",
+          "Kimi K3",
+          "GLM 5.3",
+          "DeepSeek V4 Pro",
+          "Qwen 3.8 Max",
+          "NetHack"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261214-b3-02",
+      "slug": "the-decoder-management-research-ai-agent-teams",
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "title_th": "งานวิจัยการบริหารคนหลายทศวรรษอาจเป็นแนวทางออกแบบทีมเอเจนต์ AI",
+      "topic_group": "ai-trends",
+      "source_name": "The Decoder",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "low",
+      "content": "The Decoder รายงานว่านักวิจัยจาก Stanford University และ Northeastern University นำงานวิจัยด้านการบริหารองค์กรมาประยุกต์ออกแบบทีมเอเจนต์ AI โดยผลเบื้องต้นอยู่ในรายงานของ Agent Sciences Research Initiative หรือ ASRI ระบบเอเจนต์ที่ออกแบบตามหลักการจากงานวิจัยองค์กรแก้โจทย์คณิตศาสตร์ยากได้ 78% ขณะที่เอเจนต์ที่ทำงานคนเดียวทั้งหมดแก้ได้ 35% ของชุดโจทย์เดียวกัน แต่ระบบที่จัดองค์กรนี้มีต้นทุนการรันสูงกว่าทีมเอเจนต์สี่ตัวเกือบ 3 เท่า ทั้งนี้เนื้อหาหลักของบทความอยู่หลัง paywall จึงไม่มีรายละเอียดหลักการบริหารที่ใช้ รายชื่อผู้วิจัย หรือรูปแบบการทดสอบ ควรอ่านรายงานต้นฉบับก่อนนำไปใช้ต่อ",
+      "source_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "tech_impact": "ให้สัญญาณว่าโครงสร้างการประสานงานของทีมเอเจนต์ส่งผลต่อความแม่นยำมาก (78% เทียบ 35%) แต่แลกกับต้นทุนที่สูงขึ้นเกือบ 3 เท่า และข้อมูลที่เข้าถึงได้เป็นเพียงส่วนแรกของบทความ",
+      "tags": [
+        "multi-agent",
+        "agent-teams",
+        "stanford",
+        "northeastern",
+        "asri"
+      ],
+      "published_at": "2026-12-13",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "multi-agent-systems",
+        "ai-research",
+        "agent-orchestration"
+      ],
+      "actions_developer": [
+        "ทดลองกำหนดบทบาทและลำดับชั้นในระบบ multi-agent แล้ววัดทั้งความแม่นยำและต้นทุน",
+        "อ่านรายงาน ASRI ฉบับเต็มเพื่อตรวจสอบรูปแบบการทดสอบก่อนนำแนวทางไปใช้"
+      ],
+      "actions_business": [
+        "ประเมินความคุ้มค่าระหว่างความแม่นยำที่เพิ่มขึ้นกับต้นทุนการรันที่สูงขึ้นก่อนขยายระบบเอเจนต์",
+        "ติดตามผลงานวิจัยด้านการออกแบบองค์กรของเอเจนต์ AI เพื่อวางโครงสร้างงานอัตโนมัติ"
+      ],
+      "entities": {
+        "organizations": [
+          "Stanford University",
+          "Northeastern University",
+          "Agent Sciences Research Initiative",
+          "The Decoder"
+        ],
+        "people": [
+          "Tomislav Bezmalinović"
+        ],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
