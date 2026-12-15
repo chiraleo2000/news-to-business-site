@@ -1,44 +1,20 @@
 {
  "case_id": "20261215-cyber-01",
- "title": "กก.2 บก.ป. จับชายอายุ 37 ปีที่ อ.หนองแค จ.สระบุรี ตามหมายจับศาลอาญา 2 หมาย ถูกกล่าวหาเป็นกรรมการบริษัทที่รับโอนเงิน 2.4 ล้านบาทจากเครือข่ายหลอกเทรดหุ้นที่ผู้เสียหายสูญ 200 ล้านบาท",
- "generated_at": "2026-12-15T01:20:37.755Z",
- "node_count": 8,
- "edge_count": 7,
+ "title": "ThaiCERT เตือน 2 ช่องโหว่ Use-After-Free ใน Linux Kernel (CVE-2026-143204, CVE-2026-143466) เปิดทางให้ผู้ใช้สิทธิ์ต่ำยกระดับเป็น Root พบตัวอย่างโจมตี PoC แล้ว",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 4,
+ "edge_count": 3,
  "relations": [
   {
-   "label": "จับโดย",
-   "target_id": "30_Entities/Units/กก.2 บก.ป.",
-   "target_title": "กก.2 บก.ป.",
-   "direction": "out"
-  },
-  {
-   "label": "สั่งการโดย",
-   "target_id": "30_Entities/Units/บช.ก.",
-   "target_title": "บช.ก.",
-   "direction": "out"
-  },
-  {
-   "label": "สืบสวนโดย",
-   "target_id": "30_Entities/Units/กก.1 บก.ป.",
-   "target_title": "กก.1 บก.ป.",
-   "direction": "out"
-  },
-  {
-   "label": "หมายจากศาล",
-   "target_id": "30_Entities/Units/ศาลอาญา",
-   "target_title": "ศาลอาญา",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
    "direction": "out"
   },
   {
    "label": "เกิดที่",
-   "target_id": "30_Entities/Places/ต.ห้วยขมิ้น อ.หนองแค จ.สระบุรี",
-   "target_title": "ต.ห้วยขมิ้น อ.หนองแค จ.สระบุรี",
-   "direction": "out"
-  },
-  {
-   "label": "เกี่ยวข้องกับบุคคล",
-   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
-   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย ผบช.ก.",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
    "direction": "out"
   },
   {

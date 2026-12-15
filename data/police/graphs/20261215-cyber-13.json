@@ -1,0 +1,34 @@
+{
+ "case_id": "20261215-cyber-13",
+ "title": "StepSecurity: ผู้โจมตีใช้บัญชีผู้ดูแลที่ถูกขโมยปล่อยแพ็กเกจ zotero-mcp-server รุ่น 0.18.1 ที่มีตัวโหลดมัลแวร์ ทำงานเมื่อเครื่องมือ AI เรียกใช้ MCP",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/StepSecurity",
+   "target_title": "StepSecurity",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/PyPI",
+   "target_title": "PyPI",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทั่วโลก",
+   "target_title": "ทั่วโลก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-13.svg"
+}

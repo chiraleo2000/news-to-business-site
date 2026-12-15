@@ -1,0 +1,28 @@
+{
+ "case_id": "20261215-cyber-02",
+ "title": "ThaiCERT เตือนช่องโหว่วิกฤต CVE-2026-137827 (CVSS 9.8) ใน Apache HTTP Server โมดูล mod_http2 เสี่ยงรันคำสั่งระบบ หากเปิด HTTP/2 และตั้งค่าค้นหาชื่อโฮสต์จาก IP",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-02.svg"
+}

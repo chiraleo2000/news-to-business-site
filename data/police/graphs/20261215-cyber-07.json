@@ -1,0 +1,34 @@
+{
+ "case_id": "20261215-cyber-07",
+ "title": "Europol ประสาน 13 ประเทศปฏิบัติการ Dystopia ยึดหรือทำให้ใช้งานไม่ได้กว่า 300 เซิร์ฟเวอร์และโดเมนของแรนซัมแวร์ Akira จับผู้ต้องสงสัย 1 รายในโรมาเนีย ยึดเงินกว่า 3 ล้านยูโร",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/Europol",
+   "target_title": "Europol",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/Eurojust",
+   "target_title": "Eurojust",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/โรมาเนีย",
+   "target_title": "โรมาเนีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-07.svg"
+}

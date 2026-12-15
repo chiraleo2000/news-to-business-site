@@ -1,0 +1,28 @@
+{
+ "case_id": "20261215-cyber-11",
+ "title": "Deloitte แจ้งพนักงานสหรัฐว่าข้อมูลบัญชีเงินเดือนถูกเข้าถึงโดยไม่ได้รับอนุญาตเมื่อ 21 ก.ย. 2569 ไม่ยืนยันว่ามีการรั่วหรือนำไปใช้ และไม่กระทบลูกค้า",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Deloitte",
+   "target_title": "Deloitte",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-11.svg"
+}

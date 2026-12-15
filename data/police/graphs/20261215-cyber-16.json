@@ -1,0 +1,34 @@
+{
+ "case_id": "20261215-cyber-16",
+ "title": "สหภาพยุโรปคว่ำบาตรหน่วยไซเบอร์ Shahid Kaveh ของ IRGC อิหร่าน กรณีแฮกตู้เย็นซูเปอร์มาร์เก็ตในฝรั่งเศส จนอาหารเสียและเกิดไฟไหม้",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/คณะมนตรีสหภาพยุโรป",
+   "target_title": "คณะมนตรีสหภาพยุโรป",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ฝรั่งเศส",
+   "target_title": "ฝรั่งเศส",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหภาพยุโรป",
+   "target_title": "สหภาพยุโรป",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-16.svg"
+}

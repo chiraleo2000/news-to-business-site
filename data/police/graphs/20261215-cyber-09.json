@@ -1,0 +1,28 @@
+{
+ "case_id": "20261215-cyber-09",
+ "title": "ผู้พัฒนา Mailbird ยืนยันตัวติดตั้งและแพ็กเกจอัปเดตรุ่น Next 4.38.2 บน Windows ถูกแก้ไขให้มีมัลแวร์ เปิดทางให้ผู้โจมตีเข้าถึงเครื่อง กระทบผู้ใช้บางส่วน",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Mailbird",
+   "target_title": "Mailbird",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทั่วโลก",
+   "target_title": "ทั่วโลก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-09.svg"
+}

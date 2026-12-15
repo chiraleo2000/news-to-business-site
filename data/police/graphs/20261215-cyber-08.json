@@ -1,0 +1,34 @@
+{
+ "case_id": "20261215-cyber-08",
+ "title": "Guardio เผยช่องโหว่ SoftSeal ใน Microsoft 365 ทำให้ผู้โจมตีปลอมอีเมลแอบอ้างกว่า 100 แบรนด์ผ่านการตรวจ SPF และ DMARC ได้ Microsoft แก้ไขแล้ว 6 ธ.ค.",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Guardio",
+   "target_title": "Guardio",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft Security Response Center",
+   "target_title": "Microsoft Security Response Center",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทั่วโลก",
+   "target_title": "ทั่วโลก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-08.svg"
+}

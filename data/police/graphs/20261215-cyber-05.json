@@ -1,0 +1,40 @@
+{
+ "case_id": "20261215-cyber-05",
+ "title": "ThaiCERT รายงาน CISA เพิ่มช่องโหว่ Vite CVE-2026-140097 (CVSS 9.1) ในรายการ KEV หลังพบการโจมตีจริง ผู้โจมตีใช้ติดตั้งเครื่องมือควบคุมระบบ ควรอัปเดต Vite ทันที",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Unit 42",
+   "target_title": "Unit 42",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-05.svg"
+}

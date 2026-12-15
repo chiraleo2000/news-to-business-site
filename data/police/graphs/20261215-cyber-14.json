@@ -1,0 +1,34 @@
+{
+ "case_id": "20261215-cyber-14",
+ "title": "Mitel ออกสคริปต์เสริมความปลอดภัยฉบับปรับปรุงสำหรับ MiCollab และ MiVB SVI ที่ถูกโจมตีจริง ระหว่างรอแพตช์ ผู้ดูแลควรทำมาตรการลดความเสี่ยงโดยเร็ว",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Mitel",
+   "target_title": "Mitel",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทั่วโลก",
+   "target_title": "ทั่วโลก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-14.svg"
+}

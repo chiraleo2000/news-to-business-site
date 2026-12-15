@@ -1,0 +1,58 @@
+{
+ "case_id": "20261215-cyber-03",
+ "title": "ThaiCERT เตือนผู้โจมตีใช้เครื่องมือ AI ชื่อ ARTEX ร่วมกับช่องโหว่ NemesIIS (CVE-2026-142748) ใน ASP.NET เพื่อขโมย Machine Keys ขณะที่รายงานระบุเว็บรัฐบาลสหรัฐถูกเจาะอย่างน้อย 81 ระบบและ Etherscan ยืนยันเซิร์ฟเวอร์บางส่วนถูกเจาะ",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft Threat Intelligence",
+   "target_title": "Microsoft Threat Intelligence",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/InfraWatch",
+   "target_title": "InfraWatch",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SOCRadar",
+   "target_title": "SOCRadar",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261211-cyber-05",
+   "target_title": "Microsoft ออกแพตช์ฉุกเฉินช่องโหว่ IIS รายการใหม่ CVE-2026-105519 (CVSS 8.1) ที่ถูกใช้โจมตีจริง ผู้โจมตีไม่ต้องล็อกอินแต่ต้องมีเงื่อนไขการตั้งค่า Forms authentication",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-03.svg"
+}

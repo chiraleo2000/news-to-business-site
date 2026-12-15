@@ -1,0 +1,40 @@
+{
+ "case_id": "20261215-cyber-06",
+ "title": "ThaiCERT รายงานกระทรวงมหาดไทยเช็กสั่งปิดระบบชั่วคราวหลังถูกโจมตีไซเบอร์รุนแรง กระทบระบบบัตรประชาชน หนังสือเดินทาง และใบขับขี่ ฟื้นระบบหลักได้แล้ว 12 ธ.ค.",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กระทรวงมหาดไทยสาธารณรัฐเช็ก",
+   "target_title": "กระทรวงมหาดไทยสาธารณรัฐเช็ก",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/NÚKIB",
+   "target_title": "NÚKIB",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สาธารณรัฐเช็ก",
+   "target_title": "สาธารณรัฐเช็ก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-06.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261215-cyber-10",
+ "title": "Wordfence: แฮกเกอร์วางยาฟีดประกาศของปลั๊กอิน Popup Maker บน WordPress ให้รันสคริปต์เมื่อผู้ดูแลเปิดแดชบอร์ด ติดตั้งปลั๊กอินอันตรายเพื่อขโมยข้อมูลรับรอง รุ่นที่กระทบ 1.17.1–1.24.0",
+ "generated_at": "2026-12-15T06:10:32.814Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Wordfence",
+   "target_title": "Wordfence",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทั่วโลก",
+   "target_title": "ทั่วโลก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-cyber-10.svg"
+}
