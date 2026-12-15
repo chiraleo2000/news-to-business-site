@@ -1,0 +1,46 @@
+{
+ "case_id": "20261215-violent-01",
+ "title": "สภ.โนนสูง ระดมกำลังกว่า 30 นายตรวจปั๊มน้ำมันร้างซ้ำ หลังญาติยืนยันว่าศพหญิงที่พบเป็นหญิงอายุ 39 ปีชาวเขาสวนกวางที่ถูกชาย 2 คนขี่ซาเล้งพาออกจากบ้านตั้งแต่ 29 พ.ย.",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.โนนสูง",
+   "target_title": "สภ.โนนสูง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นครราชสีมา",
+   "target_title": "ภ.จว.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.3",
+   "target_title": "ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ดอนชมพู อ.โนนสูง จ.นครราชสีมา",
+   "target_title": "ต.ดอนชมพู อ.โนนสูง จ.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พ.ต.อ.สิทธิพล ทิมสูงเนิน ผกก.สภ.โนนสูง",
+   "target_title": "พ.ต.อ.สิทธิพล ทิมสูงเนิน ผกก.สภ.โนนสูง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-violent-01.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261215-drug-06",
+ "title": "ร้อย ตชด.327 ตามรถเก๋งจากโรงแรมในตำบลบ้านดู่ไปถึงโรงแรมใกล้ไนท์บาซาร์เชียงราย พบยาไอซ์ 200 กิโลกรัมบรรจุถุงชาสีทอง จับผู้ต้องหา 5 ราย",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ร้อย ตชด.327",
+   "target_title": "ร้อย ตชด.327",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตชด.เชียงราย",
+   "target_title": "ตชด.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บ้านดู่ อ.เมือง จ.เชียงราย",
+   "target_title": "ต.บ้านดู่ อ.เมือง จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ย่านไนท์บาซาร์ อ.เมือง จ.เชียงราย",
+   "target_title": "ย่านไนท์บาซาร์ อ.เมือง จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-drug-06.svg"
+}

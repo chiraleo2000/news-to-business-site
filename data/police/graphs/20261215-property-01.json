@@ -1,0 +1,46 @@
+{
+ "case_id": "20261215-property-01",
+ "title": "สน.บุปผาราม ร่วม กก.สส.บก.น.8 จับลูกจ้างชาวเมียนมา 2 รายในบางคอแหลมและวัฒนา ถูกกล่าวหาตัดกุญแจบ้านนายจ้างย่านคลองสานแล้วเปิดตู้เซฟเอาเงินกว่า 3 ล้านบาท ยึดคืนได้ 2.889 ล้านบาท",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.บุปผาราม",
+   "target_title": "สน.บุปผาราม",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.8",
+   "target_title": "กก.สส.บก.น.8",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.น.8",
+   "target_title": "บก.น.8",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนประชาธิปก เขตคลองสาน กรุงเทพฯ",
+   "target_title": "ถนนประชาธิปก เขตคลองสาน กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ซอยเจริญกรุง 103 เขตบางคอแหลม กรุงเทพฯ",
+   "target_title": "ซอยเจริญกรุง 103 เขตบางคอแหลม กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-property-01.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261215-drug-04",
+ "title": "ตำรวจยโสธรไล่ติดตามรถเก๋งที่มีรถกระบะคอยสำรวจเส้นทาง คนขับทิ้งรถหนีใน อ.ป่าติ้ว ตรวจพบยาบ้าตรา 999 จำนวน 5 กระสอบราว 2 ล้านเม็ด",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.ยโสธร",
+   "target_title": "กก.สส.ภ.จว.ยโสธร",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ยโสธร",
+   "target_title": "ภ.จว.ยโสธร",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ป่าติ้ว",
+   "target_title": "สภ.ป่าติ้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.โพธิ์ไทร อ.ป่าติ้ว จ.ยโสธร",
+   "target_title": "ต.โพธิ์ไทร อ.ป่าติ้ว จ.ยโสธร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-drug-04.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261215-drug-01",
+ "title": "ด่านตรวจห้วยไร่ ภ.จว.แพร่ สกัดรถขนยาไอซ์ราว 203 กิโลกรัม แล้วประสานตำรวจทางหลวงอุตรดิตถ์ตามจับคนขับรถนำทางที่ปั๊มน้ำมันริมทางหลวง 11 รวมผู้ต้องหา 4 ราย",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.ทล.6 กก.5 บก.ทล.",
+   "target_title": "ส.ทล.6 กก.5 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ด่านตรวจห้วยไร่ ภ.จว.แพร่",
+   "target_title": "ด่านตรวจห้วยไร่ ภ.จว.แพร่",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ห้วยไร่",
+   "target_title": "สภ.ห้วยไร่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางหลวงหมายเลข 11 ต.ด่านนาขาม อ.เมือง จ.อุตรดิตถ์",
+   "target_title": "ทางหลวงหมายเลข 11 ต.ด่านนาขาม อ.เมือง จ.อุตรดิตถ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ด่านตรวจห้วยไร่ จ.แพร่",
+   "target_title": "ด่านตรวจห้วยไร่ จ.แพร่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-drug-01.svg"
+}

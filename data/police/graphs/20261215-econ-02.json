@@ -1,0 +1,46 @@
+{
+ "case_id": "20261215-econ-02",
+ "title": "ศูนย์สืบสวนสะกดรอยและการข่าว DSI ร่วม สภ.คลองลึก จับชายตามหมายจับศาลอาญาปี 2565 ข้อหาฟอกเงิน ที่ อ.อรัญประเทศ จ.สระแก้ว ถูกกล่าวหารับโอนเงินกว่า 15 ล้านบาทจากผู้บริหารบริษัทในคดีพิเศษที่ 64/2563",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ศูนย์สืบสวนสะกดรอยและการข่าว DSI",
+   "target_title": "ศูนย์สืบสวนสะกดรอยและการข่าว DSI",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.คลองลึก",
+   "target_title": "สภ.คลองลึก",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.อรัญประเทศ จ.สระแก้ว",
+   "target_title": "อ.อรัญประเทศ จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-econ-02.svg"
+}

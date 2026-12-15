@@ -1,0 +1,46 @@
+{
+ "case_id": "20261215-drug-05",
+ "title": "ร้อย ตชด.335 ร่วมหน่วยเฉพาะกิจไชยานุภาพ กองกำลังผาเมือง สกัดรถกระบะ 2 คันที่ อ.เวียงแหง รถคันหนึ่งแหกด่านชนต้นไม้ ยึดยาบ้าราว 4.8 ล้านเม็ด จับผู้ต้องหา 1 ราย",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ร้อย ตชด.335",
+   "target_title": "ร้อย ตชด.335",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/หน่วยเฉพาะกิจไชยานุภาพ",
+   "target_title": "หน่วยเฉพาะกิจไชยานุภาพ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กองกำลังผาเมือง",
+   "target_title": "กองกำลังผาเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เวียงแหง",
+   "target_title": "สภ.เวียงแหง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เวียงแหง จ.เชียงใหม่",
+   "target_title": "อ.เวียงแหง จ.เชียงใหม่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-drug-05.svg"
+}

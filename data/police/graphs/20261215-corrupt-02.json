@@ -1,0 +1,40 @@
+{
+ "case_id": "20261215-corrupt-02",
+ "title": "ป.ป.ท. ร่วม บก.สส.ภ.7 จับอดีตพนักงานพัฒนาธุรกิจระดับ 7 ของธนาคารแห่งหนึ่งที่ อ.บ้านโป่ง จ.ราชบุรี ตามหมายจับศาลอาญาคดีทุจริตฯ ภาค 7 ถูกกล่าวหาเรียกเงินจากลูกค้าเกินยอดหนี้จริงเมื่อปี 2557",
+ "generated_at": "2026-12-15T01:20:37.755Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ป.ป.ท.",
+   "target_title": "ป.ป.ท.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.7",
+   "target_title": "บก.สส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญาคดีทุจริตและประพฤติมิชอบภาค 7",
+   "target_title": "ศาลอาญาคดีทุจริตและประพฤติมิชอบภาค 7",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บ้านโป่ง จ.ราชบุรี",
+   "target_title": "อ.บ้านโป่ง จ.ราชบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261215-corrupt-02.svg"
+}
