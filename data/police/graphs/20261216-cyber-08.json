@@ -1,0 +1,28 @@
+{
+ "case_id": "20261216-cyber-08",
+ "title": "MetLife ยืนยันข้อมูลลูกค้าสหรัฐฯ ในพอร์ทัลสวัสดิการกลุ่มถูกขโมย จากเหตุโจมตีไซเบอร์เมื่อ 18 พ.ย. 2569 ท่ามกลางคลื่นโจมตีธุรกิจประกันและการเงิน",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/MetLife",
+   "target_title": "MetLife",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-cyber-08.svg"
+}

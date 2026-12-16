@@ -1,0 +1,28 @@
+{
+ "case_id": "20261216-cyber-10",
+ "title": "Socket และ StepSecurity: ผู้โจมตีแทรกโค้ดในที่เก็บ bex-co/bex ทำให้ GitHub Actions เผยความลับระบบ production และ Kubernetes ในบันทึกสาธารณะ",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Socket",
+   "target_title": "Socket",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/StepSecurity",
+   "target_title": "StepSecurity",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-cyber-10.svg"
+}

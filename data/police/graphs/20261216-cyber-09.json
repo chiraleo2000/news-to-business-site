@@ -1,0 +1,46 @@
+{
+ "case_id": "20261216-cyber-09",
+ "title": "Barnes & Noble แจ้งลูกค้าข้อมูลรั่ว หลังผู้ให้บริการรีวิว Yotpo ถูกเจาะ เตือนระวังฟิชชิงที่อ้างคำสั่งซื้อ ไม่กระทบข้อมูลชำระเงิน",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Barnes & Noble",
+   "target_title": "Barnes & Noble",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Yotpo",
+   "target_title": "Yotpo",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/bn.com",
+   "target_title": "bn.com",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/papersource.com",
+   "target_title": "papersource.com",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-cyber-09.svg"
+}

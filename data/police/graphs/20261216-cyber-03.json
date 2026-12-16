@@ -1,0 +1,28 @@
+{
+ "case_id": "20261216-cyber-03",
+ "title": "ESET พบเวิร์ม NemesIIS Autohunt สแกนและเจาะเซิร์ฟเวอร์ IIS ที่ยังไม่แพตช์ช่องโหว่ CVE-2026-142748 อัตโนมัติ ครอบคลุมเป้าหมาย 74 ประเทศรวมไทย",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ESET",
+   "target_title": "ESET",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261215-cyber-03",
+   "target_title": "ThaiCERT เตือนผู้โจมตีใช้เครื่องมือ AI ชื่อ ARTEX ร่วมกับช่องโหว่ NemesIIS (CVE-2026-142748) ใน ASP.NET เพื่อขโมย Machine Keys ขณะที่รายงานระบุเว็บรัฐบาลสหรัฐถูกเจาะอย่างน้อย 81 ระบบและ Etherscan ยืนยันเซิร์ฟเวอร์บางส่วนถูกเจาะ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-cyber-03.svg"
+}

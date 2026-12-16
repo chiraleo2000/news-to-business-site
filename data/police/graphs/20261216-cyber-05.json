@@ -1,0 +1,28 @@
+{
+ "case_id": "20261216-cyber-05",
+ "title": "Redsys ผู้ประมวลผลชำระเงินรายใหญ่สุดของสเปนถูกเจาะเกตเวย์ อาจทำให้ข้อมูลบัตรราว 500,000 ใบรั่ว รวมเลขบัตร วันหมดอายุ และ CVV",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Redsys",
+   "target_title": "Redsys",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สเปน",
+   "target_title": "สเปน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-cyber-05.svg"
+}

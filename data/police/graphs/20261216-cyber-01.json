@@ -1,38 +1,26 @@
 {
  "case_id": "20261216-cyber-01",
- "title": "ศูนย์สืบสวนสะกดรอยและการข่าว DSI จับชายชาวเมียนมาที่บางขุนเทียนตามหมายจับศาลอาญา ถูกกล่าวหาเปิดบัญชีรับเงินของเครือข่ายลักใช้ไฟฟ้าราชการขุดบิตคอยน์ในสมุทรสาคร บัญชีมีเงินหมุนเวียนกว่า 405 ล้านบาท",
- "generated_at": "2026-12-16T01:29:38.312Z",
- "node_count": 8,
- "edge_count": 7,
+ "title": "Woolworths ออสเตรเลียถูกโจมตีไซเบอร์ ปิดระบบช้อปปิงออนไลน์ตั้งแต่ 8 ธ.ค. กระทบห่วงโซ่อุปทานอาหารและเกษตรกรก่อนคริสต์มาส",
+ "generated_at": "2026-12-16T06:09:10.199Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
-   "label": "จับโดย",
-   "target_id": "30_Entities/Units/ศูนย์สืบสวนสะกดรอยและการข่าว DSI",
-   "target_title": "ศูนย์สืบสวนสะกดรอยและการข่าว DSI",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Woolworths Group",
+   "target_title": "Woolworths Group",
    "direction": "out"
   },
   {
-   "label": "สั่งการโดย",
-   "target_id": "30_Entities/Units/ดีเอสไอ",
-   "target_title": "ดีเอสไอ",
-   "direction": "out"
-  },
-  {
-   "label": "หมายจากศาล",
-   "target_id": "30_Entities/Units/ศาลอาญา",
-   "target_title": "ศาลอาญา",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ACSC ออสเตรเลีย",
+   "target_title": "ACSC ออสเตรเลีย",
    "direction": "out"
   },
   {
    "label": "เกิดที่",
-   "target_id": "30_Entities/Places/เขตบางขุนเทียน กรุงเทพมหานคร",
-   "target_title": "เขตบางขุนเทียน กรุงเทพมหานคร",
-   "direction": "out"
-  },
-  {
-   "label": "เกิดที่",
-   "target_id": "30_Entities/Places/จ.สมุทรสาคร",
-   "target_title": "จ.สมุทรสาคร",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
    "direction": "out"
   },
   {
