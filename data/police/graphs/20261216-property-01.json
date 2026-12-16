@@ -1,0 +1,28 @@
+{
+ "case_id": "20261216-property-01",
+ "title": "สภ.เมืองมุกดาหารตรวจที่เกิดเหตุลักทองรูปพรรณ 8 บาท 1 สลึง มูลค่ากว่า 5 แสนบาท จากห้องพักในโกดังร้านขายส่งไข่ไก่ ต.คำอาฮวน เก็บลายนิ้วมือและดีเอ็นเอเทียบกับคนงาน",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองมุกดาหาร",
+   "target_title": "สภ.เมืองมุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.คำอาฮวน อ.เมือง จ.มุกดาหาร",
+   "target_title": "ต.คำอาฮวน อ.เมือง จ.มุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-property-01.svg"
+}

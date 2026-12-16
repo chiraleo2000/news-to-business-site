@@ -1,0 +1,46 @@
+{
+ "case_id": "20261216-police-01",
+ "title": "ผบ.ตร. ตรวจระบบรับแจ้งความ METACOPS ที่ สน.ยานนาวา ใช้ผู้ช่วย AI รับคำให้การ จัดทำหนังสือขออายัดบัญชี และแจ้งความคืบหน้าคดีผ่าน LINE นำร่อง 8 สถานีของ บก.น.6 ก่อนขยายครบ 88 สถานีของ บช.น.",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สน.ยานนาวา",
+   "target_title": "สน.ยานนาวา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สน.ยานนาวา กรุงเทพมหานคร",
+   "target_title": "สน.ยานนาวา กรุงเทพมหานคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้บัญชาการตำรวจแห่งชาติ",
+   "target_title": "ผู้บัญชาการตำรวจแห่งชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-police-01.svg"
+}

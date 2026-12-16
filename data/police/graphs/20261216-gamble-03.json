@@ -1,0 +1,34 @@
+{
+ "case_id": "20261216-gamble-03",
+ "title": "ฝ่ายปกครองมหาสารคามร่วมตำรวจล้อมบ้านใน ต.ลาดพัฒนา อ.เมือง หลังสามีของนักพนันรายหนึ่งร้องเรียนว่าภรรยานำเงินเก็บไปเล่นไฮโลจนหมด จับผู้เล่นอายุราว 40–70 ปีได้ 14 ราย",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ฝ่ายปกครองจังหวัดมหาสารคาม",
+   "target_title": "ฝ่ายปกครองจังหวัดมหาสารคาม",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.มหาสารคาม",
+   "target_title": "ภ.จว.มหาสารคาม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ลาดพัฒนา อ.เมือง จ.มหาสารคาม",
+   "target_title": "ต.ลาดพัฒนา อ.เมือง จ.มหาสารคาม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-gamble-03.svg"
+}

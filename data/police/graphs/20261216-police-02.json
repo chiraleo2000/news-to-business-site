@@ -1,0 +1,40 @@
+{
+ "case_id": "20261216-police-02",
+ "title": "ผบช.ภ.7 ปิดหลักสูตรนักสืบ 5G รุ่นที่ 4 ที่รวมเจ้าหน้าที่ 9 หน่วยงานในกระบวนการยุติธรรมเป็นครั้งแรก ผลฝึกภาคปฏิบัติ 10–14 ธ.ค. จับผู้ต้องหา 64 คน ตามหมายจับค้าง 46 หมาย ยึดอาวุธปืน 4 กระบอก",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตำรวจภูธรภาค 7",
+   "target_title": "ตำรวจภูธรภาค 7",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ปปง.",
+   "target_title": "ปปง.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้บัญชาการตำรวจภูธรภาค 7",
+   "target_title": "ผู้บัญชาการตำรวจภูธรภาค 7",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-police-02.svg"
+}

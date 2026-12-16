@@ -1,0 +1,52 @@
+{
+ "case_id": "20261216-econ-01",
+ "title": "กก.สส.ภ.จว.ภูเก็ต ร่วมตำรวจศาล สกัดรถหญิงอายุ 43 ปีบนถนนเชิงทะเล–สาคู อ.ถลาง หลังหลบพักโรงแรมริมหาด พบมีหมายจับ 10 หมายคดีเช็ค ฉ้อโกงประชาชน และปลอมเอกสาร ความเสียหายรวมกว่า 200 ล้านบาท",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.ภูเก็ต",
+   "target_title": "กก.สส.ภ.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ตำรวจศาล",
+   "target_title": "ตำรวจศาล",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลแขวงภูเก็ต",
+   "target_title": "ศาลแขวงภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เชิงทะเล อ.ถลาง จ.ภูเก็ต",
+   "target_title": "ต.เชิงทะเล อ.ถลาง จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้บังคับการตำรวจภูธรจังหวัดภูเก็ต",
+   "target_title": "ผู้บังคับการตำรวจภูธรจังหวัดภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ถลาง",
+   "target_title": "ถลาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-econ-01.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261216-road-01",
+ "title": "รถทัวร์สายขอนแก่น–กรุงเทพฯ ที่คนขับอ้างว่าเบรกแตกพุ่งชนจุดตรวจบนถนนมิตรภาพหน้า สภ.บ้านแฮด จ.ขอนแก่น รองสารวัตรป้องกันปราบปรามที่ยืนปฏิบัติหน้าที่เสียชีวิต ผบ.ตร. สั่งดูแลสิทธิครอบครัวและพิจารณาปูนบำเหน็จ",
+ "generated_at": "2026-12-16T01:29:38.312Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.บ้านแฮด",
+   "target_title": "สภ.บ้านแฮด",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนมิตรภาพ อ.บ้านแฮด จ.ขอนแก่น",
+   "target_title": "ถนนมิตรภาพ อ.บ้านแฮด จ.ขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้กำกับการ สภ.บ้านแฮด",
+   "target_title": "ผู้กำกับการ สภ.บ้านแฮด",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้บัญชาการตำรวจแห่งชาติ",
+   "target_title": "ผู้บัญชาการตำรวจแห่งชาติ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261216-road-01.svg"
+}
