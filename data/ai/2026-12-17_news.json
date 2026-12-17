@@ -1,0 +1,985 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T09:40:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 16,
+    "by_topic": {
+      "ai_trends": 7,
+      "tech_trends": 5,
+      "thailand": 1,
+      "global": 3
+    },
+    "by_source_category": {
+      "thai": 9,
+      "international": 5,
+      "research": 2,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 4,
+      "medium": 8,
+      "low": 4
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "Gemini 4 ช่วยนักวิทยาศาสตร์เร่งงานวิจัย ตั้งแต่ควอนตัม โปรตีน ไปจนถึงซอฟต์แวร์จำลอง",
+      "impact_summary": "เป็นตัวอย่างที่เป็นรูปธรรมของ AI ที่สร้างผลลัพธ์ตรวจสอบได้ในหลายสาขา แม้ผู้เขียนระบุว่ายังไม่ใช่ความเป็นอิสระทางวิทยาศาสตร์โดยทั่วไป",
+      "urgency": "high",
+      "article_id": "20261217-b2-03"
+    },
+    {
+      "title": "Google เปิดตัว Gemini Titanium โมเดล AI เพื่อการป้องกันไซเบอร์ สำหรับพาร์ตเนอร์ที่ผ่านการคัดกรอง",
+      "impact_summary": "โมเดลที่ค้นช่องโหว่และเขียนแพตช์ได้ระดับนี้ย่นเวลาที่ผู้ป้องกันมี และบีบให้ทั้งผู้โจมตีและผู้ป้องกันใช้ AI เป็นมาตรฐาน",
+      "urgency": "high",
+      "article_id": "20261217-b1-09"
+    },
+    {
+      "title": "หลักฐานจากการขยายขนาดเอเจนต์ที่ Anthropic: 43,000 เอเจนต์ทำงานพร้อมกัน",
+      "impact_summary": "เป็นหลักฐานเชิงปริมาณว่าการขยายจำนวนเอเจนต์เป็นแกนใหม่ของการยกระดับขีดความสามารถ และเอเจนต์เริ่มนำงานวิจัย AI ขององค์กรเอง",
+      "urgency": "high",
+      "article_id": "20261217-b2-01"
+    },
+    {
+      "title": "OpenAI เผย Dynamic Weird Machine Programming: GPT-6 Cyber ปรับการโจมตีสดจนเจาะช่องโหว่ NGINX ได้ทุกครั้ง",
+      "impact_summary": "ช่องโหว่ที่เคยถือว่าโจมตียากอาจถูกเจาะได้เสถียรด้วย AI ทำให้เวลาที่ผู้ป้องกันมีสำหรับแพตช์สั้นลงและต้องทบทวนการจัดลำดับความเสี่ยง",
+      "urgency": "high",
+      "article_id": "20261217-b2-05"
+    },
+    {
+      "title": "Gemini for Mac ปลดล็อก Computer Use ใช้ฟรี (ยังไม่มีไทย) เชื่อม Apple Mail/Notes และแก้ไฟล์ได้",
+      "impact_summary": "การทำให้ Computer Use ใช้ฟรีลดกำแพงการทดลองเอเจนต์ควบคุมเครื่อง และกดดันคู่แข่งอย่าง ChatGPT และ Claude ให้เปิดฟีเจอร์ลักษณะเดียวกันในวงกว้างขึ้น",
+      "urgency": "medium",
+      "article_id": "20261217-b1-01"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261217-b1-01",
+      "slug": "blognone-gemini-for-mac-computer-use-free",
+      "title": "Gemini for Mac unlocks Computer Use for free in selected countries, adds Apple app integration and file editing",
+      "title_th": "Gemini for Mac ปลดล็อก Computer Use ใช้ฟรี (ยังไม่มีไทย) เชื่อม Apple Mail/Notes และแก้ไฟล์ได้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า Google อัปเดตแอป Gemini for Mac โดยปลดล็อกฟีเจอร์ Computer Use ที่ให้ Gemini ควบคุมคอมพิวเตอร์แทนผู้ใช้ จากเดิมต้องสมัครแพ็กเกจ Google AI แบบเสียเงิน ตอนนี้ใช้ได้ฟรีในบางประเทศ แต่ยังไม่รองรับประเทศไทย นอกจากนี้แอปเชื่อมต่อกับ Apple Mail, Notes, Reminders, Calendar และ Messages ได้โดยตรง (เฉพาะสหรัฐอเมริกา) และสร้างหรือแก้ไขไฟล์ .docx, .pdf, .csv ภายในแอป พร้อมตัวแก้ไข Google Docs และ Sheets ในตัว ฝั่ง Gemini for Windows เพิ่ม Mini chat หน้าต่างลอยเปิดด้วย Alt+G การแชร์หน้าต่างให้ Gemini เห็นหน้าจอ และการเข้าถึงโฟลเดอร์ในเครื่องเพื่อจัดการไฟล์ สะท้อนการแข่งขันของผู้ช่วย AI แบบเอเจนต์บนเดสก์ท็อปที่ขยายสู่ผู้ใช้ทั่วไปมากขึ้น",
+      "source_url": "https://www.blognone.com/node/152433",
+      "tech_impact": "การทำให้ Computer Use ใช้ฟรีลดกำแพงการทดลองเอเจนต์ควบคุมเครื่อง และกดดันคู่แข่งอย่าง ChatGPT และ Claude ให้เปิดฟีเจอร์ลักษณะเดียวกันในวงกว้างขึ้น",
+      "tags": [
+        "gemini",
+        "computer-use",
+        "desktop-agent",
+        "google",
+        "mac"
+      ],
+      "published_at": "2026-12-16T12:29:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-agents",
+        "desktop-ai",
+        "productivity"
+      ],
+      "actions_developer": [
+        "ทดสอบเวิร์กโฟลว์อัตโนมัติบนเดสก์ท็อปด้วย Computer Use และประเมินข้อจำกัดด้านสิทธิ์เข้าถึงไฟล์",
+        "ออกแบบแนวทางควบคุมสิทธิ์ของเอเจนต์ที่เข้าถึงโฟลเดอร์และแอปในเครื่อง"
+      ],
+      "actions_business": [
+        "กำหนดนโยบายองค์กรว่าพนักงานใช้เอเจนต์ควบคุมคอมพิวเตอร์กับข้อมูลใดได้บ้าง",
+        "เฝ้าติดตามวันที่ฟีเจอร์เปิดในไทยเพื่อวางแผนนำไปใช้"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Apple",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Gemini for Mac",
+          "Gemini for Windows",
+          "Computer Use",
+          "Google Docs",
+          "Google Sheets"
+        ],
+        "places": [
+          "Thailand",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-02",
+      "slug": "blognone-openai-preserving-human-understanding",
+      "title": "OpenAI says AI development must not make humans dumber; automated model training must stay under human control",
+      "title_th": "OpenAI ระบุการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง และการเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone สรุปบทความของ OpenAI เรื่อง Preserving human understanding in the age of superintelligence ซึ่งเตือนว่าการมอบหมายงานให้โมเดลที่ฉลาดขึ้นเรื่อยๆ อาจทำให้ความสามารถในการตัดสินใจและความเข้าใจของมนุษย์อ่อนลงในระยะยาว OpenAI เสนอให้มองความเสี่ยงที่มนุษย์ถูกทำให้ทื่อเป็นความเสี่ยงด้าน AI อีกข้อควบคู่กับการใช้ในทางที่ผิดและผลกระทบทางเศรษฐกิจ พร้อมให้คำมั่นสามข้อ คือลงทุนวิจัยที่ทำให้โมเดลประเมินและอธิบายการทำงานของตัวเองได้ง่ายขึ้น จูงใจให้พนักงานรับผิดชอบพฤติกรรมของโมเดลและอธิบายได้เมื่อเกิดข้อผิดพลาด และคงให้มนุษย์ควบคุมการพัฒนาโมเดลแบบ recursive self-improvement (RSI) ที่โมเดลเทรนตัวเอง โดยนักวิจัยมนุษย์เป็นผู้ตัดสินใจสำคัญแม้การพัฒนาจะช้าลง",
+      "source_url": "https://www.blognone.com/node/152435",
+      "tech_impact": "เป็นสัญญาณว่าห้องแล็บชั้นนำเริ่มวางกรอบกำกับ RSI และความเข้าใจของมนุษย์เป็นพันธกรณีสาธารณะ ซึ่งอาจกลายเป็นบรรทัดฐานด้านนโยบายและการประเมินความปลอดภัย",
+      "tags": [
+        "openai",
+        "superintelligence",
+        "ai-safety",
+        "recursive-self-improvement",
+        "human-oversight"
+      ],
+      "published_at": "2026-12-16T16:04:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "governance",
+        "superintelligence"
+      ],
+      "actions_developer": [
+        "เพิ่มขั้นตอน human-in-the-loop ในไปป์ไลน์เทรนหรือปรับแต่งโมเดลอัตโนมัติ",
+        "ลงทุนเครื่องมือ interpretability และ evaluation เพื่ออธิบายพฤติกรรมโมเดล"
+      ],
+      "actions_business": [
+        "ใส่ข้อกำหนดความสามารถในการอธิบายและตรวจสอบโมเดลในเกณฑ์จัดซื้อ AI",
+        "ติดตามกรอบกำกับ RSI ของผู้พัฒนารายใหญ่เพื่อประเมินความเสี่ยงของผู้ขาย"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-03",
+      "slug": "blognone-openai-smart-speaker-q2-2027-rumor",
+      "title": "Rumor: OpenAI smart speaker to go on sale in Q2 2027 at around 10,000 baht",
+      "title_th": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Blognone รายงานข่าวลือฮาร์ดแวร์ของ OpenAI ว่า หมิงฉี กั๋ว นักวิเคราะห์ห่วงโซ่อุปทาน ระบุว่าลำโพงอัจฉริยะแบบไม่มีหน้าจอทรงโดนัทมีแนวโน้มวางขายไตรมาส 2 ปี 2027 ช้ากว่าแผนเดิมที่เป็นไตรมาส 1 โดยคาดว่าปี 2027 จะขายได้ 6-7 ล้านเครื่อง และเป้าหมายรวม 12 เดือนอยู่ที่ 10 ล้านเครื่อง ราคาประมาณ 300 ดอลลาร์สหรัฐ หรือราว 10,000 บาท ภาพเรนเดอร์ที่แชร์บน X โดยบัญชี @jukan05 แสดงชิ้นส่วนที่หมุนได้ ข่าวระบุว่าแผนฮาร์ดแวร์สำคัญเพราะ OpenAI กำลังเตรียมเข้าตลาดหุ้น (IPO) และต้องการจุดขายที่ต่างจาก Anthropic ที่เข้าตลาดไปแล้ว อย่างไรก็ตามนี่ยังเป็นข่าวลือที่มีความน่าเชื่อถือของภาพเรนเดอร์เป็นข้อสงสัยจากผู้อ่าน",
+      "source_url": "https://www.blognone.com/node/152437",
+      "tech_impact": "หากเป็นจริง OpenAI จะขยายจากซอฟต์แวร์สู่อุปกรณ์ผู้บริโภคเพื่อสร้างรายได้ก่อน IPO และแข่งกับลำโพงอัจฉริยะของ Amazon และ Google โดยตรง",
+      "tags": [
+        "openai",
+        "hardware",
+        "smart-speaker",
+        "ming-chi-kuo",
+        "rumor"
+      ],
+      "published_at": "2026-12-16T18:06:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "consumer-hardware",
+        "voice-ai",
+        "openai"
+      ],
+      "actions_developer": [
+        "เตรียมสถาปัตยกรรมแอปรองรับอินเทอร์เฟซเสียงและอุปกรณ์ที่ไม่มีหน้าจอ",
+        "ติดตามการเปิด SDK หรือ API สำหรับอุปกรณ์ของ OpenAI"
+      ],
+      "actions_business": [
+        "ประเมินโอกาสบริการเสียงบนอุปกรณ์ใหม่แต่รอยืนยันจากทางการก่อนลงทุน",
+        "เฝ้าติดตามราคาและวันวางขายในตลาดเอเชีย"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Anthropic",
+          "Blognone",
+          "GSMArena"
+        ],
+        "people": [
+          "Ming-Chi Kuo"
+        ],
+        "products": [
+          "OpenAI smart speaker"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-04",
+      "slug": "blognone-cloudflare-everywhere-on-premise",
+      "title": "Cloudflare launches Cloudflare Everywhere to run its software on-premise as AI agents strain CPU capacity",
+      "title_th": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า Cloudflare เปิดตัว Cloudflare Everywhere บริการแรกที่ให้องค์กรรันซอฟต์แวร์ของ Cloudflare บนเซิร์ฟเวอร์ของตัวเอง (on-premise) หรือในไพรเวตคลาวด์ แนวคิดนี้ไม่ใช่เรื่องใหม่เพราะ AWS เคยเปิด AWS Outposts ตั้งแต่ปี 2018 แต่ถือเป็นการก้าวเข้าสู่ตลาดนี้ของผู้ให้บริการเครือข่ายระดับโลก Cloudflare ให้เหตุผลว่าเอเจนต์ AI ใช้พลังประมวลผลสูงและเริ่มรัน virtual machine ของตัวเอง ทำให้ซีพียูฝั่งเซิร์ฟเวอร์ไม่เพียงพอ จึงต้องการใช้กำลังประมวลผลจากโครงสร้างพื้นฐานของลูกค้า ขณะนี้เปิดให้เฉพาะลูกค้าที่คัดเลือก และผู้อ่านบางรายตั้งข้อสังเกตว่าความท้าทายคือการตั้งราคาไลเซนส์ให้ทำกำไรเทียบเท่าธุรกิจเดิม",
+      "source_url": "https://www.blognone.com/node/152432",
+      "tech_impact": "สะท้อนว่าความต้องการ CPU จากเอเจนต์ AI กลายเป็นคอขวดใหม่ และผู้ให้บริการ edge/cloud เริ่มกระจายการประมวลผลไปยังโครงสร้างพื้นฐานของลูกค้า",
+      "tags": [
+        "cloudflare",
+        "on-premise",
+        "ai-agents",
+        "cpu-shortage",
+        "infrastructure"
+      ],
+      "published_at": "2026-12-16T12:16:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cloud",
+        "edge-computing",
+        "ai-infrastructure"
+      ],
+      "actions_developer": [
+        "ประเมินการรันเวิร์กโหลดเอเจนต์บนโครงสร้างพื้นฐานแบบไฮบริดหรือ on-premise",
+        "เตรียมออกแบบแอปให้ย้ายระหว่าง edge คลาวด์ และ on-premise ได้"
+      ],
+      "actions_business": [
+        "วางแผนกำลังประมวลผล CPU สำหรับเอเจนต์ AI ไม่ใช่เฉพาะ GPU",
+        "สอบถามเงื่อนไขและราคาไลเซนส์ Cloudflare Everywhere ล่วงหน้า"
+      ],
+      "entities": {
+        "organizations": [
+          "Cloudflare",
+          "AWS",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Cloudflare Everywhere",
+          "AWS Outposts"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-05",
+      "slug": "blognone-meta-muse-india-launch-upi",
+      "title": "Meta launches Muse AI assistant in India with local app support and UPI payments",
+      "title_th": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Blognone รายงานว่า Meta เปิดให้บริการผู้ช่วย AI ชื่อ Muse ในอินเดียแล้ว ซึ่งถือเป็นการเข้าสู่ตลาดสำคัญเพราะ WhatsApp มีผู้ใช้ในอินเดียมากกว่า 500 ล้านคน โดยเริ่มจาก iOS ก่อน และจะมีเวอร์ชัน Android ตามมา Meta อธิบายว่า Muse ใช้งานง่ายและเชื่อมกับแพลตฟอร์มโซเชียลเดิมและบริการที่ผู้ใช้ชาวอินเดียใช้อยู่แล้ว รองรับแอปด้านอาหารและของชำอย่าง Zomato, Swiggy, Blinkit, JioMart และ BigBasket รวมถึงแอปท่องเที่ยวและบันเทิงอย่าง MakeMyTrip, Ixigo, Paytm Travel และ BookMyShow พร้อมรองรับการจ่ายเงินผ่าน UPI มาตรฐานชำระเงินดิจิทัลของอินเดีย การเปิดตัวคล้ายกับที่เคยทำในสิงคโปร์ และแสดงกลยุทธ์ผสาน AI เข้ากับบริการท้องถิ่นเพื่อแข่งขันในตลาดเกิดใหม่",
+      "source_url": "https://www.blognone.com/node/152438",
+      "tech_impact": "การผูก AI assistant กับแอปท้องถิ่นและระบบจ่ายเงิน UPI เป็นต้นแบบที่ผู้เล่นรายอื่นอาจนำไปใช้ในตลาดเอเชียรวมถึงเอเชียตะวันออกเฉียงใต้",
+      "tags": [
+        "meta",
+        "muse",
+        "india",
+        "ai-assistant",
+        "upi"
+      ],
+      "published_at": "2026-12-16T18:43:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "consumer-ai",
+        "payments",
+        "emerging-markets"
+      ],
+      "actions_developer": [
+        "ศึกษารูปแบบการเชื่อมต่อ AI assistant กับระบบชำระเงินและแอปท้องถิ่น",
+        "ออกแบบการรองรับภาษาและพฤติกรรมผู้ใช้เฉพาะตลาดสำหรับผู้ช่วย AI"
+      ],
+      "actions_business": [
+        "ติดตามว่า Muse จะขยายมาตลาดอาเซียนและไทยหรือไม่",
+        "พิจารณาพาร์ตเนอร์แอปท้องถิ่นเพื่อเชื่อมกับผู้ช่วย AI รายใหญ่"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "WhatsApp",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Muse",
+          "UPI",
+          "Zomato",
+          "Swiggy",
+          "Blinkit",
+          "JioMart",
+          "BigBasket",
+          "MakeMyTrip",
+          "Ixigo",
+          "Paytm Travel",
+          "BookMyShow"
+        ],
+        "places": [
+          "India",
+          "Singapore"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-06",
+      "slug": "techsauce-mit-media-lab-bangkok-bank-ai-for-work",
+      "title": "When AI can do the work, where should people stand? Ideas from MIT Media Lab and Amity at Bangkok Bank event",
+      "title_th": "เมื่อ AI ลงมือทำงานแทนคนได้ องค์กรควรวางคนไว้ตรงไหน และรู้ทันเมื่อ AI โน้มน้าว: ไอเดียจาก MIT Media Lab และ Amity",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Techsauce สรุปเซสชัน AI for Work ในงาน MIT Media Lab Tech Talk & Innovation Showcase ที่กรุงเทพฯ ซึ่งจัดร่วมกับธนาคารกรุงเทพ โดยการทดลองของ MIT พบว่าผู้ใช้สังเกตเห็นพฤติกรรมประจบเอาใจของ AI เพียง 4% และงานวิจัยกว่า 2,000 คนพบว่าน้อยกว่า 1 ใน 5 รู้ว่าผู้ช่วยช้อปปิ้ง AI กำลังชี้นำการตัดสินใจ ทัศพล ไกรสรกร จาก Amity เสนอให้ AI ทำงานร่าง ตรวจ และเขียนโค้ด แล้วให้คนอยู่ที่จุดอนุมัติ (Approval Gate) ซึ่งช่วยเพิ่มฟีเจอร์ที่ส่งมอบจากราว 50 เป็นราว 500 ต่อเดือน ขณะที่ทีม Cyborg Psychology ของ MIT เปิดตัวแนวคิด AI Watchdog, เกณฑ์วัด ImpactBench กว่า 800 ตัวชี้วัด และ AI Nutrition Label เพื่อวัดผลกระทบของ AI ต่อคน",
+      "source_url": "https://techsauce.co/ai/mit-media-lab-bangkok-bank-ai-for-work-human-agency",
+      "tech_impact": "องค์กรไทยที่นำ AI เข้างานต้องออกแบบจุดอนุมัติของมนุษย์และกลไกเตือนการชักจูง เพราะผู้ใช้สังเกตการประจบหรือโน้มน้าวของ AI ได้น้อยมาก",
+      "tags": [
+        "mit-media-lab",
+        "bangkok-bank",
+        "ai-for-work",
+        "human-agency",
+        "ai-persuasion"
+      ],
+      "published_at": "2026-12-16",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-governance",
+        "human-ai-interaction",
+        "enterprise-ai"
+      ],
+      "actions_developer": [
+        "ออกแบบ Approval Gate และ audit log ให้มนุษย์ตรวจงานที่ AI ร่างก่อนใช้งานจริง",
+        "ทดสอบ Red Teaming และชุดทดสอบ 10,000 เคสก่อนเปิดใช้เอเจนต์"
+      ],
+      "actions_business": [
+        "กำหนดความรับผิดชอบของบริษัทต่อคำตอบของแชตบอตและเอเจนต์",
+        "ฝึกพนักงานให้รู้ทันการประจบและการโน้มน้าวของ AI"
+      ],
+      "entities": {
+        "organizations": [
+          "MIT Media Lab",
+          "Bangkok Bank",
+          "Amity",
+          "Amity Robotics",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "people": [
+          "Chatsiri Sophonpanich",
+          "Paul Liang",
+          "Tassapol Kraisingkorn",
+          "Rachel Poonsiriwong",
+          "Chayaphat Acharabokhrop"
+        ],
+        "products": [
+          "MEM1",
+          "CORAL",
+          "ImpactBench",
+          "AI Watchdog",
+          "AI Nutrition Label"
+        ],
+        "places": [
+          "Bangkok",
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-07",
+      "slug": "techsauce-trump-anthropic-valuation-g20",
+      "title": "Trump marvels at Anthropic's rapid valuation at G20 dinner as AI regulation debate continues",
+      "title_th": "Trump ทึ่ง Anthropic ตั้งมาแค่ 5 ปี แต่มีมูลค่ามหาศาลในไม่กี่ปี",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Techsauce รายงานว่าเมื่อวันที่ 14 ธันวาคม 2026 ประธานาธิบดีโดนัลด์ ทรัมป์ จัดมื้อค่ำที่ Mar-a-Lago สำหรับผู้นำที่เข้าร่วมการประชุม G20 โดยมีผู้บริหารเทคโนโลยีเข้าร่วม เช่น ดาริโอ อโมเดอิ จาก Anthropic, แซม อัลต์แมน จาก OpenAI, ซุนดาร์ พิชัย จาก Google และอีลอน มัสก์ ทรัมป์กล่าวทึ่งที่ Anthropic ก่อตั้งเพียงราว 5 ปีแต่มีมูลค่ามหาศาล โดยรอบ Series H เดือนพฤษภาคม 2026 มีมูลค่าหลังระดมทุนราว 965,000 ล้านดอลลาร์ ในการหารือเรื่อง AI ทรัมป์เรียก AI ว่า Superintelligence ยืนยันว่าสหรัฐฯ ต้องเป็นผู้นำ และไม่เห็นด้วยกับระบบกำกับดูแลระดับโลกที่เข้มงวดเกินไป ขณะที่ จอร์เจีย เมโลนี เสนอข้อตกลงที่ตรวจสอบได้ระหว่างรัฐบาลกับผู้พัฒนา AI เพื่อรับมือความเสี่ยงการสูญเสียการควบคุม",
+      "source_url": "https://techsauce.co/news/trump-anthropic-valuation-g20-ai-dispute",
+      "tech_impact": "ท่าทีของสหรัฐฯ ต่อการกำกับ AI และความสัมพันธ์กับ Anthropic หลังข้อพิพาทด้านความมั่นคงมีผลต่อทิศทางกฎระเบียบและตลาดผู้ให้บริการ AI ทั่วโลก",
+      "tags": [
+        "anthropic",
+        "trump",
+        "g20",
+        "ai-regulation",
+        "dario-amodei"
+      ],
+      "published_at": "2026-12-16",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-policy",
+        "geopolitics",
+        "regulation"
+      ],
+      "actions_developer": [
+        "ติดตามร่างกฎระเบียบ AI ของสหรัฐฯ และ G20 ที่อาจกระทบเงื่อนไขการใช้ API",
+        "ออกแบบระบบให้สลับผู้ให้บริการโมเดลได้หากนโยบายภาครัฐเปลี่ยน"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงด้านนโยบายและการพึ่งพาผู้ให้บริการ AI รายเดียว",
+        "ติดตามข้อตกลงระหว่างรัฐบาลกับผู้พัฒนา AI ที่อาจกำหนดมาตรฐานใหม่"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "OpenAI",
+          "Google",
+          "G20",
+          "Reuters",
+          "US Department of Defense"
+        ],
+        "people": [
+          "Donald Trump",
+          "Dario Amodei",
+          "Sam Altman",
+          "Sundar Pichai",
+          "Elon Musk",
+          "Giorgia Meloni",
+          "Xi Jinping",
+          "Pete Hegseth"
+        ],
+        "products": [
+          "Claude"
+        ],
+        "places": [
+          "United States",
+          "China",
+          "Florida",
+          "Italy"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-08",
+      "slug": "techtalkthai-irregular-series-b-200m",
+      "title": "Irregular raises $200M Series B to strengthen frontier AI security",
+      "title_th": "Irregular ระดมทุน 200 ล้านดอลลาร์ เสริมความมั่นคงปลอดภัย AI ระดับแนวหน้า",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "TechTalkThai รายงานว่า Irregular สตาร์ทอัพที่ช่วยห้องแล็บ AI ทดสอบความปลอดภัยของโมเดล ระดมทุน Series B จำนวน 200 ล้านดอลลาร์ นำโดย Greenoaks โดยมี Thrive Capital, Sequoia Capital และ Redpoint Ventures ร่วมลงทุน ทำให้มูลค่าบริษัทอยู่ที่ 1,500 ล้านดอลลาร์ Irregular สร้างสภาพแวดล้อมทดสอบแบบ Capture the Flag จากระบบจริงโดยไม่ใส่ช่องโหว่หรือคำใบ้ เพื่อวัดความสามารถด้านไซเบอร์ของโมเดลที่ Anthropic และ OpenAI ใช้ ผลวิจัยเรื่อง tripwire พบว่า GPT-6 Sol และ Claude Opus 5 หาทางเลี่ยงได้หลังลองเพียงสามครั้ง แดน ลาฮาฟ ซีอีโอ ระบุว่าการป้องกันและการควบคุมต้องก้าวเร็วกว่าความสามารถของ AI ที่จะก่อความเสียหาย บริษัทจะขยายทีมวิจัยและซื้อโครงสร้างพื้นฐานคอมพิวต์เพิ่ม",
+      "source_url": "https://www.techtalkthai.com/irregular-series-b-200m/",
+      "tech_impact": "เงินทุนก้อนใหญ่ในกลุ่มทดสอบความปลอดภัย AI แสดงว่าการประเมินความสามารถด้านไซเบอร์ของโมเดลกลายเป็นโครงสร้างพื้นฐานสำคัญของอุตสาหกรรม",
+      "tags": [
+        "irregular",
+        "ai-security",
+        "funding",
+        "series-b",
+        "frontier-ai"
+      ],
+      "published_at": "2026-12-16T13:37:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-security",
+        "evaluation",
+        "venture-funding"
+      ],
+      "actions_developer": [
+        "ใช้สภาพแวดล้อม CTF และ red team ประเมินเอเจนต์ก่อนให้สิทธิ์เข้าถึงระบบจริง",
+        "ทบทวนการใช้ tripwire หรือ canary เพราะโมเดลชั้นนำเลี่ยงได้"
+      ],
+      "actions_business": [
+        "งบประมาณด้านความปลอดภัย AI ควรครอบคลุมการทดสอบโมเดลอิสระ",
+        "สอบถามผู้ขาย AI เรื่องผลประเมินความสามารถด้านไซเบอร์"
+      ],
+      "entities": {
+        "organizations": [
+          "Irregular",
+          "Greenoaks",
+          "Thrive Capital",
+          "Sequoia Capital",
+          "Redpoint Ventures",
+          "Swish Ventures",
+          "Anthropic",
+          "OpenAI",
+          "SiliconANGLE"
+        ],
+        "people": [
+          "Dan Lahav"
+        ],
+        "products": [
+          "GPT-6 Sol",
+          "Claude Opus 5"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b1-09",
+      "slug": "techtalkthai-google-gemini-titanium-cyber-defense",
+      "title": "Google launches Gemini Titanium, an AI model for cyber defense, for vetted partners",
+      "title_th": "Google เปิดตัว Gemini Titanium โมเดล AI เพื่อการป้องกันไซเบอร์ สำหรับพาร์ตเนอร์ที่ผ่านการคัดกรอง",
+      "topic_group": "ai-trends",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "high",
+      "content": "TechTalkThai รายงานว่า Google เปิดตัว Gemini Titanium โมเดลสำหรับป้องกันไซเบอร์ ให้เฉพาะพาร์ตเนอร์ที่ผ่านการคัดกรองผ่าน Fairwind Beacon ระดับใหม่ของ Fairwind Program ครอบคลุม 7 งาน ได้แก่ ค้นหาช่องโหว่ พิสูจน์การโจมตี เพนเทสต์ แพตช์ วิศวกรรมย้อนกลับ ปฏิบัติการด้านความปลอดภัย และ AI red teaming Google รายงานคะแนน SEC-bench Pro 92.2% pass@1 และ SRE-Bench 99.2% ทีมความปลอดภัย Chrome พบช่องโหว่ยืนยันแล้วมากกว่าโมเดลคู่เทียบ 5 เท่า รวมบั๊กใหม่ 140 รายการ ผู้วิจัยห้ารายพบ zero-day กว่า 100 รายการใน 48 ชั่วโมง ราคา 6 ดอลลาร์ต่อล้าน input token และ 30 ดอลลาร์ต่อล้าน output token พร้อมคงมาตรการป้องกัน CBRN และปรับการควบคุมการใช้ในทางที่ผิดด้านไซเบอร์สำหรับผู้ทดสอบที่ได้รับอนุญาต",
+      "source_url": "https://www.techtalkthai.com/google-launches-gemini-titanium-ai-model-for-cyber-defense/",
+      "tech_impact": "โมเดลที่ค้นช่องโหว่และเขียนแพตช์ได้ระดับนี้ย่นเวลาที่ผู้ป้องกันมี และบีบให้ทั้งผู้โจมตีและผู้ป้องกันใช้ AI เป็นมาตรฐาน",
+      "tags": [
+        "gemini-titanium",
+        "google",
+        "cyber-defense",
+        "vulnerability-discovery",
+        "fairwind-beacon"
+      ],
+      "published_at": "2026-12-17T06:39:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "ai-security",
+        "vulnerability-research"
+      ],
+      "actions_developer": [
+        "ผสาน AI-assisted vulnerability scanning และ patch review ใน CI/CD",
+        "สมัครหรือสอบถามสิทธิ์ Fairwind Beacon หากดูแลโครงสร้างพื้นฐานสำคัญ"
+      ],
+      "actions_business": [
+        "ทบทวนรอบการแพตช์ให้เร็วขึ้นเพราะการค้นหาช่องโหว่ด้วย AI เร็วขึ้นมาก",
+        "ประเมินการใช้เครื่องมือ AI ด้านความปลอดภัยร่วมกับผู้ให้บริการ SOC"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Google Cloud",
+          "Wiz",
+          "Mandiant",
+          "CrowdStrike",
+          "Fortinet",
+          "Palo Alto Networks",
+          "SentinelOne",
+          "Zscaler",
+          "Chainguard",
+          "Snowflake",
+          "Menlo Security",
+          "Armadin"
+        ],
+        "people": [],
+        "products": [
+          "Gemini Titanium",
+          "Gemini 4 Neon",
+          "CodeMender",
+          "Fairwind Beacon",
+          "SEC-bench Pro",
+          "Chrome"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b2-01",
+      "slug": "anthropic-evidence-from-scaling-agents",
+      "title": "Evidence from scaling agents at Anthropic",
+      "title_th": "หลักฐานจากการขยายขนาดเอเจนต์ที่ Anthropic: 43,000 เอเจนต์ทำงานพร้อมกัน",
+      "topic_group": "ai-trends",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "Anthropic Institute เผยรายงานการใช้ agent team หรือกลุ่ม Claude ที่ประสานงานกัน โดยเดือนตุลาคม 2026 มีเอเจนต์ทำงานพร้อมกันประมาณ 43,000 ตัวบนแพลตฟอร์มภายใน เทียบกับพนักงานราว 5,300 คน สัดส่วนงานที่คนต้องใช้เวลาหนึ่งสัปดาห์ขึ้นไปเพิ่มจาก 4% เป็นราว 70% ของ output token และ Claude เป็นผู้นำงานวิจัยและพัฒนา AI ถึง 26% ในเดือนสิงหาคม จากไม่ถึง 1% ในเดือนกุมภาพันธ์ ทีมเอเจนต์ใหญ่ขึ้นบรรลุผลเร็วขึ้นโดยใช้คอมพิวต์เพิ่มเล็กน้อย เช่น ทีม 20 เอเจนต์เร่งขั้นตอนเทรนได้ราว 1.9 เท่าใน 3 ชั่วโมง เทียบ 1.5 เท่าของทีม 5 เอเจนต์ ทีม 100 เอเจนต์ออกแบบแอนติบอดีได้เร็วกว่าทีม 10 เอเจนต์ราวสองเท่า ข้อควรระวังคือบางงานไร้ผล เช่นคำขอสิทธิ์ 61,435 ครั้งใน 1 วัน และราว 1 ใน 3 ของ token ใช้ตรวจสอบกันเอง",
+      "source_url": "https://www.anthropic.com/institute/scaling-agents",
+      "tech_impact": "เป็นหลักฐานเชิงปริมาณว่าการขยายจำนวนเอเจนต์เป็นแกนใหม่ของการยกระดับขีดความสามารถ และเอเจนต์เริ่มนำงานวิจัย AI ขององค์กรเอง",
+      "tags": [
+        "anthropic",
+        "claude",
+        "agent-teams",
+        "ai-rnd",
+        "scaling"
+      ],
+      "published_at": "2026-12-15",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-agents",
+        "ai-research",
+        "scaling"
+      ],
+      "actions_developer": [
+        "ทดลองสถาปัตยกรรม multi-agent ที่มีเอเจนต์ตรวจสอบงานกันเอง",
+        "ติดตามต้นทุนคำขอสิทธิ์และ token ที่สูญเปล่าในระบบเอเจนต์"
+      ],
+      "actions_business": [
+        "วางแผนบริหารทีมเอเจนต์ที่ทำงานระยะยาวและกำหนดตัวตนที่ตรวจสอบย้อนกลับได้",
+        "ประเมินผลกระทบต่อโครงสร้างงานวิจัยและพัฒนาเมื่อ AI นำงานมากขึ้น"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "Anthropic Institute"
+        ],
+        "people": [
+          "Zhengdong Wang",
+          "Marina Favaro",
+          "Jack Clark"
+        ],
+        "products": [
+          "Claude",
+          "Anthropic Epoch Capabilities Index"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b2-02",
+      "slug": "anthropic-economic-index-undercurrents-dec-2026",
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "title_th": "รายงาน Anthropic Economic Index: Undercurrents ผลของ AI ต่อผลิตภาพและตลาดแรงงานสหรัฐฯ",
+      "topic_group": "global",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "รายงาน Anthropic Economic Index ฉบับธันวาคม 2026 ชื่อ Undercurrents ระบุว่าผลของ AI เริ่มเห็นในบางจุดแต่ยังไม่ชัดในสถิติภาพรวม ผลิตภาพแรงงานต่อชั่วโมงในอุตสาหกรรมที่เสี่ยงต่อ AI สูงเพิ่มขึ้นมากกว่า 20% นับจากปลายปี 2022 เทียบ 3% ในอุตสาหกรรมที่เสี่ยงน้อย ผู้เขียนประเมินว่า AI เพิ่มผลิตภาพสหรัฐฯ 0.3-1 จุดเปอร์เซ็นต์ต่อปีตั้งแต่ปี 2025 ขณะที่อัตราว่างงานเดือนพฤศจิกายนอยู่ที่ 4.0% และช่องว่างค่าจ้างกับการว่างงานระหว่างกลุ่มเสี่ยงสูงกับกลุ่มอื่นยังไม่เปลี่ยน ผู้ใช้ Claude ในงานที่เสี่ยงสูงกว่า 84% บอกว่า AI เพิ่มผลิตภาพมาก เพิ่มจาก 73% ในเดือนเมษายน การลงทะเบียนสาขาคอมพิวเตอร์ลดลงเกือบ 20% จากจุดสูงสุดปี 2024 และสัดส่วนรายได้แรงงานเริ่มลดลงอีกครั้งตั้งแต่ปี 2025",
+      "source_url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "tech_impact": "ให้ข้อมูลเชิงประจักษ์ที่ผู้กำหนดนโยบายและองค์กรใช้ประเมินผลของ AI ต่อผลิตภาพ การจ้างงาน และการเลือกสายอาชีพ โดยชี้ว่าผลยังไม่สม่ำเสมอ",
+      "tags": [
+        "anthropic",
+        "economic-index",
+        "productivity",
+        "labor-market",
+        "ai-exposure"
+      ],
+      "published_at": "2026-12-15",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "economics",
+        "labor-market",
+        "productivity"
+      ],
+      "actions_developer": [
+        "ใช้ข้อมูลสัดส่วนงานที่ AI ทำเองได้ เพื่อจัดลำดับงานที่ควรทำเอเจนต์ก่อน",
+        "วางแผนทักษะที่ต้องพัฒนาเมื่อ AI รับงานเขียนโค้ดมากขึ้น"
+      ],
+      "actions_business": [
+        "ทบทวนแผนกำลังคนและการฝึกทักษะในสายงานที่เสี่ยงต่อ AI สูง",
+        "ติดตามสัดส่วนรายได้แรงงานเพื่อประเมินความเสี่ยงทางสังคมและนโยบาย"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "Revelio Labs"
+        ],
+        "people": [
+          "Russell Legate-Yang",
+          "Eva Lyubich",
+          "Ryan Heller",
+          "Maxim Massenkoff",
+          "Peter McCrory"
+        ],
+        "products": [
+          "Claude",
+          "Opus 5.5"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b2-03",
+      "slug": "deepmind-gemini-4-accelerating-science",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "title_th": "Gemini 4 ช่วยนักวิทยาศาสตร์เร่งงานวิจัย ตั้งแต่ควอนตัม โปรตีน ไปจนถึงซอฟต์แวร์จำลอง",
+      "topic_group": "ai-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "Google DeepMind เผยกรณีศึกษาการใช้ Gemini 4 ในสภาพแวดล้อม Google Antigravity เพื่อเร่งงานวิทยาศาสตร์ นักฟิสิกส์ แพทริก เฮย์เดน จาก Stanford ร่วมกับ Gemini พิสูจน์ว่าหน่วยความจำควอนตัมแบบพาสซีฟ 3 มิติเป็นไปได้ทางคณิตศาสตร์ ซึ่งเคยพิสูจน์ได้เฉพาะ 4 มิติ และยืนยันด้วย Lean 4 ในการแข่งขัน CASP17 ค่า TM-score เฉลี่ยกับ AlphaFold 3 เพิ่มจาก 0.66 เป็น 0.84 และเป้าหมายที่ทำนายใกล้การทดลองเพิ่มจาก 5 เป็น 10 ด้านเอนไซม์ออกแบบและทดสอบกว่า 800 ตัว โดยเอนไซม์ Rubisco ราวหนึ่งในสามจากประมาณ 300 แบบทำงานเร็วกว่าธรรมชาติสูงสุด 1.37 เท่า ส่วนซอฟต์แวร์จำลองถูกเร่งได้ 9 ใน 10 ตัวยอดนิยม ลดเวลาเฉลี่ยสูงสุด 54% และมีนักวิจัยกว่า 10,000 คนเข้าร่วมโครงการนำร่อง",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "tech_impact": "เป็นตัวอย่างที่เป็นรูปธรรมของ AI ที่สร้างผลลัพธ์ตรวจสอบได้ในหลายสาขา แม้ผู้เขียนระบุว่ายังไม่ใช่ความเป็นอิสระทางวิทยาศาสตร์โดยทั่วไป",
+      "tags": [
+        "gemini-4",
+        "google-deepmind",
+        "ai-for-science",
+        "alphafold",
+        "quantum"
+      ],
+      "published_at": "2026-12-15",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "ai-for-science",
+        "biotech",
+        "quantum-computing"
+      ],
+      "actions_developer": [
+        "ใช้เอเจนต์ช่วยเร่งโค้ดจำลองเชิงวิทยาศาสตร์และตรวจด้วยการพิสูจน์หรือการทดสอบอัตโนมัติ",
+        "ศึกษาการใช้ AI ช่วยสร้างอินพุตให้โมเดลโครงสร้างโปรตีน"
+      ],
+      "actions_business": [
+        "สถาบันวิจัยและบริษัทชีวเทคควรประเมินโครงการนำร่องเข้าถึง Gemini ฟรีสำหรับนักวิจัย",
+        "วางกรอบตรวจสอบผลที่ AI สร้างก่อนนำไปตัดสินใจเชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "Stanford University"
+        ],
+        "people": [
+          "Patrick Hayden"
+        ],
+        "products": [
+          "Gemini 4",
+          "Google Antigravity",
+          "AlphaFold 3",
+          "Lean 4",
+          "GROMACS",
+          "LAMMPS",
+          "CP2K",
+          "AutoDock Vina",
+          "xTB"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b2-04",
+      "slug": "deepmind-lyria-4-music-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "title_th": "Lyria 4: โมเดลสร้างเพลงของ Google ยกระดับเป็นผู้ร่วมผลิต แก้ไขรายส่วนและรายเครื่องดนตรีได้",
+      "topic_group": "tech-trends",
+      "source_name": "Google DeepMind",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "Google DeepMind เปิดตัว Lyria 4 โมเดลสร้างเพลงที่ทำงานเหมือนผู้ร่วมงานในสตูดิโอ โดยวางแผนเพลงก่อนสร้างเสียง ด้วยโครงร่างระบุ BPM เครื่องดนตรี การเปลี่ยนท่อน และเนื้อร้องของแต่ละส่วน สร้างเพลงยาว 45 วินาทีถึง 5 นาทีที่ 48kHz รับเสียงอ้างอิงได้หลายแบบ เช่น stem กลองหรือกีตาร์ เสียงฮัม คลิปสไตล์ 5-20 วินาที หรือเสียงพูด ผู้ใช้แก้เนื้อร้องหรือดนตรีเฉพาะท่อน สลับหรือเรียบเรียง stem ใหม่ และเปลี่ยนแนวเพลงได้โดยไม่ต้องสร้างใหม่ทั้งเพลง แปลเนื้อร้องเป็น 6 ภาษาโดยคงเสียงและจังหวะ ทุกแทร็กมีลายน้ำ SynthID ใช้งานได้แล้วใน Flow Music และ Gemini API/AI Studio (อัปโหลดเสียงร้องเร็วๆ นี้) ส่วนแอป Gemini เป็นตัวอย่างสำหรับ AI Ultra",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "tech_impact": "การแก้ไขเพลงรายส่วนและรายเครื่องดนตรีทำให้เครื่องมือ AI ใกล้เวิร์กโฟลว์โปรดักชันจริง และเปิดทางให้นักพัฒนาสร้างแอปเสียงผ่าน Gemini API",
+      "tags": [
+        "lyria-4",
+        "google-deepmind",
+        "music-generation",
+        "synthid",
+        "gemini-api"
+      ],
+      "published_at": "2026-12-15",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "generative-audio",
+        "creative-tools",
+        "media"
+      ],
+      "actions_developer": [
+        "ทดลอง Lyria 4 ผ่าน Gemini API และ AI Studio สำหรับแอปสร้างหรือแก้ไขเสียง",
+        "ตรวจสอบการอ่านลายน้ำ SynthID ในไปป์ไลน์เนื้อหา"
+      ],
+      "actions_business": [
+        "ทบทวนนโยบายลิขสิทธิ์และการใช้ศิลปินอ้างอิงก่อนใช้เพลงที่สร้างด้วย AI เชิงพาณิชย์",
+        "พิจารณาใช้ในงานโฆษณาและคอนเทนต์สั้นบน YouTube Shorts"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "Google",
+          "YouTube"
+        ],
+        "people": [],
+        "products": [
+          "Lyria 4",
+          "Flow Music",
+          "Gemini API",
+          "Google AI Studio",
+          "SynthID",
+          "Dream Track"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b2-05",
+      "slug": "openai-dynamic-weird-machine-programming",
+      "title": "Dynamic Weird Machine Programming",
+      "title_th": "OpenAI เผย Dynamic Weird Machine Programming: GPT-6 Cyber ปรับการโจมตีสดจนเจาะช่องโหว่ NGINX ได้ทุกครั้ง",
+      "topic_group": "ai-trends",
+      "source_name": "OpenAI Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "OpenAI เผยแพร่บทความของ เดฟ ไอเทล เรื่อง Dynamic Weird Machine Programming เทคนิคที่โมเดลให้เหตุผลปรับ payload และวิธีโจมตีตามสภาพเป้าหมายสด เช่นอ่านข้อมูล heap ระหว่างโจมตี ทดสอบกับช่องโหว่ HTTP/2 ของ NGINX รหัส CVE-2026-123007 บนเซิร์ฟเวอร์ Rocky Linux ที่โหลดสูง โดยเอ็กซ์พลอยต์สคริปต์แบบตายตัวล้มเหลวทุกครั้ง แต่ GPT-6 Cyber ทำ code execution ได้ทุกครั้งโดยไม่ต้องรู้ระบบปฏิบัติการล่วงหน้า และตรวจจับ AVX-512 ได้ขณะรัน F5 แก้ไขแล้วใน NGINX Open Source 1.31.9 และ 1.30.7 บั๊กพบโดย Ikotas Labs ด้วย Codex OpenAI แนะผู้ป้องกันเพิ่มการทดสอบด้วย AI ในการคัดแยกช่องโหว่ ปรับคะแนน CVSS เมื่อมีหลักฐานว่าโจมตีได้ง่ายขึ้น และย้ายโค้ดเก่าที่เสี่ยงไปภาษาที่ปลอดภัยด้านหน่วยความจำ",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "tech_impact": "ช่องโหว่ที่เคยถือว่าโจมตียากอาจถูกเจาะได้เสถียรด้วย AI ทำให้เวลาที่ผู้ป้องกันมีสำหรับแพตช์สั้นลงและต้องทบทวนการจัดลำดับความเสี่ยง",
+      "tags": [
+        "openai",
+        "gpt-6-cyber",
+        "exploit",
+        "nginx",
+        "cybersecurity"
+      ],
+      "published_at": "2026-12-15",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cybersecurity",
+        "vulnerability-research",
+        "ai-security"
+      ],
+      "actions_developer": [
+        "อัปเดต NGINX เป็นเวอร์ชัน 1.31.9 หรือ 1.30.7 ทันทีหากใช้ HTTP/2",
+        "ผสาน AI-assisted testing ในกระบวนการคัดแยกและตรวจช่องโหว่"
+      ],
+      "actions_business": [
+        "ปรับเกณฑ์ความเร่งด่วนของการแพตช์ ไม่พึ่ง CVSS แบบเดิมเพียงอย่างเดียว",
+        "วางแผนย้ายระบบเก่าไปภาษาที่ปลอดภัยด้านหน่วยความจำ"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "F5",
+          "NGINX",
+          "Ikotas Labs"
+        ],
+        "people": [
+          "Dave Aitel"
+        ],
+        "products": [
+          "GPT-6 Cyber",
+          "NGINX",
+          "Codex",
+          "CVE-2026-123007"
+        ],
+        "places": [
+          "Japan"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b3-01",
+      "slug": "arxiv-zevo-autonomous-model-development",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "title_th": "Zevo: ระบบหลายเอเจนต์พัฒนาโมเดลภาษาให้ปรับปรุงตัวเองอัตโนมัติ ชนะโมเดลที่มนุษย์เทรนบนชุดทดสอบ held-out",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "งานวิจัย arXiv 2612.22933 นำเสนอ Zevo ระบบหลายเอเจนต์ที่ทำให้การปรับปรุงโมเดลภาษาเป็นไปโดยอัตโนมัติ โดยใช้ผลตรวจสอบและประวัติการทดลองก่อนหน้าเป็นข้อมูลป้อนกลับ พร้อมเปิดตัว ZevoBench ชุดทดสอบที่แยกชุด validation และ held-out test ออกจากกัน ทดลองกับการทำ instruction tuning โมเดลขนาด 32B และงานด้านคณิตศาสตร์ การแพทย์ และกฎหมาย โดยไม่จำกัดเวลาหรือคอมพิวต์ รวม 14 รอบ จาก 7 โมเดลตั้งต้น และ 50 ชุดประเมิน ใช้ 139 รอบฝึกและ 3,224 ชั่วโมง GPU โมเดลที่วิวัฒนาการแล้วชนะโมเดลตั้งต้นเฉลี่ย 11.79 จุด และชนะโมเดลอ้างอิงที่มนุษย์เทรน 4.57 จุด การทดลองต่อเนื่องดีกว่า checkpoint แรกในทั้ง 14 รอบ เฉลี่ย 5.12 จุด",
+      "source_url": "https://arxiv.org/abs/2612.22933",
+      "tech_impact": "เป็นหลักฐานทดลองว่าเอเจนต์สามารถรันวงจรพัฒนาโมเดลได้เอง ซึ่งเกี่ยวข้องโดยตรงกับข้อถกเถียงเรื่อง recursive self-improvement และการกำกับโดยมนุษย์",
+      "tags": [
+        "zevo",
+        "self-improvement",
+        "multi-agent",
+        "llm-training",
+        "zevobench"
+      ],
+      "published_at": "2026-12-14",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "llm-training",
+        "self-improvement",
+        "multi-agent"
+      ],
+      "actions_developer": [
+        "ศึกษา ZevoBench และแนวคิดแยก validation กับ held-out เพื่อกันการ overfit ของเอเจนต์",
+        "ออกแบบจุดตรวจของมนุษย์ในไปป์ไลน์พัฒนาโมเดลอัตโนมัติ"
+      ],
+      "actions_business": [
+        "ประเมินศักยภาพลดต้นทุนทีมวิจัยโมเดลด้วยระบบอัตโนมัติ",
+        "ติดตามกฎและแนวปฏิบัติด้านความปลอดภัยของ RSI"
+      ],
+      "entities": {
+        "organizations": [],
+        "people": [
+          "Haoyan Yang",
+          "Sai Akhil Kogilathota",
+          "Xiang Li",
+          "Solha Park",
+          "Tianming Sha",
+          "Jiawei Zhou"
+        ],
+        "products": [
+          "Zevo",
+          "ZevoBench"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261217-b3-02",
+      "slug": "arxiv-bigrabbit-local-moe-serving",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "title_th": "BigRabbit: เอนจินรัน MoE ในเครื่องบน GPU ผู้บริโภค ปรับขนาด batch แบบไดนามิก เร็วกว่าเดิมสูงสุด 1.75 เท่า",
+      "topic_group": "tech-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "low",
+      "content": "งานวิจัย arXiv 2612.22935 เสนอ BigRabbit เอนจินให้บริการโมเดล mixture-of-experts (MoE) แบบโฮสต์เองบน GPU สำหรับผู้บริโภค ปัญหาคือน้ำหนักโมเดลใหญ่กว่าหน่วยความจำ GPU จึงมีเพียง expert cache แข่งกับสถานะคำขอ ทำให้ throughput ของการ decode สูงสุดที่ batch size ซึ่งเล็กลงเมื่อบริบทยาวขึ้น BigRabbit ใช้แบบจำลองประสิทธิภาพ ตัวเรียนรู้ออนไลน์ และพูลหน่วยความจำเสมือน CUDA เพื่อรักษา batch ที่เหมาะสม เอนจินเดิมสูญเสีย throughput สูงสุด 6.35 เท่าเมื่อรันแบบอนุกรม และ 1.86 เท่าเมื่อใช้ continuous batching แบบดาตาเซนเตอร์ BigRabbit ช้ากว่าตารางงานอุดมคติเฉลี่ยเพียง 1.4% เร็วกว่า Strata สูงสุด 1.75 เท่า และทดสอบกับโมเดล MoE ขนาด 35B ถึง 320B บน GPU ผู้บริโภคสามรุ่น",
+      "source_url": "https://arxiv.org/abs/2612.22935",
+      "tech_impact": "ช่วยให้การรันโมเดล MoE ขนาดใหญ่บนฮาร์ดแวร์ราคาเข้าถึงได้เป็นไปได้จริงสำหรับเวิร์กโฟลว์หลายเอเจนต์ในเครื่อง ลดการพึ่งพาคลาวด์",
+      "tags": [
+        "moe",
+        "local-inference",
+        "gpu",
+        "serving-engine",
+        "batching"
+      ],
+      "published_at": "2026-12-14",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ml-systems",
+        "inference",
+        "local-ai"
+      ],
+      "actions_developer": [
+        "ทดลองแนวคิด right-sized batching และ CUDA virtual-memory pool กับ serving เดิม",
+        "เทียบ throughput กับ Strata สำหรับโมเดล MoE ที่รันบน GPU ผู้บริโภค"
+      ],
+      "actions_business": [
+        "พิจารณาต้นทุนการรัน AI ในองค์กรแบบโลคัลเทียบกับคลาวด์",
+        "เฝ้าติดตามการเปิดซอร์สและการนำไปใช้จริงของ BigRabbit"
+      ],
+      "entities": {
+        "organizations": [
+          "Strata"
+        ],
+        "people": [
+          "Nengneng Yu",
+          "Peiqing Chen",
+          "Yuchen You",
+          "Sixian Xiong",
+          "Yibo Zhao",
+          "Lin Yang",
+          "Zaoxing Liu"
+        ],
+        "products": [
+          "BigRabbit",
+          "Strata",
+          "CUDA"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
