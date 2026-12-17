@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-02",
+ "title": "Cisco เตือนช่องโหว่ CVSS 10 บน Secure Firewall ASA และ FTD ถูกโจมตีจริงตั้งแต่ ต.ค.–พ.ย. ผู้ไม่ผ่านการยืนยันตัวตนอาจรันโค้ดสิทธิ์ root ผ่าน VPN web server",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Cisco PSIRT",
+   "target_title": "Cisco PSIRT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-02.svg"
+}

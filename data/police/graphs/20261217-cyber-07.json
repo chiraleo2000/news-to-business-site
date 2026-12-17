@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-07",
+ "title": "ThaiCERT แจ้งเตือนช่องโหว่ Ivanti Virtual Traffic Manager 2 รายการ ข้ามการยืนยันตัวตนและรันคำสั่งระบบได้ (CVSS 9.8) ให้อัปเดตเป็น 22.9R7",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-07.svg"
+}

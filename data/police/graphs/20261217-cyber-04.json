@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-04",
+ "title": "Lava Security: ผู้โจมตีใช้ช่องโหว่ข้ามการยืนยันตัวตน FortiWeb CVSS 9.8 สร้างบัญชีแอดมินลับ ขโมยไฟล์ตั้งค่าและกุญแจ TLS ใน honeypot",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Fortinet",
+   "target_title": "Fortinet",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Lava Security",
+   "target_title": "Lava Security",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-04.svg"
+}

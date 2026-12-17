@@ -1,0 +1,22 @@
+{
+ "case_id": "20261217-cyber-11",
+ "title": "Hostelworld แจ้งข้อมูลการจองรั่ว ผู้ใช้เริ่มได้รับข้อความ WhatsApp หลอกให้กดลิงก์ยืนยันการจองตั้งแต่ 12 ธ.ค.",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Hostelworld",
+   "target_title": "Hostelworld",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-11.svg"
+}

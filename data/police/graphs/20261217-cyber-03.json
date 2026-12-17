@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-03",
+ "title": "Oracle24Shell: ช่องโหว่ CVSS 9.8 ใน Oracle XML DB ที่ซ่อนมา 24 ปี เปิดทางรันคำสั่งระบบโดยไม่ต้องล็อกอิน Oracle แพตช์แล้ว",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Oracle",
+   "target_title": "Oracle",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Xint",
+   "target_title": "Xint",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-03.svg"
+}

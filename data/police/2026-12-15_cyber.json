@@ -442,6 +442,10 @@
     {
      "name": "TechTalkThai 16 ธ.ค. 2569 (Lupovis: แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมย Credential AI/Cloud)",
      "url": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/"
+    },
+    {
+     "name": "ThaiCERT 16 ธ.ค. 2569 (แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants)",
+     "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/"
     }
    ],
    "actions_public": [
@@ -493,6 +497,10 @@
     {
      "name": "TechTalkThai 16 ธ.ค. 2569 (Lupovis: แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมย Credential AI/Cloud)",
      "url": "https://www.techtalkthai.com/hackers-exploit-vite-dev-server-to-steal-ai-cloud-credentials/"
+    },
+    {
+     "name": "ThaiCERT 16 ธ.ค. 2569 (แฮกเกอร์ใช้ช่องโหว่ Vite ฝัง Backdoor ขโมยโทเค็น AI Coding Assistants)",
+     "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%ae%e0%b8%81%e0%b9%80%e0%b8%81%e0%b8%ad%e0%b8%a3%e0%b9%8c%e0%b9%83%e0%b8%8a%e0%b9%89%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7%e0%b9%88-vite-%e0%b8%9d%e0%b8%b1/"
     }
    ],
    "tags_struct": {
@@ -646,7 +654,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 14 ธันวาคม 2569 ว่า Mitel ออกสคริปต์เสริมความปลอดภัย (hardening) ฉบับปรับปรุงเพื่อช่วยลูกค้าลดความเสี่ยง หลังเปิดเผยช่องโหว่ใน MiCollab และ MiVoice Business Solution Virtual Instance (MiVB SVI) ที่บริษัทระบุว่ากำลังถูกใช้โจมตีจริง\n\nMitel แจ้งว่าพันธมิตรและลูกค้าที่ใช้ MiCollab และ MiVB SVI โดยเฉพาะระบบที่เข้าถึงได้จากเครือข่ายที่ไม่น่าเชื่อถือ ควรใช้มาตรการลดความเสี่ยงที่มีอยู่โดยไม่ชักช้า บริษัทให้คำแนะนำและสคริปต์สำหรับ MiCollab รุ่น 10.3 และ R2.1.0.9 และออกสคริปต์ฉบับปรับปรุงเมื่อวันที่ 10 ธันวาคม 2569 ให้รองรับระบบได้ดีขึ้น บริษัทยอมรับว่าความรุนแรงของช่องโหว่อยู่ระดับวิกฤต แต่ไม่เปิดเผยลักษณะช่องโหว่ เวลาที่ตรวจพบการโจมตี ผลกระทบ ผู้โจมตี หรือขนาดของการโจมตี และกำลังพัฒนาแพตช์\n\nข่าวระบุว่าเหตุนี้เกิดหลังไม่กี่สัปดาห์ที่ CISA เพิ่มช่องโหว่ใน Mitel MiCollab 5 รายการเข้ารายการ KEV หลังรายงานจาก Accenture ที่พบผู้โจมตีไม่ทราบฝ่ายใช้ช่องโหว่ในผลิตภัณฑ์นี้\n\nข้อสังเกต: ข่าวไม่มีรายละเอียดทางเทคนิคและยังไม่มี CVE ที่ระบุในส่วนที่อ่านได้ ผลกระทบต่อหน่วยงานไทยยังไม่มีรายงาน",
    "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 16 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ Mitel MiCollab/MiVB SVI ที่ถูกโจมตีจริง)",
+     "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-10/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
    ],
@@ -687,6 +700,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    },
+    {
+     "name": "ThaiCERT 16 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ Mitel MiCollab/MiVB SVI ที่ถูกโจมตีจริง)",
+     "url": "https://www.thaicert.or.th/2026/12/16/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-%e0%b8%9e%e0%b8%9a%e0%b8%81%e0%b8%b2%e0%b8%a3%e0%b9%82%e0%b8%88%e0%b8%a1%e0%b8%95%e0%b8%b5%e0%b8%8a%e0%b9%88-10/"
     }
    ],
    "tags_struct": {

@@ -1,0 +1,34 @@
+{
+ "case_id": "20261217-cyber-06",
+ "title": "CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Hive Pro",
+   "target_title": "Hive Pro",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Barricade Cyber Solutions",
+   "target_title": "Barricade Cyber Solutions",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-06.svg"
+}

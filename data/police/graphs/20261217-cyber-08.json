@@ -1,0 +1,40 @@
+{
+ "case_id": "20261217-cyber-08",
+ "title": "กระทรวงยุติธรรมสหรัฐฯ ยืนยันถูกโจมตีไซเบอร์ผ่านช่องโหว่ NemesIIS ระบบแจ้งเหตุฉุกเฉินเก่าถูกถอดออก คลื่นโจมตีที่ใช้ AI พุ่งเป้าหน่วยงานรัฐสหรัฐฯ",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กระทรวงยุติธรรมสหรัฐฯ",
+   "target_title": "กระทรวงยุติธรรมสหรัฐฯ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Gambit Security",
+   "target_title": "Gambit Security",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261216-cyber-03",
+   "target_title": "ESET พบเวิร์ม NemesIIS Autohunt สแกนและเจาะเซิร์ฟเวอร์ IIS ที่ยังไม่แพตช์ช่องโหว่ CVE-2026-142748 อัตโนมัติ ครอบคลุมเป้าหมาย 74 ประเทศรวมไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-08.svg"
+}

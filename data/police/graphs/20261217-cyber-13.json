@@ -1,0 +1,34 @@
+{
+ "case_id": "20261217-cyber-13",
+ "title": "BSI เยอรมนีส่งคำเตือนบนหน้าจอ Android ที่ติดแบ็กดอร์ Keenadu ซึ่งมากับเฟิร์มแวร์แท็บเล็ตราคาถูก หลังสั่ง ISP เบนทราฟฟิกไป sinkhole ตั้งแต่ พ.ค.",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/BSI เยอรมนี",
+   "target_title": "BSI เยอรมนี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Deutsche Telekom Security",
+   "target_title": "Deutsche Telekom Security",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เยอรมนี",
+   "target_title": "เยอรมนี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-13.svg"
+}

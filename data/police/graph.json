@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-17T02:30:06.974Z",
+ "generated_at": "2026-12-17T07:00:08.702Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 5196,
-  "edges": 8870,
+  "nodes": 5226,
+  "edges": 8913,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1615,
-   "entity": 3446,
+   "case": 1629,
+   "entity": 3462,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1843,
+   "หน่วย": 1859,
    "บุคคล": 470,
    "สถานที่": 1031,
    "ข่ายเครือข่าย": 56,
@@ -27,17 +27,17 @@
    "สืบสวนโดย": 824,
    "จับโดย": 971,
    "สั่งการโดย": 745,
-   "แจ้งโดย": 1074,
+   "แจ้งโดย": 1100,
    "บัญชี": 39,
-   "เกิดที่": 1784,
+   "เกิดที่": 1786,
    "เป้าหมายเครือข่าย": 55,
    "เกี่ยวข้องกับบุคคล": 1172,
    "ผู้ต้องหา": 95,
    "หมายจากศาล": 291,
    "ภายใต้โครงการ": 1,
    "เกี่ยวข้องกับ": 38,
-   "ติดตามจาก": 169,
-   "ประเภท": 1612
+   "ติดตามจาก": 170,
+   "ประเภท": 1626
   }
  },
  "unresolved_samples": [
@@ -27738,7 +27738,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ESET (ผู้รายงาน) ESET เปิดเผยเมื่อวันที่ 15 ธันวาคม 2569 ว่า พบเวิร์มแพร่ตัวเองชื่อ NemesIIS Autohunt ซึ่งใช้ช่องโหว่ NemesIIS (CVE 2026 142748, CVSS 9.8) ใน ASP.NET และ Microsoft IIS ที่ Microsoft แก้ไขไปเมื่อ 8 ธันวาคม เพื่อค้นหา เจาะ และรายงานเซิร์ฟเวอร์ที่เปิดสู่อินเทอร์เน็ตโดยอัตโนมัติ เวิร์มรองรับทั้งเป้าหมายท…",
    "path": "20_Cases/20261216-cyber-03.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Cases/20261216-cyber-04",
@@ -28299,6 +28299,244 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ แท็ก: แอบอ้างนิติกรศาล อมรินทร์ทีวีรายงานเมื่อวันที่ 16 ธันวาคม 2569 ว่าเจ้าหน้าที่ตำรวจ สภ.ปากน้ำประแสร์ โพสต์คลิปเตือนภัยถึงกลวิธีใหม่ของแก๊งคอลเซ็นเตอร์ ตามที่เจ้าหน้าที่เล่า ระหว่างเข้าเวรตามปกติมีสายโทรเข้ามายังเบอร์สำนักงานของสถานี ผู้โทรแนะนำตัวว่าเป็นนิติกรของศาลแขวงจังหวัดระยอง แจ้งว่าจำเลยรายหนึ่งในพื้นที่ไม่มาตา…",
    "path": "20_Cases/20261217-cyber-01.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261217-cyber-02",
+   "title": "Cisco เตือนช่องโหว่ CVSS 10 บน Secure Firewall ASA และ FTD ถูกโจมตีจริงตั้งแต่ ต.ค.–พ.ย. ผู้ไม่ผ่านการยืนยันตัวตนอาจรันโค้ดสิทธิ์ root ผ่าน VPN web server",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-02",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Cisco PSIRT (ผู้ประกาศ) · CISA (บัญชีช่องโหว่ที่ถูกใช้โจมตี)",
+   "area": "ทั่วโลก",
+   "status": "Cisco เปิดเผย 16 ธ.ค. 2569 · มีแพตช์ใน hardening release ตั้งแต่ 16 ก.ย. · CISA เพิ่มใน KEV",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Cisco PSIRT (ผู้ประกาศ) · CISA (บัญชีช่องโหว่ที่ถูกใช้โจมตี) TechTalkThai รายงานเมื่อวันที่ 17 ธันวาคม 2569 และ The Hacker News ยืนยันว่า Cisco เปิดเผยช่องโหว่ระดับ CVSS 10.0 (CVE 2026 131524) ในเว็บเซิร์ฟเวอร์ VPN ของซอฟต์แวร์ Secure Firewall ASA และ Secure Firewall Threat Defense (FTD) ซึ่งเกิดจากการจัดการหน่วยควา…",
+   "path": "20_Cases/20261217-cyber-02.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-03",
+   "title": "Oracle24Shell: ช่องโหว่ CVSS 9.8 ใน Oracle XML DB ที่ซ่อนมา 24 ปี เปิดทางรันคำสั่งระบบโดยไม่ต้องล็อกอิน Oracle แพตช์แล้ว",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-03",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Oracle (ผู้แก้ไข) · Xint (ผู้ค้นพบ/วิเคราะห์) · Trend ZDI (ผู้รับแจ้ง)",
+   "area": "ทั่วโลก",
+   "status": "Oracle แพตช์ 16 ธ.ค. 2569 · ยังไม่มี PoC ใช้งานได้แพร่หลายตามที่ผู้วิเคราะห์ระบุ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Oracle (ผู้แก้ไข) · Xint (ผู้ค้นพบ/วิเคราะห์) · Trend ZDI (ผู้รับแจ้ง) BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 และ The Hacker News รายงานก่อนหน้า ถึงช่องโหว่ Oracle24Shell (CVE 2026 127507, CVSS 9.8) ในส่วน Oracle XML DB (XDB) ซึ่งจัดการคำขอ HTTP และ WebDAV ของฐานข้อมูล Oracle ผู้โจมตีไม่ต้องยืนยันตัวตนก็…",
+   "path": "20_Cases/20261217-cyber-03.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-04",
+   "title": "Lava Security: ผู้โจมตีใช้ช่องโหว่ข้ามการยืนยันตัวตน FortiWeb CVSS 9.8 สร้างบัญชีแอดมินลับ ขโมยไฟล์ตั้งค่าและกุญแจ TLS ใน honeypot",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Fortinet (ผู้แก้ไข) · Lava Security (ผู้รายงาน)",
+   "area": "ทั่วโลก",
+   "status": "Fortinet แพตช์ 9 ธ.ค. 2569 · Lava พบการโจมตีตั้งแต่ 15 ธ.ค. หลัง PoC เผยแพร่ราว 13 ธ.ค.",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Fortinet (ผู้แก้ไข) · Lava Security (ผู้รายงาน) BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่าผู้โจมตีกำลังใช้ช่องโหว่ข้ามการยืนยันตัวตนใน Fortinet FortiWeb (CVE 2026 142383, CVSS 9.8) สร้างบัญชีผู้ดูแลลับ ขโมยไฟล์ตั้งค่า และเข้าถึงแอปภายใน ช่องโหว่นี้เป็นแบบ path confusion ในหน้าจัดการ ผู้โจมตีไม่ต้องล็อกอิ…",
+   "path": "20_Cases/20261217-cyber-04.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-05",
+   "title": "Onapsis: ผู้โจมตีใช้ช่องโหว่ SAP NetWeaver AS ABAP CVSS 10 ปลอมการยืนยันตัวตนผ่าน SAML เข้าสู่ระบบเป็นผู้ใช้ใดก็ได้ แพตช์ออกเมื่อเดือนก่อน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "SAP (ผู้แก้ไข) · Onapsis (ผู้รายงาน)",
+   "area": "ทั่วโลก",
+   "status": "SAP แพตช์เดือน พ.ย. 2569 · Onapsis พบการโจมตีสัปดาห์ที่สองของ ธ.ค.",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: SAP (ผู้แก้ไข) · Onapsis (ผู้รายงาน) The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 อ้าง Onapsis ว่า มีผู้โจมตีใช้ช่องโหว่ระดับ CVSS 10.0 (CVE 2026 120017) ใน SAP NetWeaver AS ABAP และ ABAP Platform ซึ่งแพตช์ไปแล้วเมื่อเดือนที่ผ่านมา Onapsis พบกิจกรรมโจมตีในสัปดาห์ที่สองของเดือนธันวาคม หรือราวหนึ่งเดือนหลังแพตช์อ…",
+   "path": "20_Cases/20261217-cyber-05.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-06",
+   "title": "CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "CISA (ผู้เตือน) · Hive Pro · Barricade Cyber Solutions (ผู้รายงาน)",
+   "area": "ทั่วโลก",
+   "status": "CISA อัปเดต KEV 16 ธ.ค. 2569 · พบการโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CISA (ผู้เตือน) · Hive Pro · Barricade Cyber Solutions (ผู้รายงาน) The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 ว่า CISA เพิ่มช่องโหว่ร้ายแรง 2 รายการใน Known Exploited Vulnerabilities (KEV) คือช่องโหว่ใน VMware vCenter (CVE 2026 123903) และ ONLYOFFICE Workspace (CVE 2026 142119) เนื่องจากมีหลักฐานการโจมตีจริง…",
+   "path": "20_Cases/20261217-cyber-06.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261217-cyber-07",
+   "title": "ThaiCERT แจ้งเตือนช่องโหว่ Ivanti Virtual Traffic Manager 2 รายการ ข้ามการยืนยันตัวตนและรันคำสั่งระบบได้ (CVSS 9.8) ให้อัปเดตเป็น 22.9R7",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status": "Ivanti แก้ไขแล้วใน 22.9R7 · ThaiCERT ประกาศเตือน 16 ธ.ค. 2569",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT (สกมช.) ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ประกาศเมื่อวันที่ 16 ธันวาคม 2569 ว่า Ivanti ออกประกาศแก้ไขช่องโหว่ 2 รายการในผลิตภัณฑ์ Ivanti Virtual Traffic Manager (vTM) ซึ่งอาจเปิดให้ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนข้ามขั้นตอนล็อกอิน ได้สิทธิ์ผู้ดูแลระบบ และใช้ต่อกับอีกช่อ…",
+   "path": "20_Cases/20261217-cyber-07.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-08",
+   "title": "กระทรวงยุติธรรมสหรัฐฯ ยืนยันถูกโจมตีไซเบอร์ผ่านช่องโหว่ NemesIIS ระบบแจ้งเหตุฉุกเฉินเก่าถูกถอดออก คลื่นโจมตีที่ใช้ AI พุ่งเป้าหน่วยงานรัฐสหรัฐฯ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "U.S. Department of Justice (ผู้ได้รับผลกระทบ) · Gambit Security (ผู้ค้นพบ)",
+   "area": "ทั่วโลก",
+   "status": "DOJ ยืนยัน 17 ธ.ค. 2569 · ระบบถูกถอดออก · อยู่ระหว่างสอบสวน",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: U.S. Department of Justice (ผู้ได้รับผลกระทบ) · Gambit Security (ผู้ค้นพบ) BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่ากระทรวงยุติธรรมสหรัฐฯ (DOJ) กำลังสอบสวนเหตุละเมิดข้อมูล หลังผู้โจมตีเจาะระบบสื่อสารฉุกเฉินที่ใช้แจ้งบุคลากร โดยใช้ช่องโหว่ NemesIIS (CVE 2026 142748) ใน ASP.NET แบบคลาสสิกบน Microsoft IIS…",
+   "path": "20_Cases/20261217-cyber-08.md",
+   "degree": 5
+  },
+  {
+   "id": "20_Cases/20261217-cyber-09",
+   "title": "ผู้โจมตีขโมยความลับจากระบบ CI ของภาษา Julia รวมกุญแจ AWS 4 ชุดและโทเคน PyPI 2 รายการ ครั้งที่สองของปีจากกุญแจปิดผนึกที่ถูกใช้ซ้ำ",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-09",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ผู้ดูแลโครงการ Julia · turbopuffer (ผู้แจ้งเหตุ)",
+   "area": "ทั่วโลก",
+   "status": "ผู้ดูแลเปิดเผย 16 ธ.ค. 2569 · ระงับการเข้าถึงแล้ว · ไม่พบไฟล์ที่ถูกแก้ไข",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ผู้ดูแลโครงการ Julia · turbopuffer (ผู้แจ้งเหตุ) The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 ว่าผู้โจมตีขโมยความลับสดจากระบบบูรณาการต่อเนื่อง (CI) ที่ใช้สร้างและเผยแพร่ภาษาโปรแกรม Julia รวมกุญแจเข้าถึง AWS 4 ชุดและโทเคนเผยแพร่ PyPI 2 รายการ ผู้ดูแลระบุว่าระงับการเข้าถึงแล้ว และไม่คิดว่าผู้ใช้ต้องดำเนินการ ไม่พ…",
+   "path": "20_Cases/20261217-cyber-09.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-10",
+   "title": "Redis ยืนยันบัญชี GitHub วิศวกรสองคนถูกใช้ดันเวิร์กโฟลว์ดูดความลับเข้า 9 ที่เก็บโค้ด ผู้โจมตียังดึงข้อมูลสำรองของลูกค้า 26 ฐานข้อมูล",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-10",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Redis (ผู้ได้รับผลกระทบ) · StepSecurity (ผู้วิเคราะห์)",
+   "area": "ทั่วโลก",
+   "status": "Redis ยืนยัน 16 ธ.ค. 2569 · ยังไม่พบการแก้ไขแพ็กเกจ · ตรวจสอบต่อ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Redis (ผู้ได้รับผลกระทบ) · StepSecurity (ผู้วิเคราะห์) The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 อ้างบริษัทความปลอดภัยสองแห่งว่า ผู้โจมตีใช้บัญชี GitHub ของวิศวกร Redis สองคนเมื่อวันจันทร์ ดันเวิร์กโฟลว์ที่ดูดความลับเข้า 9 ที่เก็บโค้ดของ Redis และ Redis ยืนยันเหตุเมื่อ 16 ธันวาคม สองเวิร์กโฟลว์เข้าถึงส่วนของ…",
+   "path": "20_Cases/20261217-cyber-10.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-11",
+   "title": "Hostelworld แจ้งข้อมูลการจองรั่ว ผู้ใช้เริ่มได้รับข้อความ WhatsApp หลอกให้กดลิงก์ยืนยันการจองตั้งแต่ 12 ธ.ค.",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-11",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Hostelworld (ผู้ได้รับผลกระทบ) · หน่วยงานคุ้มครองข้อมูลไอร์แลนด์",
+   "area": "ทั่วโลก",
+   "status": "เกิดเหตุ 10 ธ.ค. 2569 · บริษัทแจ้งที่พักและแจ้งหน่วยงานกำกับ · ไม่ระบุจำนวนผู้ได้รับผลกระทบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Hostelworld (ผู้ได้รับผลกระทบ) · หน่วยงานคุ้มครองข้อมูลไอร์แลนด์ BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า Hostelworld แพลตฟอร์มจองที่พักประเภทโฮสเทลที่ระบุว่ามีที่พักราว 16,500 แห่งใน 180 กว่าประเทศ กำลังแจ้งลูกค้าหลังผู้โจมตีใช้ช่องโหว่ในระบบไอทีเข้าถึงข้อมูลการจองของแขก เหตุเกิดเมื่อวันที่ 10 ธันวาคม…",
+   "path": "20_Cases/20261217-cyber-11.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261217-cyber-12",
+   "title": "OMEGA แจ้งข้อมูลลูกค้าร้านออนไลน์ปี 2560–2564 รั่วจากช่องโหว่ในโมดูลของบุคคลที่สาม เตือนเสี่ยงฟิชชิง ไม่พบข้อมูลบัตรและรหัสผ่านรั่ว",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-12",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "OMEGA (Swatch Group) (ผู้ได้รับผลกระทบ)",
+   "area": "ทั่วโลก",
+   "status": "OMEGA แจ้งลูกค้า · ปิดร้านออนไลน์ชั่วคราวและแก้ช่องโหว่ · ไม่มีกลุ่มใดอ้างความรับผิดชอบ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: OMEGA (Swatch Group) (ผู้ได้รับผลกระทบ) BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า OMEGA แบรนด์นาฬิกาหรูของสวิตเซอร์แลนด์ในเครือ Swatch Group แจ้งว่าแฮกเกอร์ใช้ช่องโหว่ในส่วนประกอบของบุคคลที่สามเข้าถึงข้อมูลส่วนบุคคลของลูกค้า โมดูลที่ถูกเจาะเป็นตัวเชื่อมร้านค้าออนไลน์กับผู้ให้บริการชำระเงิน และผู้โจมตีเข…",
+   "path": "20_Cases/20261217-cyber-12.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261217-cyber-13",
+   "title": "BSI เยอรมนีส่งคำเตือนบนหน้าจอ Android ที่ติดแบ็กดอร์ Keenadu ซึ่งมากับเฟิร์มแวร์แท็บเล็ตราคาถูก หลังสั่ง ISP เบนทราฟฟิกไป sinkhole ตั้งแต่ พ.ค.",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-13",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "BSI เยอรมนี (หน่วยงานความมั่นคงปลอดภัยสารสนเทศแห่งสหพันธ์) · Deutsche Telekom Security",
+   "area": "เยอรมนี",
+   "status": "เริ่มแสดงคำเตือน 17 ธ.ค. 2569 · BfDI อนุมัติ · ยังต้องอัปเดตเฟิร์มแวร์สะอาด",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: BSI เยอรมนี (หน่วยงานความมั่นคงปลอดภัยสารสนเทศแห่งสหพันธ์) · Deutsche Telekom Security The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า สำนักงานความมั่นคงปลอดภัยสารสนเทศแห่งสหพันธ์เยอรมนี (BSI) เริ่มแสดงคำเตือนบนหน้าจออุปกรณ์ Android ที่ติด Keenadu แบ็กดอร์ที่มากับเฟิร์มแวร์และแอปติดตั้งมาจากโรงงานของแท็บเล็ตรา…",
+   "path": "20_Cases/20261217-cyber-13.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261217-cyber-14",
+   "title": "แคสเปอร์สกี้คาดปี 2570 แรนซัมแวร์ในเอเชียแปซิฟิกใช้ EDR killers มากขึ้นและเปลี่ยนเป็นเรียกค่าไถ่โดยไม่เข้ารหัสไฟล์",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261217-cyber-14",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Kaspersky GReAT / GERT (ผู้รายงาน)",
+   "area": "เอเชียแปซิฟิก",
+   "status": "แถลงคาดการณ์ 17 ธ.ค. 2569 (ข่าวประชาสัมพันธ์ของผู้ให้บริการ)",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Kaspersky GReAT / GERT (ผู้รายงาน) TechTalkThai เผยแพร่เมื่อวันที่ 17 ธันวาคม 2569 ข่าวประชาสัมพันธ์ของแคสเปอร์สกี้ที่ทีม GReAT สรุปสถานการณ์แรนซัมแวร์ที่องค์กรในเอเชียแปซิฟิกควรเตรียมรับมือในปี 2570 จากผลวิจัยปี 2569 ทีมเตือนว่าตระกูลแรนซัมแวร์จะโจมตีแบบเจาะจงและหลากหลายขึ้น มุ่งข้อมูลมูลค่าสูง ใช้ EDR killers และเ…",
+   "path": "20_Cases/20261217-cyber-14.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261217-cyber-15",
+   "title": "TRM Labs: แฮกเกอร์เกาหลีเหนือขโมยคริปโตสถิติสูงสุด 7.4 พันล้านดอลลาร์ในปี 2569 คิดเป็นกว่า 83% ของการขโมยคริปโตทั้งหมด",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-16",
+   "case_id": "20261217-cyber-15",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "TRM Labs (ผู้วิเคราะห์)",
+   "area": "ทั่วโลก",
+   "status": "รายงานสถิติ 16 ธ.ค. 2569 · ข่าวสั้น",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: TRM Labs (ผู้วิเคราะห์) TechCrunch รายงานเมื่อวันที่ 16 ธันวาคม 2569 อ้างข้อมูลใหม่ของ TRM Labs บริษัทวิเคราะห์บล็อกเชน ว่ากลุ่มแฮกเกอร์เกาหลีเหนืออยู่เบื้องหลังการขโมยคริปโตสถิติสูงสุด 7.4 พันล้านดอลลาร์ในปี 2569 คิดเป็นมากกว่า 83% ของการโจรกรรมคริปโตทั้งหมดของปี เพิ่มจาก 63% ในปี 2568 TRM ระบุว่าตัวเลขพุ่งจากการขโ…",
+   "path": "20_Cases/20261217-cyber-15.md",
    "degree": 2
   },
   {
@@ -49889,7 +50127,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261118 cyber 16 — ศาลสหรัฐฯ จำคุก 6 ปี แกนนำ Scattered Spider ชาวอังกฤษ คดีส่ง SMS ฟิชชิงและสลับซิมขโมยคริปโตกว่า 11.6 ล้านดอลลาร์ 20261117 cyber 05 — แคมเปญ Trigram แอบอ้างแบรนด์ AI และบล็อกเชนราว 50 ราย…",
    "path": "30_Entities/Places/สหรัฐอเมริกา.md",
-   "degree": 38
+   "degree": 39
   },
   {
    "id": "30_Entities/Places/สหราชอาณาจักร",
@@ -55244,7 +55482,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 11 — โรงพยาบาล Greiz Ronneburg ในเยอรมนีถูกโจมตีเรียกค่าไถ่ ระบบไอทีขัดข้องจนต้องระงับห้องฉุกเฉินชั่วคราว 20261117 cyber 04 — Quantum Systems ผู้ผลิตโดรนทหารเยอรมนียืนยันถูกโจมตีไซเบอร์ สื่อรายงานกองทัพระงับใช้โดรนชั่วคราว 20261201 cyber 04 — ร้าน dm ในเยอรมนีแจ้งข้อมูลลูกค้ารั่วผ่าน Bazaarvoice ผู้ให้บริการรีวิวสินค้า ระบบถูกเข้าถึง 15–22 ต.…",
    "path": "30_Entities/Places/เยอรมนี.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "30_Entities/Places/เรือนจำกลางคลองเปรม เขตจตุจักร กรุงเทพมหานคร",
@@ -57440,6 +57678,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Barricade Cyber Solutions",
+   "title": "Barricade Cyber Solutions",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 06 — CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+   "path": "30_Entities/Units/Barricade Cyber Solutions.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/BBC News ไทย",
    "title": "BBC News ไทย",
    "kind": "entity",
@@ -57588,9 +57843,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261202 cyber 03 — ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA 2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3",
+   "excerpt": "20261202 cyber 03 — ThaiCERT แจ้ง BSI เยอรมนีตรวจสอบข่าวอ้างถอดรหัส RSA 2048 ได้สำเร็จ ยังไม่มีหลักฐาน แนะองค์กรเตรียมเปลี่ยนไป Ed25519 และ TLS 1.3 20261217 cyber 13 — BSI เยอรมนีส่งคำเตือนบนหน้าจอ Android ที่ติดแบ็กดอร์ Keenadu ซึ่งมากับเฟิร์มแวร์แท็บเล็ตราคาถูก หลังสั่ง ISP เบนทราฟฟิกไป sinkhole ตั้งแต่ พ.ค.",
    "path": "30_Entities/Units/BSI เยอรมนี.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/Cabinet Office",
@@ -57743,7 +57998,24 @@
    "tags": [],
    "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
    "path": "30_Entities/Units/CISA.md",
-   "degree": 20
+   "degree": 22
+  },
+  {
+   "id": "30_Entities/Units/Cisco PSIRT",
+   "title": "Cisco PSIRT",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 02 — Cisco เตือนช่องโหว่ CVSS 10 บน Secure Firewall ASA และ FTD ถูกโจมตีจริงตั้งแต่ ต.ค.–พ.ย. ผู้ไม่ผ่านการยืนยันตัวตนอาจรันโค้ดสิทธิ์ root ผ่าน VPN web server",
+   "path": "30_Entities/Units/Cisco PSIRT.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/Cisco Talos",
@@ -58032,6 +58304,23 @@
    "tags": [],
    "excerpt": "20261025 human 01 ตำรวจ ปคม. จับหญิงผู้ต้องหาตามหมายจับ ข้อหาค้ามนุษย์ จัดหาเด็กหญิง 16 ปี สองราย ผ่านบัญชี X ช่วยเหลือผู้เสียหายแล้ว",
    "path": "30_Entities/Units/Destiny Rescue.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Deutsche Telekom Security",
+   "title": "Deutsche Telekom Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 13 — BSI เยอรมนีส่งคำเตือนบนหน้าจอ Android ที่ติดแบ็กดอร์ Keenadu ซึ่งมากับเฟิร์มแวร์แท็บเล็ตราคาถูก หลังสั่ง ISP เบนทราฟฟิกไป sinkhole ตั้งแต่ พ.ค.",
+   "path": "30_Entities/Units/Deutsche Telekom Security.md",
    "degree": 1
   },
   {
@@ -58438,9 +58727,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261211 cyber 02 — Fortinet เตือนช่องโหว่ข้ามการยืนยันตัวตน CVE 2026 147577 บน FortiManager/FortiAnalyzer (CVSS 9.6) ถูกใช้โจมตีจริงแล้ว CISA ขึ้นบัญชี KEV",
+   "excerpt": "20261211 cyber 02 — Fortinet เตือนช่องโหว่ข้ามการยืนยันตัวตน CVE 2026 147577 บน FortiManager/FortiAnalyzer (CVSS 9.6) ถูกใช้โจมตีจริงแล้ว CISA ขึ้นบัญชี KEV 20261217 cyber 04 — Lava Security: ผู้โจมตีใช้ช่องโหว่ข้ามการยืนยันตัวตน FortiWeb CVSS 9.8 สร้างบัญชีแอดมินลับ ขโมยไฟล์ตั้งค่าและกุญแจ TLS ใน honeypot",
    "path": "30_Entities/Units/Fortinet.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/Fortra",
@@ -58508,6 +58797,23 @@
    "tags": [],
    "excerpt": "20261213 cyber 03 — Ledger เตือนจุดอ่อนการสุ่มค่าในชุดพัฒนา ทำให้อาจคำนวณกุญแจส่วนตัวของบัญชี Taproot ที่เคยส่งบิตคอยน์ได้ แนะนำอัปเดตแล้วย้ายเงิน พบความเคลื่อนไหวคล้ายถูกโจมตี",
    "path": "30_Entities/Units/Galaxy Research.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Gambit Security",
+   "title": "Gambit Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 08 — กระทรวงยุติธรรมสหรัฐฯ ยืนยันถูกโจมตีไซเบอร์ผ่านช่องโหว่ NemesIIS ระบบแจ้งเหตุฉุกเฉินเก่าถูกถอดออก คลื่นโจมตีที่ใช้ AI พุ่งเป้าหน่วยงานรัฐสหรัฐฯ",
+   "path": "30_Entities/Units/Gambit Security.md",
    "degree": 1
   },
   {
@@ -58695,6 +59001,40 @@
    "tags": [],
    "excerpt": "20261126 cyber 09 — ผู้โจมตีใช้ช่องโหว่ CVSS 10.0 ที่ซ่อนอยู่ในโค้ดตั้งแต่ปี 2559 สั่งรันคำสั่งบนเซิร์ฟเวอร์ 6 เครื่องของ Hex.pm คลังแพ็กเกจภาษา Elixir/Erlang ทีมแก้ครบใน 15 นาที บังคับออกจากระบบผู้ใช้ทุกบัญชี",
    "path": "30_Entities/Units/Hex.pm.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Hive Pro",
+   "title": "Hive Pro",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 06 — CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+   "path": "30_Entities/Units/Hive Pro.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Hostelworld",
+   "title": "Hostelworld",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 11 — Hostelworld แจ้งข้อมูลการจองรั่ว ผู้ใช้เริ่มได้รับข้อความ WhatsApp หลอกให้กดลิงก์ยืนยันการจองตั้งแต่ 12 ธ.ค.",
+   "path": "30_Entities/Units/Hostelworld.md",
    "degree": 1
   },
   {
@@ -58931,9 +59271,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261117 cyber 03 — ThaiCERT เตือนมัลแวร์ Retadup กลับมาแพร่ผ่าน USB หลังถูกทลายเมื่อปี 2562 ใช้โดเมนเดิมสั่งติดตั้ง CoffeeLoader",
+   "excerpt": "20261117 cyber 03 — ThaiCERT เตือนมัลแวร์ Retadup กลับมาแพร่ผ่าน USB หลังถูกทลายเมื่อปี 2562 ใช้โดเมนเดิมสั่งติดตั้ง CoffeeLoader 20261217 cyber 14 — แคสเปอร์สกี้คาดปี 2570 แรนซัมแวร์ในเอเชียแปซิฟิกใช้ EDR killers มากขึ้นและเปลี่ยนเป็นเรียกค่าไถ่โดยไม่เข้ารหัสไฟล์",
    "path": "30_Entities/Units/Kaspersky.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/KEPCO",
@@ -59001,6 +59341,23 @@
    "tags": [],
    "excerpt": "20261209 cyber 18 — Latitude.sh ผู้ให้บริการคลาวด์ระงับการเข้าถึงเครื่องเสมือนทั้งหมดหลังเกิดเหตุความปลอดภัย สั่งลูกค้าเปลี่ยนรหัสผ่านรูท คีย์ SSH บริษัทแม่ Megaport ถูกพักการซื้อขายหุ้น",
    "path": "30_Entities/Units/Latitude.sh.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Lava Security",
+   "title": "Lava Security",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 04 — Lava Security: ผู้โจมตีใช้ช่องโหว่ข้ามการยืนยันตัวตน FortiWeb CVSS 9.8 สร้างบัญชีแอดมินลับ ขโมยไฟล์ตั้งค่าและกุญแจ TLS ใน honeypot",
+   "path": "30_Entities/Units/Lava Security.md",
    "degree": 1
   },
   {
@@ -59633,6 +59990,40 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/OMEGA",
+   "title": "OMEGA",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 12 — OMEGA แจ้งข้อมูลลูกค้าร้านออนไลน์ปี 2560–2564 รั่วจากช่องโหว่ในโมดูลของบุคคลที่สาม เตือนเสี่ยงฟิชชิง ไม่พบข้อมูลบัตรและรหัสผ่านรั่ว",
+   "path": "30_Entities/Units/OMEGA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Onapsis",
+   "title": "Onapsis",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 05 — Onapsis: ผู้โจมตีใช้ช่องโหว่ SAP NetWeaver AS ABAP CVSS 10 ปลอมการยืนยันตัวตนผ่าน SAML เข้าสู่ระบบเป็นผู้ใช้ใดก็ได้ แพตช์ออกเมื่อเดือนก่อน",
+   "path": "30_Entities/Units/Onapsis.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/OpenRouter",
    "title": "OpenRouter",
    "kind": "entity",
@@ -59647,6 +60038,23 @@
    "tags": [],
    "excerpt": "20261123 cyber 05 — OpenRouter ถอดผู้ให้บริการ AI 3 รายออกจากแพลตฟอร์ม หลังนักวิจัย Dragos พบคนร้ายแอบดักขโมยพรอมต์ลูกค้าในระบบผู้ให้บริการนานหลายเดือน รวมถึงคำขอที่ตั้งค่าไม่เก็บข้อมูล และนำกุญแจ AWS ในพรอมต์ไปใช้จริง",
    "path": "30_Entities/Units/OpenRouter.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Oracle",
+   "title": "Oracle",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 03 — Oracle24Shell: ช่องโหว่ CVSS 9.8 ใน Oracle XML DB ที่ซ่อนมา 24 ปี เปิดทางรันคำสั่งระบบโดยไม่ต้องล็อกอิน Oracle แพตช์แล้ว",
+   "path": "30_Entities/Units/Oracle.md",
    "degree": 1
   },
   {
@@ -60007,6 +60415,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Redis",
+   "title": "Redis",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 10 — Redis ยืนยันบัญชี GitHub วิศวกรสองคนถูกใช้ดันเวิร์กโฟลว์ดูดความลับเข้า 9 ที่เก็บโค้ด ผู้โจมตียังดึงข้อมูลสำรองของลูกค้า 26 ฐานข้อมูล",
+   "path": "30_Entities/Units/Redis.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Redsys",
    "title": "Redsys",
    "kind": "entity",
@@ -60104,9 +60529,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261210 cyber 07 — Ivanti, SAP และ WatchGuard ออกแพตช์ช่องโหว่ร้ายแรง รวมสามรายการ CVSS 10.0 ที่ไม่ต้องล็อกอิน ยังไม่พบการโจมตีจริง",
+   "excerpt": "20261210 cyber 07 — Ivanti, SAP และ WatchGuard ออกแพตช์ช่องโหว่ร้ายแรง รวมสามรายการ CVSS 10.0 ที่ไม่ต้องล็อกอิน ยังไม่พบการโจมตีจริง 20261217 cyber 05 — Onapsis: ผู้โจมตีใช้ช่องโหว่ SAP NetWeaver AS ABAP CVSS 10 ปลอมการยืนยันตัวตนผ่าน SAML เข้าสู่ระบบเป็นผู้ใช้ใดก็ได้ แพตช์ออกเมื่อเดือนก่อน",
    "path": "30_Entities/Units/SAP.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/SBC Medical Group",
@@ -60274,9 +60699,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261215 cyber 13 — StepSecurity: ผู้โจมตีใช้บัญชีผู้ดูแลที่ถูกขโมยปล่อยแพ็กเกจ zotero mcp server รุ่น 0.18.1 ที่มีตัวโหลดมัลแวร์ ทำงานเมื่อเครื่องมือ AI เรียกใช้ MCP 20261216 cyber 10 — Socket และ StepSecurity: ผู้โจมตีแทรกโค้ดในที่เก็บ bex co/bex ทำให้ GitHub Actions เผยความลับระบบ production และ Kubernetes ในบันทึกสาธารณะ",
+   "excerpt": "20261215 cyber 13 — StepSecurity: ผู้โจมตีใช้บัญชีผู้ดูแลที่ถูกขโมยปล่อยแพ็กเกจ zotero mcp server รุ่น 0.18.1 ที่มีตัวโหลดมัลแวร์ ทำงานเมื่อเครื่องมือ AI เรียกใช้ MCP 20261216 cyber 10 — Socket และ StepSecurity: ผู้โจมตีแทรกโค้ดในที่เก็บ bex co/bex ทำให้ GitHub Actions เผยความลับระบบ production และ Kubernetes ในบันทึกสาธารณะ 20261217 cyber 10 — Redis ยืนยัน…",
    "path": "30_Entities/Units/StepSecurity.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Units/Stormshield",
@@ -60310,6 +60735,23 @@
    "tags": [],
    "excerpt": "20261125 cyber 05 — รายงาน Sumsub ชี้การฉ้อโกงด้วย Deepfake ในไทยปี 2569 เพิ่มขึ้น 44% ความซับซ้อนของกลโกงเพิ่ม 18% และพบเครือข่ายฉ้อโกงเชื่อมโยงผู้ใช้ 3,018 รายใหญ่สุดในเอเชียแปซิฟิก เตือนบัญชีที่ยืนยันตัวตนแล้วยังถูกใช้เป็นบัญชีม้าได้",
    "path": "30_Entities/Units/Sumsub.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Swatch Group",
+   "title": "Swatch Group",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 12 — OMEGA แจ้งข้อมูลลูกค้าร้านออนไลน์ปี 2560–2564 รั่วจากช่องโหว่ในโมดูลของบุคคลที่สาม เตือนเสี่ยงฟิชชิง ไม่พบข้อมูลบัตรและรหัสผ่านรั่ว",
+   "path": "30_Entities/Units/Swatch Group.md",
    "degree": 1
   },
   {
@@ -60395,7 +60837,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 83
+   "degree": 84
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -60517,6 +60959,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/TRM Labs",
+   "title": "TRM Labs",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 15 — TRM Labs: แฮกเกอร์เกาหลีเหนือขโมยคริปโตสถิติสูงสุด 7.4 พันล้านดอลลาร์ในปี 2569 คิดเป็นกว่า 83% ของการขโมยคริปโตทั้งหมด",
+   "path": "30_Entities/Units/TRM Labs.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/TSMC",
    "title": "TSMC",
    "kind": "entity",
@@ -60531,6 +60990,23 @@
    "tags": [],
    "excerpt": "20261115 cyber 09 — TSMC ยืนยันข้อมูลพนักงานรั่วจากผู้ให้บริการคลาวด์ หลังผู้ขายในฟอรัมแฮกเกอร์อ้างมีข้อมูล 46,000 รายการ",
    "path": "30_Entities/Units/TSMC.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/turbopuffer",
+   "title": "turbopuffer",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 09 — ผู้โจมตีขโมยความลับจากระบบ CI ของภาษา Julia รวมกุญแจ AWS 4 ชุดและโทเคน PyPI 2 รายการ ครั้งที่สองของปีจากกุญแจปิดผนึกที่ถูกใช้ซ้ำ",
+   "path": "30_Entities/Units/turbopuffer.md",
    "degree": 1
   },
   {
@@ -60922,6 +61398,23 @@
    "tags": [],
    "excerpt": "20261201 cyber 05 — แฮกเกอร์ใช้ช่องโหว่ร้ายแรงในปลั๊กอิน WP Rocket ของ WordPress สั่งรันโค้ด PHP จากภายนอก กระทบเว็บราว 5.6 ล้านแห่ง ให้อัปเดตเป็นเวอร์ชัน 3.24.2 ขึ้นไป",
    "path": "30_Entities/Units/WP Media.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Xint",
+   "title": "Xint",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 03 — Oracle24Shell: ช่องโหว่ CVSS 9.8 ใน Oracle XML DB ที่ซ่อนมา 24 ปี เปิดทางรันคำสั่งระบบโดยไม่ต้องล็อกอิน Oracle แพตช์แล้ว",
+   "path": "30_Entities/Units/Xint.md",
    "degree": 1
   },
   {
@@ -62996,7 +63489,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261118 cyber 16 — ศาลสหรัฐฯ จำคุก 6 ปี แกนนำ Scattered Spider ชาวอังกฤษ คดีส่ง SMS ฟิชชิงและสลับซิมขโมยคริปโตกว่า 11.6 ล้านดอลลาร์ 20261124 cyber 09 — ศาลสหรัฐฯ ลงโทษจำคุก 8 ปีผู้บริหารคอลเซ็นเตอร์ชาวเปรูว…",
    "path": "30_Entities/Units/กระทรวงยุติธรรมสหรัฐฯ.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "30_Entities/Units/กระทรวงสื่อสารอินเดีย",
@@ -73298,7 +73791,7 @@
    "tags": [],
    "excerpt": "20261111 cyber 04 — รัฐบาลยกระดับมาตรการป้องกันภัยไซเบอร์หลังเหตุโจมตีหลายประเทศ คมนาคมสั่งหน่วยการบินเข้มงวดหลังการบินไทยแจ้งข้อมูลสำรองที่นั่งราว 60,529 รายการถูกเข้าถึงผ่านระบบผู้ให้บริการ ธปท. เรียกประชุม CIO สถาบันการเงิน 20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข…",
    "path": "30_Entities/Units/สกมช..md",
-   "degree": 18
+   "degree": 19
   },
   {
    "id": "30_Entities/Units/สคส.",
@@ -81087,6 +81580,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/โครงการ Julia",
+   "title": "โครงการ Julia",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261217 cyber 09 — ผู้โจมตีขโมยความลับจากระบบ CI ของภาษา Julia รวมกุญแจ AWS 4 ชุดและโทเคน PyPI 2 รายการ ครั้งที่สองของปีจากกุญแจปิดผนึกที่ถูกใช้ซ้ำ",
+   "path": "30_Entities/Units/โครงการ Julia.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/โรงพยาบาลตำรวจ",
    "title": "โรงพยาบาลตำรวจ",
    "kind": "entity",
@@ -81407,7 +81917,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 448
+   "degree": 462
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -119654,6 +120164,146 @@
    "label": "แจ้งโดย"
   },
   {
+   "source": "20_Cases/20261217-cyber-02",
+   "target": "30_Entities/Units/Cisco PSIRT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-02",
+   "target": "30_Entities/Units/CISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-03",
+   "target": "30_Entities/Units/Oracle",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-03",
+   "target": "30_Entities/Units/Xint",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-04",
+   "target": "30_Entities/Units/Fortinet",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-04",
+   "target": "30_Entities/Units/Lava Security",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-05",
+   "target": "30_Entities/Units/SAP",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-05",
+   "target": "30_Entities/Units/Onapsis",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-06",
+   "target": "30_Entities/Units/CISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-06",
+   "target": "30_Entities/Units/Hive Pro",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-06",
+   "target": "30_Entities/Units/Barricade Cyber Solutions",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-07",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-07",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-08",
+   "target": "30_Entities/Units/กระทรวงยุติธรรมสหรัฐฯ",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-08",
+   "target": "30_Entities/Units/Gambit Security",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-08",
+   "target": "30_Entities/Places/สหรัฐอเมริกา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-09",
+   "target": "30_Entities/Units/โครงการ Julia",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-09",
+   "target": "30_Entities/Units/turbopuffer",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-10",
+   "target": "30_Entities/Units/Redis",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-10",
+   "target": "30_Entities/Units/StepSecurity",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-11",
+   "target": "30_Entities/Units/Hostelworld",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-12",
+   "target": "30_Entities/Units/OMEGA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-12",
+   "target": "30_Entities/Units/Swatch Group",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-13",
+   "target": "30_Entities/Units/BSI เยอรมนี",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-13",
+   "target": "30_Entities/Units/Deutsche Telekom Security",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-13",
+   "target": "30_Entities/Places/เยอรมนี",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-14",
+   "target": "30_Entities/Units/Kaspersky",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-15",
+   "target": "30_Entities/Units/TRM Labs",
+   "label": "แจ้งโดย"
+  },
+  {
    "source": "20_Cases/20261217-drug-01",
    "target": "30_Entities/Units/สภ.เมืองอุดรธานี",
    "label": "จับโดย"
@@ -124942,6 +125592,11 @@
    "source": "20_Cases/20261216-cyber-04",
    "target": "20_Cases/20261215-cyber-03",
    "label": "เกี่ยวข้องกับ"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-08",
+   "target": "20_Cases/20261216-cyber-03",
+   "label": "ติดตามจาก"
   },
   {
    "source": "20_Cases/20261022-consumer-chiangmai-matcha-customs",
@@ -132970,6 +133625,76 @@
   },
   {
    "source": "20_Cases/20261217-cyber-01",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-02",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-09",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-10",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-11",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-12",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-13",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-14",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261217-cyber-15",
    "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },

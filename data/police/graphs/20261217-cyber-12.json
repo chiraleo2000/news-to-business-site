@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-12",
+ "title": "OMEGA แจ้งข้อมูลลูกค้าร้านออนไลน์ปี 2560–2564 รั่วจากช่องโหว่ในโมดูลของบุคคลที่สาม เตือนเสี่ยงฟิชชิง ไม่พบข้อมูลบัตรและรหัสผ่านรั่ว",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/OMEGA",
+   "target_title": "OMEGA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Swatch Group",
+   "target_title": "Swatch Group",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-12.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-09",
+ "title": "ผู้โจมตีขโมยความลับจากระบบ CI ของภาษา Julia รวมกุญแจ AWS 4 ชุดและโทเคน PyPI 2 รายการ ครั้งที่สองของปีจากกุญแจปิดผนึกที่ถูกใช้ซ้ำ",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/โครงการ Julia",
+   "target_title": "โครงการ Julia",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/turbopuffer",
+   "target_title": "turbopuffer",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-09.svg"
+}

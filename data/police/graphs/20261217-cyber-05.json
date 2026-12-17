@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-05",
+ "title": "Onapsis: ผู้โจมตีใช้ช่องโหว่ SAP NetWeaver AS ABAP CVSS 10 ปลอมการยืนยันตัวตนผ่าน SAML เข้าสู่ระบบเป็นผู้ใช้ใดก็ได้ แพตช์ออกเมื่อเดือนก่อน",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SAP",
+   "target_title": "SAP",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Onapsis",
+   "target_title": "Onapsis",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-05.svg"
+}

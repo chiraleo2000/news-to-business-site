@@ -1,0 +1,28 @@
+{
+ "case_id": "20261217-cyber-10",
+ "title": "Redis ยืนยันบัญชี GitHub วิศวกรสองคนถูกใช้ดันเวิร์กโฟลว์ดูดความลับเข้า 9 ที่เก็บโค้ด ผู้โจมตียังดึงข้อมูลสำรองของลูกค้า 26 ฐานข้อมูล",
+ "generated_at": "2026-12-17T06:10:21.408Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Redis",
+   "target_title": "Redis",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/StepSecurity",
+   "target_title": "StepSecurity",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-cyber-10.svg"
+}
