@@ -1,0 +1,46 @@
+{
+ "case_id": "20261217-property-01",
+ "title": "สภ.เมืองสมุทรปราการ จับชายอายุ 49 ปีที่บ้านพักย่านถนนเทพารักษ์ ถูกกล่าวหาสวมหน้ากากและถุงมือตระเวนฉีดน้ำยาลอกสีใส่รถที่จอดริมทางหลายคัน ผู้เสียหายแจ้งความแล้ว 6–7 ราย ผู้ต้องหาอ้างโมโหรถจอดขวางทาง",
+ "generated_at": "2026-12-17T01:19:09.558Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสมุทรปราการ",
+   "target_title": "สภ.เมืองสมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตำรวจภูธรภาค 1",
+   "target_title": "ตำรวจภูธรภาค 1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนเทพารักษ์ อ.เมือง จ.สมุทรปราการ",
+   "target_title": "ถนนเทพารักษ์ อ.เมือง จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รองโฆษกตำรวจภูธรภาค 1",
+   "target_title": "รองโฆษกตำรวจภูธรภาค 1",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.สภ.เมืองสมุทรปราการ",
+   "target_title": "ผกก.สภ.เมืองสมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-property-01.svg"
+}

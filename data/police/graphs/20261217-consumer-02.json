@@ -1,0 +1,46 @@
+{
+ "case_id": "20261217-consumer-02",
+ "title": "ส.ทล.4 กก.6 บก.ทล. สกัดกระบะเสริมคอกบนทางหลวง 2232 ต.ข้าวปุ้น อ.กุดข้าวปุ้น จ.อุบลราชธานี พบหนังสุกรแช่แข็ง 178 กระสอบ ราว 3,738 กก. ไม่มีเอกสารศุลกากรและใบอนุญาตเคลื่อนย้ายซากสัตว์ คนขับอายุ 25 ปีอ้างรับจ้างผ่านกลุ่มไลน์",
+ "generated_at": "2026-12-17T01:19:09.558Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.ทล.4 กก.6 บก.ทล.",
+   "target_title": "ส.ทล.4 กก.6 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กรมศุลกากร",
+   "target_title": "กรมศุลกากร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทล.2232 ต.ข้าวปุ้น อ.กุดข้าวปุ้น จ.อุบลราชธานี",
+   "target_title": "ทล.2232 ต.ข้าวปุ้น อ.กุดข้าวปุ้น จ.อุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ทล.",
+   "target_title": "ผบก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-consumer-02.svg"
+}

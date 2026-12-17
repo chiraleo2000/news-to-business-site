@@ -1,0 +1,40 @@
+{
+ "case_id": "20261217-consumer-01",
+ "title": "ส.ทล.3 กก.7 บก.ทล. สกัดรถตู้ฮุนไดที่ถอดเบาะออกบนทางหลวงชนบท สข.1027 ต.ท่าข่อย อ.สะเดา จ.สงขลา พบยาแก้ไอชนิดน้ำเชื่อมยี่ห้อ DATISSIN 2,000 ขวด ผู้ต้องหาชาวหาดใหญ่ 2 รายรับสารภาพว่าขนจากรัตภูมิไปส่งลูกค้าที่ปาดังเบซาร์",
+ "generated_at": "2026-12-17T01:19:09.558Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.ทล.3 กก.7 บก.ทล.",
+   "target_title": "ส.ทล.3 กก.7 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ท่าข่อย อ.สะเดา จ.สงขลา",
+   "target_title": "ต.ท่าข่อย อ.สะเดา จ.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.7 บก.ทล.",
+   "target_title": "ผกก.7 บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/หาดใหญ่",
+   "target_title": "หาดใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261217-consumer-01.svg"
+}
