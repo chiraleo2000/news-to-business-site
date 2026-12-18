@@ -1,0 +1,64 @@
+{
+ "case_id": "20261218-organized-01",
+ "title": "กก.1 บก.สอท.5 สายตรวจออนไลน์แฝงตัวเข้ากลุ่มไลน์ซื้อขายอาวุธปืนเถื่อน ตามค้นบ้านพักใน ต.ป่าคลอก อ.ถลาง จ.ภูเก็ต จับเชฟโรงแรมอายุ 33 ปีพร้อมปืนปากกาไทยประดิษฐ์ .38 ปืนลูกซองสั้นไทยประดิษฐ์ และกระสุน 10 นัด",
+ "generated_at": "2026-12-18T01:25:41.896Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.1 บก.สอท.5",
+   "target_title": "กก.1 บก.สอท.5",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดภูเก็ต",
+   "target_title": "ศาลจังหวัดภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ม.2 ต.ป่าคลอก อ.ถลาง จ.ภูเก็ต",
+   "target_title": "ม.2 ต.ป่าคลอก อ.ถลาง จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์ (ผบช.สอท.)",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์ (ผบช.สอท.)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/People/ทินกร รังมาตย์",
+   "target_title": "ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ญาณศักดิ์ บุญสนอง",
+   "target_title": "ญาณศักดิ์ บุญสนอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ถลาง",
+   "target_title": "ถลาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-organized-01.svg"
+}

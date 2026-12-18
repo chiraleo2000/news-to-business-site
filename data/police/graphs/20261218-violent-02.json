@@ -1,0 +1,40 @@
+{
+ "case_id": "20261218-violent-02",
+ "title": "สภ.ทุ่งสง จับชายอายุ 64 ปีพร้อมปืน .38 หลังยิงอดีตภรรยาอายุ 57 ปีเสียชีวิตที่บ้านใน ต.นาโพธิ์ อ.ทุ่งสง จ.นครศรีธรรมราช ระหว่างเจรจาแบ่งทรัพย์สินหลังเลิกรา",
+ "generated_at": "2026-12-18T01:25:41.896Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.ทุ่งสง",
+   "target_title": "สภ.ทุ่งสง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.นาโพธิ์ อ.ทุ่งสง จ.นครศรีธรรมราช",
+   "target_title": "ต.นาโพธิ์ อ.ทุ่งสง จ.นครศรีธรรมราช",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/พิชญ์ แสนสุด",
+   "target_title": "พิชญ์ แสนสุด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ทุ่งสง",
+   "target_title": "ทุ่งสง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-violent-02.svg"
+}

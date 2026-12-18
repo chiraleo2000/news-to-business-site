@@ -1,0 +1,64 @@
+{
+ "case_id": "20261218-tourist-02",
+ "title": "ตม.จว.อุดรธานี ร่วม กก.สส.ภ.จว.อุดรธานี และตำรวจท่องเที่ยว จับชายสัญชาติปากีสถานอายุ 33 ปีในบ้านพัก ต.หนองขอนกว้าง ตามหมายจับศาลแขวงพระนครใต้ ข้อหายักยอกเครื่องประดับมูลค่ากว่า 2 ล้านบาท และพบอยู่เกินกำหนด 139 วัน",
+ "generated_at": "2026-12-18T01:25:41.896Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.อุดรธานี",
+   "target_title": "ตม.จว.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.อุดรธานี",
+   "target_title": "กก.สส.ภ.จว.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลแขวงพระนครใต้",
+   "target_title": "ศาลแขวงพระนครใต้",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ยานนาวา",
+   "target_title": "สน.ยานนาวา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองขอนกว้าง อ.เมือง จ.อุดรธานี",
+   "target_title": "ต.หนองขอนกว้าง อ.เมือง จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ (ผบช.สตม.)",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ (ผบช.สตม.)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/Temur Hassan Khalid",
+   "target_title": "Temur Hassan Khalid",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นพศิลป์ พูลสวัสดิ์",
+   "target_title": "นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-tourist-02.svg"
+}

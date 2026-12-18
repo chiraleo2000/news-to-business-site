@@ -1,0 +1,34 @@
+{
+ "case_id": "20261218-drug-04",
+ "title": "ชุดสืบสวน ภ.จว.มุกดาหาร ร่วม สภ.ป่าไร่ สกัดรถ 2 คันใน ต.ป่าไร่ อ.ดอนตาล พบยาบ้าราว 1,200,000 เม็ดใน 6 กระสอบในรถเก๋ง จับชายชาวนครสวรรค์ 2 รายที่ขับรถนำทางและรถขนยามุ่งหน้ายโสธร",
+ "generated_at": "2026-12-18T01:25:41.896Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตำรวจภูธรจังหวัดมุกดาหาร",
+   "target_title": "ตำรวจภูธรจังหวัดมุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.ป่าไร่",
+   "target_title": "สภ.ป่าไร่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ป่าไร่ อ.ดอนตาล จ.มุกดาหาร",
+   "target_title": "ต.ป่าไร่ อ.ดอนตาล จ.มุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-drug-04.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261218-drug-02",
+ "title": "นปส.เชียงราย (กก.2 บก.ปส.3) ร่วมหน่วยเฉพาะกิจทัพเจ้าตาก กองกำลังผาเมือง และ สภ.พาน สกัดรถเก๋งที่ด่านตรวจปูแกง อ.พาน จ.เชียงราย พบยาบ้าราว 2,100,000 เม็ดใน 10 กระสอบ จับคนขับชาวสงขลาอายุ 36 ปี",
+ "generated_at": "2026-12-18T01:25:41.896Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.2 บก.ปส.3 บช.ปส.",
+   "target_title": "กก.2 บก.ปส.3 บช.ปส.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.พาน",
+   "target_title": "สภ.พาน",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/หน่วยเฉพาะกิจทัพเจ้าตาก",
+   "target_title": "หน่วยเฉพาะกิจทัพเจ้าตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ด่านตรวจปูแกง ต.แม่เย็น อ.พาน จ.เชียงราย",
+   "target_title": "ด่านตรวจปูแกง ต.แม่เย็น อ.พาน จ.เชียงราย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-drug-02.svg"
+}
