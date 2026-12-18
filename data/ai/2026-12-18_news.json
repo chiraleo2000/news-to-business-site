@@ -1,0 +1,944 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:40:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 15,
+    "by_topic": {
+      "ai_trends": 6,
+      "tech_trends": 4,
+      "thailand": 2,
+      "global": 3
+    },
+    "by_source_category": {
+      "thai": 9,
+      "international": 4,
+      "research": 2,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 1,
+      "medium": 10,
+      "low": 4
+    },
+    "breakthrough_count": 1
+  },
+  "top_insights": [
+    {
+      "title": "Anthropic เปิดตัว Claude Conjectures แคตตาล็อกข้อสันนิษฐานชีววิทยาที่ Claude ค้นพบ พร้อมทุนสูงสุด $100 ล้าน",
+      "impact_summary": "AI สร้างสมมติฐานทางวิทยาศาสตร์ในระดับหลายหมื่นข้อและเปิดทุนให้ห้องแล็บทดสอบจริง ถือเป็นโมเดลใหม่ของการค้นพบที่ขับเคลื่อนด้วย AI",
+      "urgency": "high",
+      "article_id": "20261218-b2-01"
+    },
+    {
+      "title": "Google จ่าย $1 พันล้านยุติคดี FTC พร้อมให้โรงเรียนปิด AI Mode ใน Search ได้",
+      "impact_summary": "การยอมความมูลค่า $1B และสวิตช์ปิด AI ในบัญชีนักเรียนสร้างบรรทัดฐานว่าแพลตฟอร์มต้องให้ผู้ปกครองและโรงเรียนควบคุม AI ในผลิตภัณฑ์สำหรับเยาวชน",
+      "urgency": "medium",
+      "article_id": "20261218-b1-01"
+    },
+    {
+      "title": "NVIDIA เปิดตัว Nemotron 3.5 Decision โมเดลตัดสินใจแบบเปิด เน้นความเร็ว",
+      "impact_summary": "โมเดลตัดสินใจขนาดเล็กหน่วงต่ำช่วยลดต้นทุนและเวลาตอบของระบบเอเจนต์ที่ต้อง routing หลายขั้น",
+      "urgency": "medium",
+      "article_id": "20261218-b1-02"
+    },
+    {
+      "title": "Meta อัปเดตโมเดลสร้างภาพและวิดีโอเป็น Muse Image 2 และ Muse Video 2",
+      "impact_summary": "การรวมโมเดลสร้างวิดีโอพร้อมเสียงเข้า Instagram และ WhatsApp ทำให้ AI video เข้าถึงผู้ใช้จำนวนมากและเพิ่มแรงกดดันคู่แข่ง",
+      "urgency": "medium",
+      "article_id": "20261218-b1-03"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261218-b1-01",
+      "slug": "blognone-google-ftc-1b-school-ai-mode-off",
+      "title": "Google pays $1B to settle FTC suit and lets schools turn off AI Mode in Search",
+      "title_th": "Google จ่าย $1 พันล้านยุติคดี FTC พร้อมให้โรงเรียนปิด AI Mode ใน Search ได้",
+      "topic_group": "global",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานโดยอ้างอิง Reuters ว่า Google ตกลงจ่ายเงิน 1 พันล้านดอลลาร์สหรัฐเพื่อยุติคดีที่คณะกรรมการการค้าแห่งสหรัฐฯ (FTC) ฟ้องร้อง พร้อมเปิดให้ผู้ดูแลระบบบัญชีนักเรียนระดับ K-12 ปิดฟีเจอร์ AI Overviews, AI Mode และ Lens ใน Google Search ได้ทั่วโลก ขณะที่แท็บเว็บ รูปภาพ วิดีโอ ข่าว และหนังสือยังทำงานตามเดิม การตั้งค่านี้ครอบคลุมบัญชีส่วนตัวของเด็กที่ผูกกับบัญชีครอบครัว และผู้ปกครองปรับเองได้ ก่อนหน้านี้โรงเรียนปิดเครื่องมือ AI ของ Google ได้เพียงบางส่วนแต่ไม่รวมฟีเจอร์ AI ใน Search ซึ่งเป็นประเด็นที่ FTC หยิบมาฟ้อง Google ระบุว่าครูและผู้ปกครองต้องการควบคุมการใช้ AI ของนักเรียนมากขึ้น และชี้ว่าโหมด Guided Learning ให้คำแนะนำทีละขั้นตอน เรื่องนี้สะท้อนแรงกดดันด้านกำกับดูแลที่ทำให้ผู้ให้บริการต้องมีสวิตช์ปิด AI สำหรับผู้ใช้เยาวชน",
+      "source_url": "https://www.blognone.com/node/152447",
+      "tech_impact": "การยอมความมูลค่า $1B และสวิตช์ปิด AI ในบัญชีนักเรียนสร้างบรรทัดฐานว่าแพลตฟอร์มต้องให้ผู้ปกครองและโรงเรียนควบคุม AI ในผลิตภัณฑ์สำหรับเยาวชน",
+      "tags": [
+        "google",
+        "ftc",
+        "ai-mode",
+        "k-12",
+        "regulation"
+      ],
+      "published_at": "2026-12-17T21:41:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-policy",
+        "education",
+        "regulation"
+      ],
+      "actions_developer": [
+        "เพิ่มตัวเลือกปิดฟีเจอร์ AI ระดับผู้ดูแลระบบในผลิตภัณฑ์ที่มีผู้ใช้เยาวชน",
+        "ออกแบบ policy flag แยกบัญชีเด็กกับบัญชีทั่วไปตั้งแต่ต้น"
+      ],
+      "actions_business": [
+        "ตรวจสอบนโยบายการใช้ AI ในสถาบันการศึกษาและบริการที่ลูกค้าเป็นเด็ก",
+        "ติดตามแนวทาง FTC เพื่อประเมินความเสี่ยงด้านกฎระเบียบ"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "FTC",
+          "Reuters",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Google Search",
+          "AI Overviews",
+          "AI Mode",
+          "Lens",
+          "Guided Learning"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-02",
+      "slug": "blognone-nvidia-nemotron-3-5-decision",
+      "title": "NVIDIA launches Nemotron 3.5 Decision, an open decision model focused on speed",
+      "title_th": "NVIDIA เปิดตัว Nemotron 3.5 Decision โมเดลตัดสินใจแบบเปิด เน้นความเร็ว",
+      "topic_group": "ai-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า NVIDIA เปิดตัว Nemotron 3.5 Decision โมเดลแบบ open-weight ขนาด 8B พารามิเตอร์ ที่เน้นความเร็วในการตัดสินใจ โดยอ้างว่าเร็วที่สุดในกลุ่มโมเดล 5-10B เฉลี่ยเพียง 18 มิลลิวินาทีต่อการตัดสินใจ NVIDIA ระบุว่าโมเดลประเภท decision model เติบโตเร็วและคิดเป็นราว 20% ของคำขอทั้งหมดบน OpenRouter ใช้กรองตัวเลือกก่อนส่งต่อให้โมเดลใหญ่ มี 2 โหมดคือ Fast ที่อ่านคำถามแล้วตอบในรอบเดียวเน้นเร็วและประหยัด และ Accurate ที่ประมวลผลทีละรายการเพื่อความแม่นยำ ปล่อยบน Hugging Face ในชื่อ NVIDIA-Nemotron-3.5-Decision-8B-NVFP4 และบนแพลตฟอร์มคลาวด์หลัก บทความไม่มีผลทดสอบอื่นนอกจากค่าหน่วงเวลาและสัดส่วนบน OpenRouter แต่สะท้อนแนวโน้มการแยกโมเดลเล็กทำหน้าที่ routing และคัดกรองในระบบเอเจนต์",
+      "source_url": "https://www.blognone.com/node/152448",
+      "tech_impact": "โมเดลตัดสินใจขนาดเล็กหน่วงต่ำช่วยลดต้นทุนและเวลาตอบของระบบเอเจนต์ที่ต้อง routing หลายขั้น",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "open-weight",
+        "routing",
+        "hugging-face"
+      ],
+      "published_at": "2026-12-17T21:33:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "llm",
+        "inference",
+        "agents"
+      ],
+      "actions_developer": [
+        "ทดลองใช้ Nemotron 3.5 Decision เป็นชั้นคัดกรองหน้าโมเดลใหญ่แล้ววัด latency และความแม่นยำ",
+        "เปรียบเทียบโหมด Fast กับ Accurate บนชุดข้อมูล routing ของตนเอง"
+      ],
+      "actions_business": [
+        "ประเมินการลดต้นทุน inference ด้วยสถาปัตยกรรมโมเดลเล็กคัดกรอง",
+        "ติดตามแนวโน้ม decision model บน OpenRouter เพื่อวางกลยุทธ์ผลิตภัณฑ์"
+      ],
+      "entities": {
+        "organizations": [
+          "NVIDIA",
+          "Hugging Face",
+          "OpenRouter",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Nemotron 3.5 Decision",
+          "NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-03",
+      "slug": "blognone-meta-muse-image-2-video-2",
+      "title": "Meta updates image and video models to Muse Image 2 and Muse Video 2",
+      "title_th": "Meta อัปเดตโมเดลสร้างภาพและวิดีโอเป็น Muse Image 2 และ Muse Video 2",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Blognone รายงานว่า Meta ปล่อย Muse Image 2 โมเดลสร้างภาพ และ Muse Video 2 โมเดลสร้างวิดีโอ ต่อจากรุ่นแรกที่เปิดตัวช่วงกลางปี Muse Image 2 สร้างภาพสมจริงขึ้นและองค์ประกอบดีขึ้น รวมถึงแก้ไขรายละเอียดบนเฟรมเดียวแล้วนำการแก้ไขไปใช้กับทั้งวิดีโอได้ ส่วน Muse Video 2 สร้างคลิปยาวสูงสุด 30 วินาทีพร้อมเสียง สร้างจากลำดับภาพ หรือต่อความยาววิดีโอเดิมได้ ผู้ใช้ทั่วไปเข้าถึงผ่าน Meta AI, Instagram, Edits, WhatsApp และแอป Muse ส่วนนักพัฒนาใช้ผ่าน Meta Model API และ Muse Code ข้อมูลอ้างอิงจากประกาศของ Meta บน about.fb.com เดือนธันวาคม 2026 การวางโมเดลภาพและวิดีโอไว้ในแอปที่มีผู้ใช้มหาศาลช่วยเร่งการแข่งขันกับ Google และ OpenAI ด้านสื่อสร้างสรรค์",
+      "source_url": "https://www.blognone.com/node/152446",
+      "tech_impact": "การรวมโมเดลสร้างวิดีโอพร้อมเสียงเข้า Instagram และ WhatsApp ทำให้ AI video เข้าถึงผู้ใช้จำนวนมากและเพิ่มแรงกดดันคู่แข่ง",
+      "tags": [
+        "meta",
+        "muse",
+        "video-generation",
+        "image-generation",
+        "instagram"
+      ],
+      "published_at": "2026-12-17T19:28:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "generative-video",
+        "image-generation",
+        "social-media"
+      ],
+      "actions_developer": [
+        "ลองเรียก Muse ผ่าน Meta Model API เพื่อประเมินคุณภาพและข้อจำกัดความยาวคลิป",
+        "เตรียมระบบตรวจจับและติดป้ายเนื้อหาที่สร้างด้วย AI"
+      ],
+      "actions_business": [
+        "ทบทวนกลยุทธ์คอนเทนต์วิดีโอสั้นบน Instagram และ WhatsApp",
+        "กำหนดแนวปฏิบัติเรื่องลิขสิทธิ์และการเปิดเผยเนื้อหาที่สร้างด้วย AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Instagram",
+          "WhatsApp",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Muse Image 2",
+          "Muse Video 2",
+          "Meta AI",
+          "Edits",
+          "Meta Model API",
+          "Muse Code"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-04",
+      "slug": "blognone-adobe-turn-off-generative-ai",
+      "title": "Adobe adds option to turn off all Generative AI in Photoshop and Lightroom",
+      "title_th": "Adobe เพิ่มตัวเลือกปิด Generative AI ทั้งหมดใน Photoshop และ Lightroom",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Blognone รายงานว่า Adobe เพิ่มการตั้งค่าปิดฟีเจอร์ Generative AI ทั้งหมดใน Photoshop 28.1, Lightroom 10.1 และ Lightroom Classic 16.1 โดย Adobe Camera Raw มีตัวเลือกนี้มาก่อนแล้ว Adobe เปิดเผยว่า Generative Fill เป็นหนึ่งใน 5 ฟีเจอร์ยอดนิยมของ Photoshop และเกือบหนึ่งในสามของผู้ใช้ Lightroom ใช้ฟีเจอร์ AI ตัวเลือกนี้จะขยายไป Illustrator และ InDesign ในเดือนมกราคม ตามด้วย Premiere และ After Effects ในฤดูใบไม้ผลิ 2027 พร้อมยืนยันว่าภาพที่สร้างด้วย AI จะต้องมีป้าย Content Credentials ข้อมูลอ้างอิงจากบล็อกของ Adobe ลงวันที่ 16 ธันวาคม 2026 และ Blognone ระบุว่า Canva เพิ่งเพิ่มปุ่มปิด AI ในคลิกเดียวเช่นกัน สะท้อนกระแสให้ผู้ใช้เลือกปิด AI ได้",
+      "source_url": "https://www.blognone.com/node/152443",
+      "tech_impact": "ผู้ให้บริการซอฟต์แวร์ครีเอทีฟเริ่มให้สวิตช์ปิด AI ทั้งระบบ ตอบแรงต่อต้านจากผู้ใช้และข้อกังวลด้านความน่าเชื่อถือของเนื้อหา",
+      "tags": [
+        "adobe",
+        "photoshop",
+        "lightroom",
+        "generative-ai",
+        "content-credentials"
+      ],
+      "published_at": "2026-12-17T11:05:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "creative-software",
+        "content-provenance"
+      ],
+      "actions_developer": [
+        "รองรับ Content Credentials (C2PA) ในแอปที่สร้างหรือแก้ไขภาพ",
+        "ออกแบบการตั้งค่า AI แบบเปิด/ปิดระดับผู้ใช้และองค์กรไว้ล่วงหน้า"
+      ],
+      "actions_business": [
+        "สำรวจความต้องการของทีมครีเอทีฟว่าต้องการใช้ AI ระดับใด",
+        "ตรวจนโยบายองค์กรเรื่องการใช้เนื้อหาที่สร้างด้วย AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Adobe",
+          "Canva",
+          "Blognone"
+        ],
+        "people": [],
+        "products": [
+          "Photoshop 28.1",
+          "Lightroom 10.1",
+          "Lightroom Classic 16.1",
+          "Generative Fill",
+          "Content Credentials"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-05",
+      "slug": "techsauce-south-korea-ai-for-all-free-agent",
+      "title": "South Korea launches free 'AI for All' agent for everyone on homegrown models",
+      "title_th": "เกาหลีใต้แจก AI Agent ฟรีให้คนทั้งประเทศ ขับเคลื่อนด้วยโมเดลที่พัฒนาเอง",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Techsauce รายงานว่ากระทรวงวิทยาศาสตร์และ ICT ของเกาหลีใต้เปิดตัว AI for All หรือ Modu-ai บริการ AI Agent ฟรีสำหรับประชาชน พัฒนาร่วมกับ SK Telecom, KT และ Kakao บนโมเดลที่คนเกาหลีพัฒนาเอง ทำงานแทนผู้ใช้ เช่น จองตั๋ว KTX ออกเอกสารราชการ และโทรจองร้าน ใช้ผ่านโทรศัพท์ SMS KakaoTalk และทีวี โดยไม่ต้องติดตั้งแอป SK Telecom ใช้โมเดล A.X K2 ขนาด 688 พันล้านพารามิเตอร์ KT ประสานโมเดลจาก Upstage, Motif, NC AI และ Saltlux ส่วน Kakao ใช้ Kanana และ EXAONE รัฐบาลอ้างว่าความสามารถราว 90% ของบริการต่างชาติแบบเสียเงิน แต่ Artificial Analysis ให้คะแนนโมเดลทั้งสามระหว่าง 8-11 เทียบกับโมเดลชั้นนำของ Anthropic ที่ 65 งบปี 2027 ราว 250 พันล้านวอน บริการทั่วไปฟรีไม่จำกัดอย่างน้อยถึงปี 2030 สะท้อนนโยบาย sovereign AI",
+      "source_url": "https://techsauce.co/ai/south-korea-ai-for-all-free-ai-agent-homegrown-models",
+      "tech_impact": "บริการ AI Agent สาธารณะระดับชาติบนโมเดลในประเทศเป็นกรณีศึกษา sovereign AI ที่เทียบได้กับแนวทางของไทยเรื่อง ThaiLLM แม้ช่องว่างความสามารถยังกว้าง",
+      "tags": [
+        "south-korea",
+        "sovereign-ai",
+        "ai-agent",
+        "sk-telecom",
+        "kakao"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "sovereign-ai",
+        "government-ai",
+        "ai-agents"
+      ],
+      "actions_developer": [
+        "ศึกษาสถาปัตยกรรม model coordinator ที่เลือกโมเดลตามคำถาม",
+        "ออกแบบเอเจนต์ที่ขอให้ผู้ใช้อนุมัติก่อนทำธุรกรรมสำคัญ"
+      ],
+      "actions_business": [
+        "ติดตามแนวนโยบาย sovereign AI ของเกาหลีใต้เพื่อเทียบกับยุทธศาสตร์ไทย",
+        "ประเมินโอกาสให้บริการภาครัฐผ่านช่องทางที่คนทุกวัยเข้าถึงได้"
+      ],
+      "entities": {
+        "organizations": [
+          "Ministry of Science and ICT",
+          "SK Telecom",
+          "KT",
+          "Kakao",
+          "LG U+",
+          "LG AI Research",
+          "Upstage",
+          "Motif Technologies",
+          "NC AI",
+          "Saltlux",
+          "Artificial Analysis",
+          "Anthropic",
+          "Rebellions"
+        ],
+        "people": [
+          "Lee Jae Myung",
+          "Bae Kyung-hoon",
+          "Jung Jai-hun"
+        ],
+        "products": [
+          "AI for All",
+          "Modu-ai",
+          "A.X K2",
+          "Kanana",
+          "EXAONE"
+        ],
+        "places": [
+          "South Korea"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-06",
+      "slug": "techsauce-google-gemini-live-duplex-1",
+      "title": "Google launches real-time voice models Gemini Live 1 and Gemini Live Duplex 1",
+      "title_th": "Google เปิดตัว Gemini Live 1 และ Gemini Live Duplex 1 โมเดลสนทนาเสียงเรียลไทม์",
+      "topic_group": "ai-trends",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Techsauce รายงานว่า Google เปิดตัวโมเดลสนทนาเสียงเรียลไทม์ 2 รุ่นเมื่อ 16 ธันวาคม 2026 ต่อยอดจาก Gemini 4 Live ได้แก่ Gemini Live Duplex 1 โมเดล full-duplex รุ่นแรกที่ฟังและพูดพร้อมกันจึงขัดจังหวะได้ ดูภาพจากกล้องหรือหน้าจอระหว่างคุยได้ รองรับ 2,000 เสียงเน้นภาษาอังกฤษ Google ระบุว่าอันดับ 1 ใน Speech-to-Speech Index ของ Artificial Analysis และได้เฉลี่ย 88.4% บน Full-Duplex-Bench v1.5 และ Gemini Live 1 สำหรับธุรกิจที่สร้างเอเจนต์เสียง รองรับกว่า 70 ภาษา ทำงานบริการลูกค้าสำเร็จ 88 จาก 100 งานบน Tau-Bench 3.0 Voice เพิ่มจาก 79 ราคา context cache ถูกลง 95% เสียงทั้งหมดมีลายน้ำ SynthID เปิดผ่าน Google AI Studio และ Live Interactions API ส่วนภาษาไทยของ Duplex 1 ยังไม่มีกำหนด",
+      "source_url": "https://techsauce.co/ai/google-gemini-live-duplex-1-talk-like-human",
+      "tech_impact": "โมเดลเสียงแบบ full-duplex ทำให้เอเจนต์เสียงสนทนาเป็นธรรมชาติขึ้น ยกระดับ call center และผู้ช่วยแบบเรียลไทม์",
+      "tags": [
+        "google",
+        "gemini-live",
+        "voice-ai",
+        "full-duplex",
+        "synthid"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "voice-ai",
+        "real-time",
+        "agents"
+      ],
+      "actions_developer": [
+        "ทดลอง Live Interactions API กับ tool calling และ Google Search grounding",
+        "วัดคุณภาพบทสนทนาด้วย Full-Duplex-Bench และ Tau-Bench Voice"
+      ],
+      "actions_business": [
+        "ประเมินการใช้เอเจนต์เสียงแทนงานบริการลูกค้าบางส่วน",
+        "ติดตามกำหนดรองรับภาษาไทยก่อนวางแผนใช้งานในไทย"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Artificial Analysis",
+          "Sierra",
+          "Hume",
+          "LiveKit",
+          "Pipecat",
+          "Agora",
+          "Vercel"
+        ],
+        "people": [],
+        "products": [
+          "Gemini Live Duplex 1",
+          "Gemini Live 1",
+          "Gemini 4 Live",
+          "Live Interactions API",
+          "SynthID"
+        ],
+        "places": [
+          "Thailand"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-07",
+      "slug": "beartai-google-flow-creative-agent",
+      "title": "Google upgrades Google Flow agent to plan, create and edit 60-second videos from one prompt",
+      "title_th": "Google อัปเกรดเอเจนต์ใน Google Flow วางแผน สร้าง ตัดต่อวิดีโอ 60 วินาทีในพรอมต์เดียว",
+      "topic_group": "tech-trends",
+      "source_name": "Beartai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Beartai รายงานว่า Google Labs อัปเกรดเอเจนต์ใน Google Flow ให้เป็น Creative Agent ที่ทำทั้งกระบวนการ ตั้งแต่วางแผนช็อต สร้างภาพและคลิป พากย์เสียง ผสมเพลง ใส่โลโก้ ไปจนถึงส่งออก สร้างวิดีโอยาวสูงสุด 60 วินาทีหลายช็อตในเธรดเดียว รับภาพนิ่ง คลิป เนื้อเรื่อง และภาพอ้างอิงสไตล์ เสียงพากย์ เอฟเฟกต์ และดนตรีมาจากโมเดล Lyria โดยตัดต่อซิงก์กับเสียง รักษาสีโลโก้แบรนด์ แก้เฉพาะจุดโดยไม่ต้องสร้างใหม่ทั้งคลิป ส่งออกได้ 16:9, 9:16 และ 1:1 มี 2 โหมดคือ Standard และ Deep Thinking ช่วง Early Access เปิดเฉพาะสมาชิก Google AI Ultra อายุ 18 ปีขึ้นไปบนเว็บเดสก์ท็อป ส่วนการสร้างภาพและวิดีโอยังใช้เครดิต Flow ปกติ คาดขยายวงกว้างต้นปี 2027 ท่ามกลางการแข่งขันกับ Meta ที่เพิ่งเปิด Edits Plus ราคา 170 บาทต่อเดือน",
+      "source_url": "https://www.beartai.com/read/1514358/",
+      "tech_impact": "เอเจนต์สร้างวิดีโอครบวงจรลดงานตัดต่อด้วยมือและทำให้การผลิตคลิปโฆษณาสั้นเป็นอัตโนมัติมากขึ้น",
+      "tags": [
+        "google",
+        "google-flow",
+        "creative-agent",
+        "video-generation",
+        "lyria"
+      ],
+      "published_at": "2026-12-17T14:16:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "generative-video",
+        "creative-agents",
+        "marketing"
+      ],
+      "actions_developer": [
+        "ทดสอบเวิร์กโฟลว์พรอมต์เดียวกับงานโฆษณาสั้นเพื่อดูข้อจำกัดด้านการควบคุมรายละเอียด",
+        "เตรียมไปป์ไลน์ตรวจสอบเนื้อหาและลายน้ำของวิดีโอที่สร้างด้วย AI"
+      ],
+      "actions_business": [
+        "ประเมินต้นทุนผลิตวิดีโอการตลาดเทียบกับการใช้เอเจนต์",
+        "เตรียมทีมครีเอทีฟให้ปรับบทบาทเป็นผู้กำกับพรอมต์"
+      ],
+      "entities": {
+        "organizations": [
+          "Google",
+          "Google Labs",
+          "Meta",
+          "Beartai"
+        ],
+        "people": [],
+        "products": [
+          "Google Flow",
+          "Lyria",
+          "Google AI Ultra",
+          "Edits Plus"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-08",
+      "slug": "techtalkthai-nutanix-next-bangkok-2026",
+      "title": "Nutanix .NEXT on Tour Bangkok 2026: one platform for hybrid cloud and agentic AI",
+      "title_th": "Nutanix .NEXT on Tour Bangkok 2026 หนึ่งแพลตฟอร์มสำหรับไฮบริดคลาวด์และ Agentic AI",
+      "topic_group": "thailand",
+      "source_name": "TechTalkThai",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "TechTalkThai สรุปงาน Nutanix .NEXT on Tour Bangkok 2026 ครั้งที่ 2 ในไทย ภายใต้แนวคิด One Platform, One Experience ช่วยองค์กรไทยหลีกเลี่ยงการผูกติดแพลตฟอร์มและก้าวสู่ cloud native และ Agentic AI ประเด็นหลัก 4 ด้านคือ virtualization แบบเปิด Kubernetes สำหรับไฮบริดคลาวด์และ AI การบริหารและกำกับดูแล AI และพันธมิตรด้านสตอเรจ ผลิตภัณฑ์ที่กล่าวถึงได้แก่ Nutanix Enterprise AI 2.7 พร้อม Agent Gateway, NKS, NKP และ NKP Metal ที่รันบน bare metal รวมถึง Nutanix Agentic AI ที่ทำงานกับ NVIDIA AI Enterprise มีพันธมิตรอย่าง AMD, NVIDIA, Dell, Lenovo และ Cisco พร้อมเสวนาลูกค้าจาก Krungsri, Bangkok University, Auto X ของ SCBx และกรุงไทยพานิชประกันภัย ดร.กัณฑีร์ ลีโอพัยรกุล ระบุว่าอัตราการใช้ AI ของไทยเป็นรองเกาหลีใต้ในเอเชียตะวันออก พร้อมชี้แนวโน้มศักยภาพดาต้าเซ็นเตอร์ อธิปไตยด้าน AI และกฎหมาย AI",
+      "source_url": "https://www.techtalkthai.com/nutanix-next-on-tour-bangkok-2026-one-platform-one-experience/",
+      "tech_impact": "องค์กรไทยกำลังย้ายสู่โครงสร้างพื้นฐานที่รองรับเอเจนต์ AI แบบไฮบริดและลดการผูกติดผู้ให้บริการ",
+      "tags": [
+        "nutanix",
+        "thailand",
+        "hybrid-cloud",
+        "agentic-ai",
+        "kubernetes"
+      ],
+      "published_at": "2026-12-17T14:58:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "enterprise-ai",
+        "hybrid-cloud",
+        "infrastructure"
+      ],
+      "actions_developer": [
+        "ศึกษา Kubernetes บน bare metal สำหรับรันเวิร์กโหลด AI ในองค์กร",
+        "ออกแบบ Agent Gateway เพื่อควบคุมสิทธิ์และตรวจสอบเอเจนต์"
+      ],
+      "actions_business": [
+        "ทบทวนกลยุทธ์ virtualization และ vendor lock-in ของโครงสร้างพื้นฐาน",
+        "เตรียมนโยบายกำกับดูแล AI ให้สอดคล้องกฎหมายที่กำลังมา"
+      ],
+      "entities": {
+        "organizations": [
+          "Nutanix",
+          "NVIDIA",
+          "AMD",
+          "Dell Technologies",
+          "Lenovo",
+          "Cisco",
+          "NetApp",
+          "Krungsri",
+          "Bangkok University",
+          "SCBx",
+          "TechTalkThai"
+        ],
+        "people": [
+          "Noppadol Punyatipat",
+          "Jordan Reizes",
+          "Naresh Purohit",
+          "Karndee Leopairote"
+        ],
+        "products": [
+          "Nutanix Enterprise AI",
+          "NKP",
+          "NKP Metal",
+          "Nutanix Agentic AI"
+        ],
+        "places": [
+          "Thailand",
+          "Bangkok"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b1-09",
+      "slug": "techsauce-daywork-pre-series-a",
+      "title": "Daywork closes Pre-Series A led by Finno Efra and CyberAgent Capital to develop AI",
+      "title_th": "Daywork ปิดระดมทุน Pre-Series A จาก Finno Efra และ CyberAgent Capital เพื่อพัฒนา AI",
+      "topic_group": "thailand",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Techsauce รายงานว่า Daywork สตาร์ทอัปไทยก่อตั้งปี 2018 ผู้ให้บริการแพลตฟอร์มจับคู่งานและบริหารกำลังคน ปิดการระดมทุนรอบ Pre-Series A โดยไม่เปิดเผยมูลค่า นักลงทุนคือกองทุน Finno Efra ที่มี Krungsri Finnovate ซึ่งเป็นบริษัทลงทุนของกลุ่มกรุงศรีเป็นผู้บริหาร และ CyberAgent Capital จากญี่ปุ่น เงินทุนจะใช้เร่งพัฒนา AI ปรับปรุงการจับคู่ผู้สมัครกับนายจ้าง ขยาย Workforce Solutions และฐานลูกค้าองค์กร Daywork มีนายจ้างมากกว่า 20,000 บริษัท ผู้ใช้เกิน 1 ล้านคน ครอบคลุม 77 จังหวัด และอัตราจ้างสำเร็จเฉลี่ยเกิน 90% ให้บริการประกาศงาน คัดกรองและจับคู่ผู้สมัคร ติดตามการทำงาน และจัดการค่าแรง สำหรับธุรกิจค้าปลีก ร้านอาหาร โรงแรม คลังสินค้า และอีเวนต์ CyberAgent Capital อ้างถึง Timee ที่เคยลงทุนและเข้าตลาดหลักทรัพย์โตเกียวเป็นยูนิคอร์น",
+      "source_url": "https://techsauce.co/deal-digest/daywork-pre-series-a-finno-efra-cyberagent-capital",
+      "tech_impact": "เงินทุนจากนักลงทุนไทยและญี่ปุ่นสะท้อนความสนใจต่อ AI จับคู่แรงงานรายวันในตลาดไทยที่มีผู้ใช้ระดับล้านคน",
+      "tags": [
+        "daywork",
+        "thailand",
+        "funding",
+        "hr-tech",
+        "pre-series-a"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "startup-funding",
+        "hr-tech",
+        "gig-economy"
+      ],
+      "actions_developer": [
+        "พัฒนาโมเดลจับคู่ที่เรียนรู้จากผลการจ้างงานจริง",
+        "สร้างระบบวัดผลอัตราจ้างสำเร็จและอคติของการจับคู่"
+      ],
+      "actions_business": [
+        "ศึกษาโมเดลธุรกิจแพลตฟอร์มแรงงานรายวันที่ใช้ AI",
+        "ติดตามพันธมิตรญี่ปุ่นที่ลงทุนในสตาร์ทอัปไทย"
+      ],
+      "entities": {
+        "organizations": [
+          "Daywork",
+          "Finno Efra",
+          "Krungsri Finnovate",
+          "CyberAgent Capital",
+          "Timee",
+          "Techsauce"
+        ],
+        "people": [
+          "Palida Athisopon",
+          "Thanachat Tangsriwong",
+          "Sasiwimol Siangjaew"
+        ],
+        "products": [],
+        "places": [
+          "Thailand",
+          "Japan"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b2-01",
+      "slug": "anthropic-claude-conjectures",
+      "title": "Introducing Claude Conjectures: an open catalog of AI-generated biology discoveries with up to $100M in grants",
+      "title_th": "Anthropic เปิดตัว Claude Conjectures แคตตาล็อกข้อสันนิษฐานชีววิทยาที่ Claude ค้นพบ พร้อมทุนสูงสุด $100 ล้าน",
+      "topic_group": "ai-trends",
+      "source_name": "Anthropic News",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "Anthropic เปิดตัว Claude Conjectures แคตตาล็อกเปิดของข้อสันนิษฐานด้านชีววิทยาหลายร้อยรายการ คัดจากหลายหมื่นรายการที่เอเจนต์ Claude นับพันตัวสร้างขึ้นราว 2 เดือนจากการวิเคราะห์ข้อมูลจีโนมและโครงสร้างโปรตีนสาธารณะ ข้อสันนิษฐานแต่ละข้อมีหลักฐานสนับสนุนแต่ยังไม่ผ่านการทดลองยืนยัน เทคนิค genome gazing ป้อนลำดับดีเอ็นเอดิบสูงสุด 64,000 ตัวอักษรให้ Claude และมีเอเจนต์อื่นวิจารณ์ ทำซ้ำ และให้คะแนน ก่อนนักวิทยาศาสตร์ปรับปรุงต่อ ตัวอย่างเช่นยีนในสมองมนุษย์ที่ถูกมองข้าม และเอนไซม์ตัดดีเอ็นเอนำทางด้วย RNA ตระกูลใหม่ชื่อ FRIDGE ซึ่งห้องแล็บของ Anthropic พบหลักฐานเบื้องต้น 4 ข้อ ทุนรวมสูงสุด 100 ล้านดอลลาร์ โครงการละ 120,000 ดอลลาร์พร้อมเครดิต Claude 100,000 ดอลลาร์ สำหรับนักวิจัยสังกัดสถาบันวิชาการหรือไม่แสวงกำไร เริ่มพิจารณาต้นเดือนมกราคม พร้อมเปิดตัวเครื่องมือโอเพนซอร์ส VIA-align",
+      "source_url": "https://www.anthropic.com/conjectures",
+      "tech_impact": "AI สร้างสมมติฐานทางวิทยาศาสตร์ในระดับหลายหมื่นข้อและเปิดทุนให้ห้องแล็บทดสอบจริง ถือเป็นโมเดลใหม่ของการค้นพบที่ขับเคลื่อนด้วย AI",
+      "tags": [
+        "anthropic",
+        "claude",
+        "biology",
+        "genomics",
+        "research-grants"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": true,
+      "related_domains": [
+        "ai-for-science",
+        "biology",
+        "genomics",
+        "ai-agents"
+      ],
+      "actions_developer": [
+        "ศึกษาสถาปัตยกรรมเอเจนต์หลายตัววิจารณ์และให้คะแนนผลลัพธ์กันเอง",
+        "ลองใช้ VIA-align สำหรับเปรียบเทียบรูปทรงโปรตีน"
+      ],
+      "actions_business": [
+        "นักวิจัยที่สังกัดสถาบันวิชาการควรตรวจสอบเกณฑ์ทุนก่อนเริ่มพิจารณาต้นเดือนมกราคม",
+        "ประเมินความร่วมมือกับผู้ให้บริการ AI สำหรับงานวิจัยและพัฒนาในอุตสาหกรรมชีวภาพ"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "Stanford University",
+          "Johns Hopkins University",
+          "Institute of Evolutionary Biology",
+          "Indiana University Bloomington",
+          "University of Chicago",
+          "HHMI"
+        ],
+        "people": [
+          "Michael Fischbach",
+          "Stephen Fried",
+          "Rosa Fernández",
+          "Keerthi Gottipati",
+          "Amy Herbert"
+        ],
+        "products": [
+          "Claude Conjectures",
+          "Claude",
+          "mgdb",
+          "VIA-align",
+          "FRIDGE"
+        ],
+        "places": [
+          "Spain",
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b2-02",
+      "slug": "huggingface-smolswarm-self-distillation",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "title_th": "SmolSwarm: สอนเอเจนต์ให้ทำงานร่วมกันด้วย self-distillation",
+      "topic_group": "ai-trends",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Hugging Face เผยแพร่ SmolSwarm งานวิจัยที่ปรับจูน Qwen3.5-9B จากการทำงานร่วมกันที่สำเร็จของเอเจนต์หลายตัวบนกระดานข้อความร่วม เริ่มจากโจทย์คณิตศาสตร์ AoPS 4,703 ข้อ ทีมเอเจนต์ 4 ตัวสร้างวิถีการแก้ปัญหา 18,098 รายการ หลังกรองเหลือ 4,119 รายการ 102.4 ล้านโทเคน ใช้ full-parameter SFT บน NVIDIA B300 ราว 13 ชั่วโมง ผลคือ SmolSwarm-9B จำนวน 4 ตัวได้ 76.0% บน AoPS Bench ด้วยโทเคนเอาต์พุตราว 75,600 เทียบกับโมเดลฐาน 16 ตัวที่ได้ 74.6% ด้วยราว 360,000 โทเคน ลดลง 4.8 เท่า บน SmallMath เพิ่มจาก 80.5% เป็น 85.2% การฝึกด้วยคำตอบเดี่ยวทำให้ทีมแย่ลงจาก 69.8% เหลือ 60.6% เอเจนต์เงียบลดจาก 37.2% เหลือ 14.8% ปล่อยโมเดล ชุดข้อมูล โค้ด และเครื่องมือ Pi Swarm เป็นโอเพนซอร์ส",
+      "source_url": "https://huggingface.co/blog/smolswarm",
+      "tech_impact": "แสดงว่าโมเดลเล็กที่ฝึกให้ทำงานเป็นทีมได้ผลใกล้เคียงโมเดลฐานจำนวนมากกว่าด้วยโทเคนน้อยลงเกือบ 5 เท่า",
+      "tags": [
+        "hugging-face",
+        "smolswarm",
+        "multi-agent",
+        "self-distillation",
+        "qwen"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "multi-agent",
+        "llm-training",
+        "distillation"
+      ],
+      "actions_developer": [
+        "ทดลองรีเพลย์ pipeline self-distillation จากโค้ดและชุดข้อมูล FineSwarms-Math",
+        "วัดสัดส่วนเอเจนต์ที่เงียบเป็นตัวชี้วัดการทำงานร่วมกัน"
+      ],
+      "actions_business": [
+        "พิจารณาระบบหลายเอเจนต์ขนาดเล็กเพื่อลดต้นทุน inference",
+        "ติดตามเครื่องมือ Pi Swarm สำหรับงานคำนวณเชิงตรรกะ"
+      ],
+      "entities": {
+        "organizations": [
+          "Hugging Face",
+          "NVIDIA",
+          "Qwen"
+        ],
+        "people": [
+          "Loubna Ben Allal",
+          "Lewis Tunstall",
+          "Edward Beeching",
+          "Leandro von Werra"
+        ],
+        "products": [
+          "SmolSwarm-9B",
+          "Qwen3.5-9B",
+          "FineSwarms-Math",
+          "Pi Swarm",
+          "B300"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b2-03",
+      "slug": "huggingface-mapping-ai-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "title_th": "แผนที่ระบบนิเวศการประเมิน AI: ความเชี่ยวชาญ การเข้าถึง และความเปิดเผย",
+      "topic_group": "global",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Hugging Face โดยทีมนโยบายและ EvalEval Coalition เผยแพร่ Third-Party AI Evaluator Rolodex ไดเรกทอรีแบบโต้ตอบของ 72 องค์กรที่ประเมิน AI พบว่า 31 องค์กรมีสิทธิ์เข้าถึงก่อนเปิดตัวหรือแบบฝังตัว โดยทั้ง 6 องค์กรแบบฝังตัวทำงานกับ Anthropic หรือ OpenAI 25 จาก 31 อยู่ในสหรัฐฯ และสหราชอาณาจักร คิดเป็น 81% องค์กรด้าน red-teaming ได้สิทธิ์ 15 จาก 19 ขณะที่องค์กรด้านเด็ก ผู้บริโภค และความเป็นธรรมได้เพียง 1 จาก 16 ไม่มีกลุ่มวิชาการใดมีสิทธิ์เข้าถึง และไม่มีนักพัฒนาสหรัฐฯ ทั้ง 8 รายที่ระบุพันธมิตรประเมินในจีน ด้านความเปิดเผย 19 องค์กรหรือ 26% เผยแพร่ทั้งเกณฑ์วัดและเครื่องมือ ผู้เขียนเสนอให้เปิดเผยเงื่อนไขการประเมินคู่กับผลลัพธ์ พร้อม 13 เงื่อนไขความเป็นอิสระและ 8 ข้อมูลทางเทคนิคเพื่อการทำซ้ำ",
+      "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "tech_impact": "ช่องว่างด้านภูมิศาสตร์และประเภทความเสี่ยงของผู้ประเมินอิสระส่งผลต่อความน่าเชื่อถือของความปลอดภัย AI และนโยบายตรวจสอบ",
+      "tags": [
+        "ai-evaluation",
+        "hugging-face",
+        "ai-safety",
+        "policy",
+        "evalEval"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "ai-safety",
+        "evaluation",
+        "policy"
+      ],
+      "actions_developer": [
+        "ใช้ไดเรกทอรีหาผู้ประเมินภายนอกที่เหมาะกับบริบทการใช้งาน",
+        "เปิดเผยเงื่อนไขการเข้าถึงโมเดลและเครื่องมือประเมินเพื่อให้ทำซ้ำได้"
+      ],
+      "actions_business": [
+        "กำหนดให้ผู้ขาย AI เปิดเผยเงื่อนไขการประเมินโดยบุคคลที่สาม",
+        "คำนึงถึงผู้ประเมินที่เข้าใจภาษาและภูมิภาคของผู้ใช้จริง"
+      ],
+      "entities": {
+        "organizations": [
+          "Hugging Face",
+          "EvalEval Coalition",
+          "METR",
+          "Apollo Research",
+          "Faculty",
+          "Anthropic",
+          "OpenAI",
+          "AI4Bharat",
+          "Karya",
+          "CENIA",
+          "Masakhane"
+        ],
+        "people": [
+          "Avijit Ghosh",
+          "Irene Solaiman"
+        ],
+        "products": [
+          "Third-Party AI Evaluator Rolodex"
+        ],
+        "places": [
+          "United States",
+          "United Kingdom",
+          "China",
+          "India"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b2-04",
+      "slug": "huggingface-ibm-granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: augmenting frontier models with Granite Switch",
+      "title_th": "IBM Granite Switch 4.1.2 เสริมโมเดลชั้นนำด้วยอแดปเตอร์เฉพาะทาง",
+      "topic_group": "tech-trends",
+      "source_name": "HuggingFace Blog",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "IBM Granite เปิดตัว Granite Switch 4.1.2 บน Hugging Face ที่ฝึกอแดปเตอร์ Decision ใหม่สำหรับ Granite 4.1 ขนาด 8B และ 30B คะแนน Jev Decision Index ของ LoRA 30B เพิ่มจาก 53.8 เป็น 67.6 และ 8B จาก 48.2 เป็น 64.4 กรณีศึกษา AskIBM ที่มีแชตราว 20,000 ครั้งต่อวัน ใช้ Granite Switch 4.1 8B พร้อม 3 อแดปเตอร์ รันบน GPU เดียว ลด median latency จาก 8.5 วินาทีที่ใช้ Claude Sonnet 5 เหลือ 3.65 วินาที และตัดสินใจ route ตรงกับ Claude 85% จาก 1,000 เทิร์นจริง นอกจากนี้มีอแดปเตอร์ถามชี้แจง ตรวจ hallucination และสร้างการอ้างอิงที่เรียกผ่าน MCP server ได้ โดยบน MT-RAG-UN โมเดลถามชี้แจงถูกต้อง 67 จาก 78 บทสนทนาที่กำกวม เทียบ 31 เมื่อไม่ใช้",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "tech_impact": "โมเดลเล็กพร้อมอแดปเตอร์ช่วยแทนโมเดลใหญ่ในงาน routing และ guardrail ลดหน่วงเวลาและต้นทุนในระบบองค์กร",
+      "tags": [
+        "ibm",
+        "granite",
+        "hugging-face",
+        "mcp",
+        "routing"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "enterprise-ai",
+        "llm-routing",
+        "mcp"
+      ],
+      "actions_developer": [
+        "ทดสอบอแดปเตอร์ Decision ผ่าน endpoint /v1/systemone ใน vLLM",
+        "เชื่อมอแดปเตอร์ตรวจ hallucination ผ่าน MCP server กับโมเดลที่ใช้อยู่"
+      ],
+      "actions_business": [
+        "ประเมินการย้าย router ของเอเจนต์องค์กรไปโมเดลเล็กบน GPU เดียว",
+        "ตั้งเกณฑ์วัดความตรงกับโมเดลใหญ่ก่อนนำไปใช้จริง"
+      ],
+      "entities": {
+        "organizations": [
+          "IBM",
+          "Hugging Face",
+          "Anthropic"
+        ],
+        "people": [
+          "Abraham Daniels",
+          "Kate Soule",
+          "Luis A. Lastras"
+        ],
+        "products": [
+          "Granite Switch 4.1.2",
+          "Granite 4.1 8B",
+          "Granite 4.1 30B",
+          "AskIBM",
+          "Claude Sonnet 5",
+          "vLLM"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b3-01",
+      "slug": "arxiv-molmoweb2-open-visual-web-agents",
+      "title": "MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning",
+      "title_th": "MolmoWeb2: เอเจนต์เว็บเชิงภาพแบบเปิดที่พัฒนาด้วยการเรียนรู้แบบเสริมกำลัง",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "งานวิจัย MolmoWeb2 ที่ส่งเมื่อ 16 ธันวาคม 2026 เสนอตระกูลเอเจนต์เว็บเชิงภาพแบบเปิดเต็มรูปแบบขนาด 2B, 4B, 9B และ 27B วิเคราะห์สูตรการฝึกทั้งหมด ตั้งแต่ข้อมูล harness SFT RL จนถึงความปลอดภัย และพบว่า RL บนเว็บไซต์จริงให้ผลดีที่สุด รุ่น 27B ได้ 75.3% บน Online-Mind2Web และแก้โจทย์ครบ 46.0% บนเกณฑ์ Odysseys ซึ่งผู้เขียนระบุว่าแข่งขันได้กับ GPT-6.2 Astra และ Fable 5.2 รุ่น 2B ใช้หน่วยความจำ GPU 8GB ลูป RL แบบอะซิงโครนัสเร็วขึ้นราว 3 เท่า ลูปทำซ้ำลดสูงสุด 3.7 เท่า DeepShop เพิ่มจาก 64.7% เป็น 84.2% และรุ่น 2B ปฏิเสธงานอันตราย 96.7% ปล่อยโมเดล เช็กพอยต์ ข้อมูล โค้ด และส่วนขยาย Chrome",
+      "source_url": "https://arxiv.org/abs/2612.27067",
+      "tech_impact": "เอเจนต์เว็บโอเพนซอร์สที่รันบน GPU 8GB ได้ผลใกล้โมเดลปิดชั้นนำ ลดอุปสรรคการพัฒนาเอเจนต์ท่องเว็บ",
+      "tags": [
+        "molmoweb2",
+        "web-agents",
+        "reinforcement-learning",
+        "open-source",
+        "arxiv"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "web-agents",
+        "reinforcement-learning",
+        "open-source"
+      ],
+      "actions_developer": [
+        "ทดลองรุ่น 2B บน GPU 8GB สำหรับงานอัตโนมัติบนเว็บ",
+        "ศึกษา RL แบบอะซิงโครนัสที่ใช้ LLM judge เป็นรางวัล"
+      ],
+      "actions_business": [
+        "ประเมินเอเจนต์เว็บโอเพนซอร์สเป็นทางเลือกแทนบริการปิด",
+        "กำหนดมาตรการความปลอดภัยก่อนให้เอเจนต์ทำงานบนเว็บจริง"
+      ],
+      "entities": {
+        "organizations": [
+          "Allen Institute for AI"
+        ],
+        "people": [
+          "Peter Sushko",
+          "Ranjay Krishna",
+          "Noah A. Smith",
+          "Ashish Sabharwal",
+          "Pradeep Dasigi"
+        ],
+        "products": [
+          "MolmoWeb2-27B",
+          "MolmoWeb2-2B",
+          "Online-Mind2Web",
+          "Odysseys",
+          "GPT-6.2 Astra",
+          "Fable 5.2"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261218-b3-02",
+      "slug": "arxiv-sampling-lm-by-perturbing-weights",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "title_th": "การสุ่มตัวอย่างจากโมเดลภาษาด้วยการรบกวนน้ำหนัก",
+      "topic_group": "ai-trends",
+      "source_name": "ArXiv AI (cs.AI)",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "low",
+      "content": "งานวิจัยที่ส่งเมื่อ 16 ธันวาคม 2026 เสนอ weight-space sampling คือแทนการสุ่มโทเคนจากโมเดลคงที่ ให้เพิ่มสัญญาณรบกวนแบบเกาส์เซียนลงในน้ำหนักของโมเดล แล้วนำคำทำนายอันดับหนึ่งของแต่ละโมเดลที่ถูกรบกวนมานับความถี่เป็นการแจกแจง ผลพบว่าการแจกแจง top-1 นี้ใกล้เคียงการแจกแจงโทเคนของโมเดลเดิมที่อุณหภูมิค่าหนึ่ง และขนาดการรบกวนที่มากขึ้นสอดคล้องกับอุณหภูมิที่สูงขึ้น บนเกณฑ์ test-time scaling ด้านโค้ดและคณิตศาสตร์ ให้ความแม่นยำใกล้เคียงการสุ่มระดับโทเคนและแก้โจทย์ชุดเดียวกันเป็นส่วนใหญ่ การรบกวนเฉพาะชั้น normalization ซึ่งมีพารามิเตอร์ไม่ถึง 0.01% ก็คืนความหลากหลายส่วนใหญ่ได้ แนวทางนี้เปิดทางสร้างความหลากหลายของคำตอบด้วยต้นทุนต่ำ",
+      "source_url": "https://arxiv.org/abs/2612.27227",
+      "tech_impact": "วิธีสร้างความหลากหลายของคำตอบผ่านน้ำหนักแทนโทเคนอาจเป็นทางเลือกใหม่ของ test-time scaling ที่ต้นทุนต่ำ",
+      "tags": [
+        "sampling",
+        "weight-perturbation",
+        "test-time-scaling",
+        "arxiv",
+        "llm"
+      ],
+      "published_at": "2026-12-17",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "llm-inference",
+        "test-time-scaling",
+        "research"
+      ],
+      "actions_developer": [
+        "ทดลองรบกวนเฉพาะชั้น normalization เพื่อสร้างตัวอย่างหลากหลาย",
+        "เทียบกับ temperature sampling บนเกณฑ์โค้ดและคณิตศาสตร์"
+      ],
+      "actions_business": [
+        "ติดตามเทคนิค test-time scaling ที่ลดต้นทุนการอนุมาน",
+        "ประเมินผลกระทบต่อการออกแบบระบบที่ต้องการคำตอบหลายแบบ"
+      ],
+      "entities": {
+        "organizations": [],
+        "people": [
+          "Akshat Gupta",
+          "Leshem Choshen",
+          "Gopala Anumanchipalli",
+          "Chun-Liang Li"
+        ],
+        "products": [],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
