@@ -1,0 +1,22 @@
+{
+ "case_id": "20261218-cyber-12",
+ "title": "Barracuda เตือนช่องโหว่ Email Security Gateway CVE-2026-151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Barracuda",
+   "target_title": "Barracuda",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-12.svg"
+}

@@ -1,0 +1,22 @@
+{
+ "case_id": "20261218-cyber-09",
+ "title": "ServiceNow แก้ช่องโหว่ Critical CVE-2026-138442 (CVSS 9.3) หลุด sandbox รันโค้ดได้โดยไม่ต้องล็อกอิน ตรวจพบการโจมตีจำกัดก่อนแก้ไข",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ServiceNow",
+   "target_title": "ServiceNow",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-09.svg"
+}

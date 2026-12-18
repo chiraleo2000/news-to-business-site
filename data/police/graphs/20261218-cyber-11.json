@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-11",
+ "title": "Broadcom แก้ช่องโหว่ VMware 13 รายการ รวม 4 รายการระดับ Critical ที่เสี่ยงรันโค้ดและหลุดออกจาก VM (VM escape) บน ESX, vCenter, Workstation และ Fusion",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Broadcom",
+   "target_title": "Broadcom",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261217-cyber-06",
+   "target_title": "CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-11.svg"
+}

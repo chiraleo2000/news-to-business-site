@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-13",
+ "title": "Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Reflectiz",
+   "target_title": "Reflectiz",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Guardio",
+   "target_title": "Guardio",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-13.svg"
+}

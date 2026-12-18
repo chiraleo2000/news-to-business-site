@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-06",
+ "title": "ThaiCERT แจ้งเตือนช่องโหว่ Apple เสี่ยงดักจับรหัสผ่านขณะพิมพ์ (CVE-2026-145401) และยกระดับสิทธิ์เป็น Root ให้อัปเดต iOS 27.3 / macOS 27.3 หรือรุ่น 26.7.4",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-06.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-04",
+ "title": "ThaiCERT แจ้งเตือน Google Chrome อัปเดตแก้ 236 ช่องโหว่ ระดับ Critical 22 รายการ เสี่ยงถูกสั่งรันคำสั่งเพียงเปิดเว็บอันตราย ให้อัปเดตเป็นรุ่น 159.0.8154.107/108 แล้วเปิดเบราว์เซอร์ใหม่",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-04.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-07",
+ "title": "Booking.com แจ้งข้อมูลยืนยันตัวตนอาจรั่วจากผู้ให้บริการภายนอก ทั้งข้อมูลบัตรประจำตัว รูปถ่าย และผลการยืนยัน เตือนระวังฟิชชิงและการโอนเงิน",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 3,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Booking.com",
+   "target_title": "Booking.com",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/Units/Booking.com",
+   "target_title": "Booking.com",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-07.svg"
+}

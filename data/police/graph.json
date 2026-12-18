@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T02:30:06.946Z",
+ "generated_at": "2026-12-18T07:00:09.263Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 5318,
-  "edges": 9055,
+  "nodes": 5333,
+  "edges": 9084,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1653,
-   "entity": 3530,
+   "case": 1664,
+   "entity": 3534,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 1892,
+   "หน่วย": 1896,
    "บุคคล": 491,
    "สถานที่": 1045,
    "ข่ายเครือข่าย": 56,
@@ -27,17 +27,17 @@
    "สืบสวนโดย": 834,
    "จับโดย": 989,
    "สั่งการโดย": 755,
-   "แจ้งโดย": 1106,
-   "บัญชี": 39,
+   "แจ้งโดย": 1122,
+   "บัญชี": 40,
    "เกิดที่": 1812,
    "เป้าหมายเครือข่าย": 55,
    "เกี่ยวข้องกับบุคคล": 1211,
    "ผู้ต้องหา": 97,
    "หมายจากศาล": 294,
    "ภายใต้โครงการ": 1,
-   "เกี่ยวข้องกับ": 38,
+   "เกี่ยวข้องกับ": 39,
    "ติดตามจาก": 174,
-   "ประเภท": 1650
+   "ประเภท": 1661
   }
  },
  "unresolved_samples": [
@@ -28384,7 +28384,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CISA (ผู้เตือน) · Hive Pro · Barricade Cyber Solutions (ผู้รายงาน) The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 ว่า CISA เพิ่มช่องโหว่ร้ายแรง 2 รายการใน Known Exploited Vulnerabilities (KEV) คือช่องโหว่ใน VMware vCenter (CVE 2026 123903) และ ONLYOFFICE Workspace (CVE 2026 142119) เนื่องจากมีหลักฐานการโจมตีจริง…",
    "path": "20_Cases/20261217-cyber-06.md",
-   "degree": 4
+   "degree": 5
   },
   {
    "id": "20_Cases/20261217-cyber-07",
@@ -28674,6 +28674,193 @@
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ แท็ก: ปฏิบัติการรุ่งอรุณ เดลินิวส์และอมรินทร์ทีวีรายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า ผบช.ก. ผบก.ปพ. และ ผกก.4 บก.ปพ. สั่งการให้ พ.ต.ท.ไพบูลย์ พิมพ์กำเนิด สว.กก.4 บก.ปพ. นำกำลังเปิดปฏิบัติการชื่อ รุ่งอรุณ ระหว่างเวลา 05.00–07.00 น. จับผู้ต้องหาตามหมายจับคดีบัญชีม้ารวม 4 ราย อายุ 39–45 ปี ตามหมายจับศาลจังหวัดนครราชสีมา ศาล…",
    "path": "20_Cases/20261218-cyber-02.md",
    "degree": 7
+  },
+  {
+   "id": "20_Cases/20261218-cyber-03",
+   "title": "ThaiCERT แจ้งเตือน PHP ออกอัปเดตแก้ 15 ช่องโหว่ เป็นระดับ Critical 5 รายการ รวมบั๊กใน Apache module ที่ซ่อนมาตั้งแต่ปี 2546–2548 ให้อัปเดตเป็น 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-18",
+   "case_id": "20261218-cyber-03",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status": "PHP แก้ไขแล้วใน 8.2.37–8.6.1 · ThaiCERT ประกาศเตือน 18 ธ.ค. 2569 · ยังไม่มีรายงานการโจมตีจริง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT (สกมช.) ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ประกาศเมื่อวันที่ 18 ธันวาคม 2569 ว่า PHP เผยแพร่อัปเดตความปลอดภัยเพื่อแก้ไขช่องโหว่ 15 รายการ แบ่งเป็นระดับ Critical 5 รายการ ระดับ High 3 รายการ และระดับ Medium 7 รายการ ช่องโหว่สำคัญอาจเปิดให้ผู้โจมตีสั่งให้ระบบประมวลผลคำสั่งอ…",
+   "path": "20_Cases/20261218-cyber-03.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-04",
+   "title": "ThaiCERT แจ้งเตือน Google Chrome อัปเดตแก้ 236 ช่องโหว่ ระดับ Critical 22 รายการ เสี่ยงถูกสั่งรันคำสั่งเพียงเปิดเว็บอันตราย ให้อัปเดตเป็นรุ่น 159.0.8154.107/108 แล้วเปิดเบราว์เซอร์ใหม่",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status": "Google ทยอยเผยแพร่อัปเดต · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT (สกมช.) ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า Google เผยแพร่การอัปเดตความปลอดภัยของ Google Chrome เพื่อแก้ไขช่องโหว่ 236 รายการ เป็นระดับ Critical 22 รายการ บางรายการอาจเปิดให้ผู้โจมตีสั่งรันคำสั่งอันตรายบนอุปกรณ์ได้เพียงหลอกให้ผู้ใช้เข้าชมเว็บไซต์ที่จัดทำขึ้นเพื่อโจมตี การอัปเดตครอบคลุม Windows, m…",
+   "path": "20_Cases/20261218-cyber-04.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-05",
+   "title": "ThaiCERT แจ้งเตือน GitLab แก้ช่องโหว่ Critical CVE-2026-151084 ใน ExifTool (CVSS 9.8) ไฟล์ภาพอันตรายอาจสั่งรันคำสั่งบนเซิร์ฟเวอร์ ให้อัปเดตเป็น 19.4.13 / 19.5.11 / 19.6.4",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status": "GitLab ออกแพตช์แล้ว · GitLab.com และ Dedicated แก้ไขแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT (สกมช.) ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า GitLab ออกแพตช์แก้ช่องโหว่ระดับ Critical หมายเลข CVE 2026 151084 (CVSS v3.1: 9.8) ใน ExifTool ซึ่งเป็นเครื่องมืออ่านและจัดการ metadata ของไฟล์ภาพที่ใช้ร่วมกับ GitLab ช่องโหว่เป็นแบบ Eval Injection (CWE 95) เกิดจากการประมวลผลข้อมูลที่แฝงในไฟล์ภาพเป็นโค้ด…",
+   "path": "20_Cases/20261218-cyber-05.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-06",
+   "title": "ThaiCERT แจ้งเตือนช่องโหว่ Apple เสี่ยงดักจับรหัสผ่านขณะพิมพ์ (CVE-2026-145401) และยกระดับสิทธิ์เป็น Root ให้อัปเดต iOS 27.3 / macOS 27.3 หรือรุ่น 26.7.4",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status": "Apple ออกอัปเดตแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT (สกมช.) ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า Apple เผยแพร่อัปเดตความปลอดภัยสำหรับ iPhone, iPad, Mac และอุปกรณ์อื่น โดย iOS 27.3 แก้ไขช่องโหว่มากกว่า 100 รายการ ที่สำคัญคือ CVE 2026 145401 (CVSS v3.1: 9.8) ข้อผิดพลาดทางตรรกะในองค์ประกอบ BackBoardServices ที่อาจให้แอปไม่มีสิทธิ์พิเศษบันทึกการกดแป้นพ…",
+   "path": "20_Cases/20261218-cyber-06.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-07",
+   "title": "Booking.com แจ้งข้อมูลยืนยันตัวตนอาจรั่วจากผู้ให้บริการภายนอก ทั้งข้อมูลบัตรประจำตัว รูปถ่าย และผลการยืนยัน เตือนระวังฟิชชิงและการโอนเงิน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-18",
+   "case_id": "20261218-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Booking.com (ผู้แจ้ง) · ผู้ให้บริการยืนยันตัวตนภายนอก (ไม่เปิดเผยชื่อ)",
+   "area": "ทั่วโลก",
+   "status": "Booking.com แจ้งผู้ได้รับผลกระทบ 18 ธ.ค. 2569 · ผู้ให้บริการระบุควบคุมเหตุแล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Booking.com (ผู้แจ้ง) · ผู้ให้บริการยืนยันตัวตนภายนอก (ไม่เปิดเผยชื่อ) BleepingComputer รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า Booking.com ส่งหนังสือแจ้งเหตุข้อมูลรั่วที่เกิดขึ้นกับผู้ให้บริการยืนยันตัวตนภายนอก ซึ่งอาจทำให้บุคคลที่ไม่ได้รับอนุญาตเข้าถึงข้อมูลส่วนบุคคลที่เคยส่งในกระบวนการยืนยันตัวตน ข้อมูลที่อาจได้รับ…",
+   "path": "20_Cases/20261218-cyber-07.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-08",
+   "title": "ESET พบมัลแวร์ GhostBroker บน Android แพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx ในแนวโรแมนซ์สแกม ใช้ช่องโหว่ 133 โปรไฟล์ยึดสิทธิ์ root และมีมัลแวร์ iOS คู่กันขโมยกระเป๋าคริปโต",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ESET (ผู้ค้นพบ)",
+   "area": "ทั่วโลก",
+   "status": "ESET เปิดเผย 17 ธ.ค. 2569 · แพร่ตั้งแต่ปลายเดือน ต.ค. · ไม่ผ่านร้านแอปทางการ",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ESET (ผู้ค้นพบ) BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ ESET พบมัลแวร์ Android ชื่อ GhostBroker ที่แพร่ผ่านแพลตฟอร์มลงทุนปลอมชื่อ AuroraEx ซึ่งยังเผยแพร่มัลแวร์ iOS ชื่อ DarkSwordBroker ที่ขโมยข้อมูล Keychain และกระเป๋าคริปโตด้วย ปฏิบัติการนี้เชื่อว่าเป็นส่วนหนึ่งของโรแมนซ์สแกม (romance bai…",
+   "path": "20_Cases/20261218-cyber-08.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261218-cyber-09",
+   "title": "ServiceNow แก้ช่องโหว่ Critical CVE-2026-138442 (CVSS 9.3) หลุด sandbox รันโค้ดได้โดยไม่ต้องล็อกอิน ตรวจพบการโจมตีจำกัดก่อนแก้ไข",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-18",
+   "case_id": "20261218-cyber-09",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ServiceNow (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status": "ServiceNow แก้ไขบนระบบโฮสต์แล้ว · แจ้งลูกค้าที่ได้รับผลกระทบโดยตรง · self-hosted ต้องอัปเดตเอง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ServiceNow (ผู้ประกาศ) The Hacker News รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า ServiceNow ออกอัปเดตแก้ช่องโหว่ 3 รายการใน ServiceNow AI Platform หนึ่งในนั้นเป็นระดับ Critical คือ CVE 2026 138442 (CVSS 9.3) เป็นช่องโหว่หลุดจาก script sandbox ที่อาจให้ผู้ใช้ที่ไม่ได้ยืนยันตัวตนข้ามข้อจำกัดของ sandbox และรันโค้ดตามอำเภอใ…",
+   "path": "20_Cases/20261218-cyber-09.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261218-cyber-10",
+   "title": "SonicWall เตือนช่องโหว่ Critical CVE-2026-152654 (CVSS 9.8) ใน SMA 1000 ข้ามการยืนยันตัวตนผ่าน management API สงสัยมีความพยายามโจมตีแล้ว แต่ยังไม่ยืนยัน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-18",
+   "case_id": "20261218-cyber-10",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "SonicWall (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status": "SonicWall ออกแพตช์ 12.4.3-04052 · สงสัยมีความพยายามโจมตี ยังไม่ยืนยันผลกับลูกค้า",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: SonicWall (ผู้ประกาศ) The Hacker News รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า SonicWall ออกการแก้ไขสำหรับช่องโหว่ระดับ Critical ในอุปกรณ์ SMA 1000 Series ซึ่งเชื่อว่าเคยมีความพยายามโจมตีในสภาพแวดล้อมจริง ช่องโหว่หมายเลข CVE 2026 152654 (CVSS 9.8) เป็นการข้ามการยืนยันตัวตนใน management console REST API ของ SMA 1000 เฟิ…",
+   "path": "20_Cases/20261218-cyber-10.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261218-cyber-11",
+   "title": "Broadcom แก้ช่องโหว่ VMware 13 รายการ รวม 4 รายการระดับ Critical ที่เสี่ยงรันโค้ดและหลุดออกจาก VM (VM escape) บน ESX, vCenter, Workstation และ Fusion",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-18",
+   "case_id": "20261218-cyber-11",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Broadcom/VMware (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status": "Broadcom ออกอัปเดตแล้ว 17 ธ.ค. 2569 · ยังไม่มีรายงานโจมตีจริงในข่าว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Broadcom/VMware (ผู้ประกาศ) The Hacker News รายงานว่า Broadcom ออกอัปเดตเมื่อวันพฤหัสบดีที่ 17 ธันวาคม 2569 เพื่อแก้ช่องโหว่ 13 รายการใน VMware ESX, vCenter, Workstation, Fusion และ Remote Console ในจำนวนนี้ 4 รายการเป็นระดับ Critical ที่อาจถูกใช้เพื่อรันโค้ดบนระบบ Broadcom ในเอกสารถามตอบเสริมระบุว่า CVE 2026 149556…",
+   "path": "20_Cases/20261218-cyber-11.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261218-cyber-12",
+   "title": "Barracuda เตือนช่องโหว่ Email Security Gateway CVE-2026-151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-12",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Barracuda (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status": "Barracuda ประกาศ 16 ธ.ค. 2569 · push แพตช์อัตโนมัติ · ติดต่อลูกค้าที่พบร่องรอยการบุกรุก",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Barracuda (ผู้ประกาศ) The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า Barracuda แจ้งเมื่อวันก่อนว่ามีผู้โจมตีใช้ช่องโหว่ระดับวิกฤตในอุปกรณ์ Email Security Gateway (ESG) เพื่อได้สิทธิ์ root ติดตั้งไฟล์อันตรายแบบถาวร และลบรายการใน log ช่องโหว่หมายเลข CVE 2026 151754 (CVSS 4.0: 9.2) เป็นการฉีดคำสั่ง (command inje…",
+   "path": "20_Cases/20261218-cyber-12.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261218-cyber-13",
+   "title": "Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-17",
+   "case_id": "20261218-cyber-13",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Reflectiz (ผู้ค้นพบ) · Guardio (ยืนยันผู้ดำเนินการเดียวกัน)",
+   "area": "ทั่วโลก",
+   "status": "Reflectiz เปิดเผย 17 ธ.ค. 2569 · บัญชี GitHub ที่ใช้ถูกลบแล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Reflectiz (ผู้ค้นพบ) · Guardio (ยืนยันผู้ดำเนินการเดียวกัน) The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ Reflectiz เปิดเผยมัลแวร์สกิมเมอร์ที่ใช้ WebRTC บนเว็บไซต์ 8 แห่งผ่านการใช้เครือข่ายส่งเนื้อหา (CDN) jsDelivr โดยให้บริการ JavaScript อันตรายจากโดเมน jsDelivr จริง แต่ปลอมชื่อเป็น Vue, jQuery แ…",
+   "path": "20_Cases/20261218-cyber-13.md",
+   "degree": 3
   },
   {
    "id": "20_Cases/20261218-drug-01",
@@ -58749,6 +58936,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Barracuda",
+   "title": "Barracuda",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261218 cyber 12 — Barracuda เตือนช่องโหว่ Email Security Gateway CVE 2026 151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
+   "path": "30_Entities/Units/Barracuda.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Barricade Cyber Solutions",
    "title": "Barricade Cyber Solutions",
    "kind": "entity",
@@ -58868,6 +59072,23 @@
    "degree": 4
   },
   {
+   "id": "30_Entities/Units/Booking.com",
+   "title": "Booking.com",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261218 cyber 07 — Booking.com แจ้งข้อมูลยืนยันตัวตนอาจรั่วจากผู้ให้บริการภายนอก ทั้งข้อมูลบัตรประจำตัว รูปถ่าย และผลการยืนยัน เตือนระวังฟิชชิงและการโอนเงิน",
+   "path": "30_Entities/Units/Booking.com.md",
+   "degree": 2
+  },
+  {
    "id": "30_Entities/Units/Broadcom (VMware)",
    "title": "Broadcom (VMware)",
    "kind": "entity",
@@ -58897,9 +59118,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261120 cyber 10 — Broadcom แก้ช่องโหว่ VMware vCenter ข้ามการยืนยันตัวตน (CVE 2026 123890) Google ระบุกลุ่มจารกรรมที่สงสัยเชื่อมโยงจีนใช้โจมตีก่อนมีแพตช์กว่า 2 เดือน",
+   "excerpt": "20261120 cyber 10 — Broadcom แก้ช่องโหว่ VMware vCenter ข้ามการยืนยันตัวตน (CVE 2026 123890) Google ระบุกลุ่มจารกรรมที่สงสัยเชื่อมโยงจีนใช้โจมตีก่อนมีแพตช์กว่า 2 เดือน 20261218 cyber 11 — Broadcom แก้ช่องโหว่ VMware 13 รายการ รวม 4 รายการระดับ Critical ที่เสี่ยงรันโค้ดและหลุดออกจาก VM (VM escape) บน ESX, vCenter, Workstation และ Fusion",
    "path": "30_Entities/Units/Broadcom.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/BSI เยอรมนี",
@@ -59611,9 +59832,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261203 cyber 02 — ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี 20261216 cyber 03 — ESET พบเวิร์ม NemesIIS Autohunt สแกนและเจาะเซิร์ฟเวอร์ IIS ที่ยังไม่แพตช์ช่องโหว่ CVE 2026 142748 อัตโนมัติ ครอบคลุมเป้าหมาย 74 ประเทศรวมไทย",
+   "excerpt": "20261203 cyber 02 — ESET พบมัลแวร์แอนดรอยด์ TZRat แอบถ่ายทอดหน้าจอเหยื่อโดยไม่มีสัญญาณเตือน ปลอมเป็น Chrome พบการติดเชื้อในโรมาเนียและยูเออี 20261216 cyber 03 — ESET พบเวิร์ม NemesIIS Autohunt สแกนและเจาะเซิร์ฟเวอร์ IIS ที่ยังไม่แพตช์ช่องโหว่ CVE 2026 142748 อัตโนมัติ ครอบคลุมเป้าหมาย 74 ประเทศรวมไทย 20261218 cyber 08 — ESET พบมัลแวร์ GhostBroker บน Android…",
    "path": "30_Entities/Units/ESET.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Units/Eurojust",
@@ -60036,9 +60257,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261215 cyber 08 — Guardio เผยช่องโหว่ SoftSeal ใน Microsoft 365 ทำให้ผู้โจมตีปลอมอีเมลแอบอ้างกว่า 100 แบรนด์ผ่านการตรวจ SPF และ DMARC ได้ Microsoft แก้ไขแล้ว 6 ธ.ค.",
+   "excerpt": "20261215 cyber 08 — Guardio เผยช่องโหว่ SoftSeal ใน Microsoft 365 ทำให้ผู้โจมตีปลอมอีเมลแอบอ้างกว่า 100 แบรนด์ผ่านการตรวจ SPF และ DMARC ได้ Microsoft แก้ไขแล้ว 6 ธ.ค. 20261218 cyber 13 — Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
    "path": "30_Entities/Units/Guardio.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/HashiCorp",
@@ -61520,6 +61741,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Reflectiz",
+   "title": "Reflectiz",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261218 cyber 13 — Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
+   "path": "30_Entities/Units/Reflectiz.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Report URI",
    "title": "Report URI",
    "kind": "entity",
@@ -61656,6 +61894,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/ServiceNow",
+   "title": "ServiceNow",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261218 cyber 09 — ServiceNow แก้ช่องโหว่ Critical CVE 2026 138442 (CVSS 9.3) หลุด sandbox รันโค้ดได้โดยไม่ต้องล็อกอิน ตรวจพบการโจมตีจำกัดก่อนแก้ไข",
+   "path": "30_Entities/Units/ServiceNow.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Socket",
    "title": "Socket",
    "kind": "entity",
@@ -61719,9 +61974,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261121 cyber 16 — SonicWall เตือนลูกค้าเลิกใช้ไฟร์วอลล์ Gen 6 ทันที จะไม่มีแพตช์แม้ช่องโหว่ร้ายแรง คาดถูกโจมตีด้วยเครื่องมืออัตโนมัติและ AI ให้ย้ายไป Gen 8",
+   "excerpt": "20261121 cyber 16 — SonicWall เตือนลูกค้าเลิกใช้ไฟร์วอลล์ Gen 6 ทันที จะไม่มีแพตช์แม้ช่องโหว่ร้ายแรง คาดถูกโจมตีด้วยเครื่องมืออัตโนมัติและ AI ให้ย้ายไป Gen 8 20261218 cyber 10 — SonicWall เตือนช่องโหว่ Critical CVE 2026 152654 (CVSS 9.8) ใน SMA 1000 ข้ามการยืนยันตัวตนผ่าน management API สงสัยมีความพยายามโจมตีแล้ว แต่ยังไม่ยืนยัน",
    "path": "30_Entities/Units/SonicWall.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/Splunk",
@@ -61908,7 +62163,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 84
+   "degree": 88
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -74964,7 +75219,7 @@
    "tags": [],
    "excerpt": "20261111 cyber 04 — รัฐบาลยกระดับมาตรการป้องกันภัยไซเบอร์หลังเหตุโจมตีหลายประเทศ คมนาคมสั่งหน่วยการบินเข้มงวดหลังการบินไทยแจ้งข้อมูลสำรองที่นั่งราว 60,529 รายการถูกเข้าถึงผ่านระบบผู้ให้บริการ ธปท. เรียกประชุม CIO สถาบันการเงิน 20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข…",
    "path": "30_Entities/Units/สกมช..md",
-   "degree": 19
+   "degree": 23
   },
   {
    "id": "30_Entities/Units/สคส.",
@@ -83260,7 +83515,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 464
+   "degree": 475
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -122023,6 +122278,86 @@
    "label": "เกี่ยวข้องกับบุคคล"
   },
   {
+   "source": "20_Cases/20261218-cyber-03",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-03",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-04",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-04",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-05",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-05",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-06",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-06",
+   "target": "30_Entities/Units/สกมช.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-07",
+   "target": "30_Entities/Units/Booking.com",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-08",
+   "target": "30_Entities/Units/ESET",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-09",
+   "target": "30_Entities/Units/ServiceNow",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-10",
+   "target": "30_Entities/Units/SonicWall",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-11",
+   "target": "30_Entities/Units/Broadcom",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-12",
+   "target": "30_Entities/Units/Barracuda",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-13",
+   "target": "30_Entities/Units/Reflectiz",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-13",
+   "target": "30_Entities/Units/Guardio",
+   "label": "แจ้งโดย"
+  },
+  {
    "source": "20_Cases/20261218-drug-01",
    "target": "30_Entities/Units/กก.3 บก.สกส. บช.ปส.",
    "label": "จับโดย"
@@ -126758,6 +127093,11 @@
    "label": "เกี่ยวข้องกับบุคคล"
   },
   {
+   "source": "20_Cases/20261218-cyber-07",
+   "target": "30_Entities/Units/Booking.com",
+   "label": "บัญชี"
+  },
+  {
    "source": "20_Cases/20261022-drug-hatyai-etomidate",
    "target": "20_Cases/20261023-drug-03",
    "label": "เกี่ยวข้องกับ"
@@ -127751,6 +128091,11 @@
    "source": "20_Cases/20261218-police-02",
    "target": "20_Cases/20261216-road-01",
    "label": "ติดตามจาก"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-11",
+   "target": "20_Cases/20261217-cyber-06",
+   "label": "เกี่ยวข้องกับ"
   },
   {
    "source": "20_Cases/20261022-consumer-chiangmai-matcha-customs",
@@ -135889,6 +136234,61 @@
   },
   {
    "source": "20_Cases/20261218-cyber-02",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-09",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-10",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-11",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-12",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261218-cyber-13",
    "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },

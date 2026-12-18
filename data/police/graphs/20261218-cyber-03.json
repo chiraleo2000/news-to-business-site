@@ -1,0 +1,28 @@
+{
+ "case_id": "20261218-cyber-03",
+ "title": "ThaiCERT แจ้งเตือน PHP ออกอัปเดตแก้ 15 ช่องโหว่ เป็นระดับ Critical 5 รายการ รวมบั๊กใน Apache module ที่ซ่อนมาตั้งแต่ปี 2546–2548 ให้อัปเดตเป็น 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-03.svg"
+}

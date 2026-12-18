@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-18T01:24:47.568Z",
+ "generated_at": "2026-12-18T06:09:20.117Z",
  "schema_version": 1,
  "days": [
   {
    "date": "2026-12-18",
-   "total": 24,
+   "total": 35,
    "crime_file": "2026-12-18_crime.json"
   },
   {
@@ -295,6 +295,371 @@
  ],
  "posts": [
   {
+   "id": "20261218-cyber-09",
+   "slug": "20261218-cyber-09",
+   "title": "ServiceNow แก้ช่องโหว่ Critical CVE-2026-138442 (CVSS 9.3) หลุด sandbox รันโค้ดได้โดยไม่ต้องล็อกอิน ตรวจพบการโจมตีจำกัดก่อนแก้ไข",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า ServiceNow ออกอัปเดตแก้ช่องโหว่ 3 รายการใน ServiceNow AI Platform หนึ่งในนั้นเป็นระดับ Critical คือ CVE-2026-138442 (CVSS 9.3) เป็นช่องโหว่หลุดจาก script sandbox ที่อาจให้ผู้ใช้ที่ไม่ได้ยืนยันตัวตนข้ามข้อจำกัดของ sandbox และรันโค้ดตามอำเภอใจบนอินสแตนซ์ได้\n\nตามคำอธิบายใน CVE ServiceNow ตรวจพบ 'การโจมตีอย่างจำกัด' ก่อนแก้ไข และแจ้งลูกค้าที่ได้รับผลกระทบโดยตรงแล้ว บริษัทแนะนำให้ลูกค้าติดตั้งอัปเดตหรืออัปเกรดเป็นรุ่นที่แก้ไขโดยเร็ว ServiceNow แก้ไขบนอินสแตนซ์ที่บริษัทโฮสต์แล้ว และส่งอัปเดตให้พาร์ตเนอร์และลูกค้าที่โฮสต์เอง อย่างไรก็ตามบริษัทไม่เปิดเผยว่าการโจมตีเริ่มเมื่อใด องค์กรได้รับผลกระทบกี่แห่ง และการโจมตีสำเร็จหรือไม่\n\nช่องโหว่อีกสองรายการที่ได้รับการแก้ไขในรุ่นเดียวกันไม่ได้ถูกสรุปรายละเอียดในแหล่งข่าวที่อ่านได้ ลูกค้า self-hosted ถูกแนะนำให้อัปเดตตามรุ่นที่ผู้ประกาศกำหนดโดยเร็ว ข้อสังเกต: ข้อมูลมาจากแหล่งเดียวและสั้น ไม่ระบุผู้โจมตี หรือผลกระทบต่อหน่วยงานไทย",
+   "source_url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "ลูกค้า ServiceNow แบบ self-hosted ควรอัปเดตเป็นรุ่นที่แก้ไขทันที",
+    "ตรวจบันทึกการใช้งานหา script/การเรียกที่ผิดปกติและตรวจสอบกับ ServiceNow หากได้รับแจ้งว่าเป็นผู้ได้รับผลกระทบ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ServiceNow"
+    ],
+    "outcome": "ServiceNow แก้ไขบนระบบโฮสต์แล้ว · แจ้งลูกค้าที่ได้รับผลกระทบโดยตรง · self-hosted ต้องอัปเดตเอง",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "ServiceNow sandbox escape ถูกโจมตี"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-18T12:21:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ServiceNow แก้ช่องโหว่ Critical (CVSS 9.3) ที่ให้ผู้ไม่ล็อกอินหลุด sandbox รันโค้ดได้ และตรวจพบการโจมตีจำกัดแล้ว. องค์กรที่โฮสต์เองควรอัปเดตทันที.",
+   "analysis_notes": "- เหตุการณ์: ServiceNow แก้ช่องโหว่ sandbox escape ที่ถูกโจมตีอย่างจำกัด (THN 18 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ServiceNow · สถานะ: แพตช์ออกแล้ว คลาวด์แก้แล้ว\n- ตัวเลขในข่าว: ตัวเลขในข่าว: CVSS 9.3 · 3 ช่องโหว่ในรุ่นแก้ไข\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: แหล่งเดียว สั้น ไม่ระบุขอบเขตการโจมตี",
+   "primary_bureau": "ServiceNow (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status_th": "ServiceNow แก้ไขบนระบบโฮสต์แล้ว · แจ้งลูกค้าที่ได้รับผลกระทบโดยตรง · self-hosted ต้องอัปเดตเอง",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "ServiceNow"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-10",
+   "slug": "20261218-cyber-10",
+   "title": "SonicWall เตือนช่องโหว่ Critical CVE-2026-152654 (CVSS 9.8) ใน SMA 1000 ข้ามการยืนยันตัวตนผ่าน management API สงสัยมีความพยายามโจมตีแล้ว แต่ยังไม่ยืนยัน",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า SonicWall ออกการแก้ไขสำหรับช่องโหว่ระดับ Critical ในอุปกรณ์ SMA 1000 Series ซึ่งเชื่อว่าเคยมีความพยายามโจมตีในสภาพแวดล้อมจริง ช่องโหว่หมายเลข CVE-2026-152654 (CVSS 9.8) เป็นการข้ามการยืนยันตัวตนใน management console REST API ของ SMA 1000 เฟิร์มแวร์ 12.4.x ผู้โจมตีจากระยะไกลที่เข้าถึงอินเทอร์เฟซจัดการได้โดยไม่ต้องล็อกอินอาจอ่านการตั้งค่าอุปกรณ์ เปลี่ยนค่าที่เกี่ยวกับความปลอดภัย และหากเข้า SSH ได้ ก็อาจเข้าควบคุมระบบปฏิบัติการของอุปกรณ์\n\nรุ่นที่กระทบคือ SMA 1000 รุ่น 6210, 7210 และ 8200v ที่ใช้ 12.4.3-03670 (platform-hotfix) หรือเก่ากว่า โดยแพตช์อยู่ใน 12.4.3-04052 (platform-hotfix) และรุ่นที่ใหม่กว่า SonicWall ระบุว่ารับทราบ 'ความพยายามโจมตีที่สงสัย' แต่การโจมตีที่กระทบระบบลูกค้ายังไม่ได้รับการยืนยัน ผู้ค้นพบและแจ้งช่องโหว่คือนักวิจัยด้านความปลอดภัยรายหนึ่งที่ทำงานกับ Anthropic\n\nหากอัปเดตทันทีไม่ได้ SonicWall แนะนำให้จำกัดการเข้าถึงอินเทอร์เฟซจัดการให้เฉพาะเครือข่ายผู้ดูแลที่เชื่อถือ จำกัด SSH ให้เฉพาะที่อยู่ของผู้ดูแลระบบ และตรวจตัวบ่งชี้การบุกรุกตามคำประกาศ (ไม่ได้นำมาไว้ในที่นี้) ข้อสังเกต: ข่าวไม่ระบุผู้โจมตี จำนวนอุปกรณ์ที่ถูกโจมตี หรือผลกระทบต่อหน่วยงานไทย",
+   "source_url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "อัปเดต SMA 1000 เป็น 12.4.3-04052 หรือใหม่กว่า",
+    "จำกัดอินเทอร์เฟซจัดการและ SSH เฉพาะเครือข่ายผู้ดูแลที่เชื่อถือ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "SonicWall"
+    ],
+    "outcome": "SonicWall ออกแพตช์ 12.4.3-04052 · สงสัยมีความพยายามโจมตี ยังไม่ยืนยันผลกับลูกค้า",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "SonicWall SMA 1000 ข้ามการยืนยันตัวตน"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-18T12:21:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "SonicWall ออกแพตช์ช่องโหว่ Critical (CVSS 9.8) ใน SMA 1000 ที่ให้ผู้ไม่ล็อกอินเข้าถึงการตั้งค่าและอาจยึดเครื่อง และสงสัยว่ามีความพยายามโจมตีแล้ว. ควรอัปเดตและจำกัดการเข้าถึงหน้าจัดการ.",
+   "analysis_notes": "- เหตุการณ์: SonicWall ประกาศช่องโหว่ข้ามการยืนยันตัวตนใน SMA 1000 และสงสัยความพยายามโจมตี (THN 18 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: SonicWall · สถานะ: มีแพตช์ การโจมตียังไม่ยืนยัน\n- ตัวเลขในข่าว: ตัวเลขในข่าว: CVSS 9.8 · 3 รุ่นฮาร์ดแวร์/เสมือน · แพตช์ 12.4.3-04052\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: ความพยายามโจมตีเป็นเพียงข้อสงสัย ไม่ใช่การยืนยัน",
+   "primary_bureau": "SonicWall (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status_th": "SonicWall ออกแพตช์ 12.4.3-04052 · สงสัยมีความพยายามโจมตี ยังไม่ยืนยันผลกับลูกค้า",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "SonicWall"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-11",
+   "slug": "20261218-cyber-11",
+   "title": "Broadcom แก้ช่องโหว่ VMware 13 รายการ รวม 4 รายการระดับ Critical ที่เสี่ยงรันโค้ดและหลุดออกจาก VM (VM escape) บน ESX, vCenter, Workstation และ Fusion",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานว่า Broadcom ออกอัปเดตเมื่อวันพฤหัสบดีที่ 17 ธันวาคม 2569 เพื่อแก้ช่องโหว่ 13 รายการใน VMware ESX, vCenter, Workstation, Fusion และ Remote Console ในจำนวนนี้ 4 รายการเป็นระดับ Critical ที่อาจถูกใช้เพื่อรันโค้ดบนระบบ Broadcom ในเอกสารถามตอบเสริมระบุว่า CVE-2026-149556 เป็นการหลุดออกจากเครื่องเสมือน (VM escape) และการปิด 3D graphics อาจลดความเสี่ยงได้ แต่ต้องรีบูต guest OS ของทุก VM ที่เปิดฟีเจอร์นี้ และคู่มือ VCF Security Configuration Guide แนะนำให้ปิด 3D graphics บน VM ที่ไม่จำเป็น\n\nช่องโหว่ที่น่าสนใจอื่นคือ CVE-2026-149559 (CVSS 8.1) การใช้ reparse point ผิดวิธีในฟีเจอร์โฟลเดอร์ร่วม HGFS ของ VMware Workstation บน Windows ผู้โจมตีที่มีสิทธิ์ภายใน VM ซึ่งไม่ใช่ผู้ดูแลอาจอ่าน เขียน สร้าง หรือลบไฟล์บนโฮสต์นอกโฟลเดอร์ร่วมได้ หากเปิดโฟลเดอร์ร่วมแบบเขียนได้ และ CVE-2026-149565 (CVSS 8.8) การฉีดคำสั่งใน SMB workflow ของ vCenter ซึ่งผู้ที่มีสิทธิ์เขียนในที่เก็บสำรองข้อมูลแบบไฟล์อาจแก้ข้อมูลสำรองเพื่อสั่งรันคำสั่งบน vCenter Broadcom แนะนำให้อัปเดต vCenter และจำกัดสิทธิ์เขียนในที่เก็บสำรองเฉพาะบัญชีที่ vCenter ใช้และผู้ดูแล\n\nข้อสังเกต: แหล่งข่าวไม่ระบุว่ามีการโจมตีจริง และไม่ได้ระบุผลกระทบต่อหน่วยงานไทย แต่ VMware ใช้แพร่หลายในศูนย์ข้อมูลองค์กร จึงควรประเมินระบบที่เกี่ยวข้อง ข่าวนี้เป็นอีกเหตุหนึ่งที่เกี่ยวข้องกับ VMware หลังจากเมื่อวานมีการเตือนว่าแรนซัมแวร์ใช้ช่องโหว่ VMware Tools",
+   "source_url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "อัปเดต ESX/vCenter/Workstation/Fusion ตามประกาศ Broadcom",
+    "ปิด 3D graphics บน VM ที่ไม่จำเป็น (ต้องรีบูต guest OS) และจำกัดสิทธิ์เขียนที่เก็บสำรองของ vCenter"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Broadcom"
+    ],
+    "outcome": "Broadcom ออกอัปเดตแล้ว 17 ธ.ค. 2569 · ยังไม่มีรายงานโจมตีจริงในข่าว",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "VMware 13 ช่องโหว่ VM escape"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-18T12:18:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Broadcom แก้ 13 ช่องโหว่ VMware รวม 4 รายการ Critical เสี่ยงรันโค้ดและหลุดจาก VM. ผู้ดูแลระบบ virtualization ควรอัปเดต vCenter/ESX และปิด 3D graphics ที่ไม่จำเป็น.",
+   "analysis_notes": "- เหตุการณ์: Broadcom แก้ 13 ช่องโหว่ VMware (Critical 4) (THN 18 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: Broadcom/VMware · สถานะ: มีอัปเดตแล้ว\n- ตัวเลขในข่าว: ตัวเลขในข่าว: 13 ช่องโหว่ · Critical 4 · CVSS 8.1 และ 8.8 ในรายการสำคัญอื่น\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: เกี่ยวข้องกับข่าววานนี้เรื่องแรนซัมแวร์ใช้ช่องโหว่ VMware Tools (20261217-cyber-06) แต่เป็นคนละช่องโหว่\n- ข้อควรระวัง: ข้อควรระวัง: แหล่งเดียวและไม่ยืนยันการโจมตีจริง",
+   "primary_bureau": "Broadcom/VMware (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status_th": "Broadcom ออกอัปเดตแล้ว 17 ธ.ค. 2569 · ยังไม่มีรายงานโจมตีจริงในข่าว",
+   "gang_or_group": "-",
+   "related_cases": [
+    {
+     "id": "20261217-cyber-06",
+     "title": "CISA เพิ่มช่องโหว่ VMware vCenter และ ONLYOFFICE ใน KEV พร้อมเตือนแรนซัมแวร์ใช้ช่องโหว่ VMware Tools — พบผู้โจมตีที่ใช้ AI ยึด vCenter ได้ใน 69 วินาที",
+     "relation": "เกี่ยวข้องกับ"
+    }
+   ],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Broadcom"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-03",
+   "slug": "20261218-cyber-03",
+   "title": "ThaiCERT แจ้งเตือน PHP ออกอัปเดตแก้ 15 ช่องโหว่ เป็นระดับ Critical 5 รายการ รวมบั๊กใน Apache module ที่ซ่อนมาตั้งแต่ปี 2546–2548 ให้อัปเดตเป็น 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ประเทศไทย"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) ประกาศเมื่อวันที่ 18 ธันวาคม 2569 ว่า PHP เผยแพร่อัปเดตความปลอดภัยเพื่อแก้ไขช่องโหว่ 15 รายการ แบ่งเป็นระดับ Critical 5 รายการ ระดับ High 3 รายการ และระดับ Medium 7 รายการ ช่องโหว่สำคัญอาจเปิดให้ผู้โจมตีสั่งให้ระบบประมวลผลคำสั่งอันตราย เข้าถึงข้อมูลโดยไม่ได้รับอนุญาต หรือทำให้ระบบหยุดให้บริการ ตัวอย่างที่ ThaiCERT ระบุคือช่องโหว่ SQL Injection ใน MySQL Native Driver (CVE-2026-151070, CVSS v4.0: 9.3)\n\nThe Hacker News รายงานรายละเอียดเพิ่มเติมว่าการแก้ไขครอบคลุมทุกสายที่ยังรองรับ ได้แก่ PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 และ 8.6.1 ช่องโหว่ระดับ Critical สองรายการอยู่ใน Apache module ของ PHP (mod_php) มาตั้งแต่โค้ดที่ออกในปี 2546 และ 2548 รายการแรก (CVE-2026-151113) ทำให้ Apache เริ่มคำขอ PHP ซ้อนในคำขอที่ยังทำงานอยู่ จนหน่วยความจำถูกคืนแล้วยังถูกใช้ต่อ ส่วนรายการที่สอง (CVE-2026-150630) ทำให้หน่วยความจำเสียหายเมื่อสคริปต์ที่ถูกเรียกผ่าน virtual() หรือ server-side includes ถูกตัดกลางคัน ทีมความมั่นคงของ PHP ระบุว่ามีการสาธิตการรันคำสั่งได้ในสภาพแวดล้อมทดสอบ แต่เงื่อนไขต้องเป็นการตั้งค่าที่ไม่ใช่ค่าเริ่มต้นหรือไม่ธรรมดา\n\nช่องโหว่อีกสองรายการอยู่ในฟังก์ชัน escape ที่แอปพลิเคชันใช้ทำให้ข้อมูลผู้ใช้ปลอดภัยก่อนส่งให้เชลล์หรือฐานข้อมูล โดยเสี่ยงเมื่อระบบใช้ locale แบบหลายไบต์รุ่นเก่า เช่น GBK, Big5 หรือ Shift_JIS หรือ Windows ที่ใช้ code page แบบ double-byte ผลกระทบจำกัดที่เซิร์ฟเวอร์ที่รัน PHP ภายใน Apache worker เท่านั้น ส่วน PHP-FPM และ PHP-CGI ไม่ได้ใช้โค้ดจุดที่มีบั๊กนี้ ทีมความมั่นคงของ PHP ย้ำว่ายังไม่มีคำแนะนำใดรายงานการโจมตีจริงด้วยช่องโหว่เหล่านี้\n\nข้อสังเกต: ThaiCERT ไม่ได้ระบุผลกระทบต่อหน่วยงานไทยโดยเฉพาะ แต่ PHP ใช้แพร่หลายในเว็บไซต์ของหน่วยงานไทย ผู้ดูแลระบบควรตรวจเวอร์ชันและรูปแบบการติดตั้ง (mod_php หรือ PHP-FPM) เพื่อประเมินความเสี่ยงจริง",
+   "source_url": "https://www.thaicert.or.th/2026/12/18/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-php-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89/",
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News 17 ธ.ค. 2569 (PHP แพตช์ 5 ช่องโหว่วิกฤต รวมบั๊กรันคำสั่งใน Apache module อายุกว่า 20 ปี)",
+     "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    }
+   ],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "ตรวจเวอร์ชัน PHP และอัปเดตเป็น 8.2.37 / 8.3.38 / 8.4.29 / 8.5.14 / 8.6.1 ตามสายที่ใช้",
+    "ตรวจว่าใช้ mod_php หรือ legacy multibyte locale (GBK/Big5/Shift_JIS) หรือไม่ และหลีกเลี่ยงการประกอบคำสั่งเชลล์จากข้อมูลผู้ใช้"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "outcome": "PHP แก้ไขแล้วใน 8.2.37–8.6.1 · ThaiCERT ประกาศเตือน 18 ธ.ค. 2569 · ยังไม่มีรายงานการโจมตีจริง",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "PHP 15 ช่องโหว่ mod_php"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-18T09:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "PHP แก้ 15 ช่องโหว่ ในนั้นระดับ Critical 5 รายการ รวมบั๊กใน Apache module อายุกว่า 20 ปี ยังไม่พบการโจมตีจริง. เว็บที่ใช้ mod_php หรือ legacy locale ควรอัปเดตเป็นรุ่นที่แก้ไขและตรวจการตั้งค่า.",
+   "analysis_notes": "- เหตุการณ์: PHP แก้ 15 ช่องโหว่ (Critical 5 · High 3 · Medium 7) ThaiCERT 18 ธ.ค. 2569 · THN 17 ธ.ค. 2569\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ThaiCERT (ผู้แจ้งเตือน) · ทีมความมั่นคง PHP · สถานะ: มีแพตช์แล้ว ยังไม่มีรายงานโจมตี\n- ตัวเลขในข่าว: ตัวเลขในข่าว: 15 ช่องโหว่ · CVSS v4.0 9.3 (SQL Injection ใน mysqlnd) · 5 รุ่นที่แก้ไข · บั๊ก mod_php จากปี 2546 และ 2548\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: Critical ส่วนใหญ่ต้องการการตั้งค่าที่ไม่ใช่ค่าเริ่มต้น; ข่าวไม่ระบุผลกระทบต่อไทยโดยเฉพาะ",
+   "primary_bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status_th": "PHP แก้ไขแล้วใน 8.2.37–8.6.1 · ThaiCERT ประกาศเตือน 18 ธ.ค. 2569 · ยังไม่มีรายงานการโจมตีจริง",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/18/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-php-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89/"
+    },
+    {
+     "name": "The Hacker News 17 ธ.ค. 2569 (PHP แพตช์ 5 ช่องโหว่วิกฤต รวมบั๊กรันคำสั่งใน Apache module อายุกว่า 20 ปี)",
+     "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ประเทศไทย"
+    ],
+    "units": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
    "id": "20261218-violent-01",
    "slug": "20261218-violent-01",
    "title": "คนร้ายขี่จักรยานยนต์ยิงรองสารวัตรจราจร สภ.เมืองนครราชสีมา 3 นัดขณะยืนประจำจุดตรวจปากซอยประธาน อสม. ถนนร่วมเริงชัย ต.หนองไผ่ล้อม บาดเจ็บสาหัส ภ.จว.นครราชสีมาเร่งตรวจกล้องวงจรปิดตามตัว",
@@ -373,6 +738,97 @@
      "url": "https://www.amarintv.com/news/crime/565519"
     }
    ],
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-07",
+   "slug": "20261218-cyber-07",
+   "title": "Booking.com แจ้งข้อมูลยืนยันตัวตนอาจรั่วจากผู้ให้บริการภายนอก ทั้งข้อมูลบัตรประจำตัว รูปถ่าย และผลการยืนยัน เตือนระวังฟิชชิงและการโอนเงิน",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "คุ้มครองผู้บริโภค"
+   ],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "BleepingComputer รายงานเมื่อวันที่ 18 ธันวาคม 2569 ว่า Booking.com ส่งหนังสือแจ้งเหตุข้อมูลรั่วที่เกิดขึ้นกับผู้ให้บริการยืนยันตัวตนภายนอก ซึ่งอาจทำให้บุคคลที่ไม่ได้รับอนุญาตเข้าถึงข้อมูลส่วนบุคคลที่เคยส่งในกระบวนการยืนยันตัวตน ข้อมูลที่อาจได้รับผลกระทบประกอบด้วยข้อมูลจากเอกสารประจำตัว รูปภาพที่ส่งระหว่างการยืนยัน และผลการยืนยัน\n\nBooking.com ยืนยันว่าระบบของบริษัทเองไม่ได้ถูกบุกรุก และระบุว่าผู้ให้บริการที่ถูกเจาะได้สอบสวน แก้ไข และควบคุมเหตุแล้ว พร้อมเพิ่มมาตรการความปลอดภัย บริษัทกำลังติดตามการสอบสวนและการตอบสนองของผู้ให้บริการเพื่อลดความเสี่ยงเหตุซ้ำ อย่างไรก็ตามบริษัทไม่เปิดเผยชื่อผู้ให้บริการ ประเภทเอกสารที่เกี่ยวข้อง จำนวนผู้ได้รับผลกระทบ ช่วงเวลาที่เกิดเหตุ หรือว่ากระทบนักเดินทาง ผู้ให้บริการที่พัก หรือทั้งสองกลุ่ม\n\nบริษัทเตือนผู้ที่ได้รับแจ้งให้ระวังความพยายามฟิชชิงและฉ้อโกง โดยเฉพาะอีเมล โทรศัพท์ และข้อความที่ขอข้อมูลส่วนบุคคลหรือให้โอนเงิน แนะนำให้ใช้รหัสผ่านที่ไม่ซ้ำกันในแต่ละบัญชี และตรวจรายการธนาคาร บัตรเครดิต อีเมล บัญชีสะสมคะแนน และเอกสารภาษีเป็นประจำ\n\nBleepingComputer ระบุเพิ่มว่า Hostelworld เพิ่งเปิดเผยเหตุข้อมูลรั่วในวันก่อนหน้า และลูกค้าบางรายรายงานว่าได้รับข้อความฟิชชิงทาง WhatsApp ที่ใช้รายละเอียดการจองส่วนตัว ซึ่งชี้ว่าข้อมูลการเดินทางที่รั่วมักถูกนำไปใช้หลอกต่อ BleepingComputer ได้ส่งคำถามไปยัง Booking.com แล้ว ข้อสังเกต: ข่าวยังไม่ระบุว่ากระทบผู้ใช้ในไทยหรือไม่",
+   "source_url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ระวังอีเมล/ข้อความ/โทรศัพท์ที่อ้างเป็นการจองหรือขอข้อมูลส่วนบุคคลหรือให้โอนเงิน",
+    "ใช้รหัสผ่านไม่ซ้ำและตรวจรายการธนาคาร บัตร และอีเมลเป็นประจำ"
+   ],
+   "actions_org": [
+    "ผู้ให้บริการที่พักและแพลตฟอร์มท่องเที่ยวควรทบทวนผู้ให้บริการยืนยันตัวตนภายนอกและการเก็บรักษาสำเนาเอกสาร"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Booking.com"
+    ],
+    "outcome": "Booking.com แจ้งผู้ได้รับผลกระทบ 18 ธ.ค. 2569 · ผู้ให้บริการระบุควบคุมเหตุแล้ว",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Booking.com ข้อมูลยืนยันตัวตนรั่ว"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-18T03:19:23+07:00",
+   "format_version": 2,
+   "exec_blurb": "Booking.com แจ้งผู้ให้บริการยืนยันตัวตนภายนอกถูกเจาะ ข้อมูลเอกสารประจำตัวและรูปถ่ายอาจรั่ว. ผู้ได้รับแจ้งควรระวังฟิชชิงและการขอโอนเงิน.",
+   "analysis_notes": "- เหตุการณ์: Booking.com แจ้งเหตุข้อมูลรั่วที่ผู้ให้บริการยืนยันตัวตนภายนอก (BleepingComputer 18 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: Booking.com · ผู้ให้บริการยืนยันตัวตน (ไม่ระบุชื่อ) · สถานะ: ควบคุมเหตุแล้วตามที่บริษัทแจ้ง\n- ตัวเลขในข่าว: ตัวเลขในข่าว: ไม่ระบุจำนวนผู้ได้รับผลกระทบและวันที่เกิดเหตุ\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: เป็นแนวเดียวกับ Hostelworld (เมื่อวาน) แต่เป็นคนละเหตุการณ์\n- ข้อควรระวัง: ข้อควรระวัง: แหล่งเดียว ข้อมูลหลายอย่างยังไม่เปิดเผย",
+   "primary_bureau": "Booking.com (ผู้แจ้ง) · ผู้ให้บริการยืนยันตัวตนภายนอก (ไม่เปิดเผยชื่อ)",
+   "area": "ทั่วโลก",
+   "status_th": "Booking.com แจ้งผู้ได้รับผลกระทบ 18 ธ.ค. 2569 · ผู้ให้บริการระบุควบคุมเหตุแล้ว",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [
+     "CONSUMER"
+    ],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ลิงก์ปลอม/ฟิชชิง"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Booking.com"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-18"
   },
   {
@@ -666,6 +1122,99 @@
      "url": "https://www.dailynews.co.th/news/6446064/"
     }
    ],
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-13",
+   "slug": "20261218-cyber-13",
+   "title": "Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "อาชญากรรมทางเศรษฐกิจ"
+   ],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "medium",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ Reflectiz เปิดเผยมัลแวร์สกิมเมอร์ที่ใช้ WebRTC บนเว็บไซต์ 8 แห่งผ่านการใช้เครือข่ายส่งเนื้อหา (CDN) jsDelivr โดยให้บริการ JavaScript อันตรายจากโดเมน jsDelivr จริง แต่ปลอมชื่อเป็น Vue, jQuery และ Bootstrap ตัวโหลดเปิดช่องข้อมูล WebRTC ผ่าน UDP พอร์ต 40000 และรันโค้ดที่ได้รับด้วย eval\n\nกิจกรรมนี้คล้ายแคมเปญ PaperCut ที่ Guardio รายงานช่วงปลายเดือนพฤศจิกายน ซึ่งมีเว็บไซต์หนังสือพิมพ์สหรัฐฯ ราว 80 แห่งตกเป็นเป้าผ่านแบบฟอร์มชำระเงินที่ใช้ร่วมกันของผู้ประมวลผลชำระเงิน Payway โดยผู้โจมตีเพิ่มสคริปต์แท็กเดียวในแบบฟอร์มบัตร สคริปต์ดึงและรันสกิมเมอร์ที่ขโมยหมายเลขบัตร วันหมดอายุ CVV และข้อมูลติดต่อ ปลอมเป็น 'chat SDK' เพื่อเลี่ยงการตรวจจับ รอบล่าสุดฝังโค้ดในหน้า HTML ของแพลตฟอร์มเองบน 6 จาก 8 เว็บ ทำให้สคริปต์ถูกโหลดเมื่อรูปติดต่อที่ footer โหลดโดยผู้เข้าชมไม่ต้องคลิกอะไร\n\nบัญชี GitHub ที่ใช้พักโค้ดถูกลบแล้ว สถิติ jsDelivr สาธารณะแสดง 240,383 คำขอใน 30 วันจาก 9 ไฟล์ แต่ไม่ทราบว่ามีผู้ซื้อของถูกขโมยข้อมูลบัตรกี่ราย Guardio ยืนยันว่ากิจกรรมล่าสุดเป็นฝีมือผู้ดำเนินการเดียวกัน ข้อสังเกต: ข่าวไม่ระบุเว็บเหยื่อในไทย; รายละเอียดทางเทคนิคเชิงปฏิบัติไม่ถูกนำมาสรุปเพื่อหลีกเลี่ยงการลอกเลียน",
+   "source_url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ตรวจรายการบัตรหรือรายการเดินบัญชีหลังซื้อของออนไลน์ และแจ้งธนาคารหากพบรายการผิดปกติ",
+    "เลือกช่องทางชำระเงินที่ใช้ 3-D Secure หรือวอลเล็ตชำระเงินแทนการกรอกบัตรโดยตรง"
+   ],
+   "actions_org": [
+    "ร้านค้าออนไลน์ควรตรวจสคริปต์ภายนอกในหน้าชำระเงิน ใช้ Content-Security-Policy และ Subresource Integrity"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Reflectiz",
+     "Guardio"
+    ],
+    "outcome": "Reflectiz เปิดเผย 17 ธ.ค. 2569 · บัญชี GitHub ที่ใช้ถูกลบแล้ว",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "สกิมเมอร์ WebRTC ผ่าน jsDelivr"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T19:57:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "สกิมเมอร์ WebRTC ฝังในเว็บ 8 แห่งผ่าน jsDelivr ปลอมเป็นไลบรารีทั่วไป ขโมยข้อมูลบัตรขณะชำระเงิน และเป็นผู้ดำเนินการเดียวกับแคมเปญ PaperCut. ร้านค้าออนไลน์ควรตรวจสคริปต์ภายนอกในหน้าชำระเงิน.",
+   "analysis_notes": "- เหตุการณ์: Reflectiz พบสกิมเมอร์ WebRTC บน 8 เว็บผ่าน jsDelivr (THN 17 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: Reflectiz · Guardio · สถานะ: เปิดเผยงานวิจัย บัญชีที่ใช้ถูกลบ\n- ตัวเลขในข่าว: ตัวเลขในข่าว: 8 เว็บ (6 ฝัง HTML) · 240,383 คำขอใน 30 วัน · PaperCut ~80 เว็บ\n- ชื่อกลุ่มที่ข่าวระบุ: ชื่อที่ข่าวระบุ: ผู้ดำเนินการแคมเปญ PaperCut\n- ความเชื่อมโยง: เกี่ยวข้องกับ PaperCut (พ.ย.) ตามที่ Guardio ยืนยัน\n- ข้อควรระวัง: ข้อควรระวัง: ไม่ทราบจำนวนผู้เสียหาย ไม่มีผลกระทบไทยในข่าว",
+   "primary_bureau": "Reflectiz (ผู้ค้นพบ) · Guardio (ยืนยันผู้ดำเนินการเดียวกัน)",
+   "area": "ทั่วโลก",
+   "status_th": "Reflectiz เปิดเผย 17 ธ.ค. 2569 · บัญชี GitHub ที่ใช้ถูกลบแล้ว",
+   "gang_or_group": "ผู้ดำเนินการแคมเปญ PaperCut (ตามที่ Guardio ระบุ)",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [
+     "ECON"
+    ],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ลิงก์ปลอม/ฟิชชิง"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Reflectiz",
+     "Guardio"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-18"
   },
   {
@@ -1290,6 +1839,99 @@
    "_date": "2026-12-18"
   },
   {
+   "id": "20261218-cyber-08",
+   "slug": "20261218-cyber-08",
+   "title": "ESET พบมัลแวร์ GhostBroker บน Android แพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx ในแนวโรแมนซ์สแกม ใช้ช่องโหว่ 133 โปรไฟล์ยึดสิทธิ์ root และมีมัลแวร์ iOS คู่กันขโมยกระเป๋าคริปโต",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [
+    "อาชญากรรมทางเศรษฐกิจ"
+   ],
+   "agency": "สื่อไซเบอร์สากล > BleepingComputer",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ ESET พบมัลแวร์ Android ชื่อ GhostBroker ที่แพร่ผ่านแพลตฟอร์มลงทุนปลอมชื่อ AuroraEx ซึ่งยังเผยแพร่มัลแวร์ iOS ชื่อ DarkSwordBroker ที่ขโมยข้อมูล Keychain และกระเป๋าคริปโตด้วย ปฏิบัติการนี้เชื่อว่าเป็นส่วนหนึ่งของโรแมนซ์สแกม (romance-baiting) ที่สร้างความสัมพันธ์กับเหยื่อก่อนชักชวนลงทุนในสินทรัพย์ดิจิทัล โดยเหยื่อมักถูกปฏิเสธการถอนเงินหรือถูกเรียกค่าธรรมเนียมและภาษีเพิ่ม\n\nมัลแวร์ทั้งสองไม่ได้กระจายผ่านร้านแอปทางการ เหยื่อถูกหลอกให้ติดตั้งแอปจากภายนอก ESET ประเมินว่า GhostBroker เริ่มแพร่ปลายเดือนตุลาคม โดยเริ่มจากผู้ใช้ชาวจีนก่อนขยายสู่ตลาดตะวันตก มัลแวร์รวม 133 โปรไฟล์ช่องโหว่สำหรับรุ่นเครื่อง เฟิร์มแวร์ และเคอร์เนลต่าง ๆ รวมถึงสมาร์ทโฟนเรือธงรุ่นใหม่ และใช้ช่องโหว่ยกระดับสิทธิ์ภายในเครื่อง 2 รายการ คือ CVE-2026-43499 (GhostLock) และ CVE-2026-43284 (Dirty Frag) เพื่อได้สิทธิ์ root ซึ่งคงอยู่จนกว่าเครื่องจะรีบูต ESET ระบุว่า GhostBroker เป็นมัลแวร์ Android ตัวแรกที่เปิดเผยว่าใช้ช่องโหว่ GhostLock ในสภาพแวดล้อมจริง\n\nหลังได้ root มัลแวร์เปิดบริการการช่วยการเข้าถึง สิทธิ์ผู้ดูแลอุปกรณ์ และการจับภาพหน้าจอโดยไม่ต้องรอผู้ใช้อนุมัติ จากนั้นถ่ายทอดหน้าจอสดและควบคุมเครื่องจากระยะไกล ESET ไม่ได้ระบุว่ามัลแวร์เล็งข้อมูลใดบนเครื่อง แต่นักวิจัยเชื่อว่าเป้าหมายของผู้ดำเนินการน่าจะเป็นการขโมยเงิน ส่วน DarkSwordBroker บน iOS ปลอมตัวเป็นแอปและขโมยข้อมูลที่กล่าวข้างต้น\n\nข้อสังเกต: ข่าวนี้ไม่ได้ระบุเหยื่อหรือความเสียหายในไทย รายละเอียดทางเทคนิคของช่องโหว่ไม่ถูกนำมาสรุปเพื่อหลีกเลี่ยงการลอกเลียน แต่รูปแบบ MO (นัดพูดคุยสร้างความสัมพันธ์ แล้วชวนลงทุนผ่านแอปนอกร้านทางการ) ตรงกับโรแมนซ์สแกมที่ประชาชนไทยพบได้",
+   "source_url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ไม่ติดตั้งแอปลงทุนหรือแอปที่ส่งผ่านลิงก์/ไฟล์นอกร้านแอปทางการ แม้ผู้ชวนจะสนิทกันทางออนไลน์",
+    "ไม่ให้สิทธิ์ Accessibility/ผู้ดูแลอุปกรณ์กับแอปที่ไม่รู้จัก และหากถูกหลอกให้แจ้งความช่องทางทางการและติดต่อธนาคารทันที"
+   ],
+   "actions_org": [
+    "ธนาคาร/แพลตฟอร์มคริปโตควรเตือนลูกค้าเรื่องแอปลงทุนปลอมและตรวจธุรกรรมที่โอนไปยังแพลตฟอร์มลงทุนไม่น่าเชื่อถือ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ESET"
+    ],
+    "outcome": "ESET เปิดเผย 17 ธ.ค. 2569 · แพร่ตั้งแต่ปลายเดือน ต.ค. · ไม่ผ่านร้านแอปทางการ",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "GhostBroker แพลตฟอร์มลงทุนปลอม AuroraEx"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T17:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "ESET พบมัลแวร์ Android GhostBroker แพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx ในรูปแบบโรแมนซ์สแกม ยึดเครื่องและควบคุมระยะไกล. ห้ามติดตั้งแอปลงทุนนอกร้านแอปทางการ.",
+   "analysis_notes": "- เหตุการณ์: ESET พบ GhostBroker (Android) และ DarkSwordBroker (iOS) แพร่ผ่านแพลตฟอร์มลงทุนปลอม AuroraEx (BleepingComputer 17 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ESET (ผู้ค้นพบ) · สถานะ: เปิดเผยงานวิจัย ไม่ระบุการจับกุม\n- ตัวเลขในข่าว: ตัวเลขในข่าว: 133 โปรไฟล์ช่องโหว่ · 2 ช่องโหว่ยกระดับสิทธิ์ · เริ่มแพร่ปลายเดือน ต.ค.\n- ชื่อกลุ่มที่ข่าวระบุ: ชื่อที่ข่าวระบุ: AuroraEx (แพลตฟอร์มลงทุนปลอม) ไม่ระบุผู้ก่อเหตุ\n- ความเชื่อมโยง: ความเชื่อมโยง: แนวโรแมนซ์สแกม/หลอกลงทุนคริปโตในไทย แต่ข่าวไม่ระบุผู้เสียหายไทย\n- ข้อควรระวัง: ข้อควรระวัง: แหล่งเดียวสื่อต่างประเทศ อ้างงานวิจัย ESET; ไม่ทราบจำนวนผู้เสียหาย",
+   "primary_bureau": "ESET (ผู้ค้นพบ)",
+   "area": "ทั่วโลก",
+   "status_th": "ESET เปิดเผย 17 ธ.ค. 2569 · แพร่ตั้งแต่ปลายเดือน ต.ค. · ไม่ผ่านร้านแอปทางการ",
+   "gang_or_group": "AuroraEx (แพลตฟอร์มลงทุนปลอมที่ข่าวระบุ)",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [
+     "ECON"
+    ],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "หลอกรักออนไลน์",
+     "หลอกลงทุนคริปโต/สินทรัพย์ดิจิทัล",
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "ESET"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
    "id": "20261218-drug-04",
    "slug": "20261218-drug-04",
    "title": "ชุดสืบสวน ภ.จว.มุกดาหาร ร่วม สภ.ป่าไร่ สกัดรถ 2 คันใน ต.ป่าไร่ อ.ดอนตาล พบยาบ้าราว 1,200,000 เม็ดใน 6 กระสอบในรถเก๋ง จับชายชาวนครสวรรค์ 2 รายที่ขับรถนำทางและรถขนยามุ่งหน้ายโสธร",
@@ -1720,6 +2362,95 @@
    "_date": "2026-12-18"
   },
   {
+   "id": "20261218-cyber-06",
+   "slug": "20261218-cyber-06",
+   "title": "ThaiCERT แจ้งเตือนช่องโหว่ Apple เสี่ยงดักจับรหัสผ่านขณะพิมพ์ (CVE-2026-145401) และยกระดับสิทธิ์เป็น Root ให้อัปเดต iOS 27.3 / macOS 27.3 หรือรุ่น 26.7.4",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ประเทศไทย"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า Apple เผยแพร่อัปเดตความปลอดภัยสำหรับ iPhone, iPad, Mac และอุปกรณ์อื่น โดย iOS 27.3 แก้ไขช่องโหว่มากกว่า 100 รายการ ที่สำคัญคือ CVE-2026-145401 (CVSS v3.1: 9.8) ข้อผิดพลาดทางตรรกะในองค์ประกอบ BackBoardServices ที่อาจให้แอปไม่มีสิทธิ์พิเศษบันทึกการกดแป้นพิมพ์ในแอปอื่นได้ แม้แอปนั้นเปิด Secure Input Mode ข้อมูลอย่างชื่อบัญชี รหัสผ่าน ข้อมูลการเงินและข้อมูลส่วนบุคคลจึงเสี่ยงถูกขโมย\n\nยังมี CVE-2026-132409 (CVSS 7.8) ช่องโหว่ Use-After-Free ใน Kernel ที่อาจให้แอปอันตรายยกระดับสิทธิ์เป็น Root และ CVE-2026-132436 (CVSS 8.8) Out-of-Bounds Write ใน Model I/O ที่อาจทำให้อุปกรณ์รันคำสั่งอันตรายเมื่อประมวลผลไฟล์ที่สร้างขึ้นเป็นพิเศษ รุ่นที่กระทบคือ iOS/iPadOS 27 ก่อน 27.3 และ 26 ก่อน 26.7.4, macOS 27 ก่อน 27.3, macOS 26 ก่อน 26.7.4, macOS Sequoia 15 ก่อน 15.8.4 รวมถึง tvOS, watchOS, visionOS และ HomeView ก่อน 27.3\n\nผู้ใช้ควรอัปเดตที่ Settings > General > Software Update (Mac: System Settings) สำรองข้อมูลก่อน และตรวจรายการแอปที่ไม่รู้จัก ตรวจประวัติเข้าสู่ระบบของ Apple Account อีเมล และบัญชีธนาคาร หากพบสิ่งผิดปกติให้เปลี่ยนรหัสผ่านจากอุปกรณ์ที่เชื่อถือได้ ยกเลิก session ที่ไม่รู้จัก องค์กรควรใช้ MDM บังคับอัปเดต\n\nหากอัปเดตไม่ได้ทันที ThaiCERT แนะนำไม่ติดตั้งแอปจากแหล่งไม่น่าเชื่อถือ ไม่ป้อนรหัสผ่านหรือข้อมูลการเงินบนเครื่องที่ยังไม่อัปเดต ใช้ Passkeys หรือ Password Manager กับ AutoFill เปิด MFA ไม่เปิดไฟล์แนบน่าสงสัย และทบทวนสิทธิ์แอป Configuration Profile และรายการอุปกรณ์ที่ผูกกับ Apple Account ข้อสังเกต: ประกาศไม่ระบุว่ามีการโจมตีจริง",
+   "source_url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B9%83%E0%B8%99%E0%B8%AD/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "อัปเดต iPhone/iPad ที่ Settings > General > Software Update และ Mac ที่ System Settings",
+    "ตรวจแอปที่ไม่รู้จัก เปิด MFA และตรวจประวัติเข้าสู่ระบบของ Apple Account/อีเมล/ธนาคาร"
+   ],
+   "actions_org": [
+    "ใช้ MDM ตรวจและบังคับอัปเดต iOS/iPadOS/macOS เป็นรุ่น 27.3 หรือ 26.7.4/15.8.4 ตามสายที่ใช้"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "outcome": "Apple ออกอัปเดตแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Apple iOS 27.3 keystroke logging"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T16:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Apple ออก iOS 27.3 แก้กว่า 100 ช่องโหว่ รวมบั๊กที่ให้แอปไม่มีสิทธิ์แอบบันทึกการพิมพ์รหัสผ่านในแอปอื่นได้. ผู้ใช้ iPhone/iPad/Mac ควรอัปเดตทันทีและเปิด MFA.",
+   "analysis_notes": "- เหตุการณ์: Apple แก้ช่องโหว่หลายรายการ รวมการบันทึกการกดแป้นพิมพ์ข้ามแอป (ThaiCERT 17 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ThaiCERT · Apple · สถานะ: มีอัปเดตแล้ว\n- ตัวเลขในข่าว: ตัวเลขในข่าว: >100 ช่องโหว่ใน iOS 27.3 · CVSS 9.8 / 7.8 / 8.8\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: ประกาศไม่ยืนยันการโจมตีจริง; CVSS 9.8 เป็นค่าที่ประกาศระบุ",
+   "primary_bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status_th": "Apple ออกอัปเดตแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B9%83%E0%B8%99%E0%B8%AD/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ประเทศไทย"
+    ],
+    "units": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
    "id": "20261218-police-03",
    "slug": "20261218-police-03",
    "title": "ผบช.ภ.6 เป็นประธานพิธีประดับเครื่องหมายยศและเข็มพลังแผ่นดินแก่ตำรวจในสังกัด 260 นายที่ได้เลื่อนตำแหน่งหรือแต่งตั้งใหม่ ที่หอประชุมดุรงควิบูลย์ บช.ภ.6 จ.พิษณุโลก พร้อมมอบนโยบายปราบปรามอาชญากรรม",
@@ -1786,6 +2517,93 @@
      "url": "https://www.cops-magazine.com/topic/161632/"
     }
    ],
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-12",
+   "slug": "20261218-cyber-12",
+   "title": "Barracuda เตือนช่องโหว่ Email Security Gateway CVE-2026-151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "สื่อไซเบอร์สากล > The Hacker News",
+   "origin": "indirect",
+   "priority": "C",
+   "severity": "high",
+   "verification": "media_only",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ต่างประเทศ"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "en",
+   "content": "The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า Barracuda แจ้งเมื่อวันก่อนว่ามีผู้โจมตีใช้ช่องโหว่ระดับวิกฤตในอุปกรณ์ Email Security Gateway (ESG) เพื่อได้สิทธิ์ root ติดตั้งไฟล์อันตรายแบบถาวร และลบรายการใน log ช่องโหว่หมายเลข CVE-2026-151754 (CVSS 4.0: 9.2) เป็นการฉีดคำสั่ง (command injection) ที่ผู้โจมตีระยะไกลรันคำสั่งระบบปฏิบัติการบนอุปกรณ์ได้โดยไม่ต้องล็อกอิน โดยต้องเข้าถึงเว็บอินเทอร์เฟซของอุปกรณ์ได้\n\nBarracuda ระบุว่าพบการโจมตีที่กระทบ ESG 'จำนวนจำกัด' และออกแพตช์แล้ว เฟิร์มแวร์ก่อน 9.4.0.033 ได้รับผลกระทบและวิธีแก้ขึ้นอยู่กับสาย แต่หมายเลขรุ่นต่ำกว่า 9.4.0.033 ไม่ได้แปลว่าไม่ได้แพตช์เสมอไป สิ่งที่ต้องตรวจคือมีแพตช์ BNSF-40690 หรือไม่ บริษัทผลักดันแพตช์อัตโนมัติให้อุปกรณ์ที่เปิดการอัปเดตอัตโนมัติ และขอให้ลูกค้าที่ปิดฟีเจอร์นี้แพตช์ด้วยตนเอง หากย้ายอุปกรณ์รุ่นเก่าไปสาย 9.4 ต้องฝึก Bayesian database ใหม่ และข้อความที่ลงนามด้วย rsa-sha1 จะไม่ผ่าน DKIM\n\nแพตช์ป้องกันการโจมตีใหม่แต่ไม่ลบไฟล์อันตรายหรือการเปลี่ยนการตั้งค่าที่ผู้โจมตีทำไว้แล้ว Barracuda จึงติดต่อลูกค้าที่อุปกรณ์มีร่องรอยการบุกรุก เช่น ไฟล์ที่ไม่คาดคิดหรืองานตามเวลาที่ผิดปกติ ผู้ดูแลที่อัปเดตไม่ได้ทันทีควรจำกัดเว็บอินเทอร์เฟซให้เฉพาะเครือข่ายที่เชื่อถือ ข้อสังเกต: Barracuda ไม่ได้ระบุเวลาเริ่มโจมตี จำนวนอุปกรณ์ที่เสียหาย หรือว่าผู้โจมตีเข้าถึงอีเมล/ข้อมูลรับรองหรือไม่",
+   "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "ตรวจว่าติดตั้งแพตช์ BNSF-40690 แล้วและตรวจไฟล์/scheduled task ผิดปกติ",
+    "จำกัดเว็บอินเทอร์เฟซของ ESG เฉพาะเครือข่ายที่เชื่อถือ"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "Barracuda"
+    ],
+    "outcome": "Barracuda ประกาศ 16 ธ.ค. 2569 · push แพตช์อัตโนมัติ · ติดต่อลูกค้าที่พบร่องรอยการบุกรุก",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Barracuda ESG ถูกใช้โจมตีจริง"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T15:36:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Barracuda ยืนยันช่องโหว่ ESG (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้ root ฝังไฟล์ถาวรและลบ log. แพตช์ไม่ล้างร่องรอยเดิม ต้องตรวจหาการบุกรุกร่วมด้วย.",
+   "analysis_notes": "- เหตุการณ์: Barracuda ยืนยันการโจมตีจริงต่อ ESG (THN 17 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: Barracuda · สถานะ: แพตช์ออกแล้ว ติดต่อลูกค้าที่โดนบุกรุก\n- ตัวเลขในข่าว: ตัวเลขในข่าว: CVSS 4.0 9.2 · เฟิร์มแวร์ก่อน 9.4.0.033 · แพตช์ BNSF-40690\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: ไม่ทราบจำนวนอุปกรณ์ที่โดนเจาะและผลกระทบต่ออีเมลของลูกค้า",
+   "primary_bureau": "Barracuda (ผู้ประกาศ)",
+   "area": "ทั่วโลก",
+   "status_th": "Barracuda ประกาศ 16 ธ.ค. 2569 · push แพตช์อัตโนมัติ · ติดต่อลูกค้าที่พบร่องรอยการบุกรุก",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ต่างประเทศ"
+    ],
+    "units": [
+     "Barracuda"
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-18"
   },
   {
@@ -1861,6 +2679,95 @@
    "_date": "2026-12-18"
   },
   {
+   "id": "20261218-cyber-04",
+   "slug": "20261218-cyber-04",
+   "title": "ThaiCERT แจ้งเตือน Google Chrome อัปเดตแก้ 236 ช่องโหว่ ระดับ Critical 22 รายการ เสี่ยงถูกสั่งรันคำสั่งเพียงเปิดเว็บอันตราย ให้อัปเดตเป็นรุ่น 159.0.8154.107/108 แล้วเปิดเบราว์เซอร์ใหม่",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ประเทศไทย"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า Google เผยแพร่การอัปเดตความปลอดภัยของ Google Chrome เพื่อแก้ไขช่องโหว่ 236 รายการ เป็นระดับ Critical 22 รายการ บางรายการอาจเปิดให้ผู้โจมตีสั่งรันคำสั่งอันตรายบนอุปกรณ์ได้เพียงหลอกให้ผู้ใช้เข้าชมเว็บไซต์ที่จัดทำขึ้นเพื่อโจมตี การอัปเดตครอบคลุม Windows, macOS, Linux และ Android\n\nช่องโหว่ Critical ที่ ThaiCERT ยกเป็นตัวอย่างคือ 6 รายการใน Tint ได้แก่ CVE-2026-153134, CVE-2026-153207, CVE-2026-153241, CVE-2026-153227, CVE-2026-153324 และ CVE-2026-153299 เกิดจากข้อบกพร่องในการจัดการหน่วยความจำและการประมวลผลกราฟิกผ่านเทคโนโลยี WebGPU นอกจากนี้ยังมีช่องโหว่ Critical ในส่วนประกอบที่เกี่ยวกับการแสดงผลเว็บไซต์ การเชื่อมต่อเครือข่าย และกลไกป้องกันของเบราว์เซอร์ ซึ่งผู้โจมตีอาจนำหลายรายการมาใช้ร่วมกันเพื่อขยายขอบเขตและเข้าควบคุมอุปกรณ์\n\nรุ่นที่แก้ไขคือ Windows และ macOS 159.0.8154.107 หรือ 159.0.8154.108 ส่วน Linux และ Android คือ 159.0.8154.107 ผู้ใช้ที่ยังไม่ได้รับอัปเดตความปลอดภัยของวันที่ 15 ธันวาคม 2569 ควรอัปเดต ThaiCERT ระบุผลกระทบที่อาจเกิดขึ้น ได้แก่ การรันคำสั่งอันตรายผ่านเว็บ การเข้าถึงหรือขโมยข้อมูลสำคัญหากหลบกลไกป้องกันได้ การติดตั้งมัลแวร์ และเบราว์เซอร์หยุดทำงาน\n\nวิธีป้องกันที่ ThaiCERT แนะนำคือเปิดหน้า About Google Chrome (chrome://settings/help) รอให้ติดตั้งแล้วกด Relaunch บน Android ให้อัปเดตผ่าน Google Play และเปิดการอัปเดตอัตโนมัติ การดาวน์โหลดอย่างเดียวไม่พอ ต้องปิดและเปิดเบราว์เซอร์ใหม่ รวมทั้งหลีกเลี่ยงเว็บที่ไม่น่าเชื่อถือ ลิงก์จากผู้ไม่รู้จัก และไฟล์จากแหล่งที่ไม่ปลอดภัย ข้อสังเกต: ประกาศไม่ระบุว่ามีการโจมตีจริงแล้วหรือไม่",
+   "source_url": "https://www.thaicert.or.th/2026/12/17/google-chrome-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82-236-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "เปิด chrome://settings/help เพื่ออัปเดต Chrome แล้วกด Relaunch (Android อัปเดตผ่าน Google Play)",
+    "เปิดการอัปเดตอัตโนมัติ และไม่กดลิงก์จากผู้ไม่รู้จัก"
+   ],
+   "actions_org": [
+    "ตรวจและบังคับอัปเดต Chrome ทุกเครื่องเป็น 159.0.8154.107/108 พร้อมติดตามผลการติดตั้ง"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "outcome": "Google ทยอยเผยแพร่อัปเดต · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "Chrome 236 ช่องโหว่ Tint WebGPU"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T15:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "Chrome แก้ 236 ช่องโหว่ ระดับ Critical 22 รายการ ผู้โจมตีอาจรันคำสั่งได้เพียงให้เหยื่อเข้าเว็บอันตราย. ผู้ใช้และหน่วยงานควรอัปเดตเป็น 159.0.8154.107/108 แล้วเปิดเบราว์เซอร์ใหม่.",
+   "analysis_notes": "- เหตุการณ์: Google แก้ 236 ช่องโหว่ใน Chrome (Critical 22) ThaiCERT 17 ธ.ค. 2569\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ThaiCERT · Google · สถานะ: มีรุ่นแก้ไข ทยอยเผยแพร่\n- ตัวเลขในข่าว: ตัวเลขในข่าว: 236 ช่องโหว่ · Critical 22 · Tint 6 รายการ · รุ่น 159.0.8154.107/108\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: ประกาศไม่ยืนยันว่ามีการโจมตีจริง; ต้อง relaunch เบราว์เซอร์จึงมีผล",
+   "primary_bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status_th": "Google ทยอยเผยแพร่อัปเดต · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/17/google-chrome-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B8%AD%E0%B8%B1%E0%B8%9B%E0%B9%80%E0%B8%94%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82-236-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "ลิงก์ปลอม/ฟิชชิง"
+    ],
+    "province": [],
+    "region": [
+     "ประเทศไทย"
+    ],
+    "units": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
+   "_date": "2026-12-18"
+  },
+  {
    "id": "20261218-tourist-03",
    "slug": "20261218-tourist-03",
    "title": "ตำรวจท่องเที่ยวเกาะพะงันจับชายรัสเซียอายุ 39 ปีที่เปิดบริการนวดในบ้านพักโดยไม่มีใบอนุญาตทำงาน พบคลิปที่แอบบันทึกลูกค้าขณะนวดในแล็ปท็อป และตำรวจระบุว่าเสนอเงินแลกการปล่อยตัว",
@@ -1929,6 +2836,95 @@
      "url": "https://www.khaosodenglish.com/news/2026/12/17/39-year-old-russian-arrested-over-illegal-tantric-massage-service-and-accused-of-secretly-filming-customers-on-koh-phangan/"
     }
    ],
+   "_date": "2026-12-18"
+  },
+  {
+   "id": "20261218-cyber-05",
+   "slug": "20261218-cyber-05",
+   "title": "ThaiCERT แจ้งเตือน GitLab แก้ช่องโหว่ Critical CVE-2026-151084 ใน ExifTool (CVSS 9.8) ไฟล์ภาพอันตรายอาจสั่งรันคำสั่งบนเซิร์ฟเวอร์ ให้อัปเดตเป็น 19.4.13 / 19.5.11 / 19.6.4",
+   "topic": "อาชญากรรมไซเบอร์และออนไลน์",
+   "secondary_topics": [],
+   "agency": "ThaiCERT (สกมช.)",
+   "origin": "direct",
+   "priority": "A",
+   "severity": "high",
+   "verification": "official_confirmed",
+   "case_stage": "เปิดเผยเหตุ",
+   "police_role": "ป้องกัน/เตือนภัย",
+   "province": [],
+   "region": [
+    "ประเทศไทย"
+   ],
+   "alert": true,
+   "impersonation": false,
+   "is_clarification": false,
+   "original_language": "th",
+   "content": "ThaiCERT ประกาศเมื่อวันที่ 17 ธันวาคม 2569 ว่า GitLab ออกแพตช์แก้ช่องโหว่ระดับ Critical หมายเลข CVE-2026-151084 (CVSS v3.1: 9.8) ใน ExifTool ซึ่งเป็นเครื่องมืออ่านและจัดการ metadata ของไฟล์ภาพที่ใช้ร่วมกับ GitLab ช่องโหว่เป็นแบบ Eval Injection (CWE-95) เกิดจากการประมวลผลข้อมูลที่แฝงในไฟล์ภาพเป็นโค้ดภาษา Perl โดยไม่ได้รับอนุญาต ผู้โจมตีที่มีบัญชีและสิทธิ์อัปโหลดไฟล์ภาพจึงอาจแฝงโค้ดในรูปเพื่อสั่งรันคำสั่งบนเซิร์ฟเวอร์ด้วยสิทธิ์ของบัญชีที่ประมวลผลไฟล์\n\nรุ่นที่ได้รับผลกระทบคือ GitLab CE/EE ตั้งแต่ 18.7.0 ถึงก่อน 19.4.13, สาย 19.5.x ก่อน 19.5.11, สาย 19.6.x ก่อน 19.6.4 และ ExifTool ตั้งแต่ 13.20 ถึงก่อน 13.68 รุ่นที่แก้ไขคือ 19.4.13, 19.5.11, 19.6.4 และ ExifTool 13.68 หรือใหม่กว่า ส่วน GitLab.com และ GitLab Dedicated ผู้พัฒนาแก้ไขแล้ว ผู้ใช้ไม่ต้องอัปเดตเพิ่ม\n\nผลกระทบที่ ThaiCERT ระบุคือผู้โจมตีอาจเข้าถึงหรือขโมยซอร์สโค้ด ข้อมูลรับรอง และข้อมูลสำคัญ แก้ไขข้อมูล ติดตั้งมัลแวร์หรือสร้างช่องทางกลับเข้าระบบ และกระทบกระบวนการ CI/CD รวมถึงห่วงโซ่อุปทานซอฟต์แวร์ แนวทางคือตรวจเวอร์ชัน ให้ความสำคัญกับระบบที่เปิดสู่อินเทอร์เน็ต สำรองข้อมูลก่อนอัปเดต สำหรับ GitLab ที่คอมไพล์เองให้อัปเดตทั้ง GitLab และ ExifTool ตรวจบันทึก GitLab Workhorse หาข้อผิดพลาดของ Perl ขณะประมวลผล JPEG/TIFF และหากสงสัยว่าถูกบุกรุกให้แยกเครื่อง เก็บหลักฐาน และเปลี่ยนรหัสผ่านกับ access token\n\nมาตรการชั่วคราวที่แนะนำคือจำกัดการเข้าถึง GitLab ให้เฉพาะเครือข่ายที่เชื่อถือหรือผ่าน VPN จำกัดการลงทะเบียนบัญชีใหม่และการอัปโหลดไฟล์ และเพิ่มการเฝ้าระวังด้วย WAF, Firewall และ EDR ข้อสังเกต: ประกาศไม่ระบุว่ามีการโจมตีจริง",
+   "source_url": "https://www.thaicert.or.th/2026/12/17/gitlab-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9E%E0%B8%95%E0%B8%8A%E0%B9%8C%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88/",
+   "corroborating_sources": [],
+   "actions_public": [
+    "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
+   ],
+   "actions_org": [
+    "อัปเดต GitLab CE/EE เป็น 19.4.13, 19.5.11 หรือ 19.6.4 และ ExifTool 13.68 ขึ้นไปสำหรับที่คอมไพล์เอง",
+    "จำกัดการเข้าถึง GitLab ผ่าน VPN จำกัดการลงทะเบียน/อัปโหลด และตรวจ Workhorse log"
+   ],
+   "police_performance": {
+    "operation": "N/A",
+    "units_involved": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "outcome": "GitLab ออกแพตช์แล้ว · GitLab.com และ Dedicated แก้ไขแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+    "note": ""
+   },
+   "stats": {
+    "arrested": null,
+    "suspects": null,
+    "victims": null,
+    "loss_thb": null,
+    "seized_value_thb": null
+   },
+   "tags": [
+    "GitLab ExifTool eval injection"
+   ],
+   "category_label": "อาชญากรรมไซเบอร์และออนไลน์",
+   "published_at": "2026-12-17T14:00:00+07:00",
+   "format_version": 2,
+   "exec_blurb": "GitLab แก้ช่องโหว่ Critical (CVSS 9.8) ใน ExifTool ผู้ที่อัปโหลดรูปได้อาจแฝงโค้ดสั่งรันบนเซิร์ฟเวอร์. ผู้ดูแล GitLab ที่ติดตั้งเองควรอัปเดตและตรวจ log.",
+   "analysis_notes": "- เหตุการณ์: GitLab แก้ช่องโหว่ Eval Injection ใน ExifTool (ThaiCERT 17 ธ.ค. 2569)\n- หน่วยและสถานะ: หน่วยที่เกี่ยวข้อง: ThaiCERT · GitLab · สถานะ: มีแพตช์ แพลตฟอร์มคลาวด์แก้แล้ว\n- ตัวเลขในข่าว: ตัวเลขในข่าว: CVSS 9.8 · 3 สายแพตช์ · ExifTool 13.68\n- ชื่อกลุ่มที่ข่าวระบุ: ไม่มีกลุ่มผู้โจมตีที่ข่าวระบุ\n- ความเชื่อมโยง: ไม่มีความเชื่อมโยงกับคดีอื่นในคลัง\n- ข้อควรระวัง: ข้อควรระวัง: ต้องมีบัญชีและสิทธิ์อัปโหลด; ไม่มีรายงานโจมตีจริงในประกาศ",
+   "primary_bureau": "ThaiCERT (สกมช.)",
+   "area": "ประเทศไทย (ประกาศโดย ThaiCERT)",
+   "status_th": "GitLab ออกแพตช์แล้ว · GitLab.com และ Dedicated แก้ไขแล้ว · ThaiCERT ประกาศเตือน 17 ธ.ค. 2569",
+   "gang_or_group": "-",
+   "related_cases": [],
+   "references": [
+    {
+     "name": "แหล่งหลัก",
+     "url": "https://www.thaicert.or.th/2026/12/17/gitlab-%E0%B8%AD%E0%B8%AD%E0%B8%81%E0%B9%81%E0%B8%9E%E0%B8%95%E0%B8%8A%E0%B9%8C%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88/"
+    }
+   ],
+   "tags_struct": {
+    "crime_type_code": "CYBER",
+    "secondary_crime_types": [],
+    "case_stage": "เปิดเผยเหตุ",
+    "police_role": "ป้องกัน/เตือนภัย",
+    "modus_operandi": [
+     "มัลแวร์/แอปดูดเงิน"
+    ],
+    "province": [],
+    "region": [
+     "ประเทศไทย"
+    ],
+    "units": [
+     "ThaiCERT",
+     "สกมช."
+    ],
+    "scale": "ข้ามชาติ",
+    "alert": true,
+    "impersonation": false,
+    "is_police_pr": false
+   },
    "_date": "2026-12-18"
   },
   {
@@ -2398,7 +3394,12 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่ากระทรวงยุติธรรมสหรัฐฯ (DOJ) กำลังสอบสวนเหตุละเมิดข้อมูล หลังผู้โจมตีเจาะระบบสื่อสารฉุกเฉินที่ใช้แจ้งบุคลากร โดยใช้ช่องโหว่ NemesIIS (CVE-2026-142748) ใน ASP.NET แบบคลาสสิกบน Microsoft IIS ซึ่ง Microsoft แพตช์เมื่อ 8 ธันวาคม\n\nGambit Security พบเหตุเมื่อผู้โจมตีเผลอเปิดเผยบันทึกของ ARTEX เฟรมเวิร์กทดสอบเจาะระบบที่ใช้ AI บันทึกชี้ว่าเข้าถึงฐานข้อมูลที่เชื่อว่ามีหมายเลขโทรศัพท์และข้อความของพนักงานรัฐ และแหล่งข่าวบอก Forbes ว่ามีหลักฐานการขโมยข้อมูลบุคลากรบังคับใช้กฎหมายสหพันธ์ Gambit แจ้ง DOJ ปลายสัปดาห์ก่อน DOJ แถลงกับ Reuters ว่าเป็นระบบเก่าที่อยู่ระหว่างปลดระวาง ถูกถอดออกแล้ว ไม่มีการหยุดชะงักบริการสำคัญ\n\nรายงานยังอ้างข้อมูลอื่นเกี่ยวกับคลื่น NemesIIS: SOCRadar พบบันทึกที่แสดงการเจาะ 96 องค์กรส่วนใหญ่เป็นหน่วยงานรัฐสหรัฐฯ มี webshell 150 ตัวบน 92 เซิร์ฟเวอร์; Huntress รายงานเมื่อ 12 ธ.ค. ว่ากระทบอย่างน้อย 3,395 เซิร์ฟเวอร์ใน 3,066 องค์กร; Reuters รายงานรายชื่อหน่วยงานรัฐราว 80 แห่ง และผู้ว่าการรัฐแมริแลนด์ประกาศภาวะฉุกเฉินจากการโจมตีระบบประกันการว่างงาน ซึ่งอธิบายว่าเป็นแคมเปญที่ใช้ AI กับอย่างน้อย 17 รัฐ\n\nข้อสังเกต: ตัวเลขทั้งหมดมาจากแหล่งต่างกันและยังไม่ยืนยันร่วมกัน ข่าวไม่ระบุผลกระทบต่อไทยโดยตรง แต่ ESET พบเวิร์ม NemesIIS ครอบคลุมเป้าหมายรวมไทยตามโพสต์ที่เกี่ยวข้อง",
    "source_url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 17 ธ.ค. 2569 (NemesIIS: จากการสำรวจถึงแรนซัมแวร์)",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
    ],
@@ -2445,6 +3446,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+    },
+    {
+     "name": "BleepingComputer 17 ธ.ค. 2569 (NemesIIS: จากการสำรวจถึงแรนซัมแวร์)",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
     }
    ],
    "tags_struct": {
@@ -2497,6 +3502,10 @@
     {
      "name": "The Hacker News 17 ธ.ค. 2569 (Cisco เปิดเผยช่องโหว่ VPN RCE ที่ถูกโจมตีจริง)",
      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ Cisco Secure Firewall ASA/FTD ผ่าน VPN)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-17/"
     }
    ],
    "actions_public": [
@@ -2543,6 +3552,10 @@
     {
      "name": "The Hacker News 17 ธ.ค. 2569 (Cisco เปิดเผยช่องโหว่ VPN RCE ที่ถูกโจมตีจริง)",
      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (แจ้งเตือนช่องโหว่ Cisco Secure Firewall ASA/FTD ผ่าน VPN)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-17/"
     }
    ],
    "tags_struct": {
@@ -2840,7 +3853,12 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่าผู้โจมตีกำลังใช้ช่องโหว่ข้ามการยืนยันตัวตนใน Fortinet FortiWeb (CVE-2026-142383, CVSS 9.8) สร้างบัญชีผู้ดูแลลับ ขโมยไฟล์ตั้งค่า และเข้าถึงแอปภายใน ช่องโหว่นี้เป็นแบบ path confusion ในหน้าจัดการ ผู้โจมตีไม่ต้องล็อกอินก็ส่งคำขอในฐานะผู้ดูแลได้ Fortinet เปิดเผยและแพตช์เมื่อ 9 ธันวาคม โดยระบุว่านักวิจัยภายในค้นพบด้วยโมเดล AI\n\nคำแนะนำของ Fortinet ยังไม่ระบุว่าถูกโจมตีจริง แต่ Lava Security รายงานว่าเห็นความพยายามโจมตีจาก 8 แหล่งต่อ honeypot ที่เปิดเมื่อวันก่อน เริ่มตั้งแต่ 15 ธันวาคม หลังมี PoC สาธารณะราววันที่ 13 ครั้งแรกเกิดขึ้นภายในสองชั่วโมงหลังเปิด honeypot ผู้โจมตีสร้างบัญชีแอดมินเพื่อคงสิทธิ์แม้ติดตั้งอัปเดตแล้ว\n\nเมื่อ 16 ธันวาคม ผู้โจมตีรายหนึ่งล็อกอินผ่าน SSH ใช้เวลามากกว่า 2.5 ชั่วโมง ได้ไฟล์สำรองการตั้งค่าที่มีแฮชรหัสผ่านผู้ดูแล ข้อมูลรับรองบริการอื่น และกุญแจส่วนตัว TLS ของเว็บไซต์ที่ได้รับการปกป้อง จากนั้นแก้ไขการตั้งค่า WAF เพื่อเปิดแอปภายในที่เข้าไม่ได้ และล็อกอินเข้าหนึ่งแอปด้วยข้อมูลที่ขโมยได้ภายในสองชั่วโมง แต่พยายามเจาะเซิร์ฟเวอร์แอปภายในไม่สำเร็จ\n\nLava แนะนำหลังอัปเดตให้จำกัดการเข้าถึงหน้าจัดการ ตรวจหาบัญชีแอดมินที่ไม่ได้รับอนุญาต และหากพบการบุกรุกให้ถือว่าการตั้งค่าและกุญแจถูกเปิดเผย ข่าวไม่ระบุผู้เสียหายจริงหรือผลกระทบต่อไทย",
    "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (การโจมตีช่องโหว่วิกฤต FortiWeb CVE-2026-142383)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B8%9E%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%95%E0%B8%B5%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
    ],
@@ -2881,6 +3899,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (การโจมตีช่องโหว่วิกฤต FortiWeb CVE-2026-142383)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B8%9E%E0%B8%9A%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%82%E0%B8%88%E0%B8%A1%E0%B8%95%E0%B8%B5%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%A4/"
     }
    ],
    "tags_struct": {
@@ -2933,6 +3955,14 @@
     {
      "name": "The Hacker News 16 ธ.ค. 2569 (Oracle24Shell ช่องโหว่ฐานข้อมูลอายุ 24 ปี)",
      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (Oracle24Shell ระดับวิกฤต)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-16/"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (ช่องโหว่ร้ายแรงใน Oracle Database)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B9%83%E0%B8%99-oracle-database-%E0%B9%80/"
     }
    ],
    "actions_public": [
@@ -2979,6 +4009,14 @@
     {
      "name": "The Hacker News 16 ธ.ค. 2569 (Oracle24Shell ช่องโหว่ฐานข้อมูลอายุ 24 ปี)",
      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (Oracle24Shell ระดับวิกฤต)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-16/"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (ช่องโหว่ร้ายแรงใน Oracle Database)",
+     "url": "https://www.thaicert.or.th/2026/12/17/%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A3%E0%B8%87%E0%B9%83%E0%B8%99-oracle-database-%E0%B9%80/"
     }
    ],
    "tags_struct": {
@@ -3027,7 +4065,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่า สำนักงานความมั่นคงปลอดภัยสารสนเทศแห่งสหพันธ์เยอรมนี (BSI) เริ่มแสดงคำเตือนบนหน้าจออุปกรณ์ Android ที่ติด Keenadu แบ็กดอร์ที่มากับเฟิร์มแวร์และแอปติดตั้งมาจากโรงงานของแท็บเล็ตราคาถูก BSI ระบุว่าส่งคำสั่งไปยังมัลแวร์เองผ่านการเชื่อมต่อที่เบนไปเซิร์ฟเวอร์ของหน่วยงาน และมัลแวร์เป็นผู้แสดงคำเตือนบนหน้าจอ หน่วยงานระบุว่าไม่เคยเตือนผู้ใช้โดยตรงบนอุปกรณ์มาก่อน และยังไม่ระบุจำนวนอุปกรณ์ที่ได้รับคำเตือน\n\nปฏิบัติการเริ่มเมื่อเดือนพฤษภาคม BSI ใช้มาตรา 16 ของกฎหมาย BSI สั่งผู้ให้บริการอินเทอร์เน็ตเยอรมนีเบนทราฟฟิกระหว่างอุปกรณ์ที่ติดเชื้อกับเซิร์ฟเวอร์ควบคุมของผู้โจมตีไปยังเซิร์ฟเวอร์ของ BSI (sinkholing) ทำให้ผู้โจมตีเข้าถึงอุปกรณ์หรือส่งมัลแวร์ใหม่ผ่านการเชื่อมต่อเหล่านั้นไม่ได้ ผู้ตรวจการคุ้มครองข้อมูลสหพันธ์ (BfDI) อนุมัติ โดยระบุว่ามัลแวร์ขโมยข้อมูลและเปิดกล้อง/ไมโครโฟนลับได้ Deutsche Telekom Security ช่วยปฏิบัติการ และบันทึกการเชื่อมต่อถูกลบภายใน 3 เดือน\n\nคำเตือนของจริงไม่ขอให้กดลิงก์ ใส่รหัสผ่าน หรือกรอกข้อมูลธนาคาร หากมีป๊อปอัปขอสิ่งเหล่านี้ไม่ใช่ของ BSI แบนเนอร์ปิดไม่ได้ 15 วินาที และกลับมาอีกอย่างน้อยทุก 8 ชั่วโมงขณะยังติดเชื้อ คำเตือนไม่ได้ลบมัลแวร์ อุปกรณ์ต้องอัปเดตเฟิร์มแวร์สะอาด และระหว่างนี้ไม่ควรใช้ใส่รหัสผ่านหรือธนาคาร BSI เคยใช้เทคนิคเดียวกันกับบอตเน็ต BADBOX ในเดือนธันวาคม 2567\n\nข้อสังเกต: ข่าวไม่ระบุผลกระทบต่อไทย แต่เป็นตัวอย่างความเสี่ยงของอุปกรณ์ Android ราคาถูกที่มีมัลแวร์ติดมากับเฟิร์มแวร์",
    "source_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 18 ธ.ค. 2569 (เยอรมนีส่งแจ้งเตือนผู้ใช้ Android ที่ติด Keenadu)",
+     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+    }
+   ],
    "actions_public": [
     "ไม่ควรใช้แท็บเล็ต Android ที่ถูกเตือนกับรหัสผ่านหรือธนาคารจนกว่าจะอัปเดตเฟิร์มแวร์สะอาด",
     "ระวังป๊อปอัปปลอมที่ขอให้กดลิงก์หรือกรอกข้อมูล เพราะคำเตือนจริงไม่ขอสิ่งเหล่านี้"
@@ -3068,6 +4111,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    },
+    {
+     "name": "BleepingComputer 18 ธ.ค. 2569 (เยอรมนีส่งแจ้งเตือนผู้ใช้ Android ที่ติด Keenadu)",
+     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
     }
    ],
    "tags_struct": {
@@ -3592,7 +4639,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 อ้างบริษัทความปลอดภัยสองแห่งว่า ผู้โจมตีใช้บัญชี GitHub ของวิศวกร Redis สองคนเมื่อวันจันทร์ ดันเวิร์กโฟลว์ที่ดูดความลับเข้า 9 ที่เก็บโค้ดของ Redis และ Redis ยืนยันเหตุเมื่อ 16 ธันวาคม สองเวิร์กโฟลว์เข้าถึงส่วนของระบบสร้างที่เก็บกุญแจเซ็นแพ็กเกจ Linux\n\nRedis แถลงว่าเวิร์กโฟลว์ทำให้ข้อมูลรับรองในที่เก็บภายในถูกเปิดเผย และผู้โจมตีแยกต่างหากดึงข้อมูลสำรองจากฐานข้อมูลลูกค้า 26 รายการ ยังไม่พบแพ็กเกจหรืออิมเมจคอนเทนเนอร์ถูกแก้ไขตามที่ตรวจสอบแล้ว Redis สืบย้อนว่าเริ่มตั้งแต่ 13 ธันวาคม เมื่อผู้โจมตีเข้าบริการจัดการผลทดสอบซอฟต์แวร์ และใช้กุญแจเข้าถึงที่ถูกบุกรุกอ่านข้อมูลรับรองที่เก็บไว้ แต่ไม่ระบุว่าได้ที่ตั้งต้นอย่างไร และระบุว่าเกิดจากโทเคน GitHub ที่ถูกบุกรุก ไม่ได้ระบุว่าเป็นบัญชีของวิศวกรคนใด\n\nStepSecurity วิเคราะห์จากบันทึกสาธารณะของ GitHub ว่า ความเสี่ยงสูงสุดอยู่ที่ memtier_benchmark ซึ่งใช้ environment ชื่อ Build โหลดกุญแจส่วนตัวของดัชนี APT ที่ packages.redis.io โดยไม่จำกัดสาขาหรือผู้อนุมัติ ผู้โจมตีส่ง 27 commits ใน 15 นาที เป็นการทดสอบ 1 ครั้งและเวิร์กโฟลว์ดูดความลับ 26 ตัว การได้กุญแจอย่างเดียวไม่พอปลอมแพ็กเกจ ต้องมีสิทธิ์เขียนไปยังที่เก็บ หากกุญแจหลุด Redis ต้องออกกุญแจใหม่ให้ผู้ใช้ทุกคน\n\nข้อสังเกต: ข่าวไม่ระบุตัวผู้โจมตีและผลกระทบต่อไทย",
    "source_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 18 ธ.ค. 2569 (Redis ถูกเจาะ สำรองฐานข้อมูลลูกค้า 26 ชุด 8.4 MB ถูกดึง)",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
    ],
@@ -3633,6 +4685,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+    },
+    {
+     "name": "BleepingComputer 18 ธ.ค. 2569 (Redis ถูกเจาะ สำรองฐานข้อมูลลูกค้า 26 ชุด 8.4 MB ถูกดึง)",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
     }
    ],
    "tags_struct": {
@@ -3746,7 +4802,12 @@
    "original_language": "en",
    "content": "The Hacker News รายงานเมื่อวันที่ 16 ธันวาคม 2569 อ้าง Onapsis ว่า มีผู้โจมตีใช้ช่องโหว่ระดับ CVSS 10.0 (CVE-2026-120017) ใน SAP NetWeaver AS ABAP และ ABAP Platform ซึ่งแพตช์ไปแล้วเมื่อเดือนที่ผ่านมา Onapsis พบกิจกรรมโจมตีในสัปดาห์ที่สองของเดือนธันวาคม หรือราวหนึ่งเดือนหลังแพตช์ออก\n\nช่องโหว่เป็นการข้ามการยืนยันตัวตนในส่วน SAML 2.0 Service Provider สาเหตุคือระบบไม่ตรวจลายเซ็นของ assertion ที่เข้ามาในบางการตั้งค่า ผู้โจมตีที่ไม่ผ่านการยืนยันตัวตนจึงปลอมคำตอบ SAML เพื่อล็อกอินเป็นผู้ใช้ ABAP รายใดก็ได้ รวมบัญชีสิทธิ์สูง เงื่อนไขคือผู้โจมตีต้องเข้าถึงบริการ Assertion Consumer Service หรือบริการ ICF ที่เปิด SAML 2.0 เป็นวิธีล็อกอิน และรู้ชื่อผู้ใช้ที่มีอยู่จริง การโจมตีที่สำเร็จอาจทำให้ระบบถูกยึดทั้งหมดและกระทบระบบที่เชื่อมต่อ\n\nข้อสังเกต: แหล่งข่าวไม่ระบุกลุ่มผู้โจมตี จำนวนผู้เสียหาย หรือผลกระทบต่อไทย",
    "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "BleepingComputer 17 ธ.ค. 2569 (แฮกเกอร์เริ่มโจมตีช่องโหว่ SAP NetWeaver ความรุนแรงสูงสุด)",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+    }
+   ],
    "actions_public": [
     "ประชาชนทั่วไปไม่ต้องดำเนินการเฉพาะ"
    ],
@@ -3787,6 +4848,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    },
+    {
+     "name": "BleepingComputer 17 ธ.ค. 2569 (แฮกเกอร์เริ่มโจมตีช่องโหว่ SAP NetWeaver ความรุนแรงสูงสุด)",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
     }
    ],
    "tags_struct": {
@@ -4002,6 +5067,14 @@
     {
      "name": "BleepingComputer 16 ธ.ค. 2569 (CISA: แรนซัมแวร์ใช้ช่องโหว่ VMware Tools)",
      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (CISA แจ้งเตือนกลุ่ม Ransomware ใช้ช่องโหว่ VMware Tools)",
+     "url": "https://www.thaicert.or.th/2026/12/17/cisa-%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1-ransomware-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%AD/"
+    },
+    {
+     "name": "ThaiCERT 18 ธ.ค. 2569 (ช่องโหว่ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง)",
+     "url": "https://www.thaicert.or.th/2026/12/18/%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%A0%E0%B8%B1%E0%B8%A2-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A-critical/"
     }
    ],
    "actions_public": [
@@ -4049,6 +5122,14 @@
     {
      "name": "BleepingComputer 16 ธ.ค. 2569 (CISA: แรนซัมแวร์ใช้ช่องโหว่ VMware Tools)",
      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+    },
+    {
+     "name": "ThaiCERT 17 ธ.ค. 2569 (CISA แจ้งเตือนกลุ่ม Ransomware ใช้ช่องโหว่ VMware Tools)",
+     "url": "https://www.thaicert.or.th/2026/12/17/cisa-%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%81%E0%B8%A5%E0%B8%B8%E0%B9%88%E0%B8%A1-ransomware-%E0%B9%83%E0%B8%8A%E0%B9%89%E0%B8%8A%E0%B9%88%E0%B8%AD/"
+    },
+    {
+     "name": "ThaiCERT 18 ธ.ค. 2569 (ช่องโหว่ Critical ใน ONLYOFFICE ถูกใช้โจมตีจริง)",
+     "url": "https://www.thaicert.or.th/2026/12/18/%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%A0%E0%B8%B1%E0%B8%A2-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A-critical/"
     }
    ],
    "tags_struct": {
@@ -142975,6 +144056,6 @@
   }
  ],
  "stats": {
-  "total": 1653
+  "total": 1664
  }
 }

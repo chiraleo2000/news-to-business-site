@@ -1,0 +1,22 @@
+{
+ "case_id": "20261218-cyber-10",
+ "title": "SonicWall เตือนช่องโหว่ Critical CVE-2026-152654 (CVSS 9.8) ใน SMA 1000 ข้ามการยืนยันตัวตนผ่าน management API สงสัยมีความพยายามโจมตีแล้ว แต่ยังไม่ยืนยัน",
+ "generated_at": "2026-12-18T06:10:18.687Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SonicWall",
+   "target_title": "SonicWall",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261218-cyber-10.svg"
+}
