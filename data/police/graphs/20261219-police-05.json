@@ -1,0 +1,46 @@
+{
+ "case_id": "20261219-police-05",
+ "title": "ตำรวจจราจรโครงการพระราชดำริ กก.6 บก.จร. เปิดเส้นทางนำส่งหัวใจดวงที่ 203 จากอาคาร M-jets ท่าอากาศยานดอนเมืองถึงโรงพยาบาลจุฬาลงกรณ์ในช่วงจราจรหนาแน่นตอนเย็น ใช้เวลา 16 นาที",
+ "generated_at": "2026-12-19T01:22:20.449Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บก.จร.",
+   "target_title": "บก.จร.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าอากาศยานดอนเมือง",
+   "target_title": "ท่าอากาศยานดอนเมือง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/โรงพยาบาลจุฬาลงกรณ์",
+   "target_title": "โรงพยาบาลจุฬาลงกรณ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ดำรงศักดิ์ สว่างงาม (ผบก.จร.)",
+   "target_title": "พล.ต.ต.ดำรงศักดิ์ สว่างงาม (ผบก.จร.)",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ดำรงศักดิ์ สว่างงาม",
+   "target_title": "ดำรงศักดิ์ สว่างงาม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-police-05.svg"
+}

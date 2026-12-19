@@ -1,0 +1,70 @@
+{
+ "case_id": "20261219-transnat-01",
+ "title": "ตม.จว.ชลบุรี จับชายชาวตุรกีอายุ 56 ปีตามหมายแดง INTERPOL ที่ห้องพักย่านชัยพฤกษ์สองจอมเทียน ต.หนองปรือ หลังศาลตุรกีพิพากษาจำคุก 25 ปีคดีฆ่าผู้อื่นโดยเจตนาและยังเหลือโทษกว่า 15 ปี เตรียมส่งกลับไปรับโทษ",
+ "generated_at": "2026-12-19T01:22:20.449Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ชลบุรี",
+   "target_title": "ตม.จว.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.3",
+   "target_title": "บก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนชัยพฤกษ์สองจอมเทียน ต.หนองปรือ อ.บางละมุง",
+   "target_title": "ถนนชัยพฤกษ์สองจอมเทียน ต.หนองปรือ อ.บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์ (ผบช.สตม.)",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์ (ผบช.สตม.)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นพศิลป์ พูลสวัสดิ์",
+   "target_title": "นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ทรงโปรด สิริสุขะ",
+   "target_title": "ทรงโปรด สิริสุขะ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/จอมเทียน",
+   "target_title": "จอมเทียน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-transnat-01.svg"
+}

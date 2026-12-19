@@ -1,0 +1,58 @@
+{
+ "case_id": "20261219-corrupt-01",
+ "title": "ตำรวจไซเบอร์ซ้อนแผนตามคำร้องของเจ้าของร้านทองนับเงิน 888 พยานในคดีมูลนิธิกันจอมพลังช่วยสู้ จับหญิงอายุ 44 ปีกับเจ้าหน้าที่ DSI 1 รายที่ร้านกาแฟในศูนย์ราชการแจ้งวัฒนะ หลังรับเงินมัดจำ 300,000 บาทจากที่เรียก 2 ล้านบาทแลกช่วยคดี DSI ย้ายเจ้าหน้าที่และตั้งกรรมการสอบ",
+ "generated_at": "2026-12-19T01:22:20.449Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ทุ่งสองห้อง",
+   "target_title": "สน.ทุ่งสองห้อง",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/กระทรวงยุติธรรม",
+   "target_title": "กระทรวงยุติธรรม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ศูนย์ราชการเฉลิมพระเกียรติฯ แจ้งวัฒนะ",
+   "target_title": "ศูนย์ราชการเฉลิมพระเกียรติฯ แจ้งวัฒนะ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.สน.ทุ่งสองห้อง",
+   "target_title": "ผกก.สน.ทุ่งสองห้อง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ปลัดกระทรวงยุติธรรม",
+   "target_title": "ปลัดกระทรวงยุติธรรม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-corrupt-01.svg"
+}

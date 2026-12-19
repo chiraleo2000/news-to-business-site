@@ -1,0 +1,82 @@
+{
+ "case_id": "20261219-drug-01",
+ "title": "บก.สส.ภ.1 ร่วม ตม.จว.สมุทรปราการ สภ.ท่าอากาศยานสุวรรณภูมิ และ สน.โคกคราม จับหญิงและชายชาวเวียดนามตามหมายจับศาลภาษีอากรกลาง คดีส่งสารสกัดกัญชาซุกในห่อช็อกโกแลตไปบราซิล ขยายผลยึดช่อดอกกัญชา 66.5 กก. ในบ้านย่านบึงกุ่ม",
+ "generated_at": "2026-12-19T01:22:20.449Z",
+ "node_count": 13,
+ "edge_count": 12,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.1",
+   "target_title": "บก.สส.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.สมุทรปราการ",
+   "target_title": "ตม.จว.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.ท่าอากาศยานสุวรรณภูมิ",
+   "target_title": "สภ.ท่าอากาศยานสุวรรณภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.โคกคราม",
+   "target_title": "สน.โคกคราม",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กรมศุลกากร",
+   "target_title": "กรมศุลกากร",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลภาษีอากรกลาง",
+   "target_title": "ศาลภาษีอากรกลาง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ศูนย์ไปรษณีย์สุวรรณภูมิ",
+   "target_title": "ศูนย์ไปรษณีย์สุวรรณภูมิ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แขวงนวลจันทร์ เขตบึงกุ่ม",
+   "target_title": "แขวงนวลจันทร์ เขตบึงกุ่ม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ภาณุภาคยณ์ จิตต์ประยูรตี (ผบก.สส.ภ.1)",
+   "target_title": "พล.ต.ต.ภาณุภาคยณ์ จิตต์ประยูรตี (ผบก.สส.ภ.1)",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ภาณุภาคยณ์ จิตต์ประยูรตี",
+   "target_title": "ภาณุภาคยณ์ จิตต์ประยูรตี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/นิเวชร์ งามลาภ",
+   "target_title": "นิเวชร์ งามลาภ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-drug-01.svg"
+}

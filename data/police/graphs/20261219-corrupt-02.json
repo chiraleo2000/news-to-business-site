@@ -1,0 +1,64 @@
+{
+ "case_id": "20261219-corrupt-02",
+ "title": "กก.3 บก.ปปป. ร่วม ป.ป.ท. เขต 4 จับนักส่งเสริมการปกครองท้องถิ่นชำนาญการพิเศษ สำนักงานท้องถิ่นจังหวัดร้อยเอ็ด อายุ 52 ปี ตามหมายจับศาลอาญาคดีทุจริตฯ ภาค 4 ข้อหาเรียกรับเงินแลกเดินเรื่องเงินเพิ่มพิเศษของนิติกร ยึดเงินสด 5,000 บาท",
+ "generated_at": "2026-12-19T01:22:20.449Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ปปป.",
+   "target_title": "บก.ปปป.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ป.ป.ท.",
+   "target_title": "ป.ป.ท.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญาคดีทุจริตและประพฤติมิชอบภาค 4",
+   "target_title": "ศาลอาญาคดีทุจริตและประพฤติมิชอบภาค 4",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เหนือเมือง อ.เมืองร้อยเอ็ด",
+   "target_title": "ต.เหนือเมือง อ.เมืองร้อยเอ็ด",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ฤทธินันท์ ปุ้ยพันธวงศ์ (ผบก.ปปป.)",
+   "target_title": "พล.ต.ต.ฤทธินันท์ ปุ้ยพันธวงศ์ (ผบก.ปปป.)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ณัฐศักดิ์ เชาวนาศัย",
+   "target_title": "ณัฐศักดิ์ เชาวนาศัย",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/ฤทธินันท์ ปุ้ยพันธวงศ์",
+   "target_title": "ฤทธินันท์ ปุ้ยพันธวงศ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-corrupt-02.svg"
+}
