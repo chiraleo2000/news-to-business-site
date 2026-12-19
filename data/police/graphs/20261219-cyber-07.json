@@ -1,0 +1,28 @@
+{
+ "case_id": "20261219-cyber-07",
+ "title": "Mitel ยืนยันช่องโหว่ 8 รายการใน MiCollab และ MiVoice Business SVI ถูกโจมตีจริง Lupovis พบเว็บเชลล์และการฉีดคำสั่งผ่านระบบประชุม AWV เพื่อขโมยข้อมูลโดเมน",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Mitel",
+   "target_title": "Mitel",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Lupovis",
+   "target_title": "Lupovis",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-cyber-07.svg"
+}

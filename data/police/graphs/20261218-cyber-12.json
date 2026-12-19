@@ -1,15 +1,21 @@
 {
  "case_id": "20261218-cyber-12",
  "title": "Barracuda เตือนช่องโหว่ Email Security Gateway CVE-2026-151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
- "generated_at": "2026-12-18T06:10:18.687Z",
- "node_count": 3,
- "edge_count": 2,
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 4,
+ "edge_count": 3,
  "relations": [
   {
    "label": "แจ้งโดย",
    "target_id": "30_Entities/Units/Barracuda",
    "target_title": "Barracuda",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261219-cyber-02",
+   "target_title": "ThaiCERT ด่วน! Drupal แก้ช่องโหว่ JSON:API CVE-2026-154269 ที่ถูกใช้โจมตีจริง ผู้ไม่ล็อกอินอาจเข้าถึงข้อมูลที่จำกัดสิทธิ์ และ CISA เพิ่มลงบัญชี KEV แล้ว",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

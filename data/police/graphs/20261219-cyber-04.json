@@ -1,0 +1,28 @@
+{
+ "case_id": "20261219-cyber-04",
+ "title": "1Password เผยสาเหตุเหตุเจาะระบบเดือน พ.ย. เริ่มจากมัลแวร์ในโจทย์ \"สัมภาษณ์งานปลอม\" บนเครื่องส่วนตัวนักพัฒนา นำไปสู่การขโมยข้อมูลลูกค้า แต่ไม่พบการขโมยห้องนิรภัยที่เข้ารหัส",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/1Password",
+   "target_title": "1Password",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/1password.com",
+   "target_title": "1password.com",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-cyber-04.svg"
+}

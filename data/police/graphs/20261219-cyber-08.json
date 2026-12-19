@@ -1,0 +1,22 @@
+{
+ "case_id": "20261219-cyber-08",
+ "title": "LiteLLM แก้ช่องโหว่ 5 รายการ ในนั้น 2 รายการระดับ Critical (9.9 และ 9.8) ผู้มีคีย์ใดก็ได้อาจยึดสิทธิ์แอดมินและขโมยคีย์ผู้ให้บริการ AI ให้อัปเดตเป็น 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/โครงการ LiteLLM",
+   "target_title": "โครงการ LiteLLM",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-cyber-08.svg"
+}

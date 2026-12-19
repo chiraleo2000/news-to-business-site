@@ -1,0 +1,28 @@
+{
+ "case_id": "20261219-cyber-05",
+ "title": "Quest Diagnostics ยืนยันข้อมูลสุขภาพผู้ป่วยราว 2.45 ล้านคนรั่วจากระบบ Quanum Lab Services Manager ที่ตรวจพบ 21 ต.ค. จัดบริการติดตามตัวตนฟรี",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Quest Diagnostics",
+   "target_title": "Quest Diagnostics",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ก.ล.ต.",
+   "target_title": "ก.ล.ต.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-cyber-05.svg"
+}

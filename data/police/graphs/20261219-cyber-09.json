@@ -1,0 +1,22 @@
+{
+ "case_id": "20261219-cyber-09",
+ "title": "Apache Traffic Server แก้ช่องโหว่ 39 รายการ รวมบั๊กลักลอบส่งคำขอ (request smuggling) 2 รายการและข้ามกฎ IP คะแนนสูงสุด CVSS 3.1 เท่ากับ 10.0 ให้อัปเดต 9.2.17 หรือ 10.2.2 ยังไม่พบการโจมตี",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Apache Software Foundation",
+   "target_title": "Apache Software Foundation",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261219-cyber-09.svg"
+}

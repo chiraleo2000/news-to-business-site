@@ -1,38 +1,26 @@
 {
  "case_id": "20261219-cyber-02",
- "title": "ส.ทล.5 กก.6 บก.ทล. จับชายอายุ 25 ปีที่สถานีขนส่งผู้โดยสารมุกดาหารตามหมายจับศาลจังหวัดพิมายข้อหาฉ้อโกงและนำข้อมูลเท็จเข้าระบบคอมพิวเตอร์ พบมีหมายจับรวม 7 หมาย รับว่าเคยเป็นแอดมินเว็บพนันและคอลเซ็นเตอร์ที่ปอยเปตราว 4 ปีและเปิดบัญชี 4 บัญชีให้หัวหน้างาน",
- "generated_at": "2026-12-19T01:22:20.449Z",
- "node_count": 9,
- "edge_count": 8,
+ "title": "ThaiCERT ด่วน! Drupal แก้ช่องโหว่ JSON:API CVE-2026-154269 ที่ถูกใช้โจมตีจริง ผู้ไม่ล็อกอินอาจเข้าถึงข้อมูลที่จำกัดสิทธิ์ และ CISA เพิ่มลงบัญชี KEV แล้ว",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 8,
+ "edge_count": 7,
  "relations": [
   {
-   "label": "จับโดย",
-   "target_id": "30_Entities/Units/บก.ทล.",
-   "target_title": "บก.ทล.",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
    "direction": "out"
   },
   {
-   "label": "สั่งการโดย",
-   "target_id": "30_Entities/Units/บช.ก.",
-   "target_title": "บช.ก.",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
    "direction": "out"
   },
   {
-   "label": "หมายจากศาล",
-   "target_id": "30_Entities/Units/ศาลจังหวัดพิมาย",
-   "target_title": "ศาลจังหวัดพิมาย",
-   "direction": "out"
-  },
-  {
-   "label": "เกิดที่",
-   "target_id": "30_Entities/Places/สถานีขนส่งผู้โดยสารจังหวัดมุกดาหาร",
-   "target_title": "สถานีขนส่งผู้โดยสารจังหวัดมุกดาหาร",
-   "direction": "out"
-  },
-  {
-   "label": "เกี่ยวข้องกับบุคคล",
-   "target_id": "30_Entities/People/พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย (ผบช.ก.)",
-   "target_title": "พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย (ผบช.ก.)",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
    "direction": "out"
   },
   {
@@ -45,6 +33,12 @@
    "label": "สั่งการโดย",
    "target_id": "30_Entities/บุคคล/บุญลือ ผดุงถิ่น",
    "target_title": "บุญลือ ผดุงถิ่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261218-cyber-12",
+   "target_title": "Barracuda เตือนช่องโหว่ Email Security Gateway CVE-2026-151754 (CVSS 9.2) ถูกโจมตีจริง ผู้โจมตีได้สิทธิ์ root ฝังไฟล์ถาวรและลบ log แพตช์ไม่ล้างร่องรอยเดิม",
    "direction": "out"
   },
   {

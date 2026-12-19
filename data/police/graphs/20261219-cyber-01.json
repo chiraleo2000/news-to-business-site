@@ -1,20 +1,26 @@
 {
  "case_id": "20261219-cyber-01",
- "title": "ศูนย์สืบสวนไซเบอร์ กองคดีเทคโนโลยีและสารสนเทศ DSI ส่งสำนวนคดีพิเศษที่ 6/2568 เครือข่ายโทรแอบอ้างเป็นตำรวจและเจ้าหน้าที่รัฐหลอกให้โอนเงิน ผู้เสียหาย 4 ราย เสียหายรวม 7,513,854 บาท ผู้ต้องหา 13 ราย ให้สำนักงานคดีพิเศษ อัยการสูงสุด",
- "generated_at": "2026-12-19T01:22:20.449Z",
- "node_count": 4,
- "edge_count": 3,
+ "title": "ThaiCERT แจ้งเตือนกลุ่ม Inception ใช้เฟรมเวิร์ก AI โจมตีอัตโนมัติ ARTEX เจาะระบบขโมยข้อมูลและขู่กรรโชก ครั้งแรกที่พบกลุ่มในเครือข่าย The Com ใช้เครื่องมือแบบนี้ เป้าหมายสุขภาพ การผลิต เทคโนโลยี ค้าปลีก",
+ "generated_at": "2026-12-19T06:09:23.000Z",
+ "node_count": 5,
+ "edge_count": 4,
  "relations": [
   {
-   "label": "สืบสวนโดย",
-   "target_id": "30_Entities/Units/ดีเอสไอ",
-   "target_title": "ดีเอสไอ",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
    "direction": "out"
   },
   {
    "label": "แจ้งโดย",
-   "target_id": "30_Entities/Units/สำนักงานอัยการสูงสุด",
-   "target_title": "สำนักงานอัยการสูงสุด",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Unit 42",
+   "target_title": "Unit 42",
    "direction": "out"
   },
   {
