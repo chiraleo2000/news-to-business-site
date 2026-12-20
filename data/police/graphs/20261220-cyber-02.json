@@ -1,0 +1,22 @@
+{
+ "case_id": "20261220-cyber-02",
+ "title": "Konami ยืนยันข้อมูลลูกค้าร้านค้าออนไลน์ Konami Style ในญี่ปุ่นถูกเข้าถึง ผู้ใช้ลงทะเบียนสูงสุด 2.24 ล้านรายการ และข้อมูลจัดส่งสูงสุด 6 ล้านรายการ ย้อนไปถึงปี 2546 ไม่มีรหัสผ่านและข้อมูลบัตร",
+ "generated_at": "2026-12-20T06:06:34.432Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Konami",
+   "target_title": "Konami",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261220-cyber-02.svg"
+}
