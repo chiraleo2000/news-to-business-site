@@ -1,0 +1,70 @@
+{
+ "case_id": "20261220-organized-01",
+ "title": "ชุดสืบสวน บก.น.5 ใช้หมายค้นศาลจังหวัดสมุทรปราการค้นบ้านใน ต.บางพลีใหญ่ จับเจ้าของเต็นท์รถมือสองฉายา “บอยบางพลี” อายุ 38 ปี ที่โพสต์โชว์อาวุธปืนบนเฟซบุ๊ก ยึดปืน 9 กระบอกและกระสุน 518 นัด",
+ "generated_at": "2026-12-20T01:21:08.486Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.น.5",
+   "target_title": "บก.น.5",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสมุทรปราการ",
+   "target_title": "ศาลจังหวัดสมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.บางพลี",
+   "target_title": "สภ.บางพลี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ",
+   "target_title": "ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.นิติวัฒน์ แสนสิ่ง (ผบก.น.5)",
+   "target_title": "พล.ต.ต.นิติวัฒน์ แสนสิ่ง (ผบก.น.5)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายไตรย์ภพ มูลสาคร (บอยบางพลี)",
+   "target_title": "นายไตรย์ภพ มูลสาคร (บอยบางพลี)",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นิติวัฒน์ แสนสิ่ง",
+   "target_title": "นิติวัฒน์ แสนสิ่ง",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/บอยบางพลี",
+   "target_title": "บอยบางพลี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/บางพลี",
+   "target_title": "บางพลี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261220-organized-01.svg"
+}
