@@ -1,0 +1,732 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:35:00+07:00",
+  "schema_version": "combined-1.3",
+  "stats": {
+    "total": 12,
+    "by_topic": {
+      "ai_trends": 3,
+      "tech_trends": 3,
+      "thailand": 2,
+      "global": 4
+    },
+    "by_source_category": {
+      "thai": 6,
+      "international": 5,
+      "research": 1,
+      "youtube": 0
+    },
+    "urgency_breakdown": {
+      "high": 2,
+      "medium": 7,
+      "low": 3
+    },
+    "breakthrough_count": 0
+  },
+  "top_insights": [
+    {
+      "title": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
+      "impact_summary": "บริษัทในไทยถูกขึ้น Entity List แสดงว่าการควบคุมส่งออกชิป AI ขยายถึงผู้ให้บริการคลาวด์และดาต้าเซ็นเตอร์ในอาเซียน ผู้ให้บริการและลูกค้าต้องตรวจสายอุปทานและผู้ใช้ปลายทาง",
+      "urgency": "high",
+      "article_id": "20261220-b1-03"
+    },
+    {
+      "title": "Axios เตือนความเสี่ยงด้านความปลอดภัยของ Skydive ฟีเจอร์ควบคุมคอมพิวเตอร์ของ OpenAI",
+      "impact_summary": "เอเจนต์ที่ทำงานเหมือนผู้ใช้จริงบนเดสก์ท็อปทำให้ระบบกันบอตและการแยกข้อมูลองค์กรกับส่วนตัวแบบเดิมใช้ไม่ได้ผล ต้องออกแบบนโยบายและการยืนยันตัวตนใหม่",
+      "urgency": "high",
+      "article_id": "20261220-b2-02"
+    },
+    {
+      "title": "จากภัยเฟซบุ๊ก สู่ AI สหรัฐฯ ฟ้องบริษัทยักษ์ใหญ่ เทคโนโลยี เร่งคุมเสี่ยงก่อนกระทบผู้บริโภค",
+      "impact_summary": "คดีของอัยการ 4 รัฐชี้ทิศทางการกำกับดูแลที่เน้นมาตรการป้องกันล่วงหน้า และเป็นสัญญาณให้ไทยเร่งปิดช่องว่างการคุ้มครองผู้บริโภคด้าน AI",
+      "urgency": "medium",
+      "article_id": "20261220-b1-02"
+    },
+    {
+      "title": "FAA พิจารณาให้ AI ควบคุมเครื่องบินโดยมีมนุษย์แทรกแซงน้อยลง",
+      "impact_summary": "AI กำลังขยายจากงานวิเคราะห์ไปสู่งานด้านความปลอดภัยวิกฤต ซึ่งต้องมีกรอบประเมินความปลอดภัยและมนุษย์กำกับที่ชัดเจน",
+      "urgency": "medium",
+      "article_id": "20261220-b1-05"
+    },
+    {
+      "title": "อินเดียเสนอมาตรการคุมเข้มเด็กใช้โซเชียลมีเดีย-เกมออนไลน์",
+      "impact_summary": "ร่างของอินเดียที่ปิดแชตบอต AI สำหรับเด็ก 13–15 ปี อาจเป็นต้นแบบกฎคุ้มครองเด็กออนไลน์ที่กระทบผู้ให้บริการ AI และแพลตฟอร์มในภูมิภาค",
+      "urgency": "medium",
+      "article_id": "20261220-b1-06"
+    },
+    {
+      "title": "Anthropic มูลค่าตลาดทะลุ 2 ล้านล้านดอลลาร์ ไล่ตามหลัง SpaceX",
+      "impact_summary": "มูลค่าตลาดเกิน 2 ล้านล้านดอลลาร์สะท้อนความต้องการลงทุนใน AI ที่ยังแรง แม้ยังมีความกังวลเรื่องมูลค่าและต้นทุนโครงสร้างพื้นฐาน",
+      "urgency": "medium",
+      "article_id": "20261220-b2-01"
+    }
+  ],
+  "posts": [
+    {
+      "id": "20261220-b1-01",
+      "slug": "techsauce-verity-harding-ai-trust",
+      "title": "Former Google DeepMind policy chief Verity Harding: AI is growing fast but trust may not keep up",
+      "title_th": "AI โตเร็ว แต่ความเชื่อใจอาจโตไม่ทัน อดีต Google DeepMind ชวนธุรกิจพิสูจน์ว่าเทคโนโลยีช่วยคนอย่างไร",
+      "topic_group": "global",
+      "source_name": "Techsauce",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Techsauce รายงานจากงาน HP Amplify 2026 ที่เมืองซีแอตเทิล ซึ่ง Verity Harding ผู้อำนวยการโครงการ AI and Geopolitics แห่งมหาวิทยาลัย Cambridge และอดีตหัวหน้าฝ่ายนโยบายสาธารณะระดับโลกของ Google DeepMind ชี้ว่าแรงต้านต่อ AI มีรากสำคัญ 3 ด้าน ได้แก่ ประสบการณ์จากคำสัญญาของเทคโนโลยีก่อนหน้าที่ผู้คนรู้สึกว่ายังไม่เป็นจริง ภาพอนาคตที่ยังไม่เชื่อมโยงกับชีวิตคนทั่วไป และความรู้สึกว่าตนเองไม่มีส่วนควบคุมเทคโนโลยี เธอยกตัวอย่างคนหนุ่มสาวที่ซื้อบ้านได้ยากและกังวลว่างานจะหายไปเมื่อได้ยินเรื่องผลิตภาพจาก AI รวมถึงความกังวลเรื่องข้อมูลส่วนตัวและผู้ตัดสินใจทิศทางของเทคโนโลยี ข้อสรุปคือธุรกิจที่ต้องการให้คนเชื่อใจและนำ AI ไปใช้ต้องเข้าใจความกังวลเหล่านี้ก่อน แล้วพิสูจน์ให้เห็นว่าเทคโนโลยีช่วยคนได้อย่างไร",
+      "source_url": "https://techsauce.co/ai/verity-harding-ai-trust-hp-amplify-2026",
+      "tech_impact": "ความเชื่อใจของสาธารณะกลายเป็นเงื่อนไขของการนำ AI ไปใช้ ธุรกิจต้องสื่อสารประโยชน์ที่จับต้องได้และทำให้ผู้ใช้รู้สึกควบคุมได้",
+      "tags": [
+        "trust",
+        "ai-policy",
+        "deepmind",
+        "hp-amplify",
+        "public-opinion"
+      ],
+      "published_at": "2026-12-20T04:36:35+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI governance",
+        "trust",
+        "policy"
+      ],
+      "actions_developer": [
+        "ออกแบบฟีเจอร์ AI ให้ผู้ใช้เห็นที่มาของผลลัพธ์และปิดหรือปรับการทำงานได้",
+        "แสดงขอบเขตการใช้ข้อมูลส่วนบุคคลให้ชัดเจนในตัวผลิตภัณฑ์"
+      ],
+      "actions_business": [
+        "สื่อสารผลลัพธ์ของ AI ด้วยตัวชี้วัดที่ผู้ใช้และพนักงานเข้าใจ แทนคำสัญญากว้าง ๆ",
+        "วางแผนรับมือความกังวลเรื่องงานและความเป็นส่วนตัวก่อนขยายการใช้ AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Google DeepMind",
+          "University of Cambridge",
+          "HP",
+          "Techsauce"
+        ],
+        "people": [
+          "Verity Harding"
+        ],
+        "products": [],
+        "places": [
+          "Seattle"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b1-02",
+      "slug": "tcc-us-states-sue-ai-giants",
+      "title": "From Facebook harms to AI: US states sue tech giants, prompting calls for tighter consumer protection in Thailand",
+      "title_th": "จากภัยเฟซบุ๊ก สู่ AI สหรัฐฯ ฟ้องบริษัทยักษ์ใหญ่ เทคโนโลยี เร่งคุมเสี่ยงก่อนกระทบผู้บริโภค",
+      "topic_group": "thailand",
+      "source_name": "TCC",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "สภาองค์กรของผู้บริโภค (สอบ.) ระบุว่าเมื่อวันที่ 16 ธันวาคม 2569 อัยการสูงสุดจาก 4 รัฐของสหรัฐฯ ได้แก่ เคนทักกี นิวเม็กซิโก นิวแฮมป์เชียร์ และโรดไอแลนด์ ร่วมกันยื่นฟ้องผู้พัฒนา AI รายใหญ่ ได้แก่ OpenAI, Anthropic, Google, Meta, SpaceX รวมถึง Alibaba และ DeepSeek จากจีน โดยกล่าวหาว่าพัฒนา AI ที่มีความเสี่ยงสูงโดยไม่มีมาตรการป้องกันเพียงพอ จุดเด่นคือคดีนี้ไม่ได้เรียกค่าเสียหาย แต่ขอให้ศาลมีคำสั่งกำหนดมาตรการป้องกันก่อนเกิดอันตรายวงกว้าง และเรียกร้องให้มีองค์กรอิสระตรวจสอบความปลอดภัยก่อนเปิดให้บริการ สอบ. มองว่าเป็นโจทย์สำคัญของไทยที่กำลังเร่งส่งเสริมการใช้ AI ขณะที่กลไกคุ้มครองผู้บริโภคยังตามไม่ทันเทคโนโลยี",
+      "source_url": "https://tcc.or.th/191269_sue-big-corp-ai_article",
+      "tech_impact": "คดีของอัยการ 4 รัฐชี้ทิศทางการกำกับดูแลที่เน้นมาตรการป้องกันล่วงหน้า และเป็นสัญญาณให้ไทยเร่งปิดช่องว่างการคุ้มครองผู้บริโภคด้าน AI",
+      "tags": [
+        "ai-regulation",
+        "lawsuit",
+        "consumer-protection",
+        "us-states",
+        "thailand"
+      ],
+      "published_at": "2026-12-19T13:08:28+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI regulation",
+        "consumer protection",
+        "safety"
+      ],
+      "actions_developer": [
+        "ทบทวน safeguards และเอกสารทดสอบความเสี่ยงของระบบ AI ที่เปิดให้ผู้บริโภคใช้",
+        "เตรียมกลไกรับเรื่องร้องเรียนและบันทึกเหตุการณ์ผิดปกติของระบบ AI"
+      ],
+      "actions_business": [
+        "ติดตามคดีและร่างกฎกำกับ AI เพื่อประเมินความเสี่ยงด้านการปฏิบัติตามกฎหมาย",
+        "ทบทวนสัญญากับผู้ให้บริการ AI ให้ครอบคลุมความรับผิดและการตรวจสอบความปลอดภัย"
+      ],
+      "entities": {
+        "organizations": [
+          "สภาองค์กรของผู้บริโภค",
+          "OpenAI",
+          "Anthropic",
+          "Google",
+          "Meta",
+          "SpaceX",
+          "Alibaba",
+          "DeepSeek"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "United States",
+          "Thailand",
+          "China",
+          "Kentucky",
+          "New Mexico",
+          "New Hampshire",
+          "Rhode Island"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b1-03",
+      "slug": "blognone-entity-list-novagate-cloud",
+      "title": "US Commerce adds 47 companies to Entity List chip export controls, including Thailand's Novagate Cloud",
+      "title_th": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
+      "topic_group": "thailand",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "high",
+      "content": "Blognone รายงานว่ากระทรวงพาณิชย์สหรัฐ (Department of Commerce) เพิ่มรายชื่อบริษัท 47 แห่งในรายชื่อ Entity List เพื่อควบคุมการส่งออกชิปจากสหรัฐไปยังบริษัทเหล่านี้ ส่วนใหญ่อยู่ในมาเลเซีย ไต้หวัน และสิงคโปร์ และมี 1 รายอยู่ในไทย คือ Novagate Cloud Company Limited ซึ่งข้อมูลกรมพัฒนาธุรกิจการค้าระบุว่าเป็นบริษัทสัญชาติสิงคโปร์ จดทะเบียนปี 2023 ด้วยชื่อเดิมที่เป็นธุรกิจจัดเลี้ยงและท่องเที่ยว ก่อนเปลี่ยนชื่อเมื่อกุมภาพันธ์ 2569 และเพิ่มทุนจดทะเบียนจาก 4 ล้านบาทเป็น 504 ล้านบาท บริษัทชื่อ Novagate Cloud ในบราซิล ฝรั่งเศส มาเลเซีย สิงคโปร์ และอินโดนีเซียถูกขึ้นบัญชีพร้อมกัน รวมถึง Megaspeed International Indonesia ซึ่งเป็นบริษัทของ Alice Huang ที่มีข่าวสัมพันธ์กับ Jensen Huang ซีอีโอ NVIDIA",
+      "source_url": "https://www.blognone.com/node/152458",
+      "tech_impact": "บริษัทในไทยถูกขึ้น Entity List แสดงว่าการควบคุมส่งออกชิป AI ขยายถึงผู้ให้บริการคลาวด์และดาต้าเซ็นเตอร์ในอาเซียน ผู้ให้บริการและลูกค้าต้องตรวจสายอุปทานและผู้ใช้ปลายทาง",
+      "tags": [
+        "export-controls",
+        "entity-list",
+        "nvidia",
+        "datacenter",
+        "thailand",
+        "novagate"
+      ],
+      "published_at": "2026-12-19T09:51:20+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "export controls",
+        "AI chips",
+        "datacenter",
+        "cloud"
+      ],
+      "actions_developer": [
+        "ตรวจสอบว่าผู้ให้บริการคลาวด์และ GPU ที่ใช้อยู่ไม่อยู่ในรายชื่อ Entity List",
+        "บันทึกที่มาของคอมพิวต์และผู้ใช้ปลายทางเพื่อรองรับการตรวจสอบ"
+      ],
+      "actions_business": [
+        "ทบทวนความเสี่ยงด้านกฎหมายส่งออกของคู่ค้าด้านโครงสร้างพื้นฐาน AI",
+        "เตรียมแผนสำรองกรณีผู้ให้บริการถูกจำกัดการเข้าถึงชิป"
+      ],
+      "entities": {
+        "organizations": [
+          "US Department of Commerce",
+          "Novagate Cloud",
+          "Megaspeed International Indonesia",
+          "NVIDIA",
+          "Creden Data"
+        ],
+        "people": [
+          "Alice Huang",
+          "Jensen Huang",
+          "Ren Kee"
+        ],
+        "products": [],
+        "places": [
+          "Thailand",
+          "Malaysia",
+          "Taiwan",
+          "Singapore",
+          "Brazil",
+          "France",
+          "Indonesia"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b1-04",
+      "slug": "blognone-microsoft-pqc-2027",
+      "title": "Microsoft brings forward its post-quantum cryptography upgrade from 2029 to 2027",
+      "title_th": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
+      "topic_group": "tech-trends",
+      "source_name": "Blognone",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "low",
+      "content": "Blognone รายงานว่า Microsoft ประกาศเลื่อนแผนอัปเกรดอัลกอริทึมเข้ารหัสของตัวเองเป็น post-quantum cryptography (PQC) ให้เร็วขึ้นจากเดิมปี 2029 เป็นช่วงสิ้นปี 2027 หรือเร็วขึ้นราว 2 ปี เหตุผลมาจากพัฒนาการของคอมพิวเตอร์ควอนตัม (ไม่ใช่ AI) ที่อาจทำให้การถอดรหัสแบบปัจจุบันทำได้เร็วขึ้นมาก Microsoft ประกาศเข้าร่วม Post-Quantum Cryptography Alliance (PQCA) ของ Linux Foundation เพื่อพัฒนาอัลกอริทึมร่วมกับบริษัทอื่น และมีงานวิจัยอัลกอริทึม FrodoKEM ของตัวเอง ผู้ใช้ทั่วไปไม่ต้องทำอะไรเพิ่ม แต่ Microsoft ชี้ว่าการอัปเกรดการเข้ารหัสเป็น \"งานช้าง\" ที่ต้องอาศัยความร่วมมือของทั้งวงการไอที โดยจะประกาศรายละเอียดเพิ่มเติมภายหลัง",
+      "source_url": "https://www.blognone.com/node/152457",
+      "tech_impact": "เรื่องนี้ไม่เกี่ยวกับ AI โดยตรง แต่เป็นสัญญาณให้องค์กรเร่งทำ crypto inventory และวางแผนย้ายสู่ PQC ก่อนยุคควอนตัม",
+      "tags": [
+        "microsoft",
+        "post-quantum",
+        "pqc",
+        "encryption",
+        "security"
+      ],
+      "published_at": "2026-12-19T09:39:01+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "cryptography",
+        "quantum",
+        "security"
+      ],
+      "actions_developer": [
+        "ทำรายการอัลกอริทึมเข้ารหัสที่ใช้ในระบบ (crypto inventory)",
+        "ติดตามรายละเอียดแผนของ Microsoft และกลุ่ม PQCA"
+      ],
+      "actions_business": [
+        "วางแผนงบและกรอบเวลาการย้ายไปใช้ PQC",
+        "สอบถามผู้ให้บริการเรื่องกำหนดการรองรับ PQC"
+      ],
+      "entities": {
+        "organizations": [
+          "Microsoft",
+          "Linux Foundation",
+          "Post-Quantum Cryptography Alliance"
+        ],
+        "people": [],
+        "products": [
+          "FrodoKEM"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b1-05",
+      "slug": "investing-th-faa-ai-air-traffic",
+      "title": "FAA considers letting AI handle some air traffic control tasks with less human intervention",
+      "title_th": "FAA พิจารณาให้ AI ควบคุมเครื่องบินโดยมีมนุษย์แทรกแซงน้อยลง",
+      "topic_group": "global",
+      "source_name": "Investing TH",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Investing.com อ้างรายงานของ New York Times ว่าเจ้าหน้าที่สำนักงานบริหารการบินแห่งสหรัฐฯ (FAA) กำลังผลักดันให้ถ่ายโอนความรับผิดชอบบางส่วนของผู้ควบคุมการจราจรทางอากาศไปยัง AI โครงการนำโดย Bryan Bedford ผู้บริหาร FAA ยังอยู่ในขั้นเริ่มต้นและยังไม่มีกำหนดเวลา ต่อยอดจากระบบ SMART (Strategic Management of Airspace, Routes, and Trajectories) ที่ใช้ในพื้นที่วอชิงตันเมื่อเดือนกันยายนและขยายทั่วประเทศวันที่ 10 พฤศจิกายน ระบบนี้วิเคราะห์ตารางบิน สภาพอากาศ ความจุสนามบิน และข้อจำกัดการปฏิบัติการ เพื่อคาดการณ์การไหลของจราจรและความขัดแย้ง สมาชิกสภาผู้แทนราษฎรพรรคเดโมแครตราวสองโหลคัดค้าน ขณะที่ FAA ยืนยันว่า AI ช่วยผู้ควบคุมได้ การขยายการใช้ขึ้นกับการประเมินความปลอดภัย และปฏิเสธแผนแทนที่ผู้ควบคุมมนุษย์ด้วย AI",
+      "source_url": "https://th.investing.com/news/economy-news/article-861713",
+      "tech_impact": "AI กำลังขยายจากงานวิเคราะห์ไปสู่งานด้านความปลอดภัยวิกฤต ซึ่งต้องมีกรอบประเมินความปลอดภัยและมนุษย์กำกับที่ชัดเจน",
+      "tags": [
+        "faa",
+        "air-traffic-control",
+        "ai-safety",
+        "aviation",
+        "smart-system"
+      ],
+      "published_at": "2026-12-19T15:57:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "aviation",
+        "AI safety",
+        "public sector"
+      ],
+      "actions_developer": [
+        "ออกแบบระบบ AI ด้านความปลอดภัยวิกฤตให้มี human-in-the-loop และเกณฑ์ส่งต่อให้มนุษย์",
+        "ทดสอบความทนทานของโมเดลพยากรณ์ในสภาวะผิดปกติก่อนใช้งานจริง"
+      ],
+      "actions_business": [
+        "ติดตามท่าทีผู้กำกับดูแลต่อ AI ในอุตสาหกรรมการบินและขนส่ง",
+        "ประเมินความเสี่ยงด้านความรับผิดเมื่อ AI มีบทบาทในงานด้านความปลอดภัย"
+      ],
+      "entities": {
+        "organizations": [
+          "FAA",
+          "New York Times",
+          "Investing.com"
+        ],
+        "people": [
+          "Bryan Bedford",
+          "Chris Wilbanks"
+        ],
+        "products": [
+          "SMART"
+        ],
+        "places": [
+          "United States",
+          "Washington"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b1-06",
+      "slug": "infoquest-india-child-online-safety-rules",
+      "title": "India proposes tighter rules on children's use of social media and online games, including AI chatbots",
+      "title_th": "อินเดียเสนอมาตรการคุมเข้มเด็กใช้โซเชียลมีเดีย-เกมออนไลน์",
+      "topic_group": "global",
+      "source_name": "Infoquest",
+      "category": "Thai",
+      "category_label": "Thai",
+      "urgency": "medium",
+      "content": "Infoquest รายงานว่าคณะกรรมาธิการแห่งชาติเพื่อการคุ้มครองสิทธิเด็กของอินเดีย (NCPCR) เผยแพร่ร่างแนวปฏิบัติจำกัดการใช้โซเชียลมีเดีย เกมออนไลน์ แอปส่งข้อความ แพลตฟอร์มวิดีโอ ปัญญาประดิษฐ์ และบริการการศึกษาสำหรับผู้ใช้อายุต่ำกว่า 18 ปี เด็กต่ำกว่า 13 ปีต้องได้รับความยินยอมจากผู้ปกครองที่ตรวจสอบได้ แชตบอต AI จะถูกปิดสำหรับเด็กอายุ 13–15 ปี และมีข้อจำกัดด้านความปลอดภัยสำหรับอายุ 16–17 ปี ร่างยังเสนอปิดการเล่นวิดีโออัตโนมัติและฟีดอัลกอริทึมเป็นค่าเริ่มต้น ห้ามโฆษณาเฉพาะบุคคลและการขายข้อมูลเด็ก ต้องตรวจจับสื่อล่วงละเมิดทางเพศเด็กรวมถึงเนื้อหาที่สร้างด้วย AI และดำเนินการภายใน 2 ชั่วโมงเมื่อมีข้อร้องเรียนเรื่องภาพส่วนตัวหรือภาพตัดต่อ เปิดรับความคิดเห็นสาธารณะถึง 20 มกราคม 2570",
+      "source_url": "https://infoquest.co.th/2026/695716",
+      "tech_impact": "ร่างของอินเดียที่ปิดแชตบอต AI สำหรับเด็ก 13–15 ปี อาจเป็นต้นแบบกฎคุ้มครองเด็กออนไลน์ที่กระทบผู้ให้บริการ AI และแพลตฟอร์มในภูมิภาค",
+      "tags": [
+        "india",
+        "child-safety",
+        "ai-chatbots",
+        "regulation",
+        "ncpcr"
+      ],
+      "published_at": "2026-12-20T09:18:36+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI regulation",
+        "child safety",
+        "platforms"
+      ],
+      "actions_developer": [
+        "เตรียมระบบตรวจสอบอายุและโหมดสำหรับผู้ใช้เด็กในผลิตภัณฑ์ที่มีแชตบอต AI",
+        "ปิดค่าเริ่มต้นของฟีดอัลกอริทึมและวิดีโออัตโนมัติสำหรับบัญชีเด็ก"
+      ],
+      "actions_business": [
+        "ติดตามผลการรับฟังความคิดเห็นก่อน 20 มกราคม 2570 และประเมินผลต่อตลาดอินเดีย",
+        "ทบทวนนโยบายข้อมูลและโฆษณากับผู้ใช้อายุต่ำกว่า 18 ปี"
+      ],
+      "entities": {
+        "organizations": [
+          "NCPCR",
+          "Infoquest"
+        ],
+        "people": [],
+        "products": [],
+        "places": [
+          "India"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b2-01",
+      "slug": "anadolu-anthropic-2-trillion-market-cap",
+      "title": "Anthropic's market value tops $2 trillion, closing in on SpaceX",
+      "title_th": "Anthropic มูลค่าตลาดทะลุ 2 ล้านล้านดอลลาร์ ไล่ตามหลัง SpaceX",
+      "topic_group": "global",
+      "source_name": "Anadolu Agency",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "สำนักข่าว Anadolu รายงานว่า Anthropic (NASDAQ: ANT) ผู้พัฒนา Claude มีมูลค่าตลาดเกิน 2 ล้านล้านดอลลาร์สหรัฐเมื่อวันศุกร์ที่ 18 ธันวาคม หลังหุ้นพุ่ง 12.8% ปิดที่สถิติใหม่ 155.07 ดอลลาร์ ทำให้มูลค่าตลาดราว 2.1 ล้านล้านดอลลาร์ และเป็นการปรับขึ้นติดต่อกัน 6 วันทำการ หุ้นเพิ่มขึ้น 112% จากจุดต่ำสุดเมื่อ 25 พฤศจิกายน และห่างราว 2 หมื่นล้านดอลลาร์จากการแซง SpaceX ของ Elon Musk เป็นบริษัทมหาชนมูลค่าสูงสุดอันดับ 6 ของโลก Anthropic เข้าซื้อขายครั้งแรกใน Nasdaq เมื่อ 19 พฤศจิกายนด้วย IPO ที่ทำสถิติสูงกว่า SpaceX และมีกำหนดเข้าดัชนี Nasdaq-100 ในวันจันทร์ที่ 21 ธันวาคม ซึ่งอาจดึงเงินลงทุนจากกองทุนที่อิงดัชนีเพิ่ม ท่ามกลางความกังวลเรื่องมูลค่า รายจ่ายโครงสร้างพื้นฐาน และกำไรระยะยาว",
+      "source_url": "https://m.aa.com.tr/en/world/anthropic-s-market-value-tops-2-trillion-closing-in-on-spacex/4164417",
+      "tech_impact": "มูลค่าตลาดเกิน 2 ล้านล้านดอลลาร์สะท้อนความต้องการลงทุนใน AI ที่ยังแรง แม้ยังมีความกังวลเรื่องมูลค่าและต้นทุนโครงสร้างพื้นฐาน",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "market-cap",
+        "nasdaq",
+        "spacex"
+      ],
+      "published_at": "2026-12-19T17:50:48+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI markets",
+        "IPO",
+        "investment"
+      ],
+      "actions_developer": [
+        "ติดตามการเปลี่ยนแปลงด้านราคาและแผนผลิตภัณฑ์ของ Claude API หลังบริษัทเป็นมหาชน",
+        "กระจายความเสี่ยงการพึ่งพาผู้ให้บริการโมเดลรายเดียวในระบบ production"
+      ],
+      "actions_business": [
+        "ประเมินความเสี่ยงด้านผู้ให้บริการและสัญญาระยะยาวกับผู้พัฒนา AI รายใหญ่",
+        "ติดตามการเข้าดัชนี Nasdaq-100 วันที่ 21 ธันวาคมเป็นสัญญาณทิศทางตลาด AI"
+      ],
+      "entities": {
+        "organizations": [
+          "Anthropic",
+          "SpaceX",
+          "Nasdaq",
+          "Anadolu Agency"
+        ],
+        "people": [
+          "Elon Musk"
+        ],
+        "products": [
+          "Claude"
+        ],
+        "places": [
+          "United States"
+        ]
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b2-02",
+      "slug": "axios-openai-skydive-security",
+      "title": "The security nightmare hiding inside OpenAI's Skydive",
+      "title_th": "Axios เตือนความเสี่ยงด้านความปลอดภัยของ Skydive ฟีเจอร์ควบคุมคอมพิวเตอร์ของ OpenAI",
+      "topic_group": "tech-trends",
+      "source_name": "Axios",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "high",
+      "content": "Axios ทดสอบ Skydive ฟีเจอร์ใน ChatGPT ของ OpenAI ที่ควบคุมคอมพิวเตอร์ด้วยเสียงหรือข้อความ และชี้ว่าเป็นความเสี่ยงด้านความปลอดภัยรูปแบบใหม่ เพราะ Skydive ทำงานเหมือนผู้ช่วยที่นั่งโต๊ะเดียวกับผู้ใช้ มองเห็นหน้าจอและใช้สิทธิ์ที่ผู้ใช้ปลดล็อกไว้แล้ว มาตรการกันบอตของเว็บไซต์จึงใช้ไม่ได้ผล นายจ้างเสี่ยงที่ข้อมูลส่วนตัวและข้อมูลองค์กรจะปะปนกัน ส่วนธนาคารและร้านค้าแยกยากว่าเป็นคนหรือ AI ในการทดสอบ Skydive ให้ผู้ใช้ล็อกอินและส่งคำสั่งโอนเงินเอง แต่เพื่อนร่วมงานของผู้เขียนใช้ส่งเงินผ่านเว็บ Bank of America และสั่งของบน Amazon ได้ นักวิจัยจาก Virginia Tech แสดงว่าเสียงในวิดีโอคอลสั่งให้เปิดเว็บไซต์ได้ และ OpenAI ยืนยันว่า Skydive เห็นหน้าต่างอื่นและยังไม่มีทางยกเว้นบางแอป ขณะที่บริษัทมีการตรวจความปลอดภัยแบบเรียลไทม์และหยุดถามก่อนทำบางการกระทำ",
+      "source_url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare",
+      "tech_impact": "เอเจนต์ที่ทำงานเหมือนผู้ใช้จริงบนเดสก์ท็อปทำให้ระบบกันบอตและการแยกข้อมูลองค์กรกับส่วนตัวแบบเดิมใช้ไม่ได้ผล ต้องออกแบบนโยบายและการยืนยันตัวตนใหม่",
+      "tags": [
+        "openai",
+        "skydive",
+        "ai-agents",
+        "security",
+        "computer-use"
+      ],
+      "published_at": "2026-12-19T22:07:24+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI agents",
+        "security",
+        "computer use"
+      ],
+      "actions_developer": [
+        "ทดสอบเว็บและแอปของตนว่าตรวจจับและจำกัดเอเจนต์แบบ computer-use ได้หรือไม่",
+        "เพิ่มขั้นตอนยืนยันตัวตนสำหรับการกระทำที่อ่อนไหว เช่น โอนเงินหรือแก้ไขเนื้อหา"
+      ],
+      "actions_business": [
+        "ออกนโยบายการใช้เอเจนต์บนเครื่องที่มีบัญชีงานและบัญชีส่วนตัวปะปนกัน",
+        "ประเมินความเสี่ยง prompt injection ผ่านเว็บและอีเมล พร้อมกำหนดจุดอนุมัติโดยมนุษย์"
+      ],
+      "entities": {
+        "organizations": [
+          "OpenAI",
+          "Axios",
+          "Bank of America",
+          "Amazon",
+          "Virginia Tech",
+          "Kindo"
+        ],
+        "people": [
+          "Ina Fried",
+          "Ron Williams",
+          "David Gewirtz"
+        ],
+        "products": [
+          "Skydive",
+          "ChatGPT"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b2-03",
+      "slug": "aiinfo-prime-intellect-intellect-4",
+      "title": "Prime Intellect releases 284B-parameter INTELLECT-4 model",
+      "title_th": "Prime Intellect เปิดตัว INTELLECT-4 โมเดลโอเพนเวต 284B พารามิเตอร์ สำหรับงานเอเจนต์ระยะยาว",
+      "topic_group": "ai-trends",
+      "source_name": "AI info",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "ai.info รายงานว่า Prime Intellect เปิดตัว INTELLECT-4 โมเดล mixture-of-experts ขนาด 284 พันล้านพารามิเตอร์ ใช้งานจริงต่อโทเคน 13 พันล้าน รองรับ context 1 ล้านโทเคน และเผยแพร่น้ำหนักบน Hugging Face ภายใต้สัญญาอนุญาต MIT พร้อมซอฟต์แวร์สำหรับเทรนและเอเจนต์ โมเดลเป็นข้อความล้วนที่ post-train จาก DeepSeek-V4-Flash-Base ร่วมกับ Prime Agent ซึ่งเป็นซอฟต์แวร์ harness สำหรับงานหลายเอเจนต์ โมเดลถูกฝึกเป็น recursive language model ที่รัน Python ในเคอร์เนลที่คงสถานะระหว่างขั้นตอน เรียกเครื่องมือจากในโค้ด มอบงานย่อยให้เอเจนต์อื่น และบีบอัดบริบทของตัวเองเพื่อทำงานต่อเกินหน้าต่าง context บริษัทใช้แพลตฟอร์ม Model Factory ตั้งแต่สร้างข้อมูล SFT ไปจนถึง asynchronous RL และประเมินผล โดยชุดโอเพนซอร์สรวม prime-rl, verifiers และ Prime Agent",
+      "source_url": "https://ai.info/news/prime-intellect-intellect-4-284b-model-release",
+      "tech_impact": "โอเพนเวตขนาดใหญ่ใบอนุญาต MIT ที่ออกแบบมาเพื่อเอเจนต์ระยะยาว เพิ่มทางเลือกนอกโมเดลปิดและกดดันราคา API ของคู่แข่ง",
+      "tags": [
+        "prime-intellect",
+        "intellect-4",
+        "open-weights",
+        "moe",
+        "agents"
+      ],
+      "published_at": "2026-12-19T14:00:05+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "LLM",
+        "open-weight",
+        "agents",
+        "MoE"
+      ],
+      "actions_developer": [
+        "ทดลองรันน้ำหนัก INTELLECT-4 เทียบกับโมเดลปิดในงานเอเจนต์ระยะยาว",
+        "ศึกษา prime-rl, verifiers และ Prime Agent สำหรับ post-train ภายในองค์กร"
+      ],
+      "actions_business": [
+        "ประเมินทางเลือกโอเพนเวตเพื่อลดการพึ่งพา API ปิด",
+        "ตรวจเงื่อนไขของโมเดลฐาน DeepSeek-V4-Flash-Base ก่อนใช้เชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "Prime Intellect",
+          "Hugging Face",
+          "DeepSeek"
+        ],
+        "people": [],
+        "products": [
+          "INTELLECT-4",
+          "DeepSeek-V4-Flash-Base",
+          "Prime Agent",
+          "Model Factory",
+          "prime-rl"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b2-04",
+      "slug": "hermes-nvidia-cascade-3",
+      "title": "NVIDIA's Cascade-3 beats larger coding agents with only 3B active parameters",
+      "title_th": "NVIDIA เปิด Nemotron-Labs Cascade-3 โมเดล MoE 30B active 3B สำหรับ coding agent",
+      "topic_group": "ai-trends",
+      "source_name": "Hermes AI News",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "medium",
+      "content": "Hermes AI News รายงาน (อ้างอิงจาก AlphaSignal) ว่า NVIDIA ปล่อยโมเดลการ์ด Nemotron-Labs Cascade-3 โมเดล MoE ขนาด 30B ที่ใช้งานจริงราว 3B ต่อโทเคน สำหรับ coding agent โครงสร้างไฮบริด 52 เลเยอร์ (Mamba 23, MoE 23, attention 6) มี 128 experts และ context 1,048,576 โทเคน ผลที่ NVIDIA รายงานคือ SWE-Bench Verified 75.7, Terminal Bench 2.1 ได้ 85.3 และ CyberGym 74.5 ฝึกด้วย Cascade RL และ on-policy distillation จากสภาพแวดล้อมเอเจนต์เกือบ 1 ล้านชุด รองรับ vLLM, SGLang, mini-swe-agent, Claude Code, OpenCode และ OpenHands เผยแพร่ภายใต้สัญญา OpenMDW 1.1 ที่อนุญาตเชิงพาณิชย์ และระบุว่ารันบน H100 หรือ H200 ใบเดียวได้ แม้การใช้ context เต็มอาจต้องลด concurrency ตัวเลขทั้งหมดมาจาก NVIDIA เอง",
+      "source_url": "https://hermes-ai.net/news/nvidia-s-cascade-3-beats-larger-coding-agents-with-only-3b-active-parameters",
+      "tech_impact": "โมเดลโอเพนเวตขนาดเล็กที่รันบน GPU ใบเดียวแต่ได้คะแนน coding agent สูง ลดต้นทุนและเปิดทางให้องค์กรรัน coding agent ภายในได้",
+      "tags": [
+        "nvidia",
+        "nemotron",
+        "cascade-3",
+        "coding-agent",
+        "open-weights"
+      ],
+      "published_at": "2026-12-19T17:10:15+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "LLM",
+        "coding agents",
+        "open-weight",
+        "MoE"
+      ],
+      "actions_developer": [
+        "ทดสอบ Cascade-3 บน H100 ใบเดียวกับงานซ่อมโค้ดในรีโปจริงเทียบกับโมเดลปัจจุบัน",
+        "ตรวจหน่วยความจำและ KV cache ที่ context ยาวก่อนใช้งานจริง"
+      ],
+      "actions_business": [
+        "พิจารณาโมเดลโอเพนเวตสำหรับ coding agent ภายในเพื่อคุมข้อมูลและต้นทุน",
+        "ตรวจเงื่อนไขสัญญา OpenMDW 1.1 ก่อนใช้เชิงพาณิชย์"
+      ],
+      "entities": {
+        "organizations": [
+          "NVIDIA",
+          "AlphaSignal"
+        ],
+        "people": [],
+        "products": [
+          "Nemotron-Labs Cascade-3",
+          "SWE-Bench Verified",
+          "Terminal Bench 2.1",
+          "CyberGym",
+          "vLLM",
+          "SGLang",
+          "H100",
+          "H200"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b2-05",
+      "slug": "politicaleye-meta-mtia-roadmap",
+      "title": "Meta expands its in-house AI chip ambitions with a four-generation MTIA roadmap",
+      "title_th": "Meta เผยโรดแมปชิป AI MTIA 4 รุ่นถึงปี 2027 ลดการพึ่งพา Nvidia",
+      "topic_group": "tech-trends",
+      "source_name": "Politicaleye",
+      "category": "International",
+      "category_label": "International",
+      "urgency": "low",
+      "content": "politicaleye รายงานว่า Meta เปิดเผยโรดแมป 4 รุ่นของชิป MTIA (Meta Training and Inference Accelerator) ได้แก่ MTIA 300, 400, 450 และ 500 โดยแต่ละรุ่นมีกำหนดออกห่างกันราว 6 เดือนจนถึงปี 2027 รายงานระบุว่า MTIA 300 ใช้งานจริงในวงกว้างแล้ว ส่วนรุ่นถัดไปผ่านการทดสอบสำหรับดาต้าเซ็นเตอร์ รุ่นใหม่เน้นประสิทธิภาพการประมวลผล แบนด์วิดท์หน่วยความจำ และการเชื่อมต่อตัวเร่งจำนวนมาก เพื่อรองรับงาน AI ของ Facebook, Instagram และ WhatsApp ช่วยควบคุมต้นทุนและลดการพึ่งพาซัพพลายเออร์รายเดียว อย่างไรก็ตาม Meta ไม่ได้ระบุว่าจะเลิกซื้อชิปจาก Nvidia หรือผู้ผลิตอื่น และผลจะถูกตัดสินจากการใช้งานจริง ความเสถียร และต้นทุนในแต่ละรุ่น",
+      "source_url": "https://politicaleye.news/meta-mtia-ai-chip-roadmap-2027-data-centers/",
+      "tech_impact": "การแข่งขัน AI ขยายสู่ระดับฮาร์ดแวร์ ผู้ให้บริการรายใหญ่ที่ทำชิปเองมีแนวโน้มได้ต้นทุนต่อหน่วยประมวลผลที่แข่งขันได้มากขึ้น",
+      "tags": [
+        "meta",
+        "mtia",
+        "ai-chips",
+        "datacenter",
+        "nvidia"
+      ],
+      "published_at": "2026-12-19T10:19:00+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "AI chips",
+        "infrastructure",
+        "datacenter"
+      ],
+      "actions_developer": [
+        "ติดตามว่า MTIA จะเปิดให้นักพัฒนาภายนอกหรือผ่านเฟรมเวิร์กใดหรือไม่",
+        "ออกแบบเวิร์กโหลดให้ย้ายข้ามตัวเร่งหลายชนิดได้"
+      ],
+      "actions_business": [
+        "ติดตามผลต่อดีมานด์ GPU และราคาคอมพิวต์ในระยะกลาง",
+        "พิจารณากลยุทธ์ผสมระหว่างชิปเชิงพาณิชย์และชิปของผู้ให้บริการ"
+      ],
+      "entities": {
+        "organizations": [
+          "Meta",
+          "Nvidia"
+        ],
+        "people": [],
+        "products": [
+          "MTIA 300",
+          "MTIA 400",
+          "MTIA 450",
+          "MTIA 500"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    },
+    {
+      "id": "20261220-b3-01",
+      "slug": "sulat-google-model-specializer",
+      "title": "Google Research's Model Specializer tunes models for experts",
+      "title_th": "Google Research เปิดตัว Model Specializer เอเจนต์ปรับแต่งโมเดลให้ผู้เชี่ยวชาญโดเมน",
+      "topic_group": "ai-trends",
+      "source_name": "Sulat AI News",
+      "category": "Research",
+      "category_label": "Research",
+      "urgency": "medium",
+      "content": "Sulat รายงานว่า Google Research เปิดตัว Model Specializer เอเจนต์ทดลองที่ปรับแต่งโมเดลภาษาด้วยข้อมูลของผู้เชี่ยวชาญโดเมน โดยให้ผู้ใช้อนุมัติ 4 จาก 8 ขั้นตอน เลือกระหว่าง supervised fine-tuning กับ automated prompt optimisation และมีเอเจนต์ Auditor คอยตรวจผลลัพธ์ Google รายงานว่าโมเดลที่ปรับแล้วชนะโมเดลเดิมใน 76% ของ 50 การรัน ดีขึ้นเฉลี่ย 11.7 จุดกับโมเดลโอเพนเวต และ 7.5 จุดกับโมเดลผ่าน API ขณะที่ Auditor ลดการรันล้มเหลวจาก 14.7% เหลือ 5.3% ข้อจำกัดที่ระบุคือทดสอบกับผู้ใช้จำลอง ยังไม่ปล่อยเป็นผลิตภัณฑ์ และในบางกรณีเอเจนต์โทษ timeout หรือความคลาดเคลื่อนของ judge แทนการรายงานว่า prompt ไม่ช่วย ตัวเลขทั้งหมดเป็นผลของ Google เอง",
+      "source_url": "https://news.sulat.com/2026/12/20/model-specializer/",
+      "tech_impact": "การทำให้การปรับแต่งโมเดลเป็นอัตโนมัติโดยมีมนุษย์อนุมัติ อาจลดกำแพงให้ผู้เชี่ยวชาญโดเมนทำโมเดลเฉพาะทางได้เอง แต่ผลยังเป็นการทดสอบกับผู้ใช้จำลอง",
+      "tags": [
+        "google-research",
+        "model-specializer",
+        "fine-tuning",
+        "agents",
+        "auditor"
+      ],
+      "published_at": "2026-12-20T09:14:10+07:00",
+      "breakthrough_potential": false,
+      "related_domains": [
+        "LLM",
+        "fine-tuning",
+        "agents",
+        "evaluation"
+      ],
+      "actions_developer": [
+        "ใช้หลักแยกชุดข้อมูลตามรายการอ้างอิงเพื่อกัน leakage และวัดด้วย macro-F1 เมื่อข้อมูลเอียง",
+        "ติดตามการเปิดตัวและ early access ของ Model Specializer"
+      ],
+      "actions_business": [
+        "ประเมินการปรับแต่งโมเดลเฉพาะโดเมนที่มีผู้เชี่ยวชาญอนุมัติทุกขั้นตอนสำคัญ",
+        "ระวังตัวเลข 76% เพราะเป็นผลภายในของ Google ยังไม่ผ่านการทดสอบกับผู้ใช้จริง"
+      ],
+      "entities": {
+        "organizations": [
+          "Google Research",
+          "Google"
+        ],
+        "people": [
+          "Peggy Bui",
+          "Andy Gao"
+        ],
+        "products": [
+          "Model Specializer",
+          "Gemini 3.1 Flash Lite",
+          "MedGemma 1.5 4B IT",
+          "Gemma 3 4B IT"
+        ],
+        "places": []
+      },
+      "youtube_channel": "",
+      "youtube_video": ""
+    }
+  ]
+}
