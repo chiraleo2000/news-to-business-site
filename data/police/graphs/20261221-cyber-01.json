@@ -1,32 +1,14 @@
 {
  "case_id": "20261221-cyber-01",
- "title": "กก.1 บก.สอท.1 ใช้หมายค้นศาลอาญามีนบุรีค้นบ้านย่านรามอินทรา ขยายผลเครือข่ายขายคลิปลับ “หลวงพี่จัสติน JWDYM” พบกลุ่มเทเลแกรม “เซ็ตหย่อ” และ “จาร์แจ้ 99 VIP” สมาชิกรวมกว่า 1,000 ราย ยึดคอมพิวเตอร์และแท็บเล็ต",
- "generated_at": "2026-12-21T01:20:09.725Z",
- "node_count": 8,
- "edge_count": 7,
+ "title": "ThaiCERT เตือนช่องโหว่ Ping Identity PingAM (CVE-2026-133146, CVSS 9.8) ถูกเพิ่มในบัญชีช่องโหว่ที่ถูกโจมตีจริงของ CISA เสี่ยงผู้โจมตีสวมสิทธิ์ระดับสูงผ่านระบบลงทะเบียนด้วยตนเอง",
+ "generated_at": "2026-12-21T06:07:31.552Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
-   "label": "สืบสวนโดย",
-   "target_id": "30_Entities/Units/กก.1 บก.สอท.1",
-   "target_title": "กก.1 บก.สอท.1",
-   "direction": "out"
-  },
-  {
-   "label": "หมายจากศาล",
-   "target_id": "30_Entities/Units/ศาลอาญามีนบุรี",
-   "target_title": "ศาลอาญามีนบุรี",
-   "direction": "out"
-  },
-  {
-   "label": "เกิดที่",
-   "target_id": "30_Entities/Places/แขวงท่าแร้ง เขตบางเขน กรุงเทพฯ",
-   "target_title": "แขวงท่าแร้ง เขตบางเขน กรุงเทพฯ",
-   "direction": "out"
-  },
-  {
-   "label": "เกี่ยวข้องกับบุคคล",
-   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์ (ผบช.สอท.)",
-   "target_title": "พล.ต.ท.ทินกร รังมาตย์ (ผบช.สอท.)",
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
    "direction": "out"
   },
   {
@@ -39,6 +21,12 @@
    "label": "เป้าหมายเครือข่าย",
    "target_id": "30_Entities/ข่ายเครือข่าย/เซ็ตหย่อ",
    "target_title": "เซ็ตหย่อ",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261205-cyber-18",
+   "target_title": "CISA เพิ่มช่องโหว่ Ping Identity PingIDM และ Azure API Management 3 รายการในบัญชีที่ถูกโจมตีจริง หนึ่งรายการถูกใช้โจมตีบริษัทพลังงานในนอร์เวย์",
    "direction": "out"
   },
   {

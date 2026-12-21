@@ -1,9 +1,9 @@
 {
  "case_id": "20261205-cyber-18",
  "title": "CISA เพิ่มช่องโหว่ Ping Identity PingIDM และ Azure API Management 3 รายการในบัญชีที่ถูกโจมตีจริง หนึ่งรายการถูกใช้โจมตีบริษัทพลังงานในนอร์เวย์",
- "generated_at": "2026-12-05T10:07:50.455Z",
- "node_count": 6,
- "edge_count": 5,
+ "generated_at": "2026-12-21T06:07:31.552Z",
+ "node_count": 7,
+ "edge_count": 6,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -28,6 +28,12 @@
    "target_id": "30_Entities/Places/นอร์เวย์",
    "target_title": "นอร์เวย์",
    "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261221-cyber-01",
+   "target_title": "ThaiCERT เตือนช่องโหว่ Ping Identity PingAM (CVE-2026-133146, CVSS 9.8) ถูกเพิ่มในบัญชีช่องโหว่ที่ถูกโจมตีจริงของ CISA เสี่ยงผู้โจมตีสวมสิทธิ์ระดับสูงผ่านระบบลงทะเบียนด้วยตนเอง",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261221-cyber-03",
+ "title": "ธนาคารมาเลเซียจำกัดวงเงินโอนและชำระเงินดิจิทัล 10,000 ริงกิตต่อรายการชั่วคราว หลังยกระดับเตือนภัยไซเบอร์ระดับชาติ",
+ "generated_at": "2026-12-21T06:07:31.552Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ธนาคารกลางมาเลเซีย",
+   "target_title": "ธนาคารกลางมาเลเซีย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/มาเลเซีย",
+   "target_title": "มาเลเซีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261221-cyber-03.svg"
+}
