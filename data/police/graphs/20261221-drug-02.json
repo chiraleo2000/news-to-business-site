@@ -1,0 +1,28 @@
+{
+ "case_id": "20261221-drug-02",
+ "title": "กก.6 บก.ป. ร่วมกรมทหารพรานที่ 45 ยึดไอซ์ 185 กก. จากขบวนรถสินค้าที่ 745 ที่สถานีรถไฟมะรือโบตก อ.ระแงะ จ.นราธิวาส และจับชายที่มารับของ",
+ "generated_at": "2026-12-21T01:20:09.725Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.6 บก.ป.",
+   "target_title": "กก.6 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สถานีรถไฟมะรือโบตก อ.ระแงะ จ.นราธิวาส",
+   "target_title": "สถานีรถไฟมะรือโบตก อ.ระแงะ จ.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261221-drug-02.svg"
+}

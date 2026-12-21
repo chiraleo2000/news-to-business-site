@@ -1,0 +1,40 @@
+{
+ "case_id": "20261221-drug-01",
+ "title": "กก.ตชด.31 ร่วมตำรวจภูธรและตำรวจทางหลวงสกัดรถ 2 คันที่วิ่งคู่กันบนทางหลวง 126 และ 11 จ.พิษณุโลก จับผู้ต้องหา 4 ราย ยึดไอซ์ 300 กก. มูลค่ากว่า 60 ล้านบาท",
+ "generated_at": "2026-12-21T01:20:09.725Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.ตชด.31",
+   "target_title": "กก.ตชด.31",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพิษณุโลก",
+   "target_title": "สภ.เมืองพิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางแยกต่างระดับดงประคำ อ.เมืองพิษณุโลก จ.พิษณุโลก",
+   "target_title": "ทางแยกต่างระดับดงประคำ อ.เมืองพิษณุโลก จ.พิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/Pol Col Pakasit Nu-im (ผกก.ตชด.31)",
+   "target_title": "Pol Col Pakasit Nu-im (ผกก.ตชด.31)",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261221-drug-01.svg"
+}

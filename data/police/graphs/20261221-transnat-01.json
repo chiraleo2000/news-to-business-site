@@ -1,0 +1,40 @@
+{
+ "case_id": "20261221-transnat-01",
+ "title": "ศูนย์ต่อต้านการฉ้อโกงออนไลน์เผยศาลเมียนมาพิพากษาจำคุกคนไทย 18 คนคนละ 27 ปีในความผิดตรวจคนเข้าเมืองและฉ้อโกงออนไลน์ หลังถูกจับจากโรงแรม Platinum Star ท่าขี้เหล็ก เมื่อ 27 พ.ย. ทั้งหมดสมัครงานผ่าน LINE",
+ "generated_at": "2026-12-21T01:20:09.725Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศูนย์ AOC 1441",
+   "target_title": "ศูนย์ AOC 1441",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ตาก",
+   "target_title": "ตม.จว.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าขี้เหล็ก ประเทศเมียนมา",
+   "target_title": "ท่าขี้เหล็ก ประเทศเมียนมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/แม่น้ำเมย อ.แม่สอด จ.ตาก",
+   "target_title": "แม่น้ำเมย อ.แม่สอด จ.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261221-transnat-01.svg"
+}
