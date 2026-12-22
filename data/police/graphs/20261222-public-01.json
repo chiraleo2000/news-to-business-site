@@ -1,0 +1,40 @@
+{
+ "case_id": "20261222-public-01",
+ "title": "เกิดเหตุยิงและโจมตีหลายจุดใน 3 อำเภอของ จ.ยะลา คืนวันที่ 21 ธ.ค. ได้แก่ ยะหา บันนังสตา และธารโต ทหารพรานบาดเจ็บ 2 นาย ตำรวจ สภ.บันนังสตาบาดเจ็บที่ศีรษะ 1 นาย",
+ "generated_at": "2026-12-22T01:17:53.350Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.บันนังสตา",
+   "target_title": "สภ.บันนังสตา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ยะหา จ.ยะลา",
+   "target_title": "อ.ยะหา จ.ยะลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บันนังสตา จ.ยะลา",
+   "target_title": "อ.บันนังสตา จ.ยะลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ธารโต จ.ยะลา",
+   "target_title": "อ.ธารโต จ.ยะลา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "target_title": "ความสงบเรียบร้อยและความมั่นคงภายใน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-public-01.svg"
+}

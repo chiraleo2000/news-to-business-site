@@ -1,0 +1,40 @@
+{
+ "case_id": "20261222-gamble-01",
+ "title": "กก.4 บก.สอท.2 ค้นบ้านใน อ.โคกสูง จ.สระแก้ว จับหญิงอายุ 39 ปีที่ตำรวจระบุเป็นแอดมิน 4 เว็บพนันออนไลน์ สมาชิกรวมกว่า 200,000 ราย เงินหมุนเวียนเกือบ 40 ล้านบาทต่อเดือน",
+ "generated_at": "2026-12-22T01:17:53.350Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.สอท.2",
+   "target_title": "กก.4 บก.สอท.2",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสระแก้ว",
+   "target_title": "ศาลจังหวัดสระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองม่วง อ.โคกสูง จ.สระแก้ว",
+   "target_title": "ต.หนองม่วง อ.โคกสูง จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รอง ผบช.สอท. พล.ต.ต.อรุษ แสงจันทร์",
+   "target_title": "รอง ผบช.สอท. พล.ต.ต.อรุษ แสงจันทร์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-gamble-01.svg"
+}

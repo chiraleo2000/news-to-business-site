@@ -1,0 +1,46 @@
+{
+ "case_id": "20261222-organized-01",
+ "title": "สายตรวจ 191 บก.สปพ. ล่อซื้อจับชายอายุ 24 ปีเจ้าของบัญชีเฟซบุ๊ก “เช็ค ปิ้” ที่บริษัทแห่งหนึ่งใน อ.บางเสาธง จ.สมุทรปราการ พบปืนไทยประดิษฐ์ ลำกล้องแปลง และกระสุนในกล่องพัสดุ",
+ "generated_at": "2026-12-22T01:17:53.350Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สายตรวจ 191",
+   "target_title": "กก.สายตรวจ 191",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บางเสาธง จ.สมุทรปราการ",
+   "target_title": "อ.บางเสาธง จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.สปพ. พล.ต.ต.ประสงค์ อานมณี",
+   "target_title": "ผบก.สปพ. พล.ต.ต.ประสงค์ อานมณี",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/เช็ค ปิ้",
+   "target_title": "เช็ค ปิ้",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางเสาธง",
+   "target_title": "บางเสาธง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-organized-01.svg"
+}

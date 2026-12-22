@@ -1,0 +1,46 @@
+{
+ "case_id": "20261222-econ-01",
+ "title": "กก.2 บก.สอท.4 จับหญิงอายุ 50 ปีตามหมายจับศาลอาญาพระโขนงที่ย่านพระราม 4 กล่าวหาตั้งวงแชร์ออมเงินทางเฟซบุ๊กให้ผู้เสียหายชาวปัตตานีโอนกว่า 14 ล้านบาทเมื่อปี 2560 และมีหมายจับอื่นอีกกว่า 10 หมาย",
+ "generated_at": "2026-12-22T01:17:53.350Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.2 บก.สอท.4",
+   "target_title": "กก.2 บก.สอท.4",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญาพระโขนง",
+   "target_title": "ศาลอาญาพระโขนง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ย่านพระราม 4 กรุงเทพฯ",
+   "target_title": "ย่านพระราม 4 กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/พระโขนง",
+   "target_title": "พระโขนง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-econ-01.svg"
+}

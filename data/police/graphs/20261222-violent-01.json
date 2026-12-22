@@ -1,0 +1,34 @@
+{
+ "case_id": "20261222-violent-01",
+ "title": "สภ.บ้านฝาง จ.ขอนแก่น ควบคุมตัวชายอายุ 59 ปีเพื่อนบ้านตรงข้ามบ้าน ทำแผนประกอบคำรับสารภาพคดีฆ่าและชิงทรัพย์หญิงอายุ 78 ปี หลังกล้องวงจรปิดจุดอื่นเชื่อมโยงและพบเสื้อผ้าเปื้อนเลือดในป่าละเมาะ",
+ "generated_at": "2026-12-22T01:17:53.350Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.บ้านฝาง",
+   "target_title": "สภ.บ้านฝาง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บ้านฝาง อ.บ้านฝาง จ.ขอนแก่น",
+   "target_title": "ต.บ้านฝาง อ.บ้านฝาง จ.ขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.สภ.บ้านฝาง",
+   "target_title": "ผกก.สภ.บ้านฝาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-violent-01.svg"
+}
