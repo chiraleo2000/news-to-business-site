@@ -405,7 +405,16 @@
    "original_language": "en",
    "content": "BleepingComputer รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ ESET พบมัลแวร์ Android ชื่อ GhostBroker ที่แพร่ผ่านแพลตฟอร์มลงทุนปลอมชื่อ AuroraEx ซึ่งยังเผยแพร่มัลแวร์ iOS ชื่อ DarkSwordBroker ที่ขโมยข้อมูล Keychain และกระเป๋าคริปโตด้วย ปฏิบัติการนี้เชื่อว่าเป็นส่วนหนึ่งของโรแมนซ์สแกม (romance-baiting) ที่สร้างความสัมพันธ์กับเหยื่อก่อนชักชวนลงทุนในสินทรัพย์ดิจิทัล โดยเหยื่อมักถูกปฏิเสธการถอนเงินหรือถูกเรียกค่าธรรมเนียมและภาษีเพิ่ม\n\nมัลแวร์ทั้งสองไม่ได้กระจายผ่านร้านแอปทางการ เหยื่อถูกหลอกให้ติดตั้งแอปจากภายนอก ESET ประเมินว่า GhostBroker เริ่มแพร่ปลายเดือนตุลาคม โดยเริ่มจากผู้ใช้ชาวจีนก่อนขยายสู่ตลาดตะวันตก มัลแวร์รวม 133 โปรไฟล์ช่องโหว่สำหรับรุ่นเครื่อง เฟิร์มแวร์ และเคอร์เนลต่าง ๆ รวมถึงสมาร์ทโฟนเรือธงรุ่นใหม่ และใช้ช่องโหว่ยกระดับสิทธิ์ภายในเครื่อง 2 รายการ คือ CVE-2026-43499 (GhostLock) และ CVE-2026-43284 (Dirty Frag) เพื่อได้สิทธิ์ root ซึ่งคงอยู่จนกว่าเครื่องจะรีบูต ESET ระบุว่า GhostBroker เป็นมัลแวร์ Android ตัวแรกที่เปิดเผยว่าใช้ช่องโหว่ GhostLock ในสภาพแวดล้อมจริง\n\nหลังได้ root มัลแวร์เปิดบริการการช่วยการเข้าถึง สิทธิ์ผู้ดูแลอุปกรณ์ และการจับภาพหน้าจอโดยไม่ต้องรอผู้ใช้อนุมัติ จากนั้นถ่ายทอดหน้าจอสดและควบคุมเครื่องจากระยะไกล ESET ไม่ได้ระบุว่ามัลแวร์เล็งข้อมูลใดบนเครื่อง แต่นักวิจัยเชื่อว่าเป้าหมายของผู้ดำเนินการน่าจะเป็นการขโมยเงิน ส่วน DarkSwordBroker บน iOS ปลอมตัวเป็นแอปและขโมยข้อมูลที่กล่าวข้างต้น\n\nข้อสังเกต: ข่าวนี้ไม่ได้ระบุเหยื่อหรือความเสียหายในไทย รายละเอียดทางเทคนิคของช่องโหว่ไม่ถูกนำมาสรุปเพื่อหลีกเลี่ยงการลอกเลียน แต่รูปแบบ MO (นัดพูดคุยสร้างความสัมพันธ์ แล้วชวนลงทุนผ่านแอปนอกร้านทางการ) ตรงกับโรแมนซ์สแกมที่ประชาชนไทยพบได้",
    "source_url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "The Hacker News 21 ธ.ค. 2569 (AuroraEx: GhostBroker บน Android และ DarkSwordBroker บน iOS)",
+     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+     "name": "Dark Reading 22 ธ.ค. 2569 (Pig butchering ใช้มัลแวร์มือถือ)",
+     "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
+    }
+   ],
    "actions_public": [
     "ไม่ติดตั้งแอปลงทุนหรือแอปที่ส่งผ่านลิงก์/ไฟล์นอกร้านแอปทางการ แม้ผู้ชวนจะสนิทกันทางออนไลน์",
     "ไม่ให้สิทธิ์ Accessibility/ผู้ดูแลอุปกรณ์กับแอปที่ไม่รู้จัก และหากถูกหลอกให้แจ้งความช่องทางทางการและติดต่อธนาคารทันที"
@@ -445,6 +454,14 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+    },
+    {
+     "name": "The Hacker News 21 ธ.ค. 2569 (AuroraEx: GhostBroker บน Android และ DarkSwordBroker บน iOS)",
+     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
+    },
+    {
+     "name": "Dark Reading 22 ธ.ค. 2569 (Pig butchering ใช้มัลแวร์มือถือ)",
+     "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
     }
    ],
    "tags_struct": {

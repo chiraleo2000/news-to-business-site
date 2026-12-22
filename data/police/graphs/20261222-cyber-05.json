@@ -1,0 +1,28 @@
+{
+ "case_id": "20261222-cyber-05",
+ "title": "Coinbase แจ้งข้อมูลยืนยันตัวตน (KYC) ของลูกค้ารั่วจากผู้ให้บริการ AU10TIX ข้อมูลอาจถูกใช้แอบอ้างเป็น Coinbase เพื่อหลอกลวง",
+ "generated_at": "2026-12-22T06:14:44.658Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Coinbase",
+   "target_title": "Coinbase",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "30_Entities/Units/AU10TIX",
+   "target_title": "AU10TIX",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261222-cyber-05.svg"
+}
