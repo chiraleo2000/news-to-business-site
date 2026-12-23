@@ -1,0 +1,22 @@
+{
+ "case_id": "20261223-cyber-02",
+ "title": "ThaiCERT เตือนแคมเปญฟิชชิงส่งอีเมลบัตรเชิญงานเลี้ยงคริสต์มาสปลอม หลอกให้ติดตั้งโปรแกรมควบคุมเครื่องระยะไกล ScreenConnect ที่มีลายเซ็นดิจิทัลถูกต้อง เพื่อเข้าควบคุมคอมพิวเตอร์ Windows",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-02.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261223-drug-02",
+ "title": "ผบช.ภ.3 ปล่อยแถวปฏิบัติการปิดล้อมตรวจค้นหมู่บ้านและชุมชนแพร่ระบาดยาเสพติดในอีสานตอนล่างที่หน้า ภ.จว.นครราชสีมา ร่วม ป.ป.ส. ทหาร ฝ่ายปกครอง อัยการ และสาธารณสุข",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ภ.3",
+   "target_title": "บช.ภ.3",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นครราชสีมา",
+   "target_title": "ภ.จว.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ภ.จว.นครราชสีมา",
+   "target_title": "ภ.จว.นครราชสีมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ภ.3 พล.ต.ท.อาทิชา เปาอินทร์",
+   "target_title": "ผบช.ภ.3 พล.ต.ท.อาทิชา เปาอินทร์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/อาทิชา เปาอินทร์",
+   "target_title": "อาทิชา เปาอินทร์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-drug-02.svg"
+}

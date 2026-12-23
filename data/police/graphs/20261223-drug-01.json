@@ -1,0 +1,46 @@
+{
+ "case_id": "20261223-drug-01",
+ "title": "ตม.จว.พระนครศรีอยุธยาร่วม กก.สส.ตม.3 สกัดรถกระบะบนทางหลวง 3039 อ.ภาชี พบยาไอซ์ 70 ห่อ น้ำหนักราว 70 กก. และป้ายทะเบียนปลอม จับคนขับอายุ 39 ปีที่รับว่ารับจ้างขนจากเชียงราย",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.พระนครศรีอยุธยา",
+   "target_title": "ตม.จว.พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ตม.3",
+   "target_title": "กก.สส.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.ปส.",
+   "target_title": "บช.ปส.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทางหลวง 3039 อ.ภาชี จ.พระนครศรีอยุธยา",
+   "target_title": "ทางหลวง 3039 อ.ภาชี จ.พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ตม.3 พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "target_title": "ผบก.ตม.3 พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-drug-01.svg"
+}

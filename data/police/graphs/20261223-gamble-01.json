@@ -1,0 +1,58 @@
+{
+ "case_id": "20261223-gamble-01",
+ "title": "บช.สอท. ค้นบ้านใน อ.ท่าวุ้ง จ.ลพบุรี และติดตามตามหมายจับในกรุงเทพฯ–ชลบุรี จับผู้ต้องหา 11 รายที่ตำรวจระบุเป็นบัญชีม้าบริหารเงินเว็บพนัน “Pizzarev” เงินหมุนเวียนกว่า 190 ล้านบาทต่อปี",
+ "generated_at": "2026-12-23T01:24:35.378Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สอท.4",
+   "target_title": "บก.สอท.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สอท.1",
+   "target_title": "บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.ท่าวุ้ง จ.ลพบุรี",
+   "target_title": "อ.ท่าวุ้ง จ.ลพบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายเว็บพนัน Pizzarev",
+   "target_title": "เครือข่ายเว็บพนัน Pizzarev",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-gamble-01.svg"
+}

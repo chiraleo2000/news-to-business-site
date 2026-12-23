@@ -1,0 +1,28 @@
+{
+ "case_id": "20261223-drug-04",
+ "title": "สำนักงาน ป.ป.ส. ภาค 7 ร่วมสำนักงานสวัสดิการและคุ้มครองแรงงานจังหวัดสมุทรสาครตรวจปัสสาวะพนักงานและลูกจ้างของบริษัทผลิตบรรจุภัณฑ์แห่งหนึ่ง 83 ราย ไม่พบสารเสพติด",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.7",
+   "target_title": "ปปส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผอ.ปปส.ภ.7",
+   "target_title": "ผอ.ปปส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-drug-04.svg"
+}

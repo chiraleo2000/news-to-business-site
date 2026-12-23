@@ -1,0 +1,40 @@
+{
+ "case_id": "20261223-drug-03",
+ "title": "ส.รน.3 กก.8 บก.รน. ตรวจเรือท่องเที่ยวดำน้ำที่ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต พบยาบ้า 204 เม็ด ไอซ์ 2.05 กรัม และเฮโรอีน ดำเนินคดีกัปตัน ช่างเครื่อง และลูกเรือรวม 4 ราย พร้อมข้อหาพนันสล็อตออนไลน์",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ส.รน.3 กก.8 บก.รน.",
+   "target_title": "ส.รน.3 กก.8 บก.รน.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ฉลอง",
+   "target_title": "สภ.ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต",
+   "target_title": "ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ฉลอง",
+   "target_title": "ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-drug-03.svg"
+}

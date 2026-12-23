@@ -1,0 +1,40 @@
+{
+ "case_id": "20261223-violent-04",
+ "title": "สภ.แม่ระมาด จ.ตาก ควบคุมตัวชายอายุราว 28 ปีที่ถูกกล่าวหาใช้มีดทำร้ายมารดาเสียชีวิตในกระท่อมกลางไร่ชะอม และทำร้ายญาติ 2 รายกับตำรวจที่เข้าระงับเหตุบาดเจ็บ ตำรวจยิงที่ขาเพื่อหยุดเหตุ",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.แม่ระมาด",
+   "target_title": "สภ.แม่ระมาด",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.แม่ระมาด อ.แม่ระมาด จ.ตาก",
+   "target_title": "ต.แม่ระมาด อ.แม่ระมาด จ.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รอง ผบก.ภ.จว.ตาก",
+   "target_title": "รอง ผบก.ภ.จว.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/แม่ระมาด",
+   "target_title": "แม่ระมาด",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-violent-04.svg"
+}

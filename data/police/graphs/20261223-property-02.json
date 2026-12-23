@@ -1,0 +1,70 @@
+{
+ "case_id": "20261223-property-02",
+ "title": "สภ.บางกรวยร่วม ตม.จ.นนทบุรี จับอดีตอาสาสมัครตำรวจ 2 รายตามหมายจับศาลจังหวัดขอนแก่น ข้อหาอ้างเป็นตำรวจ ใส่กุญแจมือวัยรุ่นที่ตู้เติมน้ำมันใน อ.เมืองขอนแก่น แล้วพาไปกดเงิน 5,000 บาทแลกการปล่อยตัว",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.บางกรวย",
+   "target_title": "สภ.บางกรวย",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จ.นนทบุรี",
+   "target_title": "ตม.จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.บ้านเป็ด",
+   "target_title": "สภ.บ้านเป็ด",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดขอนแก่น",
+   "target_title": "ศาลจังหวัดขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ภ.4",
+   "target_title": "บช.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บ้านหว้า อ.เมือง จ.ขอนแก่น",
+   "target_title": "ต.บ้านหว้า อ.เมือง จ.ขอนแก่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางขนุน อ.บางกรวย จ.นนทบุรี",
+   "target_title": "ต.บางขนุน อ.บางกรวย จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผกก.สภ.บางกรวย",
+   "target_title": "ผกก.สภ.บางกรวย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/บางกรวย",
+   "target_title": "บางกรวย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-property-02.svg"
+}

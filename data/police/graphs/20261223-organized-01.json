@@ -1,0 +1,88 @@
+{
+ "case_id": "20261223-organized-01",
+ "title": "ตร. เปิดปฏิบัติการ “Operation Weapon Lock” ปิดล้อมตรวจค้นพร้อมกัน 1,684 จุดใน 61 จังหวัดเมื่อเช้า 22 ธ.ค. 2569 จับผู้ต้องหา 1,637 ราย ยึดปืน 1,339 กระบอกและกระสุน 24,354 นัด",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 14,
+ "edge_count": 13,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.ภ.1",
+   "target_title": "บช.ภ.1",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ภ.9",
+   "target_title": "ภ.9",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สภ.จะนะ จ.สงขลา",
+   "target_title": "สภ.จะนะ จ.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บางพลี จ.สมุทรปราการ",
+   "target_title": "อ.บางพลี จ.สมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมืองสิงห์บุรี จ.สิงห์บุรี",
+   "target_title": "อ.เมืองสิงห์บุรี จ.สิงห์บุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รอง ผบ.ตร. พล.ต.อ.นิรันดร เหลื่อมศรี",
+   "target_title": "รอง ผบ.ตร. พล.ต.อ.นิรันดร เหลื่อมศรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ภ.1 พล.ต.ท.นราเดช ทิพย์รักษ์",
+   "target_title": "ผบช.ภ.1 พล.ต.ท.นราเดช ทิพย์รักษ์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นิรันดร เหลื่อมศรี",
+   "target_title": "นิรันดร เหลื่อมศรี",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/บอยบางพลี",
+   "target_title": "บอยบางพลี",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261220-organized-01",
+   "target_title": "ชุดสืบสวน บก.น.5 ใช้หมายค้นศาลจังหวัดสมุทรปราการค้นบ้านใน ต.บางพลีใหญ่ จับเจ้าของเต็นท์รถมือสองฉายา “บอยบางพลี” อายุ 38 ปี ที่โพสต์โชว์อาวุธปืนบนเฟซบุ๊ก ยึดปืน 9 กระบอกและกระสุน 518 นัด",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-organized-01.svg"
+}

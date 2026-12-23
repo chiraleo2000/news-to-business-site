@@ -1,0 +1,40 @@
+{
+ "case_id": "20261223-property-01",
+ "title": "กก.5 บก.รน. จับหญิงอายุ 41 ปีใน อ.ศรีราชา จ.ชลบุรี ตามหมายจับศาลจังหวัดระยองปี 2566 ข้อหาลักทรัพย์ กรณีถูกกล่าวหาว่าสมัยเป็นพนักงานจัดซื้อหลอกฝ่ายบัญชีโอนค่าสินค้าเข้าบัญชีตนเกือบ 600,000 บาท",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.5 บก.รน.",
+   "target_title": "กก.5 บก.รน.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดระยอง",
+   "target_title": "ศาลจังหวัดระยอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางพระ อ.ศรีราชา จ.ชลบุรี",
+   "target_title": "ต.บางพระ อ.ศรีราชา จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.รน. พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "target_title": "ผบก.รน. พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-property-01.svg"
+}

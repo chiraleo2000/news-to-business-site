@@ -1,0 +1,46 @@
+{
+ "case_id": "20261223-transnat-01",
+ "title": "ตม.จว.ภูเก็ตร่วม ปพ.บก.สส.ภ.8 ควบคุมตัวชายชาวเบลเยียมอายุ 28 ปีที่ท่าอากาศยานภูเก็ต หลังสถานทูตเบลเยียมแจ้งว่ามีหมายแดงสากลข้อหาบริหารองค์กรอาชญากรรมที่เชื่อมโยงการค้ายาเสพติด",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ภูเก็ต",
+   "target_title": "ตม.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.8",
+   "target_title": "บก.สส.ภ.8",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.6",
+   "target_title": "บก.ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าอากาศยานนานาชาติภูเก็ต",
+   "target_title": "ท่าอากาศยานนานาชาติภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ตม.6 พล.ต.ต.ชูธเรศ ยิ่งยงดำรงสกุล",
+   "target_title": "ผบก.ตม.6 พล.ต.ต.ชูธเรศ ยิ่งยงดำรงสกุล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-transnat-01.svg"
+}

@@ -1,0 +1,46 @@
+{
+ "case_id": "20261223-cyber-01",
+ "title": "กก.5 บก.ป. จับหญิงอายุ 26 ปีที่ อ.เลาขวัญ จ.กาญจนบุรี ตามหมายจับศาลอาญา กล่าวหาเป็นบัญชีรับโอนและถอนเงินให้แก๊งหลอกลงทุนซื้อขายถุงแบรนด์เนมผ่านเฟซบุ๊กและไลน์ ความเสียหายกว่า 26 ล้านบาท",
+ "generated_at": "2026-12-23T01:21:17.601Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.5 บก.ป.",
+   "target_title": "กก.5 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.ปอศ.",
+   "target_title": "กก.4 บก.ปอศ.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เลาขวัญ จ.กาญจนบุรี",
+   "target_title": "อ.เลาขวัญ จ.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "target_title": "ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-01.svg"
+}
