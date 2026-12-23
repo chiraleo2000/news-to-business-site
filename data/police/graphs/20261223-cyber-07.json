@@ -1,0 +1,22 @@
+{
+ "case_id": "20261223-cyber-07",
+ "title": "Dicker Data ผู้จัดจำหน่ายไอทีรายใหญ่ของออสเตรเลีย ยืนยันถูกเจาะระบบจัดการ Microsoft CSP ใช้ข้อมูลรับรองที่ถูกขโมยและ Temporary Access Pass ข้าม MFA เข้าถึงหลายผู้เช่า",
+ "generated_at": "2026-12-23T06:12:35.428Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-07.svg"
+}

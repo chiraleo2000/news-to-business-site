@@ -1,0 +1,34 @@
+{
+ "case_id": "20261223-cyber-05",
+ "title": "อัยการเนเธอร์แลนด์แถลงในศาล ชายวัย 24 ปีที่ถูกสงสัยเชื่อมโยง ShinyHunters ถูกกล่าวหาว่าพยายามจ้างฆ่าอดีตนักวิจัยของ Google และอดีตสมาชิกกลุ่ม ผู้ต้องหาปฏิเสธว่าไม่ได้จริงจัง",
+ "generated_at": "2026-12-23T06:12:35.428Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตำรวจเนเธอร์แลนด์",
+   "target_title": "ตำรวจเนเธอร์แลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/FBI",
+   "target_title": "FBI",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เนเธอร์แลนด์",
+   "target_title": "เนเธอร์แลนด์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-05.svg"
+}

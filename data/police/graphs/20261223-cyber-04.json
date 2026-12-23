@@ -1,0 +1,40 @@
+{
+ "case_id": "20261223-cyber-04",
+ "title": "สหรัฐฯ เปิดเผยคำฟ้องชาวฝรั่งเศส 2 คน ข้อหาสมคบฉ้อโกงทางอิเล็กทรอนิกส์ เกี่ยวพันกลุ่มรีดไถ ShinyHunters และเว็บบอร์ด BreachForums ตามข้อกล่าวหา เรียกค่าไถ่เกิน 30 ล้านดอลลาร์",
+ "generated_at": "2026-12-23T06:12:35.428Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/กระทรวงยุติธรรมสหรัฐฯ (DoJ)",
+   "target_title": "กระทรวงยุติธรรมสหรัฐฯ (DoJ)",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/FBI",
+   "target_title": "FBI",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ฝรั่งเศส",
+   "target_title": "ฝรั่งเศส",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-04.svg"
+}

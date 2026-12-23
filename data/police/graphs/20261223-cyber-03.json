@@ -1,0 +1,28 @@
+{
+ "case_id": "20261223-cyber-03",
+ "title": "ThaiCERT เตือนแคมเปญ LeaderboardCoup ใช้ส่วนเสริม AI Agent ปลอมราว 4,980 รายการ ดันอันดับบน skills.sh หลอกติดตั้งมัลแวร์ขโมยข้อมูลบน Windows",
+ "generated_at": "2026-12-23T06:12:35.428Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/skills.sh",
+   "target_title": "skills.sh",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261223-cyber-03.svg"
+}

@@ -143,7 +143,12 @@
    "original_language": "th",
    "content": "The Hacker News (22 ธันวาคม 2569) รายงานว่า Apple เปิดตัว iOS และ iPadOS เวอร์ชันใหม่เมื่อวันจันทร์ที่ 21 ธันวาคม เพื่อแก้ช่องโหว่ที่ Apple ระบุว่าอาจถูกใช้ในการโจมตีที่ซับซ้อนอย่างยิ่งกับบุคคลเฉพาะเจาะจง ช่องโหว่หมายเลข CVE-2026-145459 (CVSS 7.0) อยู่ในส่วน MobileBackup และอาจทำให้รันโค้ดตามอำเภอใจได้เมื่อประมวลผลฐานข้อมูล SQLite ที่ถูกสร้างขึ้นมาเป็นพิเศษ Apple แก้โดยจำกัดโฟลเดอร์ที่ประมวลผลฐานข้อมูลระหว่างการสำรองข้อมูล และระบุว่ารับทราบรายงานว่าอาจถูกโจมตีบน iOS ก่อนเวอร์ชัน 27.3\n\nผู้ค้นพบและรายงานคือนักวิจัยจาก OpenAI และ Citizen Lab ของมหาวิทยาลัยโตรอนโต ข่าวตั้งข้อสังเกตว่าการที่ Citizen Lab เกี่ยวข้อง อาจบ่งชี้ว่าเป็นการโจมตีด้วยสปายแวร์เชิงพาณิชย์ที่มุ่งเป้าสมาชิกภาคประชาสังคม แต่ Apple ไม่ได้เปิดเผยรายละเอียดของการโจมตี การปล่อย iOS/iPadOS/macOS/Safari 27.3.1 ยังแก้ช่องโหว่ WebKit (CVE-2026-145443, CVSS 6.5) ที่เว็บไซต์อาจใช้เพื่อระบุที่อยู่ IP ของผู้ใช้แม้เปิด Private Relay ซึ่งนักวิจัยที่เปิดเผยระบุว่าปัญหาเดิมเคยแก้แล้วแต่กลับมาอีกใน iOS 27.3 และยังพบว่าคำขอ DNS prefetch ยังรั่วการตั้งค่า DNS\n\nช่องโหว่ที่สามคือปัญหาการตรวจสอบใบรับรองใน BoringSSL (CVE-2026-114015, CVSS 8.1) ที่ผู้โจมตีซึ่งอยู่ในตำแหน่งสำคัญของเครือข่ายอาจดักจับข้อมูลที่รับส่งได้ ได้รับการแก้ไขบนผลิตภัณฑ์ของ Apple ทุกประเภท โดยมีนักวิจัยหลายทีมได้รับการอ้างถึง ผู้เชี่ยวชาญที่ให้ความเห็นในข่าวชี้ว่าช่องโหว่นี้เพิ่มเข้ากลุ่มช่องโหว่ใบรับรองที่เปิดทางให้โจมตีแบบคนกลางที่เคยพบใน Apple ข่าวไม่ได้ระบุผู้โจมตีหรือผู้ถูกโจมตี และไม่มีข้อมูลผลกระทบในประเทศไทยโดยตรง",
    "source_url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "TechTalkThai — Apple MobileBackup zero-day",
+     "url": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
+    }
+   ],
    "actions_public": [
     "อัปเดต iPhone/iPad/Mac/Safari เป็นเวอร์ชัน 27.3.1 ขึ้นไปทันที",
     "เปิดการอัปเดตอัตโนมัติ และระวังลิงก์หรือไฟล์ที่ไม่คาดคิด"
@@ -185,6 +190,10 @@
     {
      "name": "แหล่งหลัก",
      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+     "name": "TechTalkThai — Apple MobileBackup zero-day",
+     "url": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
     }
    ],
    "tags_struct": {
