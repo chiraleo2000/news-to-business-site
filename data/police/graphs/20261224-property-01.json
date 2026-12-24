@@ -1,0 +1,40 @@
+{
+ "case_id": "20261224-property-01",
+ "title": "ตำรวจทางหลวง กก.6 บก.ทล. สกัดรถเก๋งบน ทล.24 อ.นางรอง จ.บุรีรัมย์ ตามข้อมูลศูนย์ตรวจสอบรถสวมทะเบียน พบเป็นรถที่ถูกแจ้งยักยอกที่ สภ.บางใหญ่ ผู้ครอบครองอ้างซื้อผ่านเพจเฟซบุ๊ก 70,000 บาท",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.บางใหญ่",
+   "target_title": "สภ.บางใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทล.24 อ.นางรอง จ.บุรีรัมย์",
+   "target_title": "ทล.24 อ.นางรอง จ.บุรีรัมย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/บางใหญ่",
+   "target_title": "บางใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-property-01.svg"
+}

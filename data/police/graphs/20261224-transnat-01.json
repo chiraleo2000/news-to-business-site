@@ -1,0 +1,52 @@
+{
+ "case_id": "20261224-transnat-01",
+ "title": "บก.ตม.4 จับชายสัญชาติเวียดนามอายุ 47 ปีที่ฟาร์มควายใน อ.เมืองอุดรธานี เมื่อ 23 ธ.ค. 2569 ทางการเวียดนามต้องการตัวในคดีวัตถุระเบิดตามหมายแดง INTERPOL และอยู่เกินกำหนดอนุญาต 12 วัน",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ตม.4",
+   "target_title": "บก.ตม.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.อุดรธานี",
+   "target_title": "ตม.จว.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.นิคมสงเคราะห์ อ.เมืองอุดรธานี จ.อุดรธานี",
+   "target_title": "ต.นิคมสงเคราะห์ อ.เมืองอุดรธานี จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สตม. พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "target_title": "ผบช.สตม. พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-transnat-01.svg"
+}

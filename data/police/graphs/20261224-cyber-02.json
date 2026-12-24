@@ -1,0 +1,46 @@
+{
+ "case_id": "20261224-cyber-02",
+ "title": "โฆษกศาลยุติธรรมเตือนมิจฉาชีพรูปแบบใหม่ 23 ธ.ค. 2569 แอบอ้างเป็นนิติกรศาลแขวงระยองและศาลจังหวัดสกลนครโทรสั่งตำรวจตามตัวจำเลย และพบหมายบังคับคดีปลอมของศาลจังหวัดระยอง ย้ำศาลไม่โทรสั่งโอนเงินหรือวิดีโอคอล",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานศาลยุติธรรม",
+   "target_title": "สำนักงานศาลยุติธรรม",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศาลแขวงระยอง",
+   "target_title": "ศาลแขวงระยอง",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศาลจังหวัดสกลนคร",
+   "target_title": "ศาลจังหวัดสกลนคร",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศาลจังหวัดระยอง",
+   "target_title": "ศาลจังหวัดระยอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/โฆษกศาลยุติธรรม นายสุริยัณห์ หงษ์วิไล",
+   "target_title": "โฆษกศาลยุติธรรม นายสุริยัณห์ หงษ์วิไล",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-cyber-02.svg"
+}

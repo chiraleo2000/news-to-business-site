@@ -1,0 +1,58 @@
+{
+ "case_id": "20261224-drug-01",
+ "title": "กก.6 บก.ป. ร่วม ศปรฟ.บช.ก. และการรถไฟฯ เปิดปฏิบัติการ “ICE Breaker: Southern railway ปิดประตูปลายด้ามขวาน” จับผู้ต้องหา 3 ราย ยึดไอซ์รวม 298 กก. ที่ส่งทางรถไฟขนสินค้าขบวน 745 ไปสถานีมะรือโบ จ.นราธิวาส",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ป.",
+   "target_title": "บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ศปรฟ.บช.ก.",
+   "target_title": "ศปรฟ.บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/การรถไฟแห่งประเทศไทย",
+   "target_title": "การรถไฟแห่งประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สถานีรถไฟมะรือโบ อ.ระแงะ จ.นราธิวาส",
+   "target_title": "สถานีรถไฟมะรือโบ อ.ระแงะ จ.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สถานีรถไฟหัวลำโพง กรุงเทพฯ",
+   "target_title": "สถานีรถไฟหัวลำโพง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ก. พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย",
+   "target_title": "ผบช.ก. พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-drug-01.svg"
+}

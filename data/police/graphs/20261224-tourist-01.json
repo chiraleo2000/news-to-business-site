@@ -1,0 +1,58 @@
+{
+ "case_id": "20261224-tourist-01",
+ "title": "ตำรวจท่องเที่ยว กก.2 บก.ทท.1 ร่วม สน.บางพลัด แกะรอยกล้องวงจรปิด 14 วัน จับชายชาวจีนอายุ 26 ปีที่ อ.บางละมุง จ.ชลบุรี ตามหมายจับศาลอาญาตลิ่งชัน คดีล่อลวงหญิงชาวจีนมาทำงาน กักขัง และบังคับโอนเงิน 32,030 หยวน",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.ทท.1",
+   "target_title": "บก.ทท.1",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.บางพลัด",
+   "target_title": "สน.บางพลัด",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญาตลิ่งชัน",
+   "target_title": "ศาลอาญาตลิ่งชัน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เขตบางพลัด กรุงเทพฯ",
+   "target_title": "เขตบางพลัด กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.บางละมุง จ.ชลบุรี",
+   "target_title": "อ.บางละมุง จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ทท. พล.ต.ท.พงษ์สยาม มีขันทอง",
+   "target_title": "ผบช.ทท. พล.ต.ท.พงษ์สยาม มีขันทอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางละมุง",
+   "target_title": "บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-tourist-01.svg"
+}

@@ -1,0 +1,64 @@
+{
+ "case_id": "20261224-organized-01",
+ "title": "ผู้ต้องหาหลบหนีคดียาเสพติดยิงอาวุธสงครามและขว้างวัตถุระเบิดใส่ชุดสืบสวนกลางดึก 23 ธ.ค. 2569 ใน อ.เมืองพังงา ส.ต.อ.เทอดศักดิ์ เป็งทร เสียชีวิต ตำรวจพบ M16 HK ระเบิด ยาบ้าราว 2,000 เม็ดในรถที่ทิ้งไว้ ผบ.ตร. ลงพื้นที่ติดตามการไล่ล่า",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.พังงา",
+   "target_title": "ภ.จว.พังงา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดพังงา",
+   "target_title": "ศาลจังหวัดพังงา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.กะไหล อ.เมืองพังงา จ.พังงา",
+   "target_title": "ต.กะไหล อ.เมืองพังงา จ.พังงา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบ.ตร. พล.ต.อ.สำราญ นวลมา",
+   "target_title": "ผบ.ตร. พล.ต.อ.สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ส.ต.อ.เทอดศักดิ์ เป็งทร (ตำรวจผู้เสียชีวิต)",
+   "target_title": "ส.ต.อ.เทอดศักดิ์ เป็งทร (ตำรวจผู้เสียชีวิต)",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/เทอดศักดิ์ เป็งทร",
+   "target_title": "เทอดศักดิ์ เป็งทร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/สำราญ นวลมา",
+   "target_title": "สำราญ นวลมา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-organized-01.svg"
+}

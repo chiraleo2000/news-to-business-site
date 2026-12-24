@@ -1,0 +1,46 @@
+{
+ "case_id": "20261224-consumer-01",
+ "title": "สำนักงานศุลกากรภาคที่ 5 และด่านศุลกากรบ้านดอนเปิดแผน “พิทักษ์สุราษฎร์ธานี” ตรวจศูนย์กระจายพัสดุเอกชน 21–23 ธ.ค. 2569 ยึดน้ำหอม บุหรี่ บุหรี่ไฟฟ้า สุราและไวน์ต่างประเทศ 8 รายการ มูลค่ารวม 2,002,821.60 บาท",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/กรมศุลกากร",
+   "target_title": "กรมศุลกากร",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สำนักงานศุลกากรภาคที่ 5",
+   "target_title": "สำนักงานศุลกากรภาคที่ 5",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ด่านศุลกากรบ้านดอน",
+   "target_title": "ด่านศุลกากรบ้านดอน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.สุราษฎร์ธานี",
+   "target_title": "จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผู้อำนวยการสำนักงานศุลกากรภาคที่ 5",
+   "target_title": "ผู้อำนวยการสำนักงานศุลกากรภาคที่ 5",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-consumer-01.svg"
+}

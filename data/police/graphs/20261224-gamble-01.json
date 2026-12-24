@@ -1,0 +1,46 @@
+{
+ "case_id": "20261224-gamble-01",
+ "title": "ตำรวจภูธรภาค 2 ค้นบ้าน 2 หลังในซอยพัทยาใต้ 12 จ.ชลบุรี เมื่อ 22 ธ.ค. 2569 จับชาวจีน 6 รายและชาวอินโดนีเซีย 1 รายที่ตำรวจระบุว่าทำเว็บพนันออนไลน์และรับเงินให้เครือข่ายในจีน เงินหมุนเวียนราว 5 ล้านหยวนต่อเดือน",
+ "generated_at": "2026-12-24T01:24:03.408Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บช.ภ.2",
+   "target_title": "บช.ภ.2",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ซอย 12 พัทยาใต้ จ.ชลบุรี",
+   "target_title": "ซอย 12 พัทยาใต้ จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รอง ผบช.ภ.2 พล.ต.ต.นันทวุฒิ สุวรรณละออง",
+   "target_title": "รอง ผบช.ภ.2 พล.ต.ต.นันทวุฒิ สุวรรณละออง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทยา",
+   "target_title": "พัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-gamble-01.svg"
+}
