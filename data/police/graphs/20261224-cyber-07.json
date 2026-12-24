@@ -1,0 +1,40 @@
+{
+ "case_id": "20261224-cyber-07",
+ "title": "Casio ยืนยันข้อมูลลูกค้า 1.35 ล้านรายการอาจรั่ว จากเหตุ Yotpo ผู้ให้บริการแพลตฟอร์มรีวิวถูกเจาะ ระบุไม่กระทบข้อมูลบัตรเครดิต เตือนระวังอีเมลและ SMS หลอกลวง",
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ญี่ปุ่น",
+   "target_title": "ญี่ปุ่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหราชอาณาจักร",
+   "target_title": "สหราชอาณาจักร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261216-cyber-09",
+   "target_title": "Barnes & Noble แจ้งลูกค้าข้อมูลรั่ว หลังผู้ให้บริการรีวิว Yotpo ถูกเจาะ เตือนระวังฟิชชิงที่อ้างคำสั่งซื้อ ไม่กระทบข้อมูลชำระเงิน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-cyber-07.svg"
+}

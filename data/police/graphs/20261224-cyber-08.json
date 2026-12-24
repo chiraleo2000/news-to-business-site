@@ -1,0 +1,40 @@
+{
+ "case_id": "20261224-cyber-08",
+ "title": "หน่วยงานรัฐออสเตรเลียปิดบริการออนไลน์ช่วงคริสต์มาส-ปีใหม่เพื่อลดพื้นที่โจมตี หลัง ASD เตือน รับแจ้งเหตุไซเบอร์ 1,089 ครั้งตั้งแต่ 1 ก.ค. เพิ่มขึ้น 70%",
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ASD ออสเตรเลีย",
+   "target_title": "ASD ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ASIC",
+   "target_title": "ASIC",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261209-cyber-17",
+   "target_title": "Woolworths ออสเตรเลียปิดเว็บไซต์และช้อปปิ้งออนไลน์ชั่วคราวหลังพบการโจมตีซ้ำ ต่อจากเหตุข้อมูลลูกค้าสูงสุด 14 ล้านราย มีผู้อ้างตัวเสนอขายข้อมูลบนฟอรัมใต้ดิน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-cyber-08.svg"
+}

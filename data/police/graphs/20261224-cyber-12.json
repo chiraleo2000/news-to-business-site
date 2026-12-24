@@ -1,0 +1,28 @@
+{
+ "case_id": "20261224-cyber-12",
+ "title": "iVerify พบเว็บข่าว 9 แห่งใน 6 ประเทศถูกฝังตัวเรียกใช้ชุดเจาะ iPhone Coruna/DarkSword ขโมยข้อความ รหัสผ่านและกระเป๋าคริปโต เป้าหมายคือ iOS 18.7.2 หรือเก่ากว่า",
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/iVerify",
+   "target_title": "iVerify",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261118-cyber-08",
+   "target_title": "ThaiCERT เตือนการโจมตีห่วงโซ่อุปทานผ่าน Optimizely แทรกสคริปต์อันตรายในเว็บไซต์ 178 องค์กร เสี่ยงถูกขโมยข้อมูลบัตรและสับเปลี่ยนกระเป๋าคริปโต",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-cyber-12.svg"
+}

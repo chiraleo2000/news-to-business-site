@@ -1,9 +1,9 @@
 {
  "case_id": "20261118-cyber-08",
  "title": "ThaiCERT เตือนการโจมตีห่วงโซ่อุปทานผ่าน Optimizely แทรกสคริปต์อันตรายในเว็บไซต์ 178 องค์กร เสี่ยงถูกขโมยข้อมูลบัตรและสับเปลี่ยนกระเป๋าคริปโต",
- "generated_at": "2026-11-18T08:48:59.933Z",
- "node_count": 5,
- "edge_count": 4,
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 6,
+ "edge_count": 5,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -22,6 +22,12 @@
    "target_id": "30_Entities/Places/ทั่วโลก",
    "target_title": "ทั่วโลก",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261224-cyber-12",
+   "target_title": "iVerify พบเว็บข่าว 9 แห่งใน 6 ประเทศถูกฝังตัวเรียกใช้ชุดเจาะ iPhone Coruna/DarkSword ขโมยข้อความ รหัสผ่านและกระเป๋าคริปโต เป้าหมายคือ iOS 18.7.2 หรือเก่ากว่า",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

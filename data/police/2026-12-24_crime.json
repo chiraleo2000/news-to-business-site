@@ -93,6 +93,10 @@
     {
      "name": "Bangkok Post",
      "url": "https://www.bangkokpost.com/thailand/general/3378011/dsi-probes-foundation-finances"
+    },
+    {
+     "name": "The Standard 24 ธ.ค. 2569 (ตำรวจไซเบอร์เผยผลสืบสวนเบื้องต้น เส้นเงินเว็บพนัน USABET เชื่อมโยงมูลนิธิ)",
+     "url": "https://thestandard.co/cyber-police-usabet-gun-jompalang/"
     }
    ],
    "actions_public": [
@@ -180,6 +184,10 @@
     {
      "name": "Bangkok Post",
      "url": "https://www.bangkokpost.com/thailand/general/3378011/dsi-probes-foundation-finances"
+    },
+    {
+     "name": "The Standard 24 ธ.ค. 2569 (ตำรวจไซเบอร์เผยผลสืบสวนเบื้องต้น เส้นเงินเว็บพนัน USABET เชื่อมโยงมูลนิธิ)",
+     "url": "https://thestandard.co/cyber-police-usabet-gun-jompalang/"
     }
    ]
   },
@@ -1258,7 +1266,16 @@
    "is_clarification": false,
    "content": "ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์แห่งชาติ (ThaiCERT) เผยแพร่ประกาศเมื่อวันที่ 23 ธันวาคม 2569 ว่า Apple ออกอัปเดตความปลอดภัยของ iOS และ iPadOS เพื่อแก้ช่องโหว่ 3 รายการ ซึ่งรวมถึงช่องโหว่ Zero-Day ที่อาจถูกใช้ในการโจมตีที่ซับซ้อนและมุ่งเป้าบุคคลเฉพาะราย และอาจทำให้ผู้โจมตีสั่งรันคำสั่งอันตรายบนอุปกรณ์ได้\n\nตัวอย่างช่องโหว่ที่ ThaiCERT ระบุ ได้แก่ ข้อบกพร่องการตรวจใบรับรองดิจิทัลในไลบรารี BoringSSL ที่อาจทำให้ผู้โจมตีที่อยู่ในเส้นทางเครือข่ายดักข้อมูลได้ และช่องโหว่ประเภท SQL Injection ในส่วน MobileBackup ที่ใช้สร้างและกู้คืนข้อมูลสำรองของอุปกรณ์\n\nThaiCERT แนะนำให้ผู้ใช้อัปเดตระบบปฏิบัติการเป็นรุ่นล่าสุดทันที ผู้ที่มีความเสี่ยงสูง เช่น ผู้บริหารระดับสูง เจ้าหน้าที่รัฐ นักการทูต และผู้ทำงานกับข้อมูลสำคัญ ควรพิจารณาเปิด Lockdown Mode และหากสงสัยว่าอุปกรณ์ถูกบุกรุก ควรให้เจ้าหน้าที่ด้านความมั่นคงปลอดภัยไซเบอร์ตรวจสอบและเก็บพยานหลักฐานดิจิทัล เพราะการอัปเดตอย่างเดียวไม่ยืนยันว่าอุปกรณ์ที่เคยถูกบุกรุกปลอดภัยแล้ว",
    "source_url": "https://www.thaicert.or.th/2026/12/23/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-apple-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/",
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "ThaiCERT 23 ธ.ค. 2569 (Apple ออกอัปเดต iOS/iPadOS แก้ช่องโหว่ที่ถูกใช้โจมตีเจาะจงเป้าหมาย)",
+     "url": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/"
+    },
+    {
+     "name": "TechTalkThai 23 ธ.ค. 2569 (Apple แก้ Zero-day MobileBackup)",
+     "url": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
+    }
+   ],
    "actions_public": [
     "อัปเดต iOS หรือ iPadOS เป็นรุ่นล่าสุดทันทีผ่านเมนูการตั้งค่า",
     "หากเป็นกลุ่มเสี่ยงสูงให้พิจารณาเปิด Lockdown Mode"
@@ -1299,6 +1316,14 @@
     {
      "name": "ThaiCERT",
      "url": "https://www.thaicert.or.th/2026/12/23/%e0%b9%81%e0%b8%88%e0%b9%89%e0%b8%87%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99-apple-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%82%e0%b8%ab%e0%b8%a7/"
+    },
+    {
+     "name": "ThaiCERT 23 ธ.ค. 2569 (Apple ออกอัปเดต iOS/iPadOS แก้ช่องโหว่ที่ถูกใช้โจมตีเจาะจงเป้าหมาย)",
+     "url": "https://www.thaicert.or.th/2026/12/23/apple-%e0%b8%ad%e0%b8%ad%e0%b8%81%e0%b8%ad%e0%b8%b1%e0%b8%9b%e0%b9%80%e0%b8%94%e0%b8%95-ios-%e0%b9%81%e0%b8%a5%e0%b8%b0-ipados-%e0%b9%81%e0%b8%81%e0%b9%89%e0%b9%84%e0%b8%82%e0%b8%8a%e0%b9%88%e0%b8%ad/"
+    },
+    {
+     "name": "TechTalkThai 23 ธ.ค. 2569 (Apple แก้ Zero-day MobileBackup)",
+     "url": "https://www.techtalkthai.com/apple-patches-mobilebackup-zero-day-used-in-targeted-iphone-attacks/"
     }
    ]
   },

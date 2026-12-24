@@ -1,0 +1,22 @@
+{
+ "case_id": "20261224-cyber-09",
+ "title": "itch.io เปิดเผยเหตุข้อมูลรั่ว บัญชีที่สมัครก่อนเมษายน 2558 ถูกขโมย ผู้ใช้ราว 43,000 บัญชีถูกปิดรหัสผ่านเดิม เตือนระวังฟิชชิง",
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/itch.io",
+   "target_title": "itch.io",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261224-cyber-09.svg"
+}
