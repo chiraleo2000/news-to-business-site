@@ -1,0 +1,22 @@
+{
+ "case_id": "20261225-cyber-03",
+ "title": "ThaiCERT เตือน 24 ธ.ค. 2569 กลุ่มแฮกเกอร์ Storm-3429 ใช้เครื่องมือ AI รวมถึง “ARTEX” ขโมยข้อมูลรับรองที่เชื่อมต่อกับ Ivanti Cloud ITSM ทำให้ Ivanti ปิดบริการชั่วคราว แนะนำผู้ใช้เปลี่ยน Credentials ทั้งหมดที่เชื่อมต่อไว้ทันที",
+ "generated_at": "2026-12-25T01:19:25.665Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-cyber-03.svg"
+}

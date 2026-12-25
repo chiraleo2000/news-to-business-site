@@ -1,0 +1,46 @@
+{
+ "case_id": "20261225-drug-02",
+ "title": "สภ.เมืองกาญจนบุรีร่วม กก.สส.1 บก.สส.ภ.7 และทหาร จับหญิงอายุ 41 ปีตามหมายจับศาลจังหวัดกาญจนบุรีคดีสมคบจำหน่ายยาบ้าที่ ต.แก่งเสี้ยน 24 ธ.ค. 2569 ตรวจยึดบ้าน ที่ดิน รถ และเงินสด รวมมูลค่า 2,955,000 บาท",
+ "generated_at": "2026-12-25T01:19:25.665Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองกาญจนบุรี",
+   "target_title": "สภ.เมืองกาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.7",
+   "target_title": "บก.สส.ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดกาญจนบุรี",
+   "target_title": "ศาลจังหวัดกาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.แก่งเสี้ยน อ.เมืองกาญจนบุรี",
+   "target_title": "ต.แก่งเสี้ยน อ.เมืองกาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ภ.จว.กาญจนบุรี พล.ต.ต.พศวีร์ เรืองภู่",
+   "target_title": "ผบก.ภ.จว.กาญจนบุรี พล.ต.ต.พศวีร์ เรืองภู่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-drug-02.svg"
+}

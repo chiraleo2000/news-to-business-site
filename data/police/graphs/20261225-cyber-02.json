@@ -1,0 +1,22 @@
+{
+ "case_id": "20261225-cyber-02",
+ "title": "ThaiCERT เตือน 24 ธ.ค. 2569 ช่องโหว่ระดับ Critical 3 รายการใน Trellix HX ระบบป้องกันอุปกรณ์ปลายทาง ถูกใช้โจมตีแบบ Zero-Day แล้ว เสี่ยงถูกเรียกใช้คำสั่งจากระยะไกลโดยไม่ต้องยืนยันตัวตน ให้ผู้ดูแลระบบอัปเดตทันที",
+ "generated_at": "2026-12-25T01:19:25.665Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-cyber-02.svg"
+}

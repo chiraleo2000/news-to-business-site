@@ -1,0 +1,34 @@
+{
+ "case_id": "20261225-drug-01",
+ "title": "กองกำลังสุรนารีร่วม ร้อย.ฉก.ตชด.227 สกัดรถเก๋งไม่ติดป้ายทะเบียนที่ อ.เขมราฐ จ.อุบลราชธานี 24 ธ.ค. 2569 รถหลบหนีก่อนเสียหลักชนเสาไฟฟ้า จับผู้ต้องหา 2 ราย ยึดยาบ้าราว 304,000 เม็ด",
+ "generated_at": "2026-12-25T01:19:25.665Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ร้อย.ฉก.ตชด.227",
+   "target_title": "ร้อย.ฉก.ตชด.227",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กองกำลังสุรนารี",
+   "target_title": "กองกำลังสุรนารี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เขมราฐ อ.เขมราฐ จ.อุบลราชธานี",
+   "target_title": "ต.เขมราฐ อ.เขมราฐ จ.อุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-drug-01.svg"
+}

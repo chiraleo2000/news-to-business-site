@@ -1,0 +1,58 @@
+{
+ "case_id": "20261225-econ-02",
+ "title": "ส.รน.3 กก.6 บก.รน. จับสามีภรรยาตามหมายจับคดีฉ้อโกงรวม 7 หมายที่ ต.แม่น้ำ อ.เกาะสมุย 24 ธ.ค. 2569 ตำรวจระบุหญิงอายุ 46 ปีมีประวัติคดีหลอกลงทุนความเสียหายรวมราว 92.5 ล้านบาท ส่วนสามีถูกจับเมื่อมาเยี่ยมที่สถานีตำรวจน้ำ",
+ "generated_at": "2026-12-25T01:19:25.665Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.6 บก.รน.",
+   "target_title": "กก.6 บก.รน.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.แม่น้ำ อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "target_title": "ต.แม่น้ำ อ.เกาะสมุย จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.รน. พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "target_title": "ผบก.รน. พล.ต.ต.พรศักดิ์ เลารุจิราลัย",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/น.ส.ณรชต รชตะหิรัญกาล",
+   "target_title": "น.ส.ณรชต รชตะหิรัญกาล",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายอัจฉริยะ เช็ง",
+   "target_title": "นายอัจฉริยะ เช็ง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เกาะสมุย",
+   "target_title": "เกาะสมุย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-econ-02.svg"
+}
