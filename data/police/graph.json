@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-25T02:30:08.020Z",
+ "generated_at": "2026-12-25T07:00:07.540Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 5819,
-  "edges": 10031,
+  "nodes": 5835,
+  "edges": 10051,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1848,
-   "entity": 3836,
+   "case": 1854,
+   "entity": 3846,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 2067,
+   "หน่วย": 2077,
    "บุคคล": 531,
    "สถานที่": 1129,
    "ข่ายเครือข่าย": 58,
@@ -27,17 +27,17 @@
    "สืบสวนโดย": 911,
    "จับโดย": 1075,
    "สั่งการโดย": 819,
-   "แจ้งโดย": 1240,
+   "แจ้งโดย": 1251,
    "บัญชี": 43,
-   "เกิดที่": 1982,
+   "เกิดที่": 1984,
    "เป้าหมายเครือข่าย": 57,
    "เกี่ยวข้องกับบุคคล": 1363,
    "ผู้ต้องหา": 109,
    "หมายจากศาล": 332,
    "ภายใต้โครงการ": 1,
-   "เกี่ยวข้องกับ": 46,
+   "เกี่ยวข้องกับ": 47,
    "ติดตามจาก": 208,
-   "ประเภท": 1845
+   "ประเภท": 1851
   }
  },
  "unresolved_samples": [
@@ -28860,7 +28860,7 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Reflectiz (ผู้ค้นพบ) · Guardio (ยืนยันผู้ดำเนินการเดียวกัน) The Hacker News รายงานเมื่อวันที่ 17 ธันวาคม 2569 ว่านักวิจัยของ Reflectiz เปิดเผยมัลแวร์สกิมเมอร์ที่ใช้ WebRTC บนเว็บไซต์ 8 แห่งผ่านการใช้เครือข่ายส่งเนื้อหา (CDN) jsDelivr โดยให้บริการ JavaScript อันตรายจากโดเมน jsDelivr จริง แต่ปลอมชื่อเป็น Vue, jQuery แ…",
    "path": "20_Cases/20261218-cyber-13.md",
-   "degree": 3
+   "degree": 4
   },
   {
    "id": "20_Cases/20261218-drug-01",
@@ -32039,6 +32039,108 @@
    "tags": [],
    "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ แท็ก: Storm 3429 เครื่องมือ AI ARTEX ThaiCERT ประกาศเมื่อวันที่ 24 ธันวาคม 2569 ว่าติดตามพบกลุ่มแฮกเกอร์ชื่อ Storm 3429 นำเครื่องมือปัญญาประดิษฐ์มาช่วยโจมตี โดยพุ่งเป้าไปที่ Service Principals และการเชื่อมต่อแอปพลิเคชันของ Ivanti ภายใต้ Microsoft Entra ID ส่งผลให้ Ivanti ปิดบริการ IT Service Management (ITSM) บนคลาวด์ชั่วค…",
    "path": "20_Cases/20261225-cyber-03.md",
+   "degree": 2
+  },
+  {
+   "id": "20_Cases/20261225-cyber-04",
+   "title": "NHG Health ของสิงคโปร์เปิดเผยเหตุข้อมูลรั่ว กระทบราว 1.1 ล้านคน ผู้โจมตีเจาะระบบ CRM ผ่านแอปแบบสำรวจความคิดเห็น 3 ครั้งช่วง ส.ค.–ก.ย. รัฐมนตรีสาธารณสุขชี้อาจใช้เครื่องมือ AI",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-25",
+   "case_id": "20261225-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "NHG Health / Synapxe (สิงคโปร์)",
+   "area": "สิงคโปร์",
+   "status": "องค์กรเปิดเผยเหตุ 24–25 ธ.ค. 2569 · แจ้ง CSA/PDPC/ตำรวจสิงคโปร์แล้ว · ไม่มีการจับกุม · ไม่ระบุผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: NHG Health / Synapxe (สิงคโปร์) BleepingComputer รายงานเมื่อวันที่ 25 ธันวาคม 2569 ว่า NHG Health กลุ่มโรงพยาบาลและคลินิกของรัฐที่ให้บริการพื้นที่ตอนกลางและตอนเหนือของสิงคโปร์ เปิดเผยเหตุข้อมูลรั่วไหลที่กระทบประชาชนราว 1.1 ล้านคน โดย NHG Health ร่วมกับ Synapxe ผู้ให้บริการระบบไอทีสาธารณสุขของรัฐ ออกแถลงการณ์ร่วมเมื่…",
+   "path": "20_Cases/20261225-cyber-04.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261225-cyber-05",
+   "title": "KFC Japan แจ้งข้อมูลลูกค้าและพนักงานอาจรั่วสูงสุด 17.45 ล้านราย หลังผู้โจมตีเจาะบริการวิเคราะห์ข้อมูลบนคลาวด์ของพันธมิตร ระงับฟังก์ชันบัตรเติมเงินบางส่วน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-24",
+   "case_id": "20261225-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "KFC Japan / คณะกรรมการคุ้มครองข้อมูลส่วนบุคคลญี่ปุ่น",
+   "area": "ญี่ปุ่น",
+   "status": "บริษัทแถลง 24 ธ.ค. 2569 · แจ้งหน่วยงานคุ้มครองข้อมูลแล้ว · ไม่มีการจับกุม · ไม่ระบุผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: KFC Japan / คณะกรรมการคุ้มครองข้อมูลส่วนบุคคลญี่ปุ่น BleepingComputer รายงานเมื่อวันที่ 24 ธันวาคม 2569 ว่า KFC Japan แจ้งเหตุข้อมูลรั่วไหลที่เกิดจากการที่ผู้โจมตีเจาะบริการวิเคราะห์ข้อมูลบนคลาวด์ของบริษัทภายนอกที่บริษัทใช้งานอยู่ ทำให้ข้อมูลส่วนบุคคลของผู้ใช้แอป KFC อาจถูกเปิดเผย บริษัทระบุว่าเหตุเกิดเมื่อวันศุกร์ท…",
+   "path": "20_Cases/20261225-cyber-05.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261225-cyber-06",
+   "title": "PaperCut เตือนผู้โจมตีใช้ AI สร้างเชนโจมตีหลายขั้นเจาะช่องโหว่ zero-day ใน PaperCut NG/MF ที่เปิดสู่อินเทอร์เน็ต เตรียมออกแพตช์ 28 ธ.ค. แนะบล็อกการเข้าถึงสาธารณะก่อน",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-24",
+   "case_id": "20261225-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "PaperCut",
+   "area": "ทั่วโลก",
+   "status": "ผู้พัฒนาเตือน 24 ธ.ค. 2569 · พบการโจมตีเจาะจงเป้าหมาย · แพตช์กำหนดออก 28 ธ.ค. 2569 · ไม่ระบุผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: PaperCut The Hacker News รายงานเมื่อวันที่ 24 ธันวาคม 2569 ว่า PaperCut ผู้พัฒนาซอฟต์แวร์บริหารจัดการการพิมพ์ PaperCut NG/MF เตือนว่าผู้โจมตีกำลังเจาะช่องโหว่ zero day หลายรายการในเซิร์ฟเวอร์ที่เปิดสู่อินเทอร์เน็ต ผ่านสิ่งที่บริษัทอธิบายว่าเป็นการโจมตีหลายขั้นที่สร้างด้วยปัญญาประดิษฐ์ บริษัทระบุว่าได้รับการบรีฟแบบเป…",
+   "path": "20_Cases/20261225-cyber-06.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261225-cyber-07",
+   "title": "Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-24",
+   "case_id": "20261225-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Guardio Labs / Sansec / Report URI / Ohey",
+   "area": "ทั่วโลก (8 ประเทศ)",
+   "status": "นักวิจัยเปิดเผย 24 ธ.ค. 2569 · ผู้โจมตียังไม่ถูกระบุตัว · ไม่มีการจับกุม",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Guardio Labs / Sansec / Report URI / Ohey The Hacker News รายงานเมื่อวันที่ 24 ธันวาคม 2569 ว่าตัวขโมยข้อมูลบัตรที่พบเมื่อเดือนที่แล้วบนหน้าชำระเงินของเว็บหนังสือพิมพ์สหรัฐฯ หลายสิบแห่ง ถูกระบุว่าเป็นเพียงส่วนหนึ่งของปฏิบัติการที่กว้างกว่ามาก ครอบคลุมหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ตามที่ Guardio Labs ให้ข้อมูล…",
+   "path": "20_Cases/20261225-cyber-07.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261225-cyber-08",
+   "title": "CISA เพิ่มช่องโหว่ Six Apart Movable Type และ Quantum CatDV Server 4 รายการในบัญชีที่ถูกเจาะจริง Quantum ยืนยัน zero-day ถูกใช้สร้างบัญชีผู้ดูแลในลูกค้ารายหนึ่ง ส่วน PowerCMS Cloud ระงับ Data API",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-24",
+   "case_id": "20261225-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "CISA / Quantum / Six Apart / JVN",
+   "area": "ทั่วโลก (ญี่ปุ่น/สหรัฐฯ)",
+   "status": "CISA เพิ่มใน KEV 23 ธ.ค. 2569 · ยืนยันการถูกโจมตีจริง · มีแพตช์บางรายการ · ไม่ระบุผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: CISA / Quantum / Six Apart / JVN The Hacker News รายงานเมื่อวันที่ 24 ธันวาคม 2569 ว่าสำนักงานความมั่นคงปลอดภัยไซเบอร์และโครงสร้างพื้นฐานของสหรัฐฯ (CISA) เพิ่มช่องโหว่ 4 รายการที่กระทบ Six Apart Movable Type และ Quantum CatDV Server ลงในบัญชีช่องโหว่ที่ถูกใช้โจมตีจริง (KEV) เมื่อวันพุธที่ 23 ธันวาคม โดยอ้างหลักฐานกา…",
+   "path": "20_Cases/20261225-cyber-08.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261225-cyber-09",
+   "title": "MongoDB เตือนช่องโหว่ Critical บน Ops Manager ข้ามการยืนยันตัวตนเพื่อรีเซ็ตรหัสผ่านบัญชี Global Owner ออกแพตช์ 8.0.29 และ 9.0.3 แล้ว ยังไม่พบการโจมตีจริง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-25",
+   "case_id": "20261225-cyber-09",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "MongoDB",
+   "area": "ทั่วโลก",
+   "status": "ผู้พัฒนาออกแพตช์ 24–25 ธ.ค. 2569 · ยังไม่พบการโจมตีจริง · ไม่มีการจับกุม",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: MongoDB TechTalkThai รายงานเมื่อวันที่ 25 ธันวาคม 2569 ว่า MongoDB เตือนช่องโหว่ระดับ Critical บน Ops Manager ซึ่งเปิดทางให้ผู้โจมตีรีเซ็ตรหัสผ่านของบัญชี Global Owner และเข้าควบคุมระบบด้วยสิทธิ์ผู้ดูแลเต็มรูปแบบ พร้อมออกแพตช์แล้ว Ops Manager เป็นแพลตฟอร์มแบบติดตั้งเองในองค์กรสำหรับมอนิเตอร์ สำรองข้อมูล และขยายระบบฐ…",
+   "path": "20_Cases/20261225-cyber-09.md",
    "degree": 2
   },
   {
@@ -46098,7 +46200,7 @@
    "tags": [],
    "excerpt": "20261120 cyber 13 — SBC Medical Group กลุ่มคลินิกญี่ปุ่นแจ้ง ก.ล.ต. สหรัฐฯ ถูกเจาะฐานข้อมูล ข้อมูลส่วนบุคคลลูกค้า 1.6 ล้านคนและบัญชีพนักงานราว 2 หมื่นรายการรั่วไหล 20261125 cyber 10 — McDonald's ญี่ปุ่นเผยผู้โจมตีเข้าถึงฐานข้อมูลแอปทางการ ข้อมูลประวัติการซื้อ IP และตำแหน่งอุปกรณ์ของผู้ใช้รั่ว ต่อเนื่องคลื่นการโจมตีบริษัทญี่ปุ่นปีนี้ 20261202 cyber 06 — JERA…",
    "path": "30_Entities/Places/ญี่ปุ่น.md",
-   "degree": 7
+   "degree": 8
   },
   {
    "id": "30_Entities/Places/ฐานปฏิบัติการ ร้อย.ทพ.4810 อ.สุไหงปาดี",
@@ -57571,9 +57673,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261213 cyber 01 — สนามบินชางงี สิงคโปร์ ยืนยันถูกเจาะระบบคลาวด์ ข้อมูลการจองและหนังสือเดินทางของผู้โดยสารราว 1.7 ล้านคนรั่ว เตือนระวังฟิชชิงเจาะจงเป้าหมาย 20261224 cyber 05 — สิงคโปร์ยกระดับเฝ้าระวังภาคการเงินเป็นระดับสูงสุด หลังคลื่นโจมตีไซเบอร์ทั่วโลก MAS สั่งสถาบันการเงินตรวจช่องโหว่ไอที ขณะที่ CSA ยกระดับเตือนภัยแห่งชาติ",
+   "excerpt": "20261213 cyber 01 — สนามบินชางงี สิงคโปร์ ยืนยันถูกเจาะระบบคลาวด์ ข้อมูลการจองและหนังสือเดินทางของผู้โดยสารราว 1.7 ล้านคนรั่ว เตือนระวังฟิชชิงเจาะจงเป้าหมาย 20261224 cyber 05 — สิงคโปร์ยกระดับเฝ้าระวังภาคการเงินเป็นระดับสูงสุด หลังคลื่นโจมตีไซเบอร์ทั่วโลก MAS สั่งสถาบันการเงินตรวจช่องโหว่ไอที ขณะที่ CSA ยกระดับเตือนภัยแห่งชาติ 20261225 cyber 04 — NHG Health…",
    "path": "30_Entities/Places/สิงคโปร์.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Places/สี่แยกบ้านโพธิ์ ต.บ้านโพธิ์ อ.เมือง จ.นครราชสีมา",
@@ -65141,6 +65243,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Anthropic Security Research",
+   "title": "Anthropic Security Research",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 06 — PaperCut เตือนผู้โจมตีใช้ AI สร้างเชนโจมตีหลายขั้นเจาะช่องโหว่ zero day ใน PaperCut NG/MF ที่เปิดสู่อินเทอร์เน็ต เตรียมออกแพตช์ 28 ธ.ค. แนะบล็อกการเข้าถึงสาธารณะก่อน",
+   "path": "30_Entities/Units/Anthropic Security Research.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Apache Software Foundation",
    "title": "Apache Software Foundation",
    "kind": "entity",
@@ -65750,7 +65869,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 09 — CISA เร่งองค์กรแพตช์ช่องโหว่ Java4Shell (CVE 2026 114938) ใน Java เสี่ยงถูกสั่งรันโค้ดจากระยะไกลโดยไม่ต้องยืนยันตัวตน 20261119 cyber 11 — CISA เพิ่ม 4 ช่องโหว่ที่ถูกใช้โจมตีจริงเข้ารายการ KEV รวม Synology DSM, LiteLLM, Apache Axis และ REDCap 20261120 cyber 06 — ThaiCERT เตือน CISA เพิ่มช่องโหว่ Critical ใน Perforce Puppet Enterprise (CVE…",
    "path": "30_Entities/Units/CISA.md",
-   "degree": 23
+   "degree": 24
   },
   {
    "id": "30_Entities/Units/Cisco PSIRT",
@@ -66807,6 +66926,23 @@
    "degree": 3
   },
   {
+   "id": "30_Entities/Units/Guardio Labs",
+   "title": "Guardio Labs",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 07 — Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล",
+   "path": "30_Entities/Units/Guardio Labs.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Guardio",
    "title": "Guardio",
    "kind": "entity",
@@ -67195,6 +67331,23 @@
    "tags": [],
    "excerpt": "20261124 cyber 06 — การไฟฟ้าเกาหลีใต้ KEPCO ยืนยันถูกเจาะเครือข่ายภายใน ข้อมูลลูกค้า พนักงาน และผู้รับเหมากว่า 1.5 ล้านรายรั่วจากแพลตฟอร์มชำระค่าไฟและระบบจัดซื้อ เตือนระวังฟิชชิงและการแอบอ้าง",
    "path": "30_Entities/Units/KEPCO.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/KFC Japan",
+   "title": "KFC Japan",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 05 — KFC Japan แจ้งข้อมูลลูกค้าและพนักงานอาจรั่วสูงสุด 17.45 ล้านราย หลังผู้โจมตีเจาะบริการวิเคราะห์ข้อมูลบนคลาวด์ของพันธมิตร ระงับฟังก์ชันบัตรเติมเงินบางส่วน",
+   "path": "30_Entities/Units/KFC Japan.md",
    "degree": 1
   },
   {
@@ -67623,6 +67776,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/MongoDB",
+   "title": "MongoDB",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 09 — MongoDB เตือนช่องโหว่ Critical บน Ops Manager ข้ามการยืนยันตัวตนเพื่อรีเซ็ตรหัสผ่านบัญชี Global Owner ออกแพตช์ 8.0.29 และ 9.0.3 แล้ว ยังไม่พบการโจมตีจริง",
+   "path": "30_Entities/Units/MongoDB.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/N-able",
    "title": "N-able",
    "kind": "entity",
@@ -67773,6 +67943,23 @@
    "tags": [],
    "excerpt": "20261126 cyber 06 — รายงานข่าวระบุผู้โจมตีเจาะระบบวิเคราะห์ข่าวกรองจากแหล่งเปิด (OSINT) ของ CIA โดยใช้เครื่องมือเจาะระบบอัตโนมัติด้วย AI ชื่อ ARTEX กระทบ ODNI และ NGA ด้วย แหล่งข่าวยืนยันเครือข่ายลับไม่ถูกเข้าถึง",
    "path": "30_Entities/Units/NGA.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/NHG Health",
+   "title": "NHG Health",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 04 — NHG Health ของสิงคโปร์เปิดเผยเหตุข้อมูลรั่ว กระทบราว 1.1 ล้านคน ผู้โจมตีเจาะระบบ CRM ผ่านแอปแบบสำรวจความคิดเห็น 3 ครั้งช่วง ส.ค.–ก.ย. รัฐมนตรีสาธารณสุขชี้อาจใช้เครื่องมือ AI",
+   "path": "30_Entities/Units/NHG Health.md",
    "degree": 1
   },
   {
@@ -68116,6 +68303,23 @@
    "degree": 3
   },
   {
+   "id": "30_Entities/Units/PaperCut",
+   "title": "PaperCut",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 06 — PaperCut เตือนผู้โจมตีใช้ AI สร้างเชนโจมตีหลายขั้นเจาะช่องโหว่ zero day ใน PaperCut NG/MF ที่เปิดสู่อินเทอร์เน็ต เตรียมออกแพตช์ 28 ธ.ค. แนะบล็อกการเข้าถึงสาธารณะก่อน",
+   "path": "30_Entities/Units/PaperCut.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Patchstack",
    "title": "Patchstack",
    "kind": "entity",
@@ -68301,6 +68505,23 @@
    "excerpt": "20261119 cyber 15 — แพ็กเกจ agent framework ของ Microsoft บน PyPI ถูกฝังโค้ดขโมยข้อมูลรับรองคลาวด์ในรุ่น 1.26.1 และ 1.26.2 ทำงานทุกครั้งที่เปิด Python 20261215 cyber 13 — StepSecurity: ผู้โจมตีใช้บัญชีผู้ดูแลที่ถูกขโมยปล่อยแพ็กเกจ zotero mcp server รุ่น 0.18.1 ที่มีตัวโหลดมัลแวร์ ทำงานเมื่อเครื่องมือ AI เรียกใช้ MCP",
    "path": "30_Entities/Units/PyPI.md",
    "degree": 2
+  },
+  {
+   "id": "30_Entities/Units/Quantum",
+   "title": "Quantum",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 08 — CISA เพิ่มช่องโหว่ Six Apart Movable Type และ Quantum CatDV Server 4 รายการในบัญชีที่ถูกเจาะจริง Quantum ยืนยัน zero day ถูกใช้สร้างบัญชีผู้ดูแลในลูกค้ารายหนึ่ง ส่วน PowerCMS Cloud ระงับ Data API",
+   "path": "30_Entities/Units/Quantum.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/Quest Diagnostics",
@@ -68541,6 +68762,23 @@
    "degree": 2
   },
   {
+   "id": "30_Entities/Units/Sansec",
+   "title": "Sansec",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 07 — Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล",
+   "path": "30_Entities/Units/Sansec.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/SAP",
    "title": "SAP",
    "kind": "entity",
@@ -68623,6 +68861,23 @@
    "tags": [],
    "excerpt": "20261218 cyber 09 — ServiceNow แก้ช่องโหว่ Critical CVE 2026 138442 (CVSS 9.3) หลุด sandbox รันโค้ดได้โดยไม่ต้องล็อกอิน ตรวจพบการโจมตีจำกัดก่อนแก้ไข",
    "path": "30_Entities/Units/ServiceNow.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Six Apart",
+   "title": "Six Apart",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 08 — CISA เพิ่มช่องโหว่ Six Apart Movable Type และ Quantum CatDV Server 4 รายการในบัญชีที่ถูกเจาะจริง Quantum ยืนยัน zero day ถูกใช้สร้างบัญชีผู้ดูแลในลูกค้ารายหนึ่ง ส่วน PowerCMS Cloud ระงับ Data API",
+   "path": "30_Entities/Units/Six Apart.md",
    "degree": 1
   },
   {
@@ -68810,6 +69065,23 @@
    "tags": [],
    "excerpt": "20261124 cyber 07 — Rapid7 พบกลุ่ม Webworm ที่ฝักใฝ่จีนต้องสงสัยดัดแปลง SoftEther VPN Bridge ปลอมเป็นซอฟต์แวร์เฝ้าระวังเครือข่าย \"NtMonitor VPN\" เพื่อซ่อนช่องทางเข้าถึงระยะไกลในเครือข่ายที่ถูกเจาะ",
    "path": "30_Entities/Units/Symantec.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Synapxe",
+   "title": "Synapxe",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261225 cyber 04 — NHG Health ของสิงคโปร์เปิดเผยเหตุข้อมูลรั่ว กระทบราว 1.1 ล้านคน ผู้โจมตีเจาะระบบ CRM ผ่านแอปแบบสำรวจความคิดเห็น 3 ครั้งช่วง ส.ค.–ก.ย. รัฐมนตรีสาธารณสุขชี้อาจใช้เครื่องมือ AI",
+   "path": "30_Entities/Units/Synapxe.md",
    "degree": 1
   },
   {
@@ -91369,7 +91641,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 528
+   "degree": 534
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -133745,6 +134017,71 @@
    "label": "แจ้งโดย"
   },
   {
+   "source": "20_Cases/20261225-cyber-04",
+   "target": "30_Entities/Units/NHG Health",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-04",
+   "target": "30_Entities/Units/Synapxe",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-04",
+   "target": "30_Entities/Places/สิงคโปร์",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-05",
+   "target": "30_Entities/Units/KFC Japan",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-05",
+   "target": "30_Entities/Places/ญี่ปุ่น",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-06",
+   "target": "30_Entities/Units/PaperCut",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-06",
+   "target": "30_Entities/Units/Anthropic Security Research",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-07",
+   "target": "30_Entities/Units/Guardio Labs",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-07",
+   "target": "30_Entities/Units/Sansec",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-08",
+   "target": "30_Entities/Units/CISA",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-08",
+   "target": "30_Entities/Units/Quantum",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-08",
+   "target": "30_Entities/Units/Six Apart",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-09",
+   "target": "30_Entities/Units/MongoDB",
+   "label": "แจ้งโดย"
+  },
+  {
    "source": "20_Cases/20261225-drug-01",
    "target": "30_Entities/Units/ร้อย.ฉก.ตชด.227",
    "label": "จับโดย"
@@ -140173,6 +140510,11 @@
    "source": "20_Cases/20261225-human-02",
    "target": "20_Cases/20261224-human-02",
    "label": "ติดตามจาก"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-07",
+   "target": "20_Cases/20261218-cyber-13",
+   "label": "เกี่ยวข้องกับ"
   },
   {
    "source": "20_Cases/20261022-consumer-chiangmai-matcha-customs",
@@ -149301,6 +149643,36 @@
   },
   {
    "source": "20_Cases/20261225-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261225-cyber-09",
    "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },

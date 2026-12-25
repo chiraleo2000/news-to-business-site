@@ -1,0 +1,28 @@
+{
+ "case_id": "20261225-cyber-05",
+ "title": "KFC Japan แจ้งข้อมูลลูกค้าและพนักงานอาจรั่วสูงสุด 17.45 ล้านราย หลังผู้โจมตีเจาะบริการวิเคราะห์ข้อมูลบนคลาวด์ของพันธมิตร ระงับฟังก์ชันบัตรเติมเงินบางส่วน",
+ "generated_at": "2026-12-25T06:08:11.141Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/KFC Japan",
+   "target_title": "KFC Japan",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ญี่ปุ่น",
+   "target_title": "ญี่ปุ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-cyber-05.svg"
+}

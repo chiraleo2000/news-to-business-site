@@ -1,0 +1,28 @@
+{
+ "case_id": "20261225-cyber-06",
+ "title": "PaperCut เตือนผู้โจมตีใช้ AI สร้างเชนโจมตีหลายขั้นเจาะช่องโหว่ zero-day ใน PaperCut NG/MF ที่เปิดสู่อินเทอร์เน็ต เตรียมออกแพตช์ 28 ธ.ค. แนะบล็อกการเข้าถึงสาธารณะก่อน",
+ "generated_at": "2026-12-25T06:08:11.141Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/PaperCut",
+   "target_title": "PaperCut",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Anthropic Security Research",
+   "target_title": "Anthropic Security Research",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-cyber-06.svg"
+}

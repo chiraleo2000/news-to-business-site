@@ -1,0 +1,22 @@
+{
+ "case_id": "20261225-cyber-09",
+ "title": "MongoDB เตือนช่องโหว่ Critical บน Ops Manager ข้ามการยืนยันตัวตนเพื่อรีเซ็ตรหัสผ่านบัญชี Global Owner ออกแพตช์ 8.0.29 และ 9.0.3 แล้ว ยังไม่พบการโจมตีจริง",
+ "generated_at": "2026-12-25T06:08:11.141Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/MongoDB",
+   "target_title": "MongoDB",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261225-cyber-09.svg"
+}
