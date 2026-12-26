@@ -1,0 +1,34 @@
+{
+ "case_id": "20261226-cyber-07",
+ "title": "กรมศุลกากรเกาหลีใต้แจ้งเหตุต้องสงสัยว่ามีการใช้ AI ช่วยเจาะระบบสำแดงข้อมูลผู้เดินทางออนไลน์ ข้อมูลราว 860,000 คนอาจรั่ว ยังไม่ทราบตัวผู้โจมตี",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กรมศุลกากรเกาหลีใต้",
+   "target_title": "กรมศุลกากรเกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักความมั่นคงแห่งชาติเกาหลีใต้",
+   "target_title": "สำนักความมั่นคงแห่งชาติเกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เกาหลีใต้",
+   "target_title": "เกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-07.svg"
+}

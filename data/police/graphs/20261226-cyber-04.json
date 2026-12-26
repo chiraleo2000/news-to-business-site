@@ -1,0 +1,28 @@
+{
+ "case_id": "20261226-cyber-04",
+ "title": "ThaiCERT เตือนช่องโหว่ระดับ High ใน Windows SMB 3.1.1 ที่ทำให้ผู้โจมตีแทรกกลางเครือข่ายอาจอ่าน แก้ไข หรือลบไฟล์แชร์ได้ Microsoft ยังไม่ออกแพตช์ แนะบังคับเข้ารหัส SMB และเปลี่ยนอัลกอริทึมลงลายเซ็น",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Microsoft",
+   "target_title": "Microsoft",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-04.svg"
+}

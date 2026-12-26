@@ -1,0 +1,34 @@
+{
+ "case_id": "20261226-cyber-06",
+ "title": "INTERPOL ประกาศผลปฏิบัติการ HAECHI-VII ระบุตัวผู้ต้องสงสัย 5,760 ราย อายัดทรัพย์ราว 142 ล้านดอลลาร์สหรัฐ บล็อกบัญชีธนาคารราว 163,000 บัญชี ใน 48 เขตอำนาจรัฐ",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตำรวจแห่งชาติเกาหลีใต้",
+   "target_title": "ตำรวจแห่งชาติเกาหลีใต้",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Meta",
+   "target_title": "Meta",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-06.svg"
+}

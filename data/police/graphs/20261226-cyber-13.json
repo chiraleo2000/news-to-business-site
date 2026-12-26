@@ -1,0 +1,58 @@
+{
+ "case_id": "20261226-cyber-13",
+ "title": "สกมช. ลงนาม MOU 8 หน่วยงาน เปิดช่องทางรับแจ้งเบาะแสบัญชี LINE เพจ Facebook และเว็บไซต์ปลอมที่แอบอ้างบุคคล/หน่วยงาน ผ่านบริการ “แจ้งรัฐ” และ “เตือนดี” ในแอปทางรัฐ",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ก.ล.ต.",
+   "target_title": "ก.ล.ต.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สพธอ.",
+   "target_title": "สพธอ.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/แจ้งรัฐ",
+   "target_title": "แจ้งรัฐ",
+   "direction": "out"
+  },
+  {
+   "label": "บัญชี",
+   "target_id": "30_Entities/บัญชี/เตือนดี",
+   "target_title": "เตือนดี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-13.svg"
+}

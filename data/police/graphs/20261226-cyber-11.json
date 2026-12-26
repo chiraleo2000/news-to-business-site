@@ -1,0 +1,28 @@
+{
+ "case_id": "20261226-cyber-11",
+ "title": "Censys พบแคมเปญสแกนเว็บ WordPress กว่า 351,000 เว็บ โดยผู้โจมตีใช้ไฟร์วอลล์ของเครือข่ายมหาวิทยาลัยในอินโดนีเซียเป็นโครงสร้างโจมตี ฝังเว็บเชลล์สำเร็จ 6 เว็บ ยังไม่ทราบตัวผู้อยู่เบื้องหลัง",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Censys",
+   "target_title": "Censys",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อินโดนีเซีย",
+   "target_title": "อินโดนีเซีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-11.svg"
+}

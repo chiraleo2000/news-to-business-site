@@ -1,0 +1,34 @@
+{
+ "case_id": "20261226-cyber-10",
+ "title": "Google พบแบ็กดอร์ในแพ็กเกจ anacron ของ Debian ที่ส่งผลถึง Ubuntu 26.10 รันเพย์โหลดสิทธิ์ root ได้เมื่อมีไฟล์ตรงเงื่อนไข ได้รหัส CVE ระดับ 7.0 Debian ถอนโค้ดแล้ว ยังไม่ทราบผู้อยู่เบื้องหลัง",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Google",
+   "target_title": "Google",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Debian",
+   "target_title": "Debian",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Canonical",
+   "target_title": "Canonical",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-10.svg"
+}

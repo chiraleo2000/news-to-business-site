@@ -1,0 +1,34 @@
+{
+ "case_id": "20261226-cyber-12",
+ "title": "Adoptium ยืนยันเหตุความปลอดภัย กุญแจเซ็นรายการดาวน์โหลดรั่วในล็อก GitHub ถูกใช้เปลี่ยนลิงก์ Temurin 17 ชั่วคราวราว 4 นาที ปิด API ตรวจสอบระบบ ยังไม่พบไฟล์รุ่นถูกแก้",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Eclipse Adoptium",
+   "target_title": "Eclipse Adoptium",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/SafeDep",
+   "target_title": "SafeDep",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/StepSecurity",
+   "target_title": "StepSecurity",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-12.svg"
+}

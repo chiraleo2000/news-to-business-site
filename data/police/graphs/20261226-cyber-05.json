@@ -1,0 +1,40 @@
+{
+ "case_id": "20261226-cyber-05",
+ "title": "สมาคมโรงแรมไทยและสภาอุตสาหกรรมท่องเที่ยวเตือนภัยไซเบอร์รุมโรงแรมช่วงปีใหม่ ทั้งแรนซัมแวร์ล็อกระบบ PMS ข้อมูลลูกค้ารั่ว และฟิชชิงผ่าน WhatsApp แนะสำรองข้อมูลนอกระบบ ไม่จ่ายค่าไถ่",
+ "generated_at": "2026-12-26T06:10:07.977Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สมาคมโรงแรมไทย",
+   "target_title": "สมาคมโรงแรมไทย",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภาอุตสาหกรรมท่องเที่ยวแห่งประเทศไทย",
+   "target_title": "สภาอุตสาหกรรมท่องเที่ยวแห่งประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ประเทศไทย",
+   "target_title": "ประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-05.svg"
+}
