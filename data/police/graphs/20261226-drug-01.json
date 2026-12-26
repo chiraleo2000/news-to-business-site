@@ -1,0 +1,64 @@
+{
+ "case_id": "20261226-drug-01",
+ "title": "กก.6 บก.ป. จับชายอายุ 25 ปีตามหมายจับศาลจังหวัดนราธิวาสที่โรงแรมแห่งหนึ่งใน ต.หาดใหญ่ จ.สงขลา เมื่อ 25 ธ.ค. 2569 ตำรวจระบุเป็นผู้ต้องหาคนสำคัญในคดีตรวจยึดไอซ์ 50 กิโลกรัมริมถนนใน อ.ตากใบ เมื่อ 21 พ.ย. 2569",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.6 บก.ป.",
+   "target_title": "กก.6 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ภ.จว.นราธิวาส",
+   "target_title": "ภ.จว.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดนราธิวาส",
+   "target_title": "ศาลจังหวัดนราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หาดใหญ่ อ.หาดใหญ่ จ.สงขลา",
+   "target_title": "ต.หาดใหญ่ อ.หาดใหญ่ จ.สงขลา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.นานาค อ.ตากใบ จ.นราธิวาส",
+   "target_title": "ต.นานาค อ.ตากใบ จ.นราธิวาส",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "target_title": "ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/หาดใหญ่",
+   "target_title": "หาดใหญ่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-drug-01.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261226-drug-02",
+ "title": "ตม.6 ตรวจที่พักแบบหอพักไม่มีใบอนุญาตโรงแรมบนเกาะพะงัน จ.สุราษฎร์ธานี เมื่อ 24 ธ.ค. 2569 จับผู้จัดการชาวไทยและพนักงานชาวมาเลเซีย ยึดกัญชามวน 223 มวนและถังไนตรัสออกไซด์ (แก๊สหัวเราะ) 20 กิโลกรัม",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.6",
+   "target_title": "ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/เกาะพะงัน จ.สุราษฎร์ธานี",
+   "target_title": "เกาะพะงัน จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-drug-02.svg"
+}

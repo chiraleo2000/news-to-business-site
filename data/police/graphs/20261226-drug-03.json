@@ -1,0 +1,34 @@
+{
+ "case_id": "20261226-drug-03",
+ "title": "สภ.ท่าอุเทน ร่วม ภ.จว.นครพนม บก.สส.ภ.4 ทหารพรานที่ 2102 และฝ่ายปกครอง ไล่สกัดรถเก๋งบน ทล.212 อ.ท่าอุเทน จ.นครพนม กลางดึก 25 ธ.ค. 2569 พบกระสอบยาบ้าราว 400,000 เม็ดที่ถูกโยนทิ้งข้างทาง ควบคุมตัวเยาวชนอายุ 16 ปี 2 ราย",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.ท่าอุเทน",
+   "target_title": "สภ.ท่าอุเทน",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.4",
+   "target_title": "บก.สส.ภ.4",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ทล.212 ต.พนม อ.ท่าอุเทน จ.นครพนม",
+   "target_title": "ทล.212 ต.พนม อ.ท่าอุเทน จ.นครพนม",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-drug-03.svg"
+}

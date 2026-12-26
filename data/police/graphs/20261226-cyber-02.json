@@ -1,0 +1,22 @@
+{
+ "case_id": "20261226-cyber-02",
+ "title": "ThaiCERT เตือน 25 ธ.ค. 2569 ช่องโหว่ระดับ Critical CVE-2026-155101 (CVSS 9.8) ใน MongoDB Ops Manager จากข้อบกพร่องการรีเซ็ตรหัสผ่าน เปิดทางให้ผู้โจมตีที่ไม่ยืนยันตัวตนเปลี่ยนรหัสผ่านบัญชีผู้ดูแลระดับสูงสุดได้ในระบบที่เปิดลงทะเบียนเอง",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-cyber-02.svg"
+}

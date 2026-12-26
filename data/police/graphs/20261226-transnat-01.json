@@ -1,0 +1,40 @@
+{
+ "case_id": "20261226-transnat-01",
+ "title": "ตม.จว.ภูเก็ต ร่วม กก.สส.สตม. ตามคำขอ INTERPOL จับชายสัญชาติเยอรมันอายุ 21 ปีใน อ.เมืองภูเก็ต เมื่อ 24 ธ.ค. 2569 ตามหมายจับของเยอรมนีคดีฉ้อโกงและลักทรัพย์โดยแอบอ้างเป็นตำรวจ และเพิกถอนการอนุญาตให้อยู่ในราชอาณาจักร",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ภูเก็ต",
+   "target_title": "ตม.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "target_title": "อ.เมืองภูเก็ต จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-transnat-01.svg"
+}

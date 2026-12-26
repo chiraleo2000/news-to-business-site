@@ -1,0 +1,40 @@
+{
+ "case_id": "20261226-tourist-02",
+ "title": "ส.รน.3 กก.8 บก.รน. ร่วมตำรวจท่องเที่ยว จับชายชาวรัสเซียอายุ 40 และ 43 ปีที่ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต เมื่อ 24 ธ.ค. 2569 ข้อหาทำงานเป็นมัคคุเทศก์ซึ่งเป็นอาชีพสงวนสำหรับคนไทยและทำงานโดยไม่มีใบอนุญาต",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.รน.",
+   "target_title": "บก.รน.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.ฉลอง",
+   "target_title": "สภ.ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต",
+   "target_title": "ท่าเทียบเรืออ่าวฉลอง จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ฉลอง",
+   "target_title": "ฉลอง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-tourist-02.svg"
+}

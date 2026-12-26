@@ -1,0 +1,46 @@
+{
+ "case_id": "20261226-gamble-02",
+ "title": "สายตรวจออนไลน์ กก.วิเคราะห์ข่าวฯ บก.สอท.3 ค้นบ้านพักใน ต.เขือน้ำ อ.บ้านผือ จ.อุดรธานี ตามหมายค้นศาลแขวงอุดรธานี จับหญิงอายุ 19 ปีที่ตำรวจระบุเป็นอินฟลูเอนเซอร์ผู้ติดตามกว่า 5 แสนคน รับจ้างโพสต์ภาพยั่วยุพร้อมลิงก์ชวนเล่นพนันออนไลน์",
+ "generated_at": "2026-12-26T01:20:18.010Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สอท.3",
+   "target_title": "บก.สอท.3",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลแขวงอุดรธานี",
+   "target_title": "ศาลแขวงอุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.บ้านเทื่อม",
+   "target_title": "สภ.บ้านเทื่อม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.เขือน้ำ อ.บ้านผือ จ.อุดรธานี",
+   "target_title": "ต.เขือน้ำ อ.บ้านผือ จ.อุดรธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.สอท.3 พล.ต.ต.ทรงกลด เกริกกฤตยา",
+   "target_title": "ผบก.สอท.3 พล.ต.ต.ทรงกลด เกริกกฤตยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261226-gamble-02.svg"
+}
