@@ -1,0 +1,64 @@
+{
+ "case_id": "20261227-drug-01",
+ "title": "กก.3 บก.ป. ร่วม กก.สส.ภ.จว.บึงกาฬ จับ “มอส” อายุ 32 ปี ผู้ต้องหารายสุดท้ายตามหมายจับศาลจังหวัดบึงกาฬ คดียาบ้าราว 1 ล้านเม็ดที่ยึดได้เมื่อ มี.ค. 2569 ที่กระท่อมในสวนยาง อ.เมืองบึงกาฬ ตำรวจระบุขบวนการรับจ้างเครือข่ายชาวลาวผ่านไลน์",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.3 บก.ป.",
+   "target_title": "กก.3 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.ภ.จว.บึงกาฬ",
+   "target_title": "กก.สส.ภ.จว.บึงกาฬ",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดบึงกาฬ",
+   "target_title": "ศาลจังหวัดบึงกาฬ",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.หอคำ",
+   "target_title": "สภ.หอคำ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.โนนสมบูรณ์ อ.เมืองบึงกาฬ จ.บึงกาฬ",
+   "target_title": "ต.โนนสมบูรณ์ อ.เมืองบึงกาฬ จ.บึงกาฬ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "target_title": "ผบก.ป. พล.ต.ต.พัฒนศักดิ์ บุบผาสุวรรณ",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายธีรวุธ (มอส)",
+   "target_title": "นายธีรวุธ (มอส)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/มอส",
+   "target_title": "มอส",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-drug-01.svg"
+}

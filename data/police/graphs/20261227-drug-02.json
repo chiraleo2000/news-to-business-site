@@ -1,0 +1,46 @@
+{
+ "case_id": "20261227-drug-02",
+ "title": "ฝ่ายปกครองชลบุรีและ สภ.เมืองพัทยา ตรวจคลับบาร์ในซอยบงกช พัทยาใต้ที่เปิดเกินเวลาเช้า 26 ธ.ค. 2569 พบผู้มีผลปัสสาวะเป็นสีม่วง 29–30 ราย เคตามีน 32 ถุงและบุหรี่ไฟฟ้า 63 ชิ้น จังหวัดเตรียมเสนอสั่งปิด 5 ปี",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทยา",
+   "target_title": "สภ.เมืองพัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/จังหวัดชลบุรี",
+   "target_title": "จังหวัดชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ซอยบงกช พัทยาใต้ ต.หนองปรือ อ.บางละมุง",
+   "target_title": "ซอยบงกช พัทยาใต้ ต.หนองปรือ อ.บางละมุง",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/รองผู้ว่าราชการจังหวัดชลบุรี นายอิสรา เจริญชาศรี",
+   "target_title": "รองผู้ว่าราชการจังหวัดชลบุรี นายอิสรา เจริญชาศรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทยา",
+   "target_title": "พัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-drug-02.svg"
+}

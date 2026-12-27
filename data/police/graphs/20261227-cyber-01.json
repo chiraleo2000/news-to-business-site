@@ -1,0 +1,52 @@
+{
+ "case_id": "20261227-cyber-01",
+ "title": "บก.สส.ภ.6 แถลง 26 ธ.ค. 2569 จับผู้ต้องหา 4 จาก 17 หมายจับ เครือข่ายแอบอ้างเป็นพนักงานค่ายมือถือและ ผกก.สภ.เมืองพิจิตร หลอกผู้เสียหายโอนเงิน 12 ครั้ง รวม 888,830 บาท รวมชายสัญชาติรัสเซียผู้กดถอนเงินที่ภูเก็ต",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/บก.สส.ภ.6",
+   "target_title": "บก.สส.ภ.6",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ภ.6",
+   "target_title": "บช.ภ.6",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดพิษณุโลก",
+   "target_title": "ศาลจังหวัดพิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพิษณุโลก",
+   "target_title": "สภ.เมืองพิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จังหวัดพิษณุโลก",
+   "target_title": "จังหวัดพิษณุโลก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ภ.6 พล.ต.ท.วรวัฒน์ มะลิ",
+   "target_title": "ผบช.ภ.6 พล.ต.ท.วรวัฒน์ มะลิ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-cyber-01.svg"
+}

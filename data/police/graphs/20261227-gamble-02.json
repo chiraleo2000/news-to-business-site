@@ -1,0 +1,52 @@
+{
+ "case_id": "20261227-gamble-02",
+ "title": "กก.2 บก.สอท.4 จับชายอายุ 38 ปีที่ ต.บางเมือง อ.เมืองสมุทรปราการ เมื่อ 26 ธ.ค. 2569 ถูกกล่าวหาใช้เฟซบุ๊กชื่อ “บารมีหลวงปู่หลิว” โพสต์ขาย “เบอร์เงินสด” เบอร์ละ 100 บาท อ้างอิงผลสลากกินแบ่งรัฐบาล จ่ายสูงสุด 7,000 บาท",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.2 บก.สอท.4",
+   "target_title": "กก.2 บก.สอท.4",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางเมือง อ.เมืองสมุทรปราการ",
+   "target_title": "ต.บางเมือง อ.เมืองสมุทรปราการ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "ผบช.สอท. พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/บารมีหลวงปู่หลิว",
+   "target_title": "บารมีหลวงปู่หลิว",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/เบอร์เงินสด",
+   "target_title": "เบอร์เงินสด",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-gamble-02.svg"
+}

@@ -1,0 +1,64 @@
+{
+ "case_id": "20261227-property-01",
+ "title": "กก.5 บก.ป. จับ “ผู้กองบอย” อายุ 63 ปี ตามหมายจับศาลจังหวัดตากที่บ้านพักใน อ.บางบัวทอง จ.นนทบุรี ถูกกล่าวหาร่วมแก๊งแต่งกายคล้ายตำรวจบุกห้องพักโรงแรมใน อ.เมืองตาก ใส่กุญแจมือผู้เสียหายแล้วปล้นเงินสด 2.5 ล้านบาทเมื่อ ส.ค. 2569",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.5 บก.ป.",
+   "target_title": "กก.5 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.ก.",
+   "target_title": "บช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดตาก",
+   "target_title": "ศาลจังหวัดตาก",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองตาก",
+   "target_title": "สภ.เมืองตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ระแหง อ.เมืองตาก จ.ตาก",
+   "target_title": "ต.ระแหง อ.เมืองตาก จ.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.บางรักพัฒนา อ.บางบัวทอง จ.นนทบุรี",
+   "target_title": "ต.บางรักพัฒนา อ.บางบัวทอง จ.นนทบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ก. พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย",
+   "target_title": "ผบช.ก. พล.ต.ท.ณัฐศักดิ์ เชาวนาศัย",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/ผู้กองบอย",
+   "target_title": "ผู้กองบอย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีทรัพย์สิน",
+   "target_title": "คดีทรัพย์สิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-property-01.svg"
+}

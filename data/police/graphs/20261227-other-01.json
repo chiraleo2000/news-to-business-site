@@ -1,0 +1,34 @@
+{
+ "case_id": "20261227-other-01",
+ "title": "พนักงานอัยการ สำนักงานคดีอาญา 6 ยื่นฟ้องนายอัจฉริยะ เรืองรัตนพงศ์ ต่อศาลอาญาเมื่อ 23 ธ.ค. 2569 (เผยแพร่ 26 ธ.ค.) 3 ข้อหา ดูหมิ่นเจ้าพนักงาน หมิ่นประมาทโดยการโฆษณา และแจ้งความเท็จ กรณีกล่าวหาคณะอัยการนนทบุรีและภาค 1 ว่าทุจริตในคดีแตงโม",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานคดีอาญา 6",
+   "target_title": "สำนักงานคดีอาญา 6",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กก.1 บก.ป.",
+   "target_title": "กก.1 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อื่น ๆ",
+   "target_title": "อื่น ๆ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-other-01.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261227-env-01",
+ "title": "กก.4 บก.ปทส. จับชายอายุ 65 ปีที่ อ.แม่สอด จ.ตาก ตามหมายจับศาลอาญา คดีส่งซากงาช้าง 5 ท่อนน้ำหนักรวม 35 กก. ทางพัสดุ EMS 4 กล่องจากแม่สอดไปอรัญประเทศเมื่อ มี.ค. 2568 พร้อมยึดงาช้างเพิ่มอีก 3 ท่อน",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.ปทส.",
+   "target_title": "กก.4 บก.ปทส.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ท่าสายลวด อ.แม่สอด จ.ตาก",
+   "target_title": "ต.ท่าสายลวด อ.แม่สอด จ.ตาก",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบก.ปทส. พล.ต.ต.เอนก เตาสุภาพ",
+   "target_title": "ผบก.ปทส. พล.ต.ต.เอนก เตาสุภาพ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "target_title": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-env-01.svg"
+}

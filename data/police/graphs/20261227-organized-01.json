@@ -1,0 +1,46 @@
+{
+ "case_id": "20261227-organized-01",
+ "title": "ชุดสืบสวน บก.น.4 จับพนักงานส่งพัสดุอายุ 24 ปีที่คลังสินค้าใน ถ.สตรีวิทย์ 2 เขตลาดพร้าว เมื่อ 26 ธ.ค. 2569 ยึดปืนลูกโม่และปืนแบลงก์กันดัดแปลงขนาด .380 พร้อมกระสุน ผู้ต้องหาอ้างฝึกดัดแปลงตั้งแต่ พ.ค. และเคยขายทางออนไลน์ 9,500 บาท",
+ "generated_at": "2026-12-27T01:16:41.890Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.4",
+   "target_title": "กก.สส.บก.น.4",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.น.",
+   "target_title": "บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถ.สตรีวิทย์ 2 เขตลาดพร้าว กรุงเทพฯ",
+   "target_title": "ถ.สตรีวิทย์ 2 เขตลาดพร้าว กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.น. พล.ต.ท.สยาม บุญสม",
+   "target_title": "ผบช.น. พล.ต.ท.สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ลาดพร้าว",
+   "target_title": "ลาดพร้าว",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-organized-01.svg"
+}
