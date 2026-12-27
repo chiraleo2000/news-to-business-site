@@ -1,0 +1,28 @@
+{
+ "case_id": "20261227-cyber-03",
+ "title": "ThaiCERT เตือนช่องโหว่ระดับ Critical ใน Grafana (CVSS v4.0 9.2) ผู้ใช้สิทธิ์ดูข้อมูลหรือผู้เข้าถึงแบบไม่ระบุตัวตนอาจทำให้ระบบหยุดทำงานและสั่งรันคำสั่งอันตรายได้ แนะอัปเดตเป็นรุ่นที่แก้แล้ว",
+ "generated_at": "2026-12-27T06:09:42.456Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Grafana Labs",
+   "target_title": "Grafana Labs",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-cyber-03.svg"
+}

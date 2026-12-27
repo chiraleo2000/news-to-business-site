@@ -1,0 +1,34 @@
+{
+ "case_id": "20261227-cyber-08",
+ "title": "รายงาน WSJ ชี้แฮกเกอร์เกาหลีเหนือใช้ AI หลายค่ายร่วมกับการหลอกทางสังคมในปฏิบัติการ “FaceStealer” เหยื่อกว่า 1,400 ราย FBI ระบุคริปโตถูกขโมยเกิน 400 ล้านดอลลาร์",
+ "generated_at": "2026-12-27T06:09:42.456Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/FBI",
+   "target_title": "FBI",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Binance",
+   "target_title": "Binance",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/ข่ายเครือข่าย/FaceStealer (ชื่อปฏิบัติการที่ FBI ตั้ง · รายงานโยงกับแฮกเกอร์เกาหลีเหนือ)",
+   "target_title": "FaceStealer (ชื่อปฏิบัติการที่ FBI ตั้ง · รายงานโยงกับแฮกเกอร์เกาหลีเหนือ)",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-cyber-08.svg"
+}

@@ -1,0 +1,40 @@
+{
+ "case_id": "20261227-cyber-09",
+ "title": "Supré ร้านแฟชั่นออสเตรเลียเผยลูกค้ากว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรจากสกิมเมอร์ WebRTC บนหน้าชำระเงิน 10 พ.ย.–24 ธ.ค. นักวิจัยโยงกับกลุ่ม KghRtc และเหตุคล้ายกันที่ Electrolux",
+ "generated_at": "2026-12-27T06:09:42.456Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Supré",
+   "target_title": "Supré",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Sansec",
+   "target_title": "Sansec",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Ohey",
+   "target_title": "Ohey",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ออสเตรเลีย",
+   "target_title": "ออสเตรเลีย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-cyber-09.svg"
+}

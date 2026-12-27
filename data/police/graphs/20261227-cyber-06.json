@@ -1,0 +1,34 @@
+{
+ "case_id": "20261227-cyber-06",
+ "title": "Orlando Health ในฟลอริดายืนยันระบบ IT ล่มจากการโจมตีด้วย ARTEX เครื่องมือแฮกที่ใช้ AI ต้องปิดระบบตั้งแต่ 20 ธ.ค. กลับไปใช้กระดาษ ยังไม่ระบุว่าข้อมูลถูกขโมยหรือไม่",
+ "generated_at": "2026-12-27T06:09:42.456Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Orlando Health",
+   "target_title": "Orlando Health",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Epic Systems",
+   "target_title": "Epic Systems",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ฟลอริดา",
+   "target_title": "ฟลอริดา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261227-cyber-06.svg"
+}

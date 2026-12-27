@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-27T02:30:08.760Z",
+ "generated_at": "2026-12-27T07:00:07.887Z",
  "schema_version": 2,
  "source": "vault/",
  "note": "Derived from Obsidian wikilinks. Local vault/ is the knowledge store; this file powers Pages ข้อมูลกราฟ.",
  "stats": {
-  "nodes": 5980,
-  "edges": 10332,
+  "nodes": 5997,
+  "edges": 10357,
   "unresolved": 77,
   "by_kind": {
    "daily": 37,
-   "case": 1908,
-   "entity": 3937,
+   "case": 1915,
+   "entity": 3947,
    "crime_type": 17,
    "other": 4,
    "unresolved": 77
   },
   "by_entity_group": {
-   "หน่วย": 2121,
+   "หน่วย": 2129,
    "บุคคล": 541,
-   "สถานที่": 1160,
-   "ข่ายเครือข่าย": 58,
+   "สถานที่": 1161,
+   "ข่ายเครือข่าย": 59,
    "บัญชี": 29,
    "ผู้ต้องหา": 28
   },
@@ -27,17 +27,17 @@
    "สืบสวนโดย": 943,
    "จับโดย": 1101,
    "สั่งการโดย": 831,
-   "แจ้งโดย": 1284,
+   "แจ้งโดย": 1296,
    "บัญชี": 45,
-   "เกิดที่": 2039,
-   "เป้าหมายเครือข่าย": 57,
+   "เกิดที่": 2044,
+   "เป้าหมายเครือข่าย": 58,
    "เกี่ยวข้องกับบุคคล": 1391,
    "ผู้ต้องหา": 122,
    "หมายจากศาล": 350,
    "ภายใต้โครงการ": 1,
    "เกี่ยวข้องกับ": 47,
    "ติดตามจาก": 216,
-   "ประเภท": 1905
+   "ประเภท": 1912
   }
  },
  "unresolved_samples": [
@@ -33096,6 +33096,125 @@
    "degree": 6
   },
   {
+   "id": "20_Cases/20261227-cyber-03",
+   "title": "ThaiCERT เตือนช่องโหว่ระดับ Critical ใน Grafana (CVSS v4.0 9.2) ผู้ใช้สิทธิ์ดูข้อมูลหรือผู้เข้าถึงแบบไม่ระบุตัวตนอาจทำให้ระบบหยุดทำงานและสั่งรันคำสั่งอันตรายได้ แนะอัปเดตเป็นรุ่นที่แก้แล้ว",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-26",
+   "case_id": "20261227-cyber-03",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ThaiCERT / Grafana Labs",
+   "area": "ทั่วโลก (รวมไทย)",
+   "status": "ThaiCERT ประกาศเตือน 26 ธ.ค. 2569 · มีรุ่นที่แก้ไขแล้วหลายสาย · ไม่มีการจับกุม",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ThaiCERT / Grafana Labs ศูนย์ประสานการรักษาความมั่นคงปลอดภัยระบบคอมพิวเตอร์ประเทศไทย (ThaiCERT) เผยแพร่ประกาศเมื่อวันที่ 26 ธันวาคม 2569 แจ้งเตือนช่องโหว่ระดับ Critical หมายเลข CVE 2026 142621 ใน Grafana ซึ่งเป็นซอฟต์แวร์ที่องค์กรจำนวนมากใช้เฝ้าระวัง วิเคราะห์ และแสดงผลข้อมูลผ่านแดชบอร์ด ช่องโหว่นี้ได้คะแนน CVSS v4.…",
+   "path": "20_Cases/20261227-cyber-03.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261227-cyber-04",
+   "title": "ธ.ก.ส. ชี้แจงกรณีมีผู้อ้างว่าข้อมูลธนาคารรั่วและถูกประกาศขายบน Dark Web ยืนยันเร่งตรวจสอบข้อเท็จจริงและความปลอดภัยของระบบ พร้อมเตือนลูกค้าระวังมิจฉาชีพแอบอ้างเจ้าหน้าที่",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-27",
+   "case_id": "20261227-cyber-04",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.)",
+   "area": "ประเทศไทย",
+   "status": "ธ.ก.ส. แถลงชี้แจง 27 ธ.ค. 2569 · อยู่ระหว่างตรวจสอบความถูกต้องของข้อมูลที่ถูกกล่าวอ้าง · ยังไม่ยืนยันว่าข้อมูลรั่วจริง · ไม่มีการจับกุม",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ประชาชาติธุรกิจรายงานเมื่อวันที่ 27 ธันวาคม 2569 ว่าธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ออกคำชี้แจงกรณีมีการเผยแพร่ข้อมูลผ่านสื่อออนไลน์ โดยมีผู้กล่าวอ้างว่าสามารถเข้าถึงข้อมูลที่เกี่ยวข้องกับธนาคารและนำไปประกาศจำหน่ายบนเว็บมืด (Dark Web) ธนาคารระบุว่าให้ความสำ…",
+   "path": "20_Cases/20261227-cyber-04.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261227-cyber-05",
+   "title": "ก.ล.ต. กำชับผู้ประกอบธุรกิจหลักทรัพย์และสินทรัพย์ดิจิทัลทุกราย เฝ้าระวังภัยไซเบอร์ตลอด 24 ชั่วโมงช่วงหยุดยาวปีใหม่ ปิดช่องโหว่ระบบสำคัญและตรวจสอบระบบสำรอง",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-27",
+   "case_id": "20261227-cyber-05",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "สำนักงาน ก.ล.ต.",
+   "area": "ประเทศไทย",
+   "status": "ก.ล.ต. กำชับผู้ประกอบธุรกิจ (ย้ำจากหนังสือแจ้งเมื่อ 11 ธ.ค. 2569) · เผยแพร่ 25–27 ธ.ค. 2569 · ไม่มีการจับกุม",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: สำนักงาน ก.ล.ต. สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) กำชับให้ผู้ประกอบธุรกิจภายใต้การกำกับดูแลทุกรายทั้งธุรกิจหลักทรัพย์และธุรกิจสินทรัพย์ดิจิทัล เพิ่มความเข้มงวดในการเฝ้าระวังและเตรียมพร้อมรับมือภัยคุกคามทางไซเบอร์ตลอด 24 ชั่วโมงในช่วงวันหยุดยาวเทศกาลปีใหม่ PPTV HD 36 รายงานเมื่อวันที่ 27 ธัน…",
+   "path": "20_Cases/20261227-cyber-05.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261227-cyber-06",
+   "title": "Orlando Health ในฟลอริดายืนยันระบบ IT ล่มจากการโจมตีด้วย ARTEX เครื่องมือแฮกที่ใช้ AI ต้องปิดระบบตั้งแต่ 20 ธ.ค. กลับไปใช้กระดาษ ยังไม่ระบุว่าข้อมูลถูกขโมยหรือไม่",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-26",
+   "case_id": "20261227-cyber-06",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Orlando Health / BleepingComputer",
+   "area": "สหรัฐอเมริกา (ฟลอริดา)",
+   "status": "Orlando Health ปิดระบบบางส่วนเมื่อค่ำ 20 ธ.ค. 2569 · ประกาศ 26 ธ.ค. ว่าเชื่อว่าควบคุมเหตุได้แล้ว อยู่ระหว่างตรวจสอบ · ไม่ทราบผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Orlando Health / BleepingComputer BleepingComputer รายงานเมื่อวันที่ 26 ธันวาคม 2569 ว่า Orlando Health ระบบสาธารณสุขในรัฐฟลอริดา สหรัฐอเมริกา ยืนยันว่าเหตุขัดข้องของระบบ IT ที่เกิดขึ้นช่วงที่ผ่านมามีสาเหตุจากการโจมตีทางไซเบอร์ด้วย ARTEX ซึ่งโรงพยาบาลอธิบายว่าเป็นเครื่องมือแฮกที่ใช้ AI ช่วยและมีผลต่อองค์กรทั่วโลก ทำ…",
+   "path": "20_Cases/20261227-cyber-06.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261227-cyber-07",
+   "title": "Nexi ผู้ให้บริการชำระเงินอิตาลีแจ้งถูกเจาะระบบ ข้อมูลธุรกรรมบัตรราว 42,000 รายการรั่ว บางกรณีรวมรหัส CVV และข้อมูลติดต่อ ย้ำต้องผ่านการยืนยันตัวตนจึงทำรายการไม่ได้",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-26",
+   "case_id": "20261227-cyber-07",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Nexi Group / The Hacker News",
+   "area": "อิตาลี (ยุโรป)",
+   "status": "Nexi ตรวจพบเมื่อ 10 ธ.ค. 2569 · แจ้งเครือข่ายบัตรลูกค้าและหน่วยงานคุ้มครองข้อมูล · แถลงเพิ่ม 25 ธ.ค. 2569 · ไม่ทราบผู้อยู่เบื้องหลัง",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Nexi Group / The Hacker News The Hacker News รายงานเมื่อวันที่ 26 ธันวาคม 2569 ว่า Nexi กลุ่มผู้ให้บริการชำระเงินของอิตาลี เปิดเผยว่าตรวจพบการเข้าถึงระบบโดยไม่ได้รับอนุญาต ทำให้ผู้โจมตีรวบรวมข้อมูลธุรกรรมการชำระเงินที่ละเอียดอ่อนของลูกค้า 'จำนวนจำกัด' ได้ เหตุการณ์ถูกตรวจพบเมื่อวันที่ 10 ธันวาคม 2569 และข้อมูลที่ถูก…",
+   "path": "20_Cases/20261227-cyber-07.md",
+   "degree": 3
+  },
+  {
+   "id": "20_Cases/20261227-cyber-08",
+   "title": "รายงาน WSJ ชี้แฮกเกอร์เกาหลีเหนือใช้ AI หลายค่ายร่วมกับการหลอกทางสังคมในปฏิบัติการ “FaceStealer” เหยื่อกว่า 1,400 ราย FBI ระบุคริปโตถูกขโมยเกิน 400 ล้านดอลลาร์",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-27",
+   "case_id": "20261227-cyber-08",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "FBI / The Wall Street Journal / TechCrunch",
+   "area": "ทั่วโลก (คริปโต)",
+   "status": "สื่อรายงานจากข้อมูลเซิร์ฟเวอร์ที่เกี่ยวข้องกับปฏิบัติการ · FBI เรียกปฏิบัติการว่า FaceStealer · Binance ระบุว่ารับทราบและจัดการแล้ว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: FBI / The Wall Street Journal / TechCrunch TechCrunch สรุปรายงานของ The Wall Street Journal (WSJ) เมื่อวันที่ 26 ธันวาคม 2569 ว่าแฮกเกอร์เกาหลีเหนือที่อยู่เบื้องหลังการขโมยคริปโตครั้งใหญ่ใช้เครื่องมือ AI ร่วมกับเทคนิคหลอกลวงทางสังคม (Social Engineering) แบบดั้งเดิม โดยก่อนเหตุแฮกมูลค่า 6.3 พันล้านดอลลาร์ที่ทำให้ Bin…",
+   "path": "20_Cases/20261227-cyber-08.md",
+   "degree": 4
+  },
+  {
+   "id": "20_Cases/20261227-cyber-09",
+   "title": "Supré ร้านแฟชั่นออสเตรเลียเผยลูกค้ากว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรจากสกิมเมอร์ WebRTC บนหน้าชำระเงิน 10 พ.ย.–24 ธ.ค. นักวิจัยโยงกับกลุ่ม KghRtc และเหตุคล้ายกันที่ Electrolux",
+   "kind": "case",
+   "folder": "20_Cases",
+   "entity_group": null,
+   "date": "2026-12-26",
+   "case_id": "20261227-cyber-09",
+   "crime_type": "อาชญากรรมไซเบอร์และออนไลน์",
+   "bureau": "Supré / Ohey / Sansec / The Hacker News",
+   "area": "ออสเตรเลีย",
+   "status": "Supré ระบุว่าเอาสกิมเมอร์ออกแล้ว · นักวิจัยโยงกับ KghRtc · Electrolux ปิดช่องทางชำระเงินออนไลน์ในออสเตรเลียชั่วคราว",
+   "tags": [],
+   "excerpt": "ประเภท: อาชญากรรมไซเบอร์และออนไลน์ หน่วย: Supré / Ohey / Sansec / The Hacker News The Hacker News รายงานเมื่อวันที่ 26 ธันวาคม 2569 ว่าร้านแฟชั่นออสเตรเลีย Supré เปิดเผยว่าลูกค้ามากกว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรเครดิตจากการโจมตีแบบสกิมมิง (Skimming) ที่เพิ่งถูกเปิดเผย โดยอ้างรายงานของ ABC News ว่าสกิมเมอร์อยู่บนหน้าชำระเงินของร้านตั้งแต่วันที่ 10 พฤศจิ…",
+   "path": "20_Cases/20261227-cyber-09.md",
+   "degree": 5
+  },
+  {
    "id": "20_Cases/20261227-drug-01",
    "title": "กก.3 บก.ป. ร่วม กก.สส.ภ.จว.บึงกาฬ จับ “มอส” อายุ 32 ปี ผู้ต้องหารายสุดท้ายตามหมายจับศาลจังหวัดบึงกาฬ คดียาบ้าราว 1 ล้านเม็ดที่ยึดได้เมื่อ มี.ค. 2569 ที่กระท่อมในสวนยาง อ.เมืองบึงกาฬ ตำรวจระบุขบวนการรับจ้างเครือข่ายชาวลาวผ่านไลน์",
    "kind": "case",
@@ -55397,7 +55516,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 13 — สกมช. ประชุมหน่วยงานความมั่นคงและผู้ให้บริการโทรคมนาคม ทบทวนแผนความต่อเนื่องและเส้นทางสื่อสารสำรองรับมือเหตุขัดข้อง 20261118 cyber 14 — หอการค้าไทยห่วงภัยไซเบอร์กระทบธุรกิจ เสนอรัฐร่วมเอกชนเฝ้าระวัง แจ้งเตือนเร็ว และช่วย SMEs เข้าถึงเครื่องมือป้องกัน 20261115 cyber 05 — ดีอีและ สกมช. ชี้แจงหลังหารือ Apple การได้รับแจ้งเตือนภัยคุกคามไม่ได…",
    "path": "30_Entities/Places/ประเทศไทย.md",
-   "degree": 32
+   "degree": 34
   },
   {
    "id": "30_Entities/Places/ปราจีนบุรี",
@@ -55907,6 +56026,23 @@
    "tags": [],
    "excerpt": "20261218 tourist 01 — ชุดเคลื่อนที่เร็ว สตม. จับสตรีมเมอร์ชาวรัสเซียที่ขว้างขวดเหล้าใส่ศีรษะหญิงระหว่างไลฟ์สดในพ",
    "path": "30_Entities/Places/พูลวิลล่าในเมืองพัทยา จ.ชลบุรี.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Places/ฟลอริดา",
+   "title": "ฟลอริดา",
+   "kind": "entity",
+   "folder": "30_Entities/Places",
+   "entity_group": "สถานที่",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 06 — Orlando Health ในฟลอริดายืนยันระบบ IT ล่มจากการโจมตีด้วย ARTEX เครื่องมือแฮกที่ใช้ AI ต้องปิดระบบตั้งแต่ 20 ธ.ค. กลับไปใช้กระดาษ ยังไม่ระบุว่าข้อมูลถูกขโมยหรือไม่",
+   "path": "30_Entities/Places/ฟลอริดา.md",
    "degree": 1
   },
   {
@@ -62452,7 +62588,7 @@
    "tags": [],
    "excerpt": "20261027 human 02 รองอัยการสูงสุดนำคณะอัยการไทยและผู้แทน สปป.ลาวศึกษาดูงานต่อต้านการแสวงหาประโยชน์ 20261126 cyber 10 — Unit 42 ติดตามกลุ่มผู้โจมตีเครือข่าย Com หลอกทางโทรศัพท์แอบอ้างเป็นฝ่ายไอที ดักรหัสและ MFA ผ่านหน้าเว็บตัวกลาง ยึดบัญชีคลาวด์องค์กรการเงิน สาธารณสุข และกฎหมาย แล้วขโมยข้อมูลเรียกค่าไถ่ 20261205 cyber 12 — Woolworths ออสเตรเลียแจ้งฐานข้อมูลล…",
    "path": "30_Entities/Places/ออสเตรเลีย.md",
-   "degree": 11
+   "degree": 12
   },
   {
    "id": "30_Entities/Places/อาคาร True Digital Park กรุงเทพมหานคร",
@@ -63249,9 +63385,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261205 cyber 16 — Osservatorio Nessuno เผยสปายแวร์ UltraMob หลุดรอดบน App Store ของ Apple นานหกเดือน ตั้งเป้าผู้ใช้ในอิตาลี ผ่านเว็บฟิชชิงเลียนแบบผู้ให้บริการมือถือ",
+   "excerpt": "20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261205 cyber 16 — Osservatorio Nessuno เผยสปายแวร์ UltraMob หลุดรอดบน App Store ของ Apple นานหกเดือน ตั้งเป้าผู้ใช้ในอิตาลี ผ่านเว็บฟิชชิงเลียนแบบผู้ให้บริการมือถือ 20261227 cyber 07 — Nexi ผู้ให้บริการชำร…",
    "path": "30_Entities/Places/อิตาลี.md",
-   "degree": 2
+   "degree": 3
   },
   {
    "id": "30_Entities/Places/อินเดีย",
@@ -67351,6 +67487,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Binance",
+   "title": "Binance",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 08 — รายงาน WSJ ชี้แฮกเกอร์เกาหลีเหนือใช้ AI หลายค่ายร่วมกับการหลอกทางสังคมในปฏิบัติการ “FaceStealer” เหยื่อกว่า 1,400 ราย FBI ระบุคริปโตถูกขโมยเกิน 400 ล้านดอลลาร์",
+   "path": "30_Entities/Units/Binance.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Bitdefender",
    "title": "Bitdefender",
    "kind": "entity",
@@ -68269,6 +68422,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Epic Systems",
+   "title": "Epic Systems",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 06 — Orlando Health ในฟลอริดายืนยันระบบ IT ล่มจากการโจมตีด้วย ARTEX เครื่องมือแฮกที่ใช้ AI ต้องปิดระบบตั้งแต่ 20 ธ.ค. กลับไปใช้กระดาษ ยังไม่ระบุว่าข้อมูลถูกขโมยหรือไม่",
+   "path": "30_Entities/Units/Epic Systems.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Equinor",
    "title": "Equinor",
    "kind": "entity",
@@ -68419,7 +68589,7 @@
    "tags": [],
    "excerpt": "20261118 cyber 10 — ThaiCERT สรุปคำเตือน FBI เรื่องเฟรมเวิร์ก AI \"ARTEX\" ช่วยผู้โจมตีเจาะระบบถึงสิทธิ์ขั้นสูงภายในไม่ถึง 3 ชั่วโมง 20261118 cyber 15 — สหรัฐฯ รับตัวผู้ต้องหาชาวคาซัคสถานจากอิตาลี คดีแรนซัมแวร์ INC และ Lynx โจมตีโรงพยาบาลและโรงเรียน เรียกค่าไถ่รวมกว่า 500 ล้านดอลลาร์ 20261119 cyber 12 — ตำรวจยูเครนร่วม FBI จับ 4 ผู้ต้องสงสัยเครือข่ายแรนซัมแวร…",
    "path": "30_Entities/Units/FBI.md",
-   "degree": 15
+   "degree": 16
   },
   {
    "id": "30_Entities/Units/Federal Bureau of Investigation สหรัฐอเมริกา",
@@ -68743,6 +68913,23 @@
    "excerpt": "20261118 cyber 17 — Google เผยผู้โจมตีหันใช้เฟรมเวิร์ก AI อัตโนมัติมากขึ้น พบกลุ่มรัฐจีนพัฒนาเครื่องมือคล้าย Artex และมีการสแกนองค์กรในเอเชีย 20261120 cyber 07 — ThaiCERT แนะอัปเดต Chrome 158 หลัง Google แก้ช่องโหว่ 204 รายการ รวมระดับ Critical 6 รายการ เสี่ยงถูกโจมตีผ่านเว็บไซต์อันตราย 20261125 cyber 03 — ThaiCERT แนะอัปเดต Google Chrome ด่วน หลัง Google แ…",
    "path": "30_Entities/Units/Google.md",
    "degree": 5
+  },
+  {
+   "id": "30_Entities/Units/Grafana Labs",
+   "title": "Grafana Labs",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 03 — ThaiCERT เตือนช่องโหว่ระดับ Critical ใน Grafana (CVSS v4.0 9.2) ผู้ใช้สิทธิ์ดูข้อมูลหรือผู้เข้าถึงแบบไม่ระบุตัวตนอาจทำให้ระบบหยุดทำงานและสั่งรันคำสั่งอันตรายได้ แนะอัปเดตเป็นรุ่นที่แก้แล้ว",
+   "path": "30_Entities/Units/Grafana Labs.md",
+   "degree": 1
   },
   {
    "id": "30_Entities/Units/GreyNoise",
@@ -69765,6 +69952,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Nexi Group",
+   "title": "Nexi Group",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 07 — Nexi ผู้ให้บริการชำระเงินอิตาลีแจ้งถูกเจาะระบบ ข้อมูลธุรกรรมบัตรราว 42,000 รายการรั่ว บางกรณีรวมรหัส CVV และข้อมูลติดต่อ ย้ำต้องผ่านการยืนยันตัวตนจึงทำรายการไม่ได้",
+   "path": "30_Entities/Units/Nexi Group.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/NGA",
    "title": "NGA",
    "kind": "entity",
@@ -69986,6 +70190,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Ohey",
+   "title": "Ohey",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 09 — Supré ร้านแฟชั่นออสเตรเลียเผยลูกค้ากว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรจากสกิมเมอร์ WebRTC บนหน้าชำระเงิน 10 พ.ย.–24 ธ.ค. นักวิจัยโยงกับกลุ่ม KghRtc และเหตุคล้ายกันที่ Electrolux",
+   "path": "30_Entities/Units/Ohey.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Okta",
    "title": "Okta",
    "kind": "entity",
@@ -70068,6 +70289,23 @@
    "tags": [],
    "excerpt": "20261217 cyber 03 — Oracle24Shell: ช่องโหว่ CVSS 9.8 ใน Oracle XML DB ที่ซ่อนมา 24 ปี เปิดทางรันคำสั่งระบบโดยไม่ต้องล็อกอิน Oracle แพตช์แล้ว",
    "path": "30_Entities/Units/Oracle.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/Orlando Health",
+   "title": "Orlando Health",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 06 — Orlando Health ในฟลอริดายืนยันระบบ IT ล่มจากการโจมตีด้วย ARTEX เครื่องมือแฮกที่ใช้ AI ต้องปิดระบบตั้งแต่ 20 ธ.ค. กลับไปใช้กระดาษ ยังไม่ระบุว่าข้อมูลถูกขโมยหรือไม่",
+   "path": "30_Entities/Units/Orlando Health.md",
    "degree": 1
   },
   {
@@ -70610,9 +70848,9 @@
    "area": null,
    "status": null,
    "tags": [],
-   "excerpt": "20261225 cyber 07 — Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล",
+   "excerpt": "20261225 cyber 07 — Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล 20261227 cyber 09 — Supré ร้านแฟชั่นออสเตรเลียเผยลูกค้ากว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรจากสกิมเมอร์ WebRTC บนหน้าชำระเงิน 10 พ.ย.–24 ธ.ค. นักวิจัยโยงกับ…",
    "path": "30_Entities/Units/Sansec.md",
-   "degree": 1
+   "degree": 2
   },
   {
    "id": "30_Entities/Units/SAP",
@@ -70870,6 +71108,23 @@
    "degree": 1
   },
   {
+   "id": "30_Entities/Units/Supré",
+   "title": "Supré",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 09 — Supré ร้านแฟชั่นออสเตรเลียเผยลูกค้ากว่า 32,000 รายอาจถูกขโมยข้อมูลบัตรจากสกิมเมอร์ WebRTC บนหน้าชำระเงิน 10 พ.ย.–24 ธ.ค. นักวิจัยโยงกับกลุ่ม KghRtc และเหตุคล้ายกันที่ Electrolux",
+   "path": "30_Entities/Units/Supré.md",
+   "degree": 1
+  },
+  {
    "id": "30_Entities/Units/Swatch Group",
    "title": "Swatch Group",
    "kind": "entity",
@@ -70986,7 +71241,7 @@
    "tags": [],
    "excerpt": "20261024 cyber 01 แจ้งเตือน ช่องโหว่ระดับ Critical ใน GitLab เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องยืนยันตัวตน 20261024 cyber 02 แจ้งเตือน พบการโจมตีช่องโหว่ Plex2Shell ใน Plex Media Server เสี่ยงถูกควบคุมระบบและติดตั้ง Crypto Miner 20261029 cyber 03 ThaiCERT เตือนช่องโหว่ CVE 2026 80097 ใน Microsoft Authenticator บน Android เสี่ยงแอปอันตรายแอบอ้างขอ Token บัญชีอ…",
    "path": "30_Entities/Units/ThaiCERT.md",
-   "degree": 99
+   "degree": 100
   },
   {
    "id": "30_Entities/Units/ThreatFabric",
@@ -71666,7 +71921,7 @@
    "tags": [],
    "excerpt": "20261027 gamble 01 DSI ประชุมร่วม CIB บช.สอท. ปปง. ครั้งที่ 2/2569 สืบสวนกรณีสามีของ สส. รายหนึ่งที่อาจเกี่ยวข้องเครือข่ายสแกมเมอร์และพนันออนไลน์ เตรียมเชิญ ก.ล.ต.และผู้จัดการสินทรัพย์ดิจิทัลให้ถ้อยคำ 20261027 econ line 02 บช.ก. ACSC ปปง. ก.ล.ต. แถลงออกหมายจับ 7 ผู้ต้องหา คดีฟอกเงินข้ามประเทศโยกซื้อหุ้ 20261028 econ 01 ตำรวจ ACSC บช.ก. ร่วม ก.ล.ต. ปปง. แถลง…",
    "path": "30_Entities/Units/ก.ล.ต..md",
-   "degree": 8
+   "degree": 9
   },
   {
    "id": "30_Entities/Units/ก.อ.",
@@ -78517,6 +78772,23 @@
    "tags": [],
    "excerpt": "20261121 gamble 02 — ฝ่ายปกครองอำเภอบางใหญ่และ อส. บุกบ่อตกปลาใน ต.บางแม่นาง นนทบุรี จับนักพนันกัดปลา 19 คนและผู้จัดอายุ 24 ปี หลังมีผู้ร้องเรียนผ่านศูนย์ดำรงธรรม",
    "path": "30_Entities/Units/ที่ว่าการอำเภอบางใหญ่.md",
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/Units/ธ.ก.ส.",
+   "title": "ธ.ก.ส.",
+   "kind": "entity",
+   "folder": "30_Entities/Units",
+   "entity_group": "หน่วย",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "20261227 cyber 04 — ธ.ก.ส. ชี้แจงกรณีมีผู้อ้างว่าข้อมูลธนาคารรั่วและถูกประกาศขายบน Dark Web ยืนยันเร่งตรวจสอบข้อเท็จจริงและความปลอดภัยของระบบ พร้อมเตือนลูกค้าระวังมิจฉาชีพแอบอ้างเจ้าหน้าที่",
+   "path": "30_Entities/Units/ธ.ก.ส..md",
    "degree": 1
   },
   {
@@ -94004,7 +94276,7 @@
    "tags": [],
    "excerpt": "หน้ารวมประเภทคดี ใช้เป็นคุณสมบัติของคดี ไม่ฝังรายการ คดี ทั้งคลัง กรองใน Bases จาก crime type แทน 20261027 cyber 01 ตำรวจสันติบาลแจ้งความเจ้าของเพจ Godd Dam ปมภาพสลิปโอนเงิน 7 ล้านบาทที่ถูกระบุว่าเป็นข้อมูลเท็จ ผบช.สอท. ยืนยันยังไม่มีการจับกุม ตำรวจไซเบอร์ขอข้อมูลคดีจาก สน.บางเขน 20261026 cyber line 01 บช.ก. บก.ป. จับหญิงวัย 32 ปี ตามหมายจับศาลเชียงใหม่ ปมบ…",
    "path": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์.md",
-   "degree": 549
+   "degree": 556
   },
   {
    "id": "40_CrimeTypes/อื่น ๆ",
@@ -101968,6 +102240,23 @@
    "kind": "entity",
    "folder": "30_Entities/ผู้ต้องหา",
    "entity_group": "ผู้ต้องหา",
+   "date": null,
+   "case_id": null,
+   "crime_type": null,
+   "bureau": null,
+   "area": null,
+   "status": null,
+   "tags": [],
+   "excerpt": "",
+   "path": null,
+   "degree": 1
+  },
+  {
+   "id": "30_Entities/ข่ายเครือข่าย/FaceStealer (ชื่อปฏิบัติการที่ FBI ตั้ง · รายงานโยงกับแฮกเกอร์เกาหลีเหนือ)",
+   "title": "FaceStealer (ชื่อปฏิบัติการที่ FBI ตั้ง · รายงานโยงกับแฮกเกอร์เกาหลีเหนือ)",
+   "kind": "entity",
+   "folder": "30_Entities/ข่ายเครือข่าย",
+   "entity_group": "ข่ายเครือข่าย",
    "date": null,
    "case_id": null,
    "crime_type": null,
@@ -137647,6 +137936,91 @@
    "label": "เกี่ยวข้องกับบุคคล"
   },
   {
+   "source": "20_Cases/20261227-cyber-03",
+   "target": "30_Entities/Units/ThaiCERT",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-03",
+   "target": "30_Entities/Units/Grafana Labs",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-04",
+   "target": "30_Entities/Units/ธ.ก.ส.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-04",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-05",
+   "target": "30_Entities/Units/ก.ล.ต.",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-05",
+   "target": "30_Entities/Places/ประเทศไทย",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-06",
+   "target": "30_Entities/Units/Orlando Health",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-06",
+   "target": "30_Entities/Units/Epic Systems",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-06",
+   "target": "30_Entities/Places/ฟลอริดา",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-07",
+   "target": "30_Entities/Units/Nexi Group",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-07",
+   "target": "30_Entities/Places/อิตาลี",
+   "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-08",
+   "target": "30_Entities/Units/FBI",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-08",
+   "target": "30_Entities/Units/Binance",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-09",
+   "target": "30_Entities/Units/Supré",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-09",
+   "target": "30_Entities/Units/Sansec",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-09",
+   "target": "30_Entities/Units/Ohey",
+   "label": "แจ้งโดย"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-09",
+   "target": "30_Entities/Places/ออสเตรเลีย",
+   "label": "เกิดที่"
+  },
+  {
    "source": "20_Cases/20261227-drug-01",
    "target": "30_Entities/Units/กก.3 บก.ป.",
    "label": "จับโดย"
@@ -142875,6 +143249,11 @@
    "source": "20_Cases/20261227-organized-01",
    "target": "30_Entities/สถานที่/ลาดพร้าว",
    "label": "เกิดที่"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-08",
+   "target": "30_Entities/ข่ายเครือข่าย/FaceStealer (ชื่อปฏิบัติการที่ FBI ตั้ง · รายงานโยงกับแฮกเกอร์เกาหลีเหนือ)",
+   "label": "เป้าหมายเครือข่าย"
   },
   {
    "source": "20_Cases/20261022-drug-hatyai-etomidate",
@@ -153553,6 +153932,41 @@
   },
   {
    "source": "20_Cases/20261227-cyber-02",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-03",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-04",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-05",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-06",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-07",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-08",
+   "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "label": "ประเภท"
+  },
+  {
+   "source": "20_Cases/20261227-cyber-09",
    "target": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
    "label": "ประเภท"
   },
