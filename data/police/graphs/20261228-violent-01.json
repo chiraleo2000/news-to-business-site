@@ -1,0 +1,58 @@
+{
+ "case_id": "20261228-violent-01",
+ "title": "สน.ห้วยขวาง ร่วม กก.สส.บก.น.1 รวบแก๊งวัยรุ่น 9 ราย (ผู้ใหญ่ 4 เยาวชน 5) หลังขี่ จยย. ไล่ยิงคู่อริซอยประชาอุทิศ 6 บาดเจ็บสาหัส 1 ยึดปืนออโตเมติก .380 พร้อมกระสุน 3 นัดและ จยย. 5 คัน",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สน.ห้วยขวาง",
+   "target_title": "สน.ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.น.1",
+   "target_title": "กก.สส.บก.น.1",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "unresolved:30_Entities/Units/ศาลเยาวชนและครอบครัวกลาง",
+   "target_title": "30_Entities/Units/ศาลเยาวชนและครอบครัวกลาง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ซอยประชาอุทิศ 6 เขตห้วยขวาง กรุงเทพฯ",
+   "target_title": "30_Entities/Places/ซอยประชาอุทิศ 6 เขตห้วยขวาง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ซอยพระราม 9 ซอย 11 เขตห้วยขวาง กรุงเทพฯ",
+   "target_title": "30_Entities/Places/ซอยพระราม 9 ซอย 11 เขตห้วยขวาง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/พล.ต.ท.สยาม บุญสม",
+   "target_title": "30_Entities/People/พล.ต.ท.สยาม บุญสม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-violent-01.svg"
+}

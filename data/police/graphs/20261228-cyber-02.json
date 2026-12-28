@@ -1,0 +1,22 @@
+{
+ "case_id": "20261228-cyber-02",
+ "title": "ThaiCERT เตือน 27 ธ.ค. 2569 ช่องโหว่ระดับสูง CVE-2026-126983 ในโปรโตคอล SMB 3.1.1 บน Windows 11 Windows Server และ Samba จากการใช้ค่า Nonce ซ้ำใน SMB Signing แนะนำอัปเดต Samba และตั้งค่าลดความเสี่ยงบน Windows ระหว่างรอแพตช์",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-cyber-02.svg"
+}

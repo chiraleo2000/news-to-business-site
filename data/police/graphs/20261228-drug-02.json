@@ -1,0 +1,58 @@
+{
+ "case_id": "20261228-drug-02",
+ "title": "กก.สส.2 บก.สส.บช.น. ร่วมชุดสืบสวน ภ.จว.สมุทรสาคร สกัดรถบรรทุกบนถนนพระราม 2 ขาออก ต.ท่าทราย อ.เมืองสมุทรสาคร จับคนขับชาวพัทลุงอายุ 42 ปี ยึดไอซ์ราว 962 กก. ตำรวจระบุรับจ้างขนให้เครือข่าย “โอ พัทลุง” จากปทุมธานีไปสงขลา",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "unresolved:30_Entities/Units/กก.สส.2 บก.สส.บช.น.",
+   "target_title": "30_Entities/Units/กก.สส.2 บก.สส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.สมุทรสาคร",
+   "target_title": "ภ.จว.สมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองสมุทรสาคร",
+   "target_title": "สภ.เมืองสมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.ปส.",
+   "target_title": "บช.ปส.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ถนนพระราม 2 ต.ท่าทราย อ.เมืองสมุทรสาคร",
+   "target_title": "30_Entities/Places/ถนนพระราม 2 ต.ท่าทราย อ.เมืองสมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.น.",
+   "target_title": "ผบช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/โอ พัทลุง",
+   "target_title": "โอ พัทลุง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-drug-02.svg"
+}

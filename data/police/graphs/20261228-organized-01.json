@@ -1,0 +1,46 @@
+{
+ "case_id": "20261228-organized-01",
+ "title": "กก.2 บก.ป. ค้นบ้านในหมู่บ้านกรุงศรีธานี อ.พระนครศรีอยุธยา 27 ธ.ค. 2569 หลังพบภาพโพสต์ถือปืนโชว์ จับชายอายุ 41 และ 45 ปีที่เป็นพี่เขยกับน้องเมีย ยึดปืนพกที่ทะเบียนเป็นชื่อผู้อื่น 2 กระบอก กระสุน 90 นัด",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.2 บก.ป.",
+   "target_title": "กก.2 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "unresolved:30_Entities/Units/ศาลจังหวัดพระนครศรีอยุธยา",
+   "target_title": "30_Entities/Units/ศาลจังหวัดพระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "unresolved:30_Entities/Units/สภ.พระนครศรีอยุธยา",
+   "target_title": "30_Entities/Units/สภ.พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/หมู่บ้านกรุงศรีธานี ต.วัดตูม อ.พระนครศรีอยุธยา",
+   "target_title": "30_Entities/Places/หมู่บ้านกรุงศรีธานี ต.วัดตูม อ.พระนครศรีอยุธยา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ก.",
+   "target_title": "ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "target_title": "คดีอุกฉกรรจ์ ผู้มีอิทธิพล และอาวุธ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-organized-01.svg"
+}

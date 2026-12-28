@@ -1,0 +1,40 @@
+{
+ "case_id": "20261228-consumer-01",
+ "title": "ศุลกากรภาคที่ 5 สนธิกำลังด่านศุลกากรบ้านดอนตรวจศูนย์กระจายพัสดุสุราษฎร์ธานี ช่วง 21–23 ธ.ค. 2569 ยึดบุหรี่ 82,200 มวน บุหรี่ไฟฟ้า สุรา ไวน์ และน้ำหอมหนีภาษี รวมมูลค่ากว่า 2 ล้านบาท",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานศุลกากรภาคที่ 5",
+   "target_title": "สำนักงานศุลกากรภาคที่ 5",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ด่านศุลกากรบ้านดอน",
+   "target_title": "ด่านศุลกากรบ้านดอน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.สุราษฎร์ธานี",
+   "target_title": "จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/นายพันธ์ทอง ลอยกุลนันท์",
+   "target_title": "30_Entities/People/นายพันธ์ทอง ลอยกุลนันท์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "target_title": "คุ้มครองผู้บริโภคและสินค้าผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-consumer-01.svg"
+}

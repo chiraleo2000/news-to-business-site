@@ -1,0 +1,58 @@
+{
+ "case_id": "20261228-corrupt-01",
+ "title": "ผบก.น.2 เผย สน.ทุ่งสองห้อง สอบพยานแล้ว 8 ปากคดีกล่าวหาเจ้าหน้าที่ DSI เรียกรับเงิน 2 ล้านบาท พร้อมตรวจกล้องวงจรปิด 38 คลิป ดีเอสไอยังไม่แจ้งความถูกกักขังหน่วงเหนี่ยว",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สน.ทุ่งสองห้อง",
+   "target_title": "สน.ทุ่งสองห้อง",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.น.2",
+   "target_title": "บก.น.2",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/สน.ทุ่งสองห้อง กรุงเทพฯ",
+   "target_title": "30_Entities/Places/สน.ทุ่งสองห้อง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/พล.ต.ต.ทนงศิลป์ มณีโชติ",
+   "target_title": "30_Entities/People/พล.ต.ต.ทนงศิลป์ มณีโชติ",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/ทนงศิลป์ มณีโชติ",
+   "target_title": "ทนงศิลป์ มณีโชติ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261226-econ-01",
+   "target_title": "ศาลอาญาอนุญาตฝากขังผลัดแรก 12 วันและยกคำร้องขอประกันตัว “กัน จอมพลัง” กับผู้ต้องหาอีก 2 รายในคดีมูลนิธิกันจอมพลัง ช่วยสู้ เมื่อ 25 ธ.ค. 2569 ชี้พฤติการณ์ร้ายแรงและเกรงยุ่งเหยิงพยานหลักฐาน ผู้ต้องหาทั้งสามถูกส่งตัวเข้าเรือนจำ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "target_title": "ทุจริตและประพฤติมิชอบของเจ้าหน้าที่รัฐ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-corrupt-01.svg"
+}

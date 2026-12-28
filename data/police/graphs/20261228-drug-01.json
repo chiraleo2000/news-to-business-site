@@ -1,0 +1,34 @@
+{
+ "case_id": "20261228-drug-01",
+ "title": "ผอ.ปปส.ภ.8 ให้สัมภาษณ์รายการ “แหลงข่าวชาวใต้” ทาง สทท.สุราษฎร์ธานี เรื่องยุทธการประกาศสงครามยาเสพติด ย้ำนโยบายเร่งด่วน 1 พ.ย. 2569–30 เม.ย. 2570 และแนวทางไม่มียาบ้า 1 เม็ดที่ถือว่าไม่เป็นความผิด ประกาศบนเว็บ ป.ป.ส. 27 ธ.ค. 2569",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ปปส.ภ.8",
+   "target_title": "ปปส.ภ.8",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.สุราษฎร์ธานี",
+   "target_title": "จ.สุราษฎร์ธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/ผู้อำนวยการ ปปส.ภ.8",
+   "target_title": "30_Entities/People/ผู้อำนวยการ ปปส.ภ.8",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-drug-01.svg"
+}

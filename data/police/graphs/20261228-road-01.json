@@ -1,0 +1,70 @@
+{
+ "case_id": "20261228-road-01",
+ "title": "ศจร.ตร. ระดมตำรวจทางหลวงและจราจรรับการเดินทางปีใหม่ 2570 เปิดช่องทางพิเศษ 2 จุดบนถนนมิตรภาพและ ทล.348 พร้อมส่งโดรนขนาดใหญ่ตรวจสภาพจราจรและเข้ม 10 ข้อหาหลัก",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 11,
+ "edge_count": 10,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ศจร.ตร.",
+   "target_title": "ศจร.ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/บก.ทล.",
+   "target_title": "บก.ทล.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ถนนมิตรภาพ ทล.2 กม.188–197",
+   "target_title": "30_Entities/Places/ถนนมิตรภาพ ทล.2 กม.188–197",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ทล.348 โนนดินแดง–สระแก้ว กม.76–81",
+   "target_title": "30_Entities/Places/ทล.348 โนนดินแดง–สระแก้ว กม.76–81",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "30_Entities/People/พล.ต.อ.อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/พล.ต.ท.นิธิธร จินตกานนท์",
+   "target_title": "30_Entities/People/พล.ต.ท.นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/บุคคล/อิทธิพล อัจฉริยะประดิษฐ์",
+   "target_title": "อิทธิพล อัจฉริยะประดิษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/นิธิธร จินตกานนท์",
+   "target_title": "นิธิธร จินตกานนท์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261227-police-01",
+   "target_title": "ศจร.ตร. แถลง 26 ธ.ค. 2569 มาตรการจราจรปีใหม่ 2570 ห้ามรถบรรทุก 10 ล้อขึ้นไป 30 ธ.ค.–4 ม.ค. เปิดช่องทางพิเศษ และยกคดีไรเดอร์ขับหวาดเสียวหน้าสถาบันนิติวิทยาศาสตร์ ปทุมธานี ที่ศาลแขวงปากคลองรังสิตสั่งริบรถเป็นอุทาหรณ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-road-01.svg"
+}

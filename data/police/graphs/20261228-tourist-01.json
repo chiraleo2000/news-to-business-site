@@ -1,0 +1,46 @@
+{
+ "case_id": "20261228-tourist-01",
+ "title": "กก.สส.บก.ตม.4 ร่วม ตม.จว.มุกดาหาร ค้นบริษัทขายสินค้าออนไลน์ใน อ.เมืองมุกดาหาร 27 ธ.ค. 2569 จับสามีภรรยาชาวจีนและชายไทยที่ถูกกล่าวหาเป็นนอมินี ตำรวจระบุยอดขายออนไลน์ 131.97 ล้านบาท ส่วนใหญ่เข้าบัญชีส่วนตัวชาวจีน",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.สส.บก.ตม.4",
+   "target_title": "กก.สส.บก.ตม.4",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.มุกดาหาร",
+   "target_title": "ตม.จว.มุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/อ.เมืองมุกดาหาร จ.มุกดาหาร",
+   "target_title": "30_Entities/Places/อ.เมืองมุกดาหาร จ.มุกดาหาร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.สตม.",
+   "target_title": "ผบช.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "target_title": "อาชญากรรมที่เกี่ยวข้องกับนักท่องเที่ยวและชาวต่างชาติ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-tourist-01.svg"
+}

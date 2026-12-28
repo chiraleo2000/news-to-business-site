@@ -1,0 +1,58 @@
+{
+ "case_id": "20261228-cyber-01",
+ "title": "ศูนย์ ACSC สั่ง กก.4 บก.ป. ร่วม กก.สืบสวน 2 บก.สส.ภ.6 ค้นบ้านใน อ.เมืองกำแพงเพชร 27 ธ.ค. 2569 จับหญิงอายุ 29 ปีที่ตำรวจระบุโทรแอบอ้างเป็นพนักงานขนส่งหลอกเก็บเงินปลายทาง (COD) โยงคดีแจ้งความออนไลน์ 118 คดี",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 9,
+ "edge_count": 8,
+ "relations": [
+  {
+   "label": "สั่งการโดย",
+   "target_id": "unresolved:30_Entities/Units/ศูนย์ ACSC",
+   "target_title": "30_Entities/Units/ศูนย์ ACSC",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.ป.",
+   "target_title": "กก.4 บก.ป.",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "unresolved:30_Entities/Units/กก.สืบสวน 2 บก.สส.ภ.6",
+   "target_title": "30_Entities/Units/กก.สืบสวน 2 บก.สส.ภ.6",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดกำแพงเพชร",
+   "target_title": "ศาลจังหวัดกำแพงเพชร",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "unresolved:30_Entities/Units/สภ.เมืองกำแพงเพชร",
+   "target_title": "30_Entities/Units/สภ.เมืองกำแพงเพชร",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ต.สระแก้ว อ.เมืองกำแพงเพชร จ.กำแพงเพชร",
+   "target_title": "30_Entities/Places/ต.สระแก้ว อ.เมืองกำแพงเพชร จ.กำแพงเพชร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ผบช.ก.",
+   "target_title": "ผบช.ก.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-cyber-01.svg"
+}

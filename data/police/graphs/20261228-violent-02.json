@@ -1,0 +1,46 @@
+{
+ "case_id": "20261228-violent-02",
+ "title": "สภ.หนองปรือ จ.กาญจนบุรี รวบเจ้าหนี้วัย 36 ปีและวัยรุ่น 5 ราย หลังตำรวจระบุจ้างวาน 1,000 บาทให้รุมทำร้ายลูกหนี้วัย 52 ปีเสียชีวิตในไร่อ้อย ต.หนองปลาไหล ปมยืมเงิน 9,000 บาทไม่คืน",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "unresolved:30_Entities/Units/กก.สส.ภ.จว.กาญจนบุรี",
+   "target_title": "30_Entities/Units/กก.สส.ภ.จว.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.หนองปรือ",
+   "target_title": "สภ.หนองปรือ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองปลาไหล อ.หนองปรือ จ.กาญจนบุรี",
+   "target_title": "ต.หนองปลาไหล อ.หนองปรือ จ.กาญจนบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/พล.ต.ต.พศวีร์ เรืองภู่",
+   "target_title": "30_Entities/People/พล.ต.ต.พศวีร์ เรืองภู่",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/บุคคล/พศวีร์ เรืองภู่",
+   "target_title": "พศวีร์ เรืองภู่",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีชีวิต ร่างกาย และเพศ",
+   "target_title": "คดีชีวิต ร่างกาย และเพศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-violent-02.svg"
+}

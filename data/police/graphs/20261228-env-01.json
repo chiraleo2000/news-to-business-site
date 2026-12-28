@@ -1,0 +1,40 @@
+{
+ "case_id": "20261228-env-01",
+ "title": "กก.4 บก.ปทส. ตรวจบ่อขุดดินบ้านปงท่าข้าม อ.สูงเม่น จ.แพร่ 27 ธ.ค. 2569 หลังชาวบ้านร้องเรียน พบขุดลึกราว 3.50 เมตรบนพื้นที่กว่า 3 ไร่ ใบรับแจ้งหมดอายุ จับผู้ต้องหา 5 ราย ยึดรถแบคโฮ 1 คันและรถบรรทุก 6 ล้อ 4 คัน",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.ปทส.",
+   "target_title": "กก.4 บก.ปทส.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "unresolved:30_Entities/Units/สภ.สูงเม่น",
+   "target_title": "30_Entities/Units/สภ.สูงเม่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/บ้านปงท่าข้าม ต.บ้านปง อ.สูงเม่น จ.แพร่",
+   "target_title": "30_Entities/Places/บ้านปงท่าข้าม ต.บ้านปง อ.สูงเม่น จ.แพร่",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/ผบก.ปทส.",
+   "target_title": "30_Entities/People/ผบก.ปทส.",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "target_title": "สิ่งแวดล้อม ทรัพยากร และสัตว์ป่า",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-env-01.svg"
+}

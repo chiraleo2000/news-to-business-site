@@ -1,0 +1,40 @@
+{
+ "case_id": "20261228-cyber-04",
+ "title": "กก.ดส.บช.น. จับกุมชายอายุ 52 ปี ย่านประตูน้ำ กรุงเทพฯ ตามหมายจับคดีสนับสนุนฉ้อโกง รับจ้างเปิดบัญชีม้าและซิมม้ากว่า 200 เบอร์ส่งเครือข่ายปอยเปต",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.ดส.บช.น.",
+   "target_title": "กก.ดส.บช.น.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/เขตราชเทวี กรุงเทพฯ",
+   "target_title": "30_Entities/Places/เขตราชเทวี กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อ.อรัญประเทศ จ.สระแก้ว",
+   "target_title": "อ.อรัญประเทศ จ.สระแก้ว",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ประตูน้ำ",
+   "target_title": "ประตูน้ำ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-cyber-04.svg"
+}

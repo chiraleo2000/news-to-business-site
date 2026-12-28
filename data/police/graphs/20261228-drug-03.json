@@ -1,0 +1,40 @@
+{
+ "case_id": "20261228-drug-03",
+ "title": "ชุดปฏิบัติการด้านการข่าวยาเสพติดตามแนวชายแดน ภ.จว.อุบลราชธานี ร่วม สภ.ดอนมดแดง จับชายอายุ 18 ปีริมถนนตระการ–เขมราฐ ต.คอนสาย อ.ตระการพืชผล พร้อมยาบ้า 171 มัด 342,000 เม็ดและรถกระบะ 1 คัน",
+ "generated_at": "2026-12-28T04:25:02.100Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ภ.จว.อุบลราชธานี",
+   "target_title": "ภ.จว.อุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "จับโดย",
+   "target_id": "unresolved:30_Entities/Units/สภ.ดอนมดแดง",
+   "target_title": "30_Entities/Units/สภ.ดอนมดแดง",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "unresolved:30_Entities/Places/ต.คอนสาย อ.ตระการพืชผล จ.อุบลราชธานี",
+   "target_title": "30_Entities/Places/ต.คอนสาย อ.ตระการพืชผล จ.อุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "unresolved:30_Entities/People/ผบก.ภ.จว.อุบลราชธานี",
+   "target_title": "30_Entities/People/ผบก.ภ.จว.อุบลราชธานี",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261228-drug-03.svg"
+}
