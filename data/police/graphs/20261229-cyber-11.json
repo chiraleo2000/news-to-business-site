@@ -1,0 +1,22 @@
+{
+ "case_id": "20261229-cyber-11",
+ "title": "Blackboard ยืนยันเหตุละเมิดความปลอดภัยเบื้องหลังระบบ LMS ล่มทั่วโลก ต้นเหตุจากการตั้งค่า SSO",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Blackboard",
+   "target_title": "Blackboard",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-11.svg"
+}

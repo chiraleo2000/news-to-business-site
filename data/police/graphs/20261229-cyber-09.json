@@ -1,0 +1,40 @@
+{
+ "case_id": "20261229-cyber-09",
+ "title": "Ansible Galaxy ถูกเจาะและมีการอัปโหลดคอลเลกชันที่ออกแบบขโมยข้อมูลรับรอง รวมโทเคน GitHub OAuth ของผู้ใช้ บริการยังออฟไลน์",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Ansible Community",
+   "target_title": "Ansible Community",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Red Hat",
+   "target_title": "Red Hat",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/StepSecurity",
+   "target_title": "StepSecurity",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Lava Security",
+   "target_title": "Lava Security",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-09.svg"
+}

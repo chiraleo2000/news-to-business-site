@@ -1,0 +1,28 @@
+{
+ "case_id": "20261229-cyber-05",
+ "title": "ThaiCERT แจ้งเตือนช่องโหว่ Pre-Authentication RCE ใน Adminer และ Docker Image เสี่ยงถูกรันคำสั่งโดยไม่ต้องล็อกอิน แนะอัปเดตเป็น 6.3.4",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Adminer",
+   "target_title": "Adminer",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-05.svg"
+}

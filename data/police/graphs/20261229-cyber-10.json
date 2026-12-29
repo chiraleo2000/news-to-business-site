@@ -1,0 +1,34 @@
+{
+ "case_id": "20261229-cyber-10",
+ "title": "HaloPSA ถูกใช้ช่องโหว่ Halo2Shell แบบไม่ต้องล็อกอิน บริษัทปิดบริการโฮสต์ชั่วคราว และยืนยันพบการโจมตีในระบบที่ติดตั้งเองที่ยังไม่แพตช์",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Halo Service Solutions",
+   "target_title": "Halo Service Solutions",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Huntress",
+   "target_title": "Huntress",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Field Effect",
+   "target_title": "Field Effect",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-10.svg"
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "20261229-cyber-03",
+ "title": "ThaiCERT เตือนพบ Backdoor ในแพ็กเกจ Anacron บน Linux เสี่ยงถูกยกระดับสิทธิ์เป็น Root แนะอัปเดตเป็นรุ่นที่แก้แล้ว",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Google",
+   "target_title": "Google",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-03.svg"
+}

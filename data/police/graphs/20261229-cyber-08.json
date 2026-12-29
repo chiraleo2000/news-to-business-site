@@ -1,0 +1,22 @@
+{
+ "case_id": "20261229-cyber-08",
+ "title": "Citrix ยืนยันแฮกเกอร์เจาะบริการ Endpoint Management บนคลาวด์ ขโมยข้อมูลลูกค้า แนะเปลี่ยนข้อมูลรับรองทั้งหมด",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Citrix",
+   "target_title": "Citrix",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-08.svg"
+}

@@ -1,0 +1,34 @@
+{
+ "case_id": "20261229-cyber-06",
+ "title": "ดีอีเตือนลิงก์หลอกแจกเงิน 2,000 บาทและอินเทอร์เน็ตฟรี 60 GB แอบอ้างผู้ให้บริการมือถือ ช่วงปีใหม่ 2570",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/กระทรวงดีอี",
+   "target_title": "กระทรวงดีอี",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศูนย์ต่อต้านข่าวปลอมประเทศไทย",
+   "target_title": "ศูนย์ต่อต้านข่าวปลอมประเทศไทย",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ไทย",
+   "target_title": "ไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-06.svg"
+}

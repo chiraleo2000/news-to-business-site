@@ -1,0 +1,28 @@
+{
+ "case_id": "20261229-cyber-07",
+ "title": "ญี่ปุ่นระงับบริการออนไลน์บางส่วนหลังระบบสมัครผ่าน My Number Portal ถูกเจาะ ข้อมูลอาจรั่วราว 300,000 ราย",
+ "generated_at": "2026-12-29T06:12:03.942Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานดิจิทัลญี่ปุ่น",
+   "target_title": "สำนักงานดิจิทัลญี่ปุ่น",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ญี่ปุ่น",
+   "target_title": "ญี่ปุ่น",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261229-cyber-07.svg"
+}
