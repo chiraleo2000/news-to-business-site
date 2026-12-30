@@ -1,0 +1,28 @@
+{
+ "case_id": "20261230-cyber-08",
+ "title": "Apache Software Foundation ถูกเจาะผ่านเว็บเดโมของ Syncope ข้อมูลสำรองและข้อมูลรับรองภายในอาจถูกเข้าถึง",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Apache Software Foundation",
+   "target_title": "Apache Software Foundation",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-08.svg"
+}

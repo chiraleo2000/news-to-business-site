@@ -1,0 +1,22 @@
+{
+ "case_id": "20261230-cyber-05",
+ "title": "ThaiCERT แจ้งเตือนช่องโหว่ใน Vim เสี่ยงถูกสั่งรันคำสั่งเพียงเปิดไฟล์ข้อความอันตราย แนะอัปเดตเป็น 9.2.1608 หรือปิด Modeline",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ThaiCERT",
+   "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-05.svg"
+}

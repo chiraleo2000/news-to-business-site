@@ -1,0 +1,34 @@
+{
+ "case_id": "20261230-cyber-09",
+ "title": "CISA เพิ่มช่องโหว่ที่ถูกใช้โจมตีจริง 4 รายการ ใน GLPI, CAREL และ Nu.Validator ที่เกี่ยวกับเหตุบุกรุก W3C",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 5,
+ "edge_count": 4,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/CISA",
+   "target_title": "CISA",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/W3C",
+   "target_title": "W3C",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สหรัฐอเมริกา",
+   "target_title": "สหรัฐอเมริกา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-09.svg"
+}

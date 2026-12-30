@@ -1,0 +1,28 @@
+{
+ "case_id": "20261230-cyber-12",
+ "title": "สกมช. เปิดผลตรวจ 335 หน่วยงานรัฐ พบช่องโหว่ 2,644 รายการ วิกฤต 212 รายการ ขณะที่กว่า 12,000 ระบบยังไม่เปิดใช้ MFA",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สกมช.",
+   "target_title": "สกมช.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ไทย",
+   "target_title": "ไทย",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-12.svg"
+}

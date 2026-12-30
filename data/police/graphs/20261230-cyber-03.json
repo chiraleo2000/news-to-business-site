@@ -1,14 +1,20 @@
 {
  "case_id": "20261230-cyber-03",
- "title": "ThaiCERT เตือน 29 ธ.ค. 2569 ช่องโหว่ระดับสูง CVE-2026-160591 (CVSS v4.0 8.5) ในโปรแกรม Vim ก่อนเวอร์ชัน 9.2.1608 ที่ใช้ผ่าน Terminal บนระบบ Unix-like เปิดไฟล์ข้อความที่ถูกสร้างพิเศษอาจทำให้ผู้โจมตีรันคำสั่งบนเครื่องได้",
- "generated_at": "2026-12-30T01:21:31.400Z",
- "node_count": 3,
- "edge_count": 2,
+ "title": "ThaiCERT เตือนช่องโหว่ร้ายแรงใน Apache ActiveMQ Classic เสี่ยงถูกสั่งรันคำสั่งโดยไม่ต้องล็อกอิน แนะอัปเดตเป็น 5.19.13 หรือ 6.4.1",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 4,
+ "edge_count": 3,
  "relations": [
   {
    "label": "แจ้งโดย",
    "target_id": "30_Entities/Units/ThaiCERT",
    "target_title": "ThaiCERT",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Apache Software Foundation",
+   "target_title": "Apache Software Foundation",
    "direction": "out"
   },
   {

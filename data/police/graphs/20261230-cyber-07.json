@@ -1,0 +1,28 @@
+{
+ "case_id": "20261230-cyber-07",
+ "title": "แฮกเกอร์ใช้ช่องโหว่ CVSS สูงสุดใน UI-TARS ของ ByteDance รันคำสั่งโดยไม่ต้องล็อกอิน แพ็กเกจ npm ยังไม่ได้รับการแก้ไข",
+ "generated_at": "2026-12-30T06:09:01.713Z",
+ "node_count": 4,
+ "edge_count": 3,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/Pluto Security",
+   "target_title": "Pluto Security",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/VulnCheck",
+   "target_title": "VulnCheck",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-07.svg"
+}
