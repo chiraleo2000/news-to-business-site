@@ -1,0 +1,46 @@
+{
+ "case_id": "20261230-drug-03",
+ "title": "ตม.จว.สมุทรสาคร จับชายชาวเมียนมาอายุ 42 ปีที่บ้านเช่าใน ต.โคกขาม 28 ธ.ค. 2569 พบยาบ้า 191 เม็ดในซองที่นั่งทับซ่อนไว้ ตามที่ร้องเรียนว่าขายให้กลุ่มแรงงานเมียนมา",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.สมุทรสาคร",
+   "target_title": "ตม.จว.สมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.3",
+   "target_title": "บก.ตม.3",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/สภ.โคกขาม",
+   "target_title": "สภ.โคกขาม",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.โคกขาม อ.เมืองสมุทรสาคร จ.สมุทรสาคร",
+   "target_title": "ต.โคกขาม อ.เมืองสมุทรสาคร จ.สมุทรสาคร",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "target_title": "พล.ต.ต.ทรงโปรด สิริสุขะ",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-drug-03.svg"
+}

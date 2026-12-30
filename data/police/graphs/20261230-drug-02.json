@@ -1,0 +1,46 @@
+{
+ "case_id": "20261230-drug-02",
+ "title": "สภ.เมืองพัทยา ล่อซื้อหัวพอตเคตามีน 5 หัว จับสามีภรรยาชาวจีนอายุ 40 และ 31 ปี 29 ธ.ค. 2569 ค้นบ้านพักในซอยไทยอุดมพบอีก 110 หัว รวมของกลาง 115 หัว",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/สภ.เมืองพัทยา",
+   "target_title": "สภ.เมืองพัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ภ.จว.ชลบุรี",
+   "target_title": "ภ.จว.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ซอยไทยอุดม เมืองพัทยา จ.ชลบุรี",
+   "target_title": "ซอยไทยอุดม เมืองพัทยา จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.ชาตรี สุขศิริ",
+   "target_title": "พล.ต.ต.ชาตรี สุขศิริ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/พัทยา",
+   "target_title": "พัทยา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ยาเสพติด",
+   "target_title": "ยาเสพติด",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-drug-02.svg"
+}

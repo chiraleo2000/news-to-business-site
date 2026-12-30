@@ -1,9 +1,9 @@
 {
  "case_id": "20261216-cyber-09",
  "title": "Barnes & Noble แจ้งลูกค้าข้อมูลรั่ว หลังผู้ให้บริการรีวิว Yotpo ถูกเจาะ เตือนระวังฟิชชิงที่อ้างคำสั่งซื้อ ไม่กระทบข้อมูลชำระเงิน",
- "generated_at": "2026-12-16T06:09:10.199Z",
- "node_count": 7,
- "edge_count": 6,
+ "generated_at": "2026-12-24T06:12:00.398Z",
+ "node_count": 8,
+ "edge_count": 7,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -34,6 +34,12 @@
    "target_id": "30_Entities/บัญชี/papersource.com",
    "target_title": "papersource.com",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261224-cyber-07",
+   "target_title": "Casio ยืนยันข้อมูลลูกค้า 1.35 ล้านรายการอาจรั่ว จากเหตุ Yotpo ผู้ให้บริการแพลตฟอร์มรีวิวถูกเจาะ ระบุไม่กระทบข้อมูลบัตรเครดิต เตือนระวังอีเมลและ SMS หลอกลวง",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

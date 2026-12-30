@@ -1,0 +1,64 @@
+{
+ "case_id": "20261230-police-01",
+ "title": "รองโฆษก ตร. เผย 29 ธ.ค. 2569 ผบ.ตร. มอบเงินกองทุนสวัสดิการ ตร. 150,000 บาทให้ครอบครัว ร.ต.อ.ธารณ ภิรมจิตรเจริญ รอง สว.จร.สน.บางนา ที่ถูกรถชนขณะตั้งจุดตรวจแอลกอฮอล์บนถนนเทพรัตน์เมื่อ พ.ค. และเสียชีวิต 23 ธ.ค. 2569",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 10,
+ "edge_count": 9,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ตร.",
+   "target_title": "ตร.",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สน.บางนา",
+   "target_title": "สน.บางนา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ถนนเทพรัตน์ (บางนา–ตราด) กม.1 กรุงเทพฯ",
+   "target_title": "ถนนเทพรัตน์ (บางนา–ตราด) กม.1 กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/ร.ต.อ.ธารณ ภิรมจิตรเจริญ",
+   "target_title": "ร.ต.อ.ธารณ ภิรมจิตรเจริญ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ต.วรวิทย์ ญาณจินดา",
+   "target_title": "พล.ต.ต.วรวิทย์ ญาณจินดา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธารณ ภิรมจิตรเจริญ",
+   "target_title": "ธารณ ภิรมจิตรเจริญ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/บุคคล/ธารณ ตั้งจุดตรวจวัดปริมาณ",
+   "target_title": "ธารณ ตั้งจุดตรวจวัดปริมาณ",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/บางนา",
+   "target_title": "บางนา",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "target_title": "การปฏิบัติหน้าที่ ประชาสัมพันธ์ และนโยบายตำรวจ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-police-01.svg"
+}

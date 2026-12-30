@@ -1,0 +1,46 @@
+{
+ "case_id": "20261230-transnat-01",
+ "title": "กก.1 บก.สส.สตม. จับหญิงชาวจีนอายุ 49 ปีหน้าห้องพักคอนโดย่านพระราม 9 เขตห้วยขวาง 28 ธ.ค. 2569 ตามหมายจับทางการจีนข้อหาใช้ข้อมูลภายในซื้อขายหลักทรัพย์ ความเสียหายราว 40 ล้านหยวน (ประมาณ 200 ล้านบาท)",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/กก.1 บก.สส.สตม.",
+   "target_title": "กก.1 บก.สส.สตม.",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/ตม.",
+   "target_title": "ตม.",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ย่านพระราม 9 เขตห้วยขวาง กรุงเทพฯ",
+   "target_title": "ย่านพระราม 9 เขตห้วยขวาง กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "target_title": "พล.ต.ท.นพศิลป์ พูลสวัสดิ์",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/สถานที่/ห้วยขวาง",
+   "target_title": "ห้วยขวาง",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-transnat-01.svg"
+}

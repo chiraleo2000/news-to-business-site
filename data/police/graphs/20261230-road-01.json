@@ -1,0 +1,40 @@
+{
+ "case_id": "20261230-road-01",
+ "title": "ภ.7 รับมอบอุปกรณ์จราจรนำร่องจาก สสส. 28 ธ.ค. 2569 สำหรับกิจกรรม \"Truck Safety รถบรรทุกปลอดภัย\" ได้แก่ ป้ายระบบตัดคะแนน 104 ป้าย เทปสะท้อนแสง 8,000 แผ่นสำหรับ 8 จังหวัด ป้ายจราจร 30 ชุด และเสื้อสะท้อนแสง 64 ชุด",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 6,
+ "edge_count": 5,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ภ.7",
+   "target_title": "ภ.7",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สภ.หัวหิน",
+   "target_title": "สภ.หัวหิน",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/กองบัญชาการตำรวจภูธรภาค 7 จ.นครปฐม",
+   "target_title": "กองบัญชาการตำรวจภูธรภาค 7 จ.นครปฐม",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ศิร์ธัชเขต ครูวัฒนเศรษฐ์",
+   "target_title": "พล.ต.ท.ศิร์ธัชเขต ครูวัฒนเศรษฐ์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/ความปลอดภัยทางหลวงและการสกัดจับ",
+   "target_title": "ความปลอดภัยทางหลวงและการสกัดจับ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-road-01.svg"
+}

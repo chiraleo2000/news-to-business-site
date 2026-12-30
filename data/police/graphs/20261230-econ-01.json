@@ -1,0 +1,76 @@
+{
+ "case_id": "20261230-econ-01",
+ "title": "ศูนย์สืบสวนสะกดรอยและการข่าว DSI ร่วม กก.4 บก.สอท.1 นำหมายค้นศาลจังหวัดราชบุรีค้นบ้านบิดามารดา \"จิมมี่\" ที่ ต.ดอนตะโก อ.เมืองราชบุรี 29 ธ.ค. 2569 ไม่พบตัวผู้ต้องหาตามหมายจับศาลอาญา และเตือนว่าการซุกซ่อนผู้ต้องหาอาจผิดประมวลกฎหมายอาญามาตรา 189",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 12,
+ "edge_count": 11,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/ดีเอสไอ",
+   "target_title": "ดีเอสไอ",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/กก.4 บก.สอท.1",
+   "target_title": "กก.4 บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดราชบุรี",
+   "target_title": "ศาลจังหวัดราชบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.ดอนตะโก อ.เมืองราชบุรี จ.ราชบุรี",
+   "target_title": "ต.ดอนตะโก อ.เมืองราชบุรี จ.ราชบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.รุทธพล เนาวรัตน์",
+   "target_title": "พล.ต.ท.รุทธพล เนาวรัตน์",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/People/นายธานี (จิมมี่)",
+   "target_title": "นายธานี (จิมมี่)",
+   "direction": "out"
+  },
+  {
+   "label": "ผู้ต้องหา",
+   "target_id": "30_Entities/ผู้ต้องหา/จิมมี่",
+   "target_title": "จิมมี่",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261227-econ-01",
+   "target_title": "DSI และตำรวจไซเบอร์ยังไม่ได้ตัว “จิมมี่” ผู้ต้องหาคนสำคัญคดีมูลนิธิกันจอมพลัง ช่วยสู้ ณ 26 ธ.ค. 2569 หลังผิดนัดมอบตัว 2 ครั้ง ประสาน สตม. ตรวจการเดินทาง และเตรียมสอบพยาน 5 กลุ่มให้ทันกรอบฝากขัง 84 วัน",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "target_title": "คดีเศรษฐกิจ การเงิน และฟอกเงิน",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-econ-01.svg"
+}

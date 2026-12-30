@@ -1,9 +1,9 @@
 {
  "case_id": "20261218-cyber-13",
  "title": "Reflectiz พบสกิมเมอร์ WebRTC ขโมยข้อมูลบัตรบนเว็บ 8 แห่งผ่าน jsDelivr ปลอมตัวเป็น Vue/jQuery/Bootstrap ผู้ดำเนินการเดียวกับแคมเปญ PaperCut",
- "generated_at": "2026-12-18T06:10:18.687Z",
- "node_count": 4,
- "edge_count": 3,
+ "generated_at": "2026-12-25T06:08:11.141Z",
+ "node_count": 5,
+ "edge_count": 4,
  "relations": [
   {
    "label": "แจ้งโดย",
@@ -16,6 +16,12 @@
    "target_id": "30_Entities/Units/Guardio",
    "target_title": "Guardio",
    "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับ",
+   "target_id": "20_Cases/20261225-cyber-07",
+   "target_title": "Guardio พบปฏิบัติการ PartyLine ฝังตัวโหลดสกิมเมอร์บัตรบนหน้าชำระเงินกว่า 300 หน้าใน 8 ประเทศ ทั้งค่าปรับ ภาษี ประกันสังคม ขณะนักวิจัยแยกได้ 5 กลุ่มสกิมเมอร์ใช้ WebRTC ซ่อนการส่งข้อมูล",
+   "direction": "in"
   },
   {
    "label": "ประเภท",

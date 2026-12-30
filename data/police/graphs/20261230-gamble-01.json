@@ -1,0 +1,76 @@
+{
+ "case_id": "20261230-gamble-01",
+ "title": "ศาลอาญายกคำร้องขอประกัน \"เจ๊แหม่ม\" ผู้ต้องหาคดีเครือข่ายเว็บพนัน USABET 29 ธ.ค. 2569 ส่งตัวคุมขังทัณฑสถานหญิงกลางพร้อมผู้ต้องหาหญิงอีกราย ขณะ บก.สอท.1 ค้นบ้านพักที่ศรีราชา ยึดตู้เซฟ สมุดบัญชี 3 เล่ม และเงินกัมพูชา 19,000 เรียล",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 12,
+ "edge_count": 11,
+ "relations": [
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สอท.1",
+   "target_title": "บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลอาญา",
+   "target_title": "ศาลอาญา",
+   "direction": "out"
+  },
+  {
+   "label": "หมายจากศาล",
+   "target_id": "30_Entities/Units/ศาลจังหวัดชลบุรี",
+   "target_title": "ศาลจังหวัดชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/ต.หนองขาม อ.ศรีราชา จ.ชลบุรี",
+   "target_title": "ต.หนองขาม อ.ศรีราชา จ.ชลบุรี",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/อาคารพาราแม็ก เมืองปอยเปต กัมพูชา",
+   "target_title": "อาคารพาราแม็ก เมืองปอยเปต กัมพูชา",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/Projects/เครือข่ายเว็บพนัน USABET",
+   "target_title": "เครือข่ายเว็บพนัน USABET",
+   "direction": "out"
+  },
+  {
+   "label": "เป้าหมายเครือข่าย",
+   "target_id": "30_Entities/ข่ายเครือข่าย/เจ๊แหม่ม",
+   "target_title": "เจ๊แหม่ม",
+   "direction": "out"
+  },
+  {
+   "label": "ติดตามจาก",
+   "target_id": "20_Cases/20261225-gamble-01",
+   "target_title": "บก.สอท.1 ค้น 2 จุดใน จ.สมุทรปราการ 24 ธ.ค. 2569 ควบคุมตัวแอดมินเว็บพนัน USABET และผู้เกี่ยวข้องเส้นทางเงิน ก่อนศาลอาญาอนุมัติหมายจับ 7 ราย รวมประธานมูลนิธิกันจอมพลัง ข้อมูลเดินบัญชีปี 2562–2566 ชี้เงิน 5.82 ล้านบาทถึงผู้ต้องหาหลัก",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-gamble-01.svg"
+}

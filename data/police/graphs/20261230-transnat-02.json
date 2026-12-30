@@ -1,0 +1,46 @@
+{
+ "case_id": "20261230-transnat-02",
+ "title": "ตม.จว.ภูเก็ต จับชายชาวเดนมาร์กอายุ 25 ปีที่มีหมายแดง INTERPOL และหมายจับเดนมาร์กคดียิงปืนใส่รถผู้อื่น หลังเริ่มสืบสวน 28 ธ.ค. 2569 ผบก.ตม.6 เพิกถอนการอนุญาตให้อยู่ในราชอาณาจักร",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 7,
+ "edge_count": 6,
+ "relations": [
+  {
+   "label": "จับโดย",
+   "target_id": "30_Entities/Units/ตม.จว.ภูเก็ต",
+   "target_title": "ตม.จว.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "สั่งการโดย",
+   "target_id": "30_Entities/Units/บก.ตม.6",
+   "target_title": "บก.ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/INTERPOL",
+   "target_title": "INTERPOL",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/จ.ภูเก็ต",
+   "target_title": "จ.ภูเก็ต",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/โฆษก บก.ตม.6",
+   "target_title": "โฆษก บก.ตม.6",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "target_title": "อาชญากรรมข้ามชาติและความร่วมมือระหว่างประเทศ",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-transnat-02.svg"
+}

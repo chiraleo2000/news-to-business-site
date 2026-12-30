@@ -1,0 +1,52 @@
+{
+ "case_id": "20261230-gamble-02",
+ "title": "คณะทำงานสำนักงานการสอบสวน อสส. ประชุมนัดแรกกับ บช.สอท. 29 ธ.ค. 2569 คดีเว็บพนัน Shuffle.com ที่อัยการสูงสุดชี้ขาดเป็นคดีนอกราชอาณาจักร ตำรวจระบุตัวผู้เล่นได้ 92 ราย เตรียมสอบพยาน 3 ปากในเดือนมกราคม 2570",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 8,
+ "edge_count": 7,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/สำนักงานการสอบสวน อสส.",
+   "target_title": "สำนักงานการสอบสวน อสส.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บช.สอท.",
+   "target_title": "บช.สอท.",
+   "direction": "out"
+  },
+  {
+   "label": "สืบสวนโดย",
+   "target_id": "30_Entities/Units/บก.สอท.1",
+   "target_title": "บก.สอท.1",
+   "direction": "out"
+  },
+  {
+   "label": "เกิดที่",
+   "target_id": "30_Entities/Places/สำนักงานการสอบสวน อสส. เขตตลิ่งชัน กรุงเทพฯ",
+   "target_title": "สำนักงานการสอบสวน อสส. เขตตลิ่งชัน กรุงเทพฯ",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/นายวัชรินทร์ ภาณุรัตน์",
+   "target_title": "นายวัชรินทร์ ภาณุรัตน์",
+   "direction": "out"
+  },
+  {
+   "label": "เกี่ยวข้องกับบุคคล",
+   "target_id": "30_Entities/People/พล.ต.ท.ทินกร รังมาตย์",
+   "target_title": "พล.ต.ท.ทินกร รังมาตย์",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/พนันและบ่อนผิดกฎหมาย",
+   "target_title": "พนันและบ่อนผิดกฎหมาย",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-gamble-02.svg"
+}

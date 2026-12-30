@@ -1,0 +1,22 @@
+{
+ "case_id": "20261230-cyber-04",
+ "title": "ศูนย์ AOC เตือนช่วงปีใหม่ 2570 มิจฉาชีพส่ง SMS แจกเงิน คูปอง และของขวัญปลอม แอบอ้างห้าง แบรนด์ และหน่วยงานรัฐ เพื่อหลอกเอารหัสผ่าน OTP ข้อมูลการเงิน หรือให้ติดตั้งแอปอันตราย",
+ "generated_at": "2026-12-30T01:21:31.400Z",
+ "node_count": 3,
+ "edge_count": 2,
+ "relations": [
+  {
+   "label": "แจ้งโดย",
+   "target_id": "30_Entities/Units/ศูนย์ AOC",
+   "target_title": "ศูนย์ AOC",
+   "direction": "out"
+  },
+  {
+   "label": "ประเภท",
+   "target_id": "40_CrimeTypes/อาชญากรรมไซเบอร์และออนไลน์",
+   "target_title": "อาชญากรรมไซเบอร์และออนไลน์",
+   "direction": "out"
+  }
+ ],
+ "svg": "graphs/20261230-cyber-04.svg"
+}
